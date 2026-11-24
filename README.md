@@ -10,7 +10,9 @@ Association, one self-contained site per sport:
 
 The root `index.html` opens the visitor's default sport (Girls initially); the
 Settings gear changes it, and shared links carrying a team and gender set that
-default and open the matching sport. Each sport's home page links to the other.
+default and open the matching sport. Sharing uses the selected default: it
+keeps the current bracket when the sports match, or opens the selected sport's
+home page when they differ. Each sport's home page links to the other.
 Settings shows the chosen team's Girls and Boys state finishes together, with
 links to the appropriate sport's bracket.
 Each sport folder is a complete site: its seasons,

@@ -278,8 +278,7 @@
                 var clear = element("button", "my-team-clear", "Clear");
                 clear.type = "button";
                 clear.addEventListener("click", function () { choose(""); });
-                // A link to this page that opens with this team chosen. It is only
-                // copied: no share sheet, window or prompt opens.
+                // Copy a link with this team and the selected default sport.
                 // Each platform's familiar share symbol: Apple's box and arrow, otherwise
                 // Android's three connected dots.
                 var apple = /iPhone|iPad|iPod|Macintosh|Mac OS X/.test(navigator.userAgent);
@@ -303,10 +302,11 @@
                     if (href && token === rendering) { shareHref = href; }
                 }).catch(function () { /* keep the current page */ });
                 share.addEventListener("click", function () {
-                    var url = new URL(shareHref);
+                    var url = defaultPage === sport.sport ? new URL(shareHref) :
+                        new URL("index.html", sportRoot(defaultPage));
                     url.searchParams.delete("v");
                     url.searchParams.set("team", name);
-                    url.searchParams.set("gender", sport.sport);
+                    url.searchParams.set("gender", defaultPage);
                     var report = function (copied) {
                         share.innerHTML = copied ? copiedIcon : shareIcon;
                         shareStatus.textContent = copied ? "Link copied" : "Copy failed";

@@ -25,8 +25,7 @@ Assert-True ($settings -match 'var defaultPage = "girls"') 'Girls is selected wh
 Assert-True ($settings -match 'stroke="currentColor"' -and $styles -match 'default-page-choice svg') "sport icons match the site's line-icon style"
 Assert-True ($settings -notmatch 'Ask every time' -and $settings -notmatch 'localStorage\.removeItem\(DEFAULT_PAGE_KEY\)') 'the setting always keeps one sport selected'
 Assert-True ($settings -match 'linkedSport = linkedGender === "girls" \|\| linkedGender === "boys" \? linkedGender : sport\.sport') 'team links use their gender or current sport as the default'
- $hasGenderShare = $settings.Contains('url.searchParams.set') -and $settings.Contains('sport.sport')
-Assert-True $hasGenderShare 'shared team links include their gender'
+Assert-True ($settings.Contains('url.searchParams.set("gender", defaultPage)') -and $settings.Contains('defaultPage === sport.sport ? new URL(shareHref)') -and $settings.Contains('new URL("index.html", sportRoot(defaultPage))')) 'shared team links use the selected default sport and matching destination'
 Assert-True ($settings.IndexOf('dialog.appendChild(defaultRow)') -lt $settings.IndexOf('var toggle = document.getElementById("theme-toggle")')) 'default-page controls appear before Dark mode in Settings'
 Assert-True ($settings -match 'localStorage\.setItem\(DEFAULT_PAGE_KEY' -and $settings -match 'selected\)') 'selecting a sport saves the preference'
  $showsSavePopup = $settings.Contains('showDefaultStatus') -and $settings.Contains('Saved')
