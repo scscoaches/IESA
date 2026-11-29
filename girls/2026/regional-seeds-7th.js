@@ -1,5 +1,5 @@
 window.iesaRegionalSeedCache = {
-  "updatedAt": "2026-11-28 11:38",
+  "updatedAt": "2026-11-29 12:00",
   "year": 2026,
   "grade": "7th",
   "regionalBrackets": {
@@ -1854,10 +1854,10 @@ window.iesaRegionalSeedCache = {
               "Springfield Blessed Sacrament"
             ],
             "scores": [
-              null,
-              null
+              24,
+              19
             ],
-            "winner": null,
+            "winner": "Springfield Christ the King",
             "bye": false
           }
         ]
