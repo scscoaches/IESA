@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-11-28 04:52",
+  "updatedAt": "2026-11-29 12:20",
   "schools": {
     "Arcola": [
       {
@@ -254,6 +254,13 @@
         "label": "Pawnee vs. Riverton High School",
         "title": "Pawnee High School vs Riverton High School Boys' JuniorVarsity Basketball",
         "start": "2026-11-23T23:58:00Z"
+      },
+      {
+        "key": "RmFuQnJvYWRjYXN0NDkzODM4Nw==",
+        "url": "https://fan.hudl.com/usa/il/pawnee/organization/1154/pawnee-high-school/watch?b=RmFuQnJvYWRjYXN0NDkzODM4Nw%3D%3D",
+        "label": "Pawnee vs. AC Central",
+        "title": "Pawnee High School vs AC Central Boys' JuniorVarsity Basketball",
+        "start": "2026-11-30T23:58:00Z"
       }
     ],
     "Riverton": [
