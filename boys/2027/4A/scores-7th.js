@@ -1,1532 +1,82 @@
 window.iesaScoreCache = {
-  "updatedAt": "2026-11-29 12:02",
-  "previousCaptureAt": "2026-11-27 20:36",
-  "fullSweepDate": "2026-11-29",
-  "retainedSince": "2026-11-22 12:10",
+  "updatedAt": "2026-12-01 00:40",
+  "previousCaptureAt": "2026-11-29 12:02",
+  "fullSweepDate": "2026-11-30",
+  "retainedSince": "2026-11-24 00:48",
   "retainedDays": 7,
   "teams": {
-    "Charleston": {
-      "sourceUrl": "https://www.iesa.org/activities/memberStats.asp?SchoolID=108&ActivityCode=BBK&GradeLevel=7",
+    "Markham Prairie-Hills": {
+      "sourceUrl": "https://www.iesa.org/activities/memberStats.asp?SchoolID=923&ActivityCode=BBK&GradeLevel=7",
       "games": [
         {
-          "opponent": "Charleston def. Paris Mayo",
-          "score": "46-32"
-        },
-        {
-          "opponent": "Sullivan vs. Charleston",
+          "opponent": "Bolingbrook Humphrey vs. Markham Prairie-Hills",
           "score": "PENDING"
         },
         {
-          "opponent": "St. Joseph vs. Charleston",
+          "opponent": "Calumet City Dolton 149 vs. Markham Prairie-Hills",
           "score": "PENDING"
         },
         {
-          "opponent": "Charleston def. Mattoon",
-          "score": "39-15"
-        },
-        {
-          "opponent": "Mattoon vs. Charleston",
+          "opponent": "Chicago Heights MS vs. Markham Prairie-Hills",
           "score": "PENDING"
         },
         {
-          "opponent": "Effingham St. Anthony vs. Charleston",
+          "opponent": "Markham Prairie-Hills def. Sauk Village Rickover",
+          "score": "49-3"
+        },
+        {
+          "opponent": "Calumet Park Calumet vs. Markham Prairie-Hills",
           "score": "PENDING"
         },
         {
-          "opponent": "Newton Jasper County vs. Charleston",
+          "opponent": "Calumet Park Calumet vs. Markham Prairie-Hills",
           "score": "PENDING"
         },
         {
-          "opponent": "Teutopolis vs. Charleston",
+          "opponent": "Markham Prairie-Hills def. Sauk Village Rickover",
+          "score": "2-0"
+        },
+        {
+          "opponent": "Markham Prairie-Hills vs. Dolton Lincoln",
           "score": "PENDING"
         },
         {
-          "opponent": "Mt. Zion vs. Charleston",
+          "opponent": "Markham Prairie-Hills vs. Kankakee JHS",
           "score": "PENDING"
         },
         {
-          "opponent": "Charleston def. Tuscola East Prairie",
-          "score": "42-23"
-        },
-        {
-          "opponent": "Paris Crestwood def. Charleston",
-          "score": "36-23"
-        },
-        {
-          "opponent": "Casey-Westfield vs. Charleston",
+          "opponent": "Markham Prairie-Hills vs. Kankakee JHS",
           "score": "PENDING"
         },
         {
-          "opponent": "Tolono Unity vs. Charleston",
+          "opponent": "Markham Prairie-Hills vs. Matteson Colin Powell",
           "score": "PENDING"
         },
         {
-          "opponent": "Effingham JHS def. Charleston",
-          "score": "34-29"
-        },
-        {
-          "opponent": "Danville North Ridge vs. Charleston",
+          "opponent": "Markham Prairie-Hills vs. Bolingbrook Brooks",
           "score": "PENDING"
         },
         {
-          "opponent": "Monticello vs. Charleston",
+          "opponent": "Markham Prairie-Hills vs. Beasley",
+          "score": "PENDING"
+        },
+        {
+          "opponent": "Markham Prairie-Hills vs. Park Forest Michelle Obama STA",
+          "score": "PENDING"
+        },
+        {
+          "opponent": "Markham Prairie-Hills vs. Park Forest Michelle Obama STA",
+          "score": "PENDING"
+        },
+        {
+          "opponent": "South Holland McKinley vs. Markham Prairie-Hills",
           "score": "PENDING"
         }
       ],
       "record": {
-        "wins": 3,
-        "losses": 2,
-        "completed": 5
-      }
-    },
-    "Rochester": {
-      "sourceUrl": "https://www.iesa.org/activities/memberStats.asp?SchoolID=497&ActivityCode=BBK&GradeLevel=7",
-      "games": [
-        {
-          "opponent": "Highland MS vs. Rochester",
-          "score": "PENDING"
-        },
-        {
-          "opponent": "Litchfield vs. Rochester",
-          "score": "PENDING"
-        },
-        {
-          "opponent": "Rochester def. Pana Sacred Heart",
-          "score": "41-30"
-        },
-        {
-          "opponent": "Springfield Calvary vs. Rochester",
-          "score": "PENDING"
-        },
-        {
-          "opponent": "Williamsville vs. Rochester",
-          "score": "PENDING"
-        },
-        {
-          "opponent": "Springfield Lincoln vs. Rochester",
-          "score": "PENDING"
-        },
-        {
-          "opponent": "Clinton vs. Rochester",
-          "score": "PENDING"
-        },
-        {
-          "opponent": "Rochester def. New Berlin JHS",
-          "score": "38-17"
-        },
-        {
-          "opponent": "Pleasant Plains vs. Rochester",
-          "score": "PENDING"
-        },
-        {
-          "opponent": "Auburn JHS at Divernon vs. Rochester",
-          "score": "PENDING"
-        },
-        {
-          "opponent": "Springfield Jefferson vs. Rochester",
-          "score": "PENDING"
-        },
-        {
-          "opponent": "Rochester def. Riverton",
-          "score": "45-25"
-        },
-        {
-          "opponent": "Springfield Franklin vs. Rochester",
-          "score": "PENDING"
-        },
-        {
-          "opponent": "Springfield Blessed Sacrament vs. Rochester",
-          "score": "PENDING"
-        },
-        {
-          "opponent": "Rochester vs. Lincoln JHS",
-          "score": "PENDING"
-        },
-        {
-          "opponent": "Rochester vs. Taylorville JHS",
-          "score": "PENDING"
-        },
-        {
-          "opponent": "Rochester vs. Quincy",
-          "score": "PENDING"
-        },
-        {
-          "opponent": "Rochester vs. Chatham Glenwood",
-          "score": "PENDING"
-        },
-        {
-          "opponent": "Rochester vs. Decatur Stephen Decatur",
-          "score": "PENDING"
-        },
-        {
-          "opponent": "Rochester vs. Lincoln West Lincoln-Broadwell",
-          "score": "PENDING"
-        },
-        {
-          "opponent": "Rochester vs. Springfield Grant",
-          "score": "PENDING"
-        },
-        {
-          "opponent": "Rochester vs. Jacksonville MS",
-          "score": "PENDING"
-        },
-        {
-          "opponent": "Rochester vs. Springfield Christ the King",
-          "score": "PENDING"
-        },
-        {
-          "opponent": "Rochester vs. Springfield Washington",
-          "score": "PENDING"
-        }
-      ],
-      "record": {
-        "wins": 3,
+        "wins": 2,
         "losses": 0,
-        "completed": 3
-      }
-    },
-    "Joliet Washington": {
-      "sourceUrl": "https://www.iesa.org/activities/memberStats.asp?SchoolID=264&ActivityCode=BBK&GradeLevel=7",
-      "games": [
-        {
-          "opponent": "Bolingbrook Humphrey vs. Joliet Washington",
-          "score": "PENDING"
-        },
-        {
-          "opponent": "Romeoville Lukancic vs. Joliet Washington",
-          "score": "PENDING"
-        },
-        {
-          "opponent": "Lockport Oak Prairie def. Joliet Washington",
-          "score": "46-24"
-        },
-        {
-          "opponent": "Hopkins Park Lorenzo Smith vs. Joliet Washington",
-          "score": "PENDING"
-        },
-        {
-          "opponent": "Lockport Fairmont vs. Joliet Washington",
-          "score": "PENDING"
-        },
-        {
-          "opponent": "Joliet Washington vs. Joliet Hufford",
-          "score": "PENDING"
-        },
-        {
-          "opponent": "Joliet Washington def. Crest Hill Richland",
-          "score": "32-29"
-        },
-        {
-          "opponent": "Joliet Washington vs. Lockport Taft",
-          "score": "PENDING"
-        },
-        {
-          "opponent": "Joliet Washington vs. Romeoville Martinez",
-          "score": "PENDING"
-        },
-        {
-          "opponent": "Joliet Washington vs. Bolingbrook Jane Addams",
-          "score": "PENDING"
-        },
-        {
-          "opponent": "Joliet Washington vs. Rockdale",
-          "score": "PENDING"
-        },
-        {
-          "opponent": "Joliet Washington vs. Joliet Dirksen",
-          "score": "PENDING"
-        },
-        {
-          "opponent": "Joliet Washington vs. Joliet Gompers",
-          "score": "PENDING"
-        }
-      ],
-      "record": {
-        "wins": 1,
-        "losses": 1,
         "completed": 2
-      }
-    },
-    "Champaign Franklin": {
-      "sourceUrl": "https://www.iesa.org/activities/memberStats.asp?SchoolID=101&ActivityCode=BBK&GradeLevel=7",
-      "games": [
-        {
-          "opponent": "Mattoon vs. Champaign Franklin",
-          "score": "PENDING"
-        },
-        {
-          "opponent": "Rantoul Eater vs. Champaign Franklin",
-          "score": "PENDING"
-        },
-        {
-          "opponent": "Rantoul Eater vs. Champaign Franklin",
-          "score": "PENDING"
-        },
-        {
-          "opponent": "Bloomington Evans vs. Champaign Franklin",
-          "score": "PENDING"
-        },
-        {
-          "opponent": "Decatur Unity vs. Champaign Franklin",
-          "score": "PENDING"
-        },
-        {
-          "opponent": "Danville North Ridge vs. Champaign Franklin",
-          "score": "PENDING"
-        },
-        {
-          "opponent": "Danville North Ridge vs. Champaign Franklin",
-          "score": "PENDING"
-        },
-        {
-          "opponent": "Champaign International vs. Champaign Franklin",
-          "score": "PENDING"
-        }
-      ],
-      "record": {
-        "wins": 0,
-        "losses": 0,
-        "completed": 0
-      }
-    },
-    "Effingham JHS": {
-      "sourceUrl": "https://www.iesa.org/activities/memberStats.asp?SchoolID=175&ActivityCode=BBK&GradeLevel=7",
-      "games": [
-        {
-          "opponent": "Pana Sacred Heart vs. Effingham JHS",
-          "score": "PENDING"
-        },
-        {
-          "opponent": "Effingham JHS def. Sullivan",
-          "score": "28-23"
-        },
-        {
-          "opponent": "Mattoon vs. Effingham JHS",
-          "score": "PENDING"
-        },
-        {
-          "opponent": "Effingham St. Anthony vs. Effingham JHS",
-          "score": "PENDING"
-        },
-        {
-          "opponent": "Newton Jasper County vs. Effingham JHS",
-          "score": "PENDING"
-        },
-        {
-          "opponent": "Teutopolis def. Effingham JHS",
-          "score": "50-35"
-        },
-        {
-          "opponent": "Mt. Zion def. Effingham JHS",
-          "score": "49-12"
-        },
-        {
-          "opponent": "Paris Crestwood vs. Effingham JHS",
-          "score": "PENDING"
-        },
-        {
-          "opponent": "Effingham JHS def. Robinson Nuttall",
-          "score": "43-13"
-        },
-        {
-          "opponent": "Flora def. Effingham JHS",
-          "score": "32-30"
-        },
-        {
-          "opponent": "Effingham JHS def. Charleston",
-          "score": "34-29"
-        },
-        {
-          "opponent": "Effingham JHS def. Dieterich",
-          "score": "45-20"
-        },
-        {
-          "opponent": "Effingham JHS vs. Salem",
-          "score": "PENDING"
-        },
-        {
-          "opponent": "Effingham JHS vs. Marshall JHS",
-          "score": "PENDING"
-        },
-        {
-          "opponent": "Effingham JHS vs. Richland County",
-          "score": "PENDING"
-        },
-        {
-          "opponent": "Effingham JHS vs. Taylorville JHS",
-          "score": "PENDING"
-        },
-        {
-          "opponent": "Effingham JHS vs. Lawrenceville Parkview",
-          "score": "PENDING"
-        },
-        {
-          "opponent": "Effingham JHS vs. Shelbyville Moulton",
-          "score": "PENDING"
-        }
-      ],
-      "record": {
-        "wins": 4,
-        "losses": 3,
-        "completed": 7
-      }
-    },
-    "Arlington Heights South": {
-      "sourceUrl": "https://www.iesa.org/activities/memberStats.asp?SchoolID=753&ActivityCode=BBK&GradeLevel=7",
-      "games": [
-        {
-          "opponent": "Barrington Prairie vs. Arlington Heights South",
-          "score": "PENDING"
-        },
-        {
-          "opponent": "Arlington Heights South def. Arlington Heights Thomas",
-          "score": "34-33"
-        },
-        {
-          "opponent": "Arlington Heights Thomas vs. Arlington Heights South",
-          "score": "PENDING"
-        },
-        {
-          "opponent": "Arlington Heights Thomas vs. Arlington Heights South",
-          "score": "PENDING"
-        },
-        {
-          "opponent": "Lake Zurich South vs. Arlington Heights South",
-          "score": "PENDING"
-        }
-      ],
-      "record": {
-        "wins": 1,
-        "losses": 0,
-        "completed": 1
-      }
-    },
-    "New Lenox Liberty": {
-      "sourceUrl": "https://www.iesa.org/activities/memberStats.asp?SchoolID=1091&ActivityCode=BBK&GradeLevel=7",
-      "games": [
-        {
-          "opponent": "Bolingbrook Humphrey vs. New Lenox Liberty",
-          "score": "PENDING"
-        },
-        {
-          "opponent": "New Lenox Liberty def. Lockport Oak Prairie",
-          "score": "32-24"
-        },
-        {
-          "opponent": "Lockport Oak Prairie vs. New Lenox Liberty",
-          "score": "PENDING"
-        },
-        {
-          "opponent": "Mokena def. New Lenox Liberty",
-          "score": "35-33"
-        },
-        {
-          "opponent": "Frankfort Hickory Creek def. New Lenox Liberty",
-          "score": "61-28"
-        },
-        {
-          "opponent": "New Lenox Liberty def. Joliet Hufford",
-          "score": "40-25"
-        },
-        {
-          "opponent": "New Lenox Liberty def. New Lenox Martino",
-          "score": "42-16"
-        },
-        {
-          "opponent": "Frankfort Summit Hill def. New Lenox Liberty",
-          "score": "42-39"
-        },
-        {
-          "opponent": "New Lenox Liberty vs. Bourbonnais UGC",
-          "score": "PENDING"
-        },
-        {
-          "opponent": "New Lenox Liberty vs. Manhattan",
-          "score": "PENDING"
-        },
-        {
-          "opponent": "New Lenox Liberty vs. Homer Glen Homer",
-          "score": "PENDING"
-        },
-        {
-          "opponent": "New Lenox Liberty vs. Shorewood Troy",
-          "score": "PENDING"
-        },
-        {
-          "opponent": "New Lenox Liberty vs. Mokena",
-          "score": "PENDING"
-        },
-        {
-          "opponent": "New Lenox Liberty vs. Joliet Gompers",
-          "score": "PENDING"
-        },
-        {
-          "opponent": "New Lenox Liberty vs. Frankfort Hickory Creek",
-          "score": "PENDING"
-        },
-        {
-          "opponent": "New Lenox Liberty vs. New Lenox Martino",
-          "score": "PENDING"
-        },
-        {
-          "opponent": "New Lenox Liberty vs. Manhattan",
-          "score": "PENDING"
-        },
-        {
-          "opponent": "New Lenox Liberty vs. Homer Glen Homer",
-          "score": "PENDING"
-        },
-        {
-          "opponent": "New Lenox Liberty vs. Shorewood Troy",
-          "score": "PENDING"
-        }
-      ],
-      "record": {
-        "wins": 3,
-        "losses": 3,
-        "completed": 6
-      }
-    },
-    "Normal Parkside": {
-      "sourceUrl": "https://www.iesa.org/activities/memberStats.asp?SchoolID=419&ActivityCode=BBK&GradeLevel=7",
-      "games": [
-        {
-          "opponent": "East Peoria Central vs. Normal Parkside",
-          "score": "PENDING"
-        },
-        {
-          "opponent": "St. Joseph vs. Normal Parkside",
-          "score": "PENDING"
-        },
-        {
-          "opponent": "Normal Chiddix def. Normal Parkside",
-          "score": "45-33"
-        },
-        {
-          "opponent": "Normal Chiddix def. Normal Parkside",
-          "score": "33-30"
-        },
-        {
-          "opponent": "Pekin Broadmoor vs. Normal Parkside",
-          "score": "PENDING"
-        },
-        {
-          "opponent": "Stanford Olympia vs. Normal Parkside",
-          "score": "PENDING"
-        },
-        {
-          "opponent": "Bloomington Evans def. Normal Parkside",
-          "score": "44-41"
-        },
-        {
-          "opponent": "Bloomington Evans vs. Normal Parkside",
-          "score": "PENDING"
-        },
-        {
-          "opponent": "Pekin Edison vs. Normal Parkside",
-          "score": "PENDING"
-        },
-        {
-          "opponent": "Normal Parkside def. Pontiac JHS",
-          "score": "46-26"
-        },
-        {
-          "opponent": "Normal Parkside def. Forrest Prairie Central",
-          "score": "46-36"
-        },
-        {
-          "opponent": "Downs Tri-Valley def. Normal Parkside",
-          "score": "56-26"
-        },
-        {
-          "opponent": "Bloomington JHS def. Normal Parkside",
-          "score": "38-23"
-        },
-        {
-          "opponent": "Normal Kingsley def. Normal Parkside",
-          "score": "37-20"
-        },
-        {
-          "opponent": "Normal Parkside def. Bloomington JHS",
-          "score": "35-31"
-        },
-        {
-          "opponent": "Dunlap Valley MS def. Normal Parkside",
-          "score": "43-40"
-        },
-        {
-          "opponent": "Mahomet-Seymour def. Normal Parkside",
-          "score": "58-33"
-        },
-        {
-          "opponent": "Morton JHS def. Normal Parkside",
-          "score": "40-30"
-        },
-        {
-          "opponent": "Champaign Edison def. Normal Parkside",
-          "score": "55-38"
-        }
-      ],
-      "record": {
-        "wins": 3,
-        "losses": 10,
-        "completed": 13
-      }
-    },
-    "Shorewood Troy": {
-      "sourceUrl": "https://www.iesa.org/activities/memberStats.asp?SchoolID=517&ActivityCode=BBK&GradeLevel=7",
-      "games": [
-        {
-          "opponent": "Shorewood Troy def. Ottawa Shepherd",
-          "score": "34-9"
-        },
-        {
-          "opponent": "Morris GS vs. Shorewood Troy",
-          "score": "PENDING"
-        },
-        {
-          "opponent": "Minooka vs. Shorewood Troy",
-          "score": "PENDING"
-        },
-        {
-          "opponent": "New Lenox Liberty vs. Shorewood Troy",
-          "score": "PENDING"
-        },
-        {
-          "opponent": "New Lenox Liberty vs. Shorewood Troy",
-          "score": "PENDING"
-        },
-        {
-          "opponent": "Mokena vs. Shorewood Troy",
-          "score": "PENDING"
-        },
-        {
-          "opponent": "Mokena vs. Shorewood Troy",
-          "score": "PENDING"
-        },
-        {
-          "opponent": "Shorewood Troy vs. @ Joliet West 1",
-          "score": "PENDING"
-        },
-        {
-          "opponent": "Shorewood Troy vs. @ Joliet West 2",
-          "score": "PENDING"
-        },
-        {
-          "opponent": "Shorewood Troy vs. @ Joliet West 3",
-          "score": "PENDING"
-        },
-        {
-          "opponent": "Shorewood Troy vs. @ Joliet West 4",
-          "score": "PENDING"
-        },
-        {
-          "opponent": "Shorewood Troy vs. Frankfort Hickory Creek",
-          "score": "PENDING"
-        },
-        {
-          "opponent": "Shorewood Troy vs. Homer Glen Homer",
-          "score": "PENDING"
-        },
-        {
-          "opponent": "Shorewood Troy vs. Manhattan",
-          "score": "PENDING"
-        },
-        {
-          "opponent": "Shorewood Troy vs. New Lenox Martino",
-          "score": "PENDING"
-        },
-        {
-          "opponent": "Shorewood Troy vs. Frankfort Summit Hill",
-          "score": "PENDING"
-        },
-        {
-          "opponent": "Shorewood Troy vs. @ St Rays Tournament 1",
-          "score": "PENDING"
-        },
-        {
-          "opponent": "Shorewood Troy vs. @ St Rays Tournament 2",
-          "score": "PENDING"
-        },
-        {
-          "opponent": "Shorewood Troy vs. @ St Rays Tournament 3",
-          "score": "PENDING"
-        },
-        {
-          "opponent": "Shorewood Troy vs. Frankfort Hickory Creek",
-          "score": "PENDING"
-        },
-        {
-          "opponent": "Shorewood Troy vs. Homer Glen Homer",
-          "score": "PENDING"
-        },
-        {
-          "opponent": "Shorewood Troy vs. Manhattan",
-          "score": "PENDING"
-        },
-        {
-          "opponent": "Shorewood Troy vs. New Lenox Martino",
-          "score": "PENDING"
-        },
-        {
-          "opponent": "Shorewood Troy vs. Frankfort Summit Hill",
-          "score": "PENDING"
-        }
-      ],
-      "record": {
-        "wins": 1,
-        "losses": 0,
-        "completed": 1
-      }
-    },
-    "Champaign Jefferson": {
-      "sourceUrl": "https://www.iesa.org/activities/memberStats.asp?SchoolID=103&ActivityCode=BBK&GradeLevel=7",
-      "games": [
-        {
-          "opponent": "Mattoon vs. Champaign Jefferson",
-          "score": "PENDING"
-        },
-        {
-          "opponent": "Rantoul Eater vs. Champaign Jefferson",
-          "score": "PENDING"
-        },
-        {
-          "opponent": "Rantoul Eater vs. Champaign Jefferson",
-          "score": "PENDING"
-        },
-        {
-          "opponent": "Danville North Ridge vs. Champaign Jefferson",
-          "score": "PENDING"
-        },
-        {
-          "opponent": "Danville North Ridge vs. Champaign Jefferson",
-          "score": "PENDING"
-        }
-      ],
-      "record": {
-        "wins": 0,
-        "losses": 0,
-        "completed": 0
-      }
-    },
-    "Homer Glen Homer": {
-      "sourceUrl": "https://www.iesa.org/activities/memberStats.asp?SchoolID=818&ActivityCode=BBK&GradeLevel=7",
-      "games": [
-        {
-          "opponent": "Homer Glen Homer def. Lockport Oak Prairie",
-          "score": "33-23"
-        },
-        {
-          "opponent": "Minooka def. Homer Glen Homer",
-          "score": "46-19"
-        },
-        {
-          "opponent": "New Lenox Liberty vs. Homer Glen Homer",
-          "score": "PENDING"
-        },
-        {
-          "opponent": "New Lenox Liberty vs. Homer Glen Homer",
-          "score": "PENDING"
-        },
-        {
-          "opponent": "Mokena def. Homer Glen Homer",
-          "score": "37-26"
-        },
-        {
-          "opponent": "Mokena vs. Homer Glen Homer",
-          "score": "PENDING"
-        },
-        {
-          "opponent": "Shorewood Troy vs. Homer Glen Homer",
-          "score": "PENDING"
-        },
-        {
-          "opponent": "Shorewood Troy vs. Homer Glen Homer",
-          "score": "PENDING"
-        },
-        {
-          "opponent": "Lemont Old Quarry def. Homer Glen Homer",
-          "score": "37-16"
-        },
-        {
-          "opponent": "Manhattan vs. Homer Glen Homer",
-          "score": "PENDING"
-        },
-        {
-          "opponent": "Frankfort Summit Hill def. Homer Glen Homer",
-          "score": "38-29"
-        },
-        {
-          "opponent": "New Lenox Martino vs. Homer Glen Homer",
-          "score": "PENDING"
-        },
-        {
-          "opponent": "New Lenox Martino vs. Homer Glen Homer",
-          "score": "PENDING"
-        }
-      ],
-      "record": {
-        "wins": 1,
-        "losses": 4,
-        "completed": 5
-      }
-    },
-    "Bellwood Roosevelt": {
-      "sourceUrl": "https://www.iesa.org/activities/memberStats.asp?SchoolID=1015&ActivityCode=BBK&GradeLevel=7",
-      "games": [
-        {
-          "opponent": "Cicero Unity vs. Bellwood Roosevelt",
-          "score": "PENDING"
-        },
-        {
-          "opponent": "Bellwood Roosevelt vs. Summit Heritage",
-          "score": "PENDING"
-        },
-        {
-          "opponent": "Bellwood Roosevelt vs. Melrose Park Stevenson",
-          "score": "PENDING"
-        },
-        {
-          "opponent": "Bellwood Roosevelt vs. Freedom-Berwyn (B)",
-          "score": "PENDING"
-        },
-        {
-          "opponent": "Bellwood Roosevelt vs. MacArthur-Berkeley (B)",
-          "score": "PENDING"
-        },
-        {
-          "opponent": "Bellwood Roosevelt vs. Lincoln Berwyn (B)",
-          "score": "PENDING"
-        },
-        {
-          "opponent": "Bellwood Roosevelt vs. Maywood Irving",
-          "score": "PENDING"
-        },
-        {
-          "opponent": "Bellwood Roosevelt vs. Roosevelt River Forest (B)",
-          "score": "PENDING"
-        },
-        {
-          "opponent": "Bellwood Roosevelt vs. Northlake (B)",
-          "score": "PENDING"
-        },
-        {
-          "opponent": "Bellwood Roosevelt vs. Heritage Berwyn (B)",
-          "score": "PENDING"
-        },
-        {
-          "opponent": "Bellwood Roosevelt vs. Brooks Oak Park (B)",
-          "score": "PENDING"
-        },
-        {
-          "opponent": "Bellwood Roosevelt vs. Julian Oak Park (B)",
-          "score": "PENDING"
-        }
-      ],
-      "record": {
-        "wins": 0,
-        "losses": 0,
-        "completed": 0
-      }
-    },
-    "Jerseyville Community": {
-      "sourceUrl": "https://www.iesa.org/activities/memberStats.asp?SchoolID=254&ActivityCode=BBK&GradeLevel=7",
-      "games": [
-        {
-          "opponent": "Godfrey St. Ambrose def. Jerseyville Community",
-          "score": "48-41"
-        },
-        {
-          "opponent": "Jerseyville St. Francis HG vs. Jerseyville Community",
-          "score": "PENDING"
-        },
-        {
-          "opponent": "Jerseyville Community def. Hardin Calhoun",
-          "score": "28-27"
-        },
-        {
-          "opponent": "St. Jacob Triad vs. Jerseyville Community",
-          "score": "PENDING"
-        },
-        {
-          "opponent": "Carrollton St. John def. Jerseyville Community",
-          "score": "37-29"
-        },
-        {
-          "opponent": "Jerseyville Community def. Roxana",
-          "score": "37-24"
-        },
-        {
-          "opponent": "Bethalto Trimpe def. Jerseyville Community",
-          "score": "48-21"
-        },
-        {
-          "opponent": "Jerseyville Community vs. East Alton MS",
-          "score": "PENDING"
-        },
-        {
-          "opponent": "Jerseyville Community vs. Maryville Christian",
-          "score": "PENDING"
-        },
-        {
-          "opponent": "Jerseyville Community vs. Roxana",
-          "score": "PENDING"
-        },
-        {
-          "opponent": "Jerseyville Community vs. Edwardsville Lincoln",
-          "score": "PENDING"
-        },
-        {
-          "opponent": "Jerseyville Community vs. East Alton MS",
-          "score": "PENDING"
-        },
-        {
-          "opponent": "Jerseyville Community vs. Maryville Christian",
-          "score": "PENDING"
-        },
-        {
-          "opponent": "Jerseyville Community vs. Bethalto Trimpe",
-          "score": "PENDING"
-        },
-        {
-          "opponent": "Jerseyville Community vs. Piasa Southwestern",
-          "score": "PENDING"
-        },
-        {
-          "opponent": "Jerseyville Community vs. Jacksonville MS",
-          "score": "PENDING"
-        },
-        {
-          "opponent": "Jerseyville Community vs. East St. Louis Younge",
-          "score": "PENDING"
-        },
-        {
-          "opponent": "Jerseyville Community def. Wood River Lewis & Clark",
-          "score": "36-15"
-        },
-        {
-          "opponent": "Jerseyville Community vs. Wood River Lewis & Clark",
-          "score": "PENDING"
-        },
-        {
-          "opponent": "Gillespie vs. Jerseyville Community",
-          "score": "PENDING"
-        },
-        {
-          "opponent": "Jerseyville Community vs. Granite City Coolidge",
-          "score": "PENDING"
-        }
-      ],
-      "record": {
-        "wins": 3,
-        "losses": 3,
-        "completed": 6
-      }
-    },
-    "Lemont Old Quarry": {
-      "sourceUrl": "https://www.iesa.org/activities/memberStats.asp?SchoolID=295&ActivityCode=BBK&GradeLevel=7",
-      "games": [
-        {
-          "opponent": "Downers Grove O'Neill vs. Lemont Old Quarry",
-          "score": "PENDING"
-        },
-        {
-          "opponent": "Lockport Oak Prairie def. Lemont Old Quarry",
-          "score": "43-33"
-        },
-        {
-          "opponent": "Downers Grove Herrick vs. Lemont Old Quarry",
-          "score": "PENDING"
-        },
-        {
-          "opponent": "Downers Grove Herrick vs. Lemont Old Quarry",
-          "score": "PENDING"
-        },
-        {
-          "opponent": "Darien Eisenhower vs. Lemont Old Quarry",
-          "score": "PENDING"
-        },
-        {
-          "opponent": "Lemont Old Quarry def. Homer Glen Homer",
-          "score": "37-16"
-        },
-        {
-          "opponent": "Lemont Old Quarry def. Burr Ridge Gower",
-          "score": "36-27"
-        },
-        {
-          "opponent": "Lemont Old Quarry vs. Woodridge Jefferson",
-          "score": "PENDING"
-        },
-        {
-          "opponent": "Lemont Old Quarry vs. Romeoville Martinez",
-          "score": "PENDING"
-        },
-        {
-          "opponent": "Lemont Old Quarry vs. Willowbrook Westview Hills",
-          "score": "PENDING"
-        },
-        {
-          "opponent": "Lemont Old Quarry vs. Darien Eisenhower",
-          "score": "PENDING"
-        },
-        {
-          "opponent": "Lemont Old Quarry vs. Frankfort Summit Hill",
-          "score": "PENDING"
-        },
-        {
-          "opponent": "Lemont Old Quarry vs. Woodridge Jefferson",
-          "score": "PENDING"
-        },
-        {
-          "opponent": "Lemont Old Quarry vs. Downers Grove Lakeview",
-          "score": "PENDING"
-        },
-        {
-          "opponent": "Lemont Old Quarry vs. Willowbrook Westview Hills",
-          "score": "PENDING"
-        },
-        {
-          "opponent": "Frankfort Summit Hill vs. Lemont Old Quarry",
-          "score": "PENDING"
-        }
-      ],
-      "record": {
-        "wins": 2,
-        "losses": 1,
-        "completed": 3
-      }
-    },
-    "Minooka": {
-      "sourceUrl": "https://www.iesa.org/activities/memberStats.asp?SchoolID=366&ActivityCode=BBK&GradeLevel=7",
-      "games": [
-        {
-          "opponent": "Bolingbrook Humphrey vs. Minooka",
-          "score": "PENDING"
-        },
-        {
-          "opponent": "Braidwood Reed-Custer vs. Minooka",
-          "score": "PENDING"
-        },
-        {
-          "opponent": "Lockport Oak Prairie vs. Minooka",
-          "score": "PENDING"
-        },
-        {
-          "opponent": "Morris GS vs. Minooka",
-          "score": "PENDING"
-        },
-        {
-          "opponent": "Minooka def. Homer Glen Homer",
-          "score": "46-19"
-        },
-        {
-          "opponent": "Mokena def. Minooka",
-          "score": "40-24"
-        },
-        {
-          "opponent": "Minooka def. Ottawa Shepherd",
-          "score": "40-17"
-        },
-        {
-          "opponent": "Minooka def. Woodridge Jefferson",
-          "score": "37-25"
-        },
-        {
-          "opponent": "Minooka def. Romeoville Martinez",
-          "score": "39-12"
-        },
-        {
-          "opponent": "Harter Invite- Charles Thompson def. Minooka",
-          "score": "38-36"
-        },
-        {
-          "opponent": "Frankfort Hickory Creek def. Minooka",
-          "score": "48-22"
-        },
-        {
-          "opponent": "Bolingbrook Jane Addams def. Minooka",
-          "score": "55-30"
-        },
-        {
-          "opponent": "Minooka vs. Bolingbrook Brooks",
-          "score": "PENDING"
-        },
-        {
-          "opponent": "Minooka vs. Joliet Gompers",
-          "score": "PENDING"
-        },
-        {
-          "opponent": "Minooka vs. Kankakee JHS",
-          "score": "PENDING"
-        },
-        {
-          "opponent": "Minooka vs. Coal City",
-          "score": "PENDING"
-        },
-        {
-          "opponent": "Minooka vs. Joliet Dirksen",
-          "score": "PENDING"
-        },
-        {
-          "opponent": "Minooka vs. Channahon",
-          "score": "PENDING"
-        },
-        {
-          "opponent": "Minooka vs. Shorewood Troy",
-          "score": "PENDING"
-        },
-        {
-          "opponent": "Minooka vs. Manteno",
-          "score": "PENDING"
-        },
-        {
-          "opponent": "Minooka def. Harter Invite- Kaneland Silver",
-          "score": "33-16"
-        },
-        {
-          "opponent": "Harter Invite- Yorkville def. Minooka",
-          "score": "38-28"
-        }
-      ],
-      "record": {
-        "wins": 5,
-        "losses": 5,
-        "completed": 10
-      }
-    },
-    "Springfield Grant": {
-      "sourceUrl": "https://www.iesa.org/activities/memberStats.asp?SchoolID=532&ActivityCode=BBK&GradeLevel=7",
-      "games": [
-        {
-          "opponent": "Springfield Grant def. Springfield Calvary",
-          "score": "40-21"
-        },
-        {
-          "opponent": "Springfield Lincoln vs. Springfield Grant",
-          "score": "PENDING"
-        },
-        {
-          "opponent": "Mt. Zion vs. Springfield Grant",
-          "score": "PENDING"
-        },
-        {
-          "opponent": "Pleasant Plains vs. Springfield Grant",
-          "score": "PENDING"
-        },
-        {
-          "opponent": "Springfield Jefferson vs. Springfield Grant",
-          "score": "PENDING"
-        },
-        {
-          "opponent": "Springfield Franklin vs. Springfield Grant",
-          "score": "PENDING"
-        },
-        {
-          "opponent": "Springfield Blessed Sacrament vs. Springfield Grant",
-          "score": "PENDING"
-        },
-        {
-          "opponent": "Rochester vs. Springfield Grant",
-          "score": "PENDING"
-        }
-      ],
-      "record": {
-        "wins": 1,
-        "losses": 0,
-        "completed": 1
-      }
-    },
-    "Mt. Zion": {
-      "sourceUrl": "https://www.iesa.org/activities/memberStats.asp?SchoolID=393&ActivityCode=BBK&GradeLevel=7",
-      "games": [
-        {
-          "opponent": "St. Joseph vs. Mt. Zion",
-          "score": "PENDING"
-        },
-        {
-          "opponent": "Mattoon vs. Mt. Zion",
-          "score": "PENDING"
-        },
-        {
-          "opponent": "Mt. Zion def. Springfield Calvary",
-          "score": "45-19"
-        },
-        {
-          "opponent": "Effingham St. Anthony vs. Mt. Zion",
-          "score": "PENDING"
-        },
-        {
-          "opponent": "Springfield Lincoln vs. Mt. Zion",
-          "score": "PENDING"
-        },
-        {
-          "opponent": "Teutopolis def. Mt. Zion",
-          "score": "36-25"
-        },
-        {
-          "opponent": "Mt. Zion vs. Mahomet-Seymour",
-          "score": "PENDING"
-        },
-        {
-          "opponent": "Mt. Zion vs. Tolono Unity",
-          "score": "PENDING"
-        },
-        {
-          "opponent": "Mt. Zion vs. Danville North Ridge",
-          "score": "PENDING"
-        },
-        {
-          "opponent": "Mt. Zion def. Effingham JHS",
-          "score": "49-12"
-        },
-        {
-          "opponent": "Mt. Zion vs. St. Jacob Triad",
-          "score": "PENDING"
-        },
-        {
-          "opponent": "Mt. Zion vs. Warrensburg-Latham",
-          "score": "PENDING"
-        },
-        {
-          "opponent": "Mt. Zion vs. Charleston",
-          "score": "PENDING"
-        },
-        {
-          "opponent": "Mt. Zion vs. Chatham Glenwood",
-          "score": "PENDING"
-        },
-        {
-          "opponent": "Mt. Zion vs. Tolono Unity",
-          "score": "PENDING"
-        },
-        {
-          "opponent": "Mt. Zion vs. Peoria St. Philomena",
-          "score": "PENDING"
-        },
-        {
-          "opponent": "Mt. Zion vs. Monticello",
-          "score": "PENDING"
-        },
-        {
-          "opponent": "Mt. Zion vs. Springfield Grant",
-          "score": "PENDING"
-        },
-        {
-          "opponent": "Mt. Zion vs. Taylorville JHS",
-          "score": "PENDING"
-        },
-        {
-          "opponent": "Mt. Zion vs. Springfield Franklin",
-          "score": "PENDING"
-        },
-        {
-          "opponent": "Mt. Zion vs. Decatur Stephen Decatur",
-          "score": "PENDING"
-        },
-        {
-          "opponent": "Normal Chiddix vs. Mt. Zion",
-          "score": "PENDING"
-        }
-      ],
-      "record": {
-        "wins": 2,
-        "losses": 1,
-        "completed": 3
-      }
-    },
-    "Joliet Dirksen": {
-      "sourceUrl": "https://www.iesa.org/activities/memberStats.asp?SchoolID=256&ActivityCode=BBK&GradeLevel=7",
-      "games": [
-        {
-          "opponent": "Bolingbrook Humphrey vs. Joliet Dirksen",
-          "score": "PENDING"
-        },
-        {
-          "opponent": "Romeoville Lukancic vs. Joliet Dirksen",
-          "score": "PENDING"
-        },
-        {
-          "opponent": "Minooka vs. Joliet Dirksen",
-          "score": "PENDING"
-        },
-        {
-          "opponent": "Joliet Washington vs. Joliet Dirksen",
-          "score": "PENDING"
-        },
-        {
-          "opponent": "Joliet Dirksen def. Crest Hill Richland",
-          "score": "37-15"
-        },
-        {
-          "opponent": "Joliet Gompers vs. Joliet Dirksen",
-          "score": "PENDING"
-        }
-      ],
-      "record": {
-        "wins": 1,
-        "losses": 0,
-        "completed": 1
-      }
-    },
-    "Decatur Stephen Decatur": {
-      "sourceUrl": "https://www.iesa.org/activities/memberStats.asp?SchoolID=148&ActivityCode=BBK&GradeLevel=7",
-      "games": [
-        {
-          "opponent": "Decatur Robertson vs. Decatur Stephen Decatur",
-          "score": "PENDING"
-        },
-        {
-          "opponent": "Mattoon vs. Decatur Stephen Decatur",
-          "score": "PENDING"
-        },
-        {
-          "opponent": "Decatur Johns Hill vs. Decatur Stephen Decatur",
-          "score": "PENDING"
-        },
-        {
-          "opponent": "Mt. Zion vs. Decatur Stephen Decatur",
-          "score": "PENDING"
-        },
-        {
-          "opponent": "Decatur Hope vs. Decatur Stephen Decatur",
-          "score": "PENDING"
-        },
-        {
-          "opponent": "Springfield Jefferson vs. Decatur Stephen Decatur",
-          "score": "PENDING"
-        },
-        {
-          "opponent": "Decatur Dennis vs. Decatur Stephen Decatur",
-          "score": "PENDING"
-        },
-        {
-          "opponent": "Danville North Ridge vs. Decatur Stephen Decatur",
-          "score": "PENDING"
-        },
-        {
-          "opponent": "Rochester vs. Decatur Stephen Decatur",
-          "score": "PENDING"
-        }
-      ],
-      "record": {
-        "wins": 0,
-        "losses": 0,
-        "completed": 0
-      }
-    },
-    "Bloomington Evans": {
-      "sourceUrl": "https://www.iesa.org/activities/memberStats.asp?SchoolID=2095&ActivityCode=BBK&GradeLevel=7",
-      "games": [
-        {
-          "opponent": "East Peoria Central vs. Bloomington Evans",
-          "score": "PENDING"
-        },
-        {
-          "opponent": "Bloomington Evans def. Normal Chiddix",
-          "score": "37-23"
-        },
-        {
-          "opponent": "Normal Chiddix vs. Bloomington Evans",
-          "score": "PENDING"
-        },
-        {
-          "opponent": "Pekin Broadmoor vs. Bloomington Evans",
-          "score": "PENDING"
-        },
-        {
-          "opponent": "Bloomington Evans def. Normal Parkside",
-          "score": "44-41"
-        },
-        {
-          "opponent": "Bloomington Evans vs. Normal Kingsley",
-          "score": "PENDING"
-        },
-        {
-          "opponent": "Bloomington Evans vs. Downs Tri-Valley",
-          "score": "PENDING"
-        },
-        {
-          "opponent": "Bloomington Evans vs. Bloomington JHS",
-          "score": "PENDING"
-        },
-        {
-          "opponent": "Bloomington Evans def. Forrest Prairie Central",
-          "score": "46-41"
-        },
-        {
-          "opponent": "Bloomington Evans vs. Chatham Glenwood",
-          "score": "PENDING"
-        },
-        {
-          "opponent": "Bloomington Evans vs. Washington Central",
-          "score": "PENDING"
-        },
-        {
-          "opponent": "Bloomington Evans vs. Morton JHS",
-          "score": "PENDING"
-        },
-        {
-          "opponent": "Bloomington Evans def. Clinton",
-          "score": "32-16"
-        },
-        {
-          "opponent": "Bloomington Evans vs. Germantown Hills",
-          "score": "PENDING"
-        },
-        {
-          "opponent": "Bloomington Evans vs. Champaign Franklin",
-          "score": "PENDING"
-        },
-        {
-          "opponent": "Bloomington Evans vs. Mahomet-Seymour",
-          "score": "PENDING"
-        },
-        {
-          "opponent": "Bloomington Evans vs. Normal Kingsley",
-          "score": "PENDING"
-        },
-        {
-          "opponent": "Bloomington Evans vs. Pontiac JHS",
-          "score": "PENDING"
-        },
-        {
-          "opponent": "Bloomington Evans vs. Normal Parkside",
-          "score": "PENDING"
-        },
-        {
-          "opponent": "Bloomington Evans vs. Dunlap MS",
-          "score": "PENDING"
-        },
-        {
-          "opponent": "Bloomington Evans vs. Bloomington JHS",
-          "score": "PENDING"
-        },
-        {
-          "opponent": "Bloomington Evans vs. Dunlap Valley MS",
-          "score": "PENDING"
-        }
-      ],
-      "record": {
-        "wins": 4,
-        "losses": 0,
-        "completed": 4
-      }
-    },
-    "Downers Grove Herrick": {
-      "sourceUrl": "https://www.iesa.org/activities/memberStats.asp?SchoolID=2552&ActivityCode=BBK&GradeLevel=7",
-      "games": [
-        {
-          "opponent": "Downers Grove O'Neill vs. Downers Grove Herrick",
-          "score": "PENDING"
-        },
-        {
-          "opponent": "Downers Grove Herrick vs. Lemont Old Quarry",
-          "score": "PENDING"
-        },
-        {
-          "opponent": "Downers Grove Herrick vs. Woodridge Jefferson",
-          "score": "PENDING"
-        },
-        {
-          "opponent": "Downers Grove Herrick vs. Darien Eisenhower",
-          "score": "PENDING"
-        },
-        {
-          "opponent": "Downers Grove Herrick vs. Willowbrook Westview Hills",
-          "score": "PENDING"
-        },
-        {
-          "opponent": "Downers Grove Herrick vs. Willowbrook Westview Hills",
-          "score": "PENDING"
-        },
-        {
-          "opponent": "Downers Grove Herrick vs. Woodridge Jefferson",
-          "score": "PENDING"
-        },
-        {
-          "opponent": "Downers Grove Herrick vs. Downers Grove Lakeview",
-          "score": "PENDING"
-        },
-        {
-          "opponent": "Downers Grove Herrick vs. Bryan Middle School",
-          "score": "PENDING"
-        },
-        {
-          "opponent": "Downers Grove Herrick vs. Darien Eisenhower",
-          "score": "PENDING"
-        },
-        {
-          "opponent": "Downers Grove Herrick vs. Lemont Old Quarry",
-          "score": "PENDING"
-        }
-      ],
-      "record": {
-        "wins": 0,
-        "losses": 0,
-        "completed": 0
-      }
-    },
-    "Arlington Heights Thomas": {
-      "sourceUrl": "https://www.iesa.org/activities/memberStats.asp?SchoolID=754&ActivityCode=BBK&GradeLevel=7",
-      "games": [
-        {
-          "opponent": "Lake Zurich North vs. Arlington Heights Thomas",
-          "score": "PENDING"
-        },
-        {
-          "opponent": "Barrington Prairie vs. Arlington Heights Thomas",
-          "score": "PENDING"
-        },
-        {
-          "opponent": "Plum Grove Junior High School def. Arlington Heights Thomas",
-          "score": "29-23"
-        },
-        {
-          "opponent": "Rockford Eisenhower def. Arlington Heights Thomas",
-          "score": "49-38"
-        },
-        {
-          "opponent": "Emerson Middle School def. Arlington Heights Thomas",
-          "score": "40-32"
-        },
-        {
-          "opponent": "Lincoln Mt. Prospect def. Arlington Heights Thomas",
-          "score": "37-22"
-        },
-        {
-          "opponent": "Arlington Heights South def. Arlington Heights Thomas",
-          "score": "34-33"
-        },
-        {
-          "opponent": "Arlington Heights Thomas vs. Lincoln - Park Ridge",
-          "score": "PENDING"
-        },
-        {
-          "opponent": "Arlington Heights Thomas vs. Plum Grove Junior High School",
-          "score": "PENDING"
-        },
-        {
-          "opponent": "Arlington Heights Thomas vs. Arlington Heights South",
-          "score": "PENDING"
-        },
-        {
-          "opponent": "Arlington Heights Thomas vs. MacArthur Middle School",
-          "score": "PENDING"
-        },
-        {
-          "opponent": "Arlington Heights Thomas vs. Barrington Station",
-          "score": "PENDING"
-        },
-        {
-          "opponent": "Arlington Heights Thomas vs. Arlington Heights South",
-          "score": "PENDING"
-        }
-      ],
-      "record": {
-        "wins": 0,
-        "losses": 5,
-        "completed": 5
       }
     },
     "Dunlap Valley MS": {
@@ -1631,195 +181,219 @@ window.iesaScoreCache = {
         "completed": 8
       }
     },
-    "Monticello": {
-      "sourceUrl": "https://www.iesa.org/activities/memberStats.asp?SchoolID=374&ActivityCode=BBK&GradeLevel=7",
+    "Morton JHS": {
+      "sourceUrl": "https://www.iesa.org/activities/memberStats.asp?SchoolID=381&ActivityCode=BBK&GradeLevel=7",
       "games": [
         {
-          "opponent": "Williamsville vs. Monticello",
+          "opponent": "East Peoria Central vs. Morton JHS",
           "score": "PENDING"
         },
         {
-          "opponent": "Champaign St. Matthew vs. Monticello",
+          "opponent": "Morton JHS def. Williamsville",
+          "score": "38-29"
+        },
+        {
+          "opponent": "Eureka vs. Morton JHS",
           "score": "PENDING"
         },
         {
-          "opponent": "Macon Meridian vs. Monticello",
+          "opponent": "Normal Chiddix vs. Morton JHS",
           "score": "PENDING"
         },
         {
-          "opponent": "Mt. Zion vs. Monticello",
+          "opponent": "Washington MS vs. Morton JHS",
           "score": "PENDING"
         },
         {
-          "opponent": "Monticello def. Clinton",
-          "score": "30-9"
-        },
-        {
-          "opponent": "Tuscola East Prairie def. Monticello",
-          "score": "35-32"
-        },
-        {
-          "opponent": "Monticello def. Maroa-Forsyth",
-          "score": "29-23"
-        },
-        {
-          "opponent": "Tolono Unity vs. Monticello",
+          "opponent": "Morton JHS vs. Pekin Broadmoor",
           "score": "PENDING"
         },
         {
-          "opponent": "Shelbyville Moulton vs. Monticello",
+          "opponent": "Bloomington Evans vs. Morton JHS",
           "score": "PENDING"
         },
         {
-          "opponent": "Downs Tri-Valley vs. Monticello",
+          "opponent": "Pekin Edison vs. Morton JHS",
           "score": "PENDING"
         },
         {
-          "opponent": "Monticello def. Assumption Central A & M",
-          "score": "41-19"
+          "opponent": "Germantown Hills vs. Morton JHS",
+          "score": "PENDING"
         },
         {
-          "opponent": "Monticello def. Argenta-Oreana",
-          "score": "41-13"
-        },
-        {
-          "opponent": "Monticello def. Bismarck-Henning",
-          "score": "40-23"
-        },
-        {
-          "opponent": "Monticello def. Paxton-Buckley-Loda",
-          "score": "54-12"
-        },
-        {
-          "opponent": "Royal Prairieview Ogden def. Monticello",
-          "score": "38-25"
-        },
-        {
-          "opponent": "St. Joseph def. Monticello",
+          "opponent": "Morton JHS def. Mahomet-Seymour",
           "score": "37-34"
         },
         {
-          "opponent": "Monticello vs. Warrensburg-Latham",
+          "opponent": "Morton JHS def. Metamora GS",
+          "score": "41-32"
+        },
+        {
+          "opponent": "Morton JHS def. Dunlap Valley MS",
+          "score": "37-17"
+        },
+        {
+          "opponent": "Morton JHS vs. Washington Central",
           "score": "PENDING"
         },
         {
-          "opponent": "Monticello vs. Charleston",
+          "opponent": "Morton JHS vs. Bloomington King",
           "score": "PENDING"
         },
         {
-          "opponent": "Monticello vs. Mahomet-Seymour",
+          "opponent": "Morton JHS vs. Dunlap MS",
           "score": "PENDING"
         },
         {
-          "opponent": "Monticello vs. Champaign Edison",
+          "opponent": "Canton Ingersoll vs. Morton JHS",
           "score": "PENDING"
         },
         {
-          "opponent": "Monticello vs. Heyworth",
-          "score": "PENDING"
-        }
-      ],
-      "record": {
-        "wins": 6,
-        "losses": 3,
-        "completed": 9
-      }
-    },
-    "Flossmoor Parker": {
-      "sourceUrl": "https://www.iesa.org/activities/memberStats.asp?SchoolID=1742&ActivityCode=BBK&GradeLevel=7",
-      "games": [
-        {
-          "opponent": "Flossmoor Parker def. Matteson Huth",
-          "score": "75-24"
-        },
-        {
-          "opponent": "Matteson Huth vs. Flossmoor Parker",
+          "opponent": "Morton JHS vs. Peoria Christ Lutheran",
           "score": "PENDING"
         },
         {
-          "opponent": "Homewood Hart vs. Flossmoor Parker",
-          "score": "PENDING"
-        },
-        {
-          "opponent": "Homewood Hart vs. Flossmoor Parker",
-          "score": "PENDING"
-        },
-        {
-          "opponent": "Flossmoor Parker def. Steger Columbia",
-          "score": "51-19"
-        },
-        {
-          "opponent": "University Park Crete Monee def. Flossmoor Parker",
-          "score": "29-27"
-        },
-        {
-          "opponent": "Flossmoor Parker def. Lansing Memorial",
-          "score": "23-14"
-        },
-        {
-          "opponent": "Flossmoor Parker def. Chicago Heights MS",
-          "score": "63-24"
-        },
-        {
-          "opponent": "Flossmoor Parker vs. Matteson Colin Powell",
-          "score": "PENDING"
-        },
-        {
-          "opponent": "Flossmoor Parker vs. Burr Ridge MS",
-          "score": "PENDING"
-        },
-        {
-          "opponent": "Flossmoor Parker vs. Steger Columbia",
-          "score": "PENDING"
-        },
-        {
-          "opponent": "Flossmoor Parker vs. University Park Crete Monee",
-          "score": "PENDING"
-        },
-        {
-          "opponent": "Flossmoor Parker vs. Park Forest Michelle Obama STA",
-          "score": "PENDING"
-        },
-        {
-          "opponent": "Flossmoor Parker vs. Chicago Heights MS",
-          "score": "PENDING"
-        },
-        {
-          "opponent": "Flossmoor Parker vs. Glenwood Brookwood",
-          "score": "PENDING"
-        },
-        {
-          "opponent": "Flossmoor Parker def. Bolingbrook Brooks",
-          "score": "41-13"
+          "opponent": "Morton JHS def. Normal Parkside",
+          "score": "40-30"
         }
       ],
       "record": {
         "wins": 5,
-        "losses": 1,
-        "completed": 6
+        "losses": 0,
+        "completed": 5
       }
     },
-    "Mokena": {
-      "sourceUrl": "https://www.iesa.org/activities/memberStats.asp?SchoolID=367&ActivityCode=BBK&GradeLevel=7",
+    "Evanston Chute": {
+      "sourceUrl": "https://www.iesa.org/activities/memberStats.asp?SchoolID=2427&ActivityCode=BBK&GradeLevel=7",
       "games": [
         {
-          "opponent": "Matteson Huth vs. Mokena",
+          "opponent": "Evanston Haven def. Evanston Chute",
+          "score": "41-36"
+        },
+        {
+          "opponent": "Evanston Haven vs. Evanston Chute",
           "score": "PENDING"
         },
         {
-          "opponent": "Lockport Oak Prairie def. Mokena",
-          "score": "32-29"
+          "opponent": "Evanston Chute def. Evanston Nichols",
+          "score": "60-39"
         },
         {
-          "opponent": "Mokena def. Minooka",
-          "score": "40-24"
+          "opponent": "Evanston Chute def. Evanston King",
+          "score": "45-9"
         },
         {
-          "opponent": "Mokena def. New Lenox Liberty",
-          "score": "35-33"
+          "opponent": "Evanston Chute vs. Evanston Nichols",
+          "score": "PENDING"
         },
         {
-          "opponent": "New Lenox Liberty vs. Mokena",
+          "opponent": "Evanston Chute vs. Evanston King",
+          "score": "PENDING"
+        }
+      ],
+      "record": {
+        "wins": 2,
+        "losses": 1,
+        "completed": 3
+      }
+    },
+    "Rockford Eisenhower": {
+      "sourceUrl": "https://www.iesa.org/activities/memberStats.asp?SchoolID=2149&ActivityCode=BBK&GradeLevel=7",
+      "games": [
+        {
+          "opponent": "Rockford Eisenhower def. Arlington Heights Thomas",
+          "score": "49-38"
+        },
+        {
+          "opponent": "Rockford Kennedy def. Rockford Eisenhower",
+          "score": "48-40"
+        },
+        {
+          "opponent": "Rockford Kennedy vs. Rockford Eisenhower",
+          "score": "PENDING"
+        },
+        {
+          "opponent": "Rockford RESA vs. Rockford Eisenhower",
+          "score": "PENDING"
+        },
+        {
+          "opponent": "Rockford Eisenhower def. Rockford Flinn",
+          "score": "55-49"
+        },
+        {
+          "opponent": "Rockford Eisenhower def. Rockford Marshall",
+          "score": "51-30"
+        },
+        {
+          "opponent": "Sterling Challand def. Rockford Eisenhower",
+          "score": "51-32"
+        }
+      ],
+      "record": {
+        "wins": 3,
+        "losses": 2,
+        "completed": 5
+      }
+    },
+    "Decatur Stephen Decatur": {
+      "sourceUrl": "https://www.iesa.org/activities/memberStats.asp?SchoolID=148&ActivityCode=BBK&GradeLevel=7",
+      "games": [
+        {
+          "opponent": "Decatur Robertson vs. Decatur Stephen Decatur",
+          "score": "PENDING"
+        },
+        {
+          "opponent": "Mattoon vs. Decatur Stephen Decatur",
+          "score": "PENDING"
+        },
+        {
+          "opponent": "Decatur Johns Hill vs. Decatur Stephen Decatur",
+          "score": "PENDING"
+        },
+        {
+          "opponent": "Mt. Zion vs. Decatur Stephen Decatur",
+          "score": "PENDING"
+        },
+        {
+          "opponent": "Decatur Hope vs. Decatur Stephen Decatur",
+          "score": "PENDING"
+        },
+        {
+          "opponent": "Springfield Jefferson vs. Decatur Stephen Decatur",
+          "score": "PENDING"
+        },
+        {
+          "opponent": "Decatur Dennis vs. Decatur Stephen Decatur",
+          "score": "PENDING"
+        },
+        {
+          "opponent": "Danville North Ridge vs. Decatur Stephen Decatur",
+          "score": "PENDING"
+        },
+        {
+          "opponent": "Rochester vs. Decatur Stephen Decatur",
+          "score": "PENDING"
+        }
+      ],
+      "record": {
+        "wins": 0,
+        "losses": 0,
+        "completed": 0
+      }
+    },
+    "New Lenox Martino": {
+      "sourceUrl": "https://www.iesa.org/activities/memberStats.asp?SchoolID=404&ActivityCode=BBK&GradeLevel=7",
+      "games": [
+        {
+          "opponent": "Lockport Oak Prairie def. New Lenox Martino",
+          "score": "34-16"
+        },
+        {
+          "opponent": "New Lenox Liberty def. New Lenox Martino",
+          "score": "42-16"
+        },
+        {
+          "opponent": "New Lenox Liberty vs. New Lenox Martino",
           "score": "PENDING"
         },
         {
@@ -1827,434 +401,234 @@ window.iesaScoreCache = {
           "score": "41-26"
         },
         {
-          "opponent": "Mokena def. Homer Glen Homer",
-          "score": "37-26"
-        },
-        {
-          "opponent": "Mokena def. Manhattan",
-          "score": "41-32"
-        },
-        {
-          "opponent": "Mokena vs. Frankfort Hickory Creek",
-          "score": "PENDING"
-        },
-        {
-          "opponent": "Mokena vs. Shorewood Troy",
-          "score": "PENDING"
-        },
-        {
-          "opponent": "Mokena vs. Frankfort Summit Hill",
-          "score": "PENDING"
-        },
-        {
           "opponent": "Mokena vs. New Lenox Martino",
           "score": "PENDING"
         },
         {
-          "opponent": "Mokena vs. Homer Glen Homer",
+          "opponent": "Shorewood Troy vs. New Lenox Martino",
           "score": "PENDING"
         },
         {
-          "opponent": "Mokena vs. Manhattan",
+          "opponent": "Shorewood Troy vs. New Lenox Martino",
           "score": "PENDING"
         },
         {
-          "opponent": "Mokena vs. Frankfort Hickory Creek",
+          "opponent": "Manhattan vs. New Lenox Martino",
           "score": "PENDING"
         },
         {
-          "opponent": "Mokena vs. Shorewood Troy",
+          "opponent": "Manhattan vs. New Lenox Martino",
           "score": "PENDING"
         },
         {
-          "opponent": "Mokena vs. Frankfort Summit Hill",
+          "opponent": "New Lenox Martino vs. Homer Glen Homer",
           "score": "PENDING"
         },
         {
-          "opponent": "Mokena def. Blue Island Veterans Memorial",
-          "score": "49-14"
+          "opponent": "New Lenox Martino vs. Frankfort Summit Hill",
+          "score": "PENDING"
         },
         {
-          "opponent": "Mokena def. Bradley Central",
-          "score": "47-26"
+          "opponent": "New Lenox Martino vs. Frankfort Hickory Creek",
+          "score": "PENDING"
+        },
+        {
+          "opponent": "New Lenox Martino vs. Homer Glen Homer",
+          "score": "PENDING"
+        },
+        {
+          "opponent": "New Lenox Martino vs. Frankfort Summit Hill",
+          "score": "PENDING"
+        },
+        {
+          "opponent": "New Lenox Martino vs. Frankfort Hickory Creek",
+          "score": "PENDING"
         }
       ],
       "record": {
-        "wins": 7,
-        "losses": 1,
-        "completed": 8
+        "wins": 0,
+        "losses": 3,
+        "completed": 3
       }
     },
-    "Phoenix Coolidge": {
-      "sourceUrl": "https://www.iesa.org/activities/memberStats.asp?SchoolID=471&ActivityCode=BBK&GradeLevel=7",
+    "Harvey Brooks": {
+      "sourceUrl": "https://www.iesa.org/activities/memberStats.asp?SchoolID=231&ActivityCode=BBK&GradeLevel=7",
       "games": [
-        {
-          "opponent": "Phoenix Coolidge def. Blue Island Veterans Memorial",
-          "score": "38-11"
-        },
-        {
-          "opponent": "Phoenix Coolidge def. Crestwood Hale",
-          "score": "41-27"
-        },
-        {
-          "opponent": "Phoenix Coolidge vs. Chicago Horizon Southwest",
-          "score": "PENDING"
-        },
         {
           "opponent": "Harvey Brooks def. Phoenix Coolidge",
           "score": "38-17"
-        },
-        {
-          "opponent": "Phoenix Coolidge vs. Robbins Kellar",
-          "score": "PENDING"
-        },
-        {
-          "opponent": "Phoenix Coolidge vs. Blue Island Kerr",
-          "score": "PENDING"
         },
         {
           "opponent": "Phoenix Coolidge vs. Harvey Brooks",
           "score": "PENDING"
         },
         {
-          "opponent": "Phoenix Coolidge vs. Crestwood Hale",
+          "opponent": "Harvey Brooks def. Robbins Kellar",
+          "score": "28-27"
+        },
+        {
+          "opponent": "Harvey Brooks def. Blue Island Kerr",
+          "score": "45-11"
+        },
+        {
+          "opponent": "Harvey Brooks def. Blue Island Veterans Memorial",
+          "score": "46-16"
+        },
+        {
+          "opponent": "Harvey Brooks vs. Crestwood Hale",
           "score": "PENDING"
         },
         {
-          "opponent": "Phoenix Coolidge vs. Blue Island Veterans Memorial",
+          "opponent": "Harvey Brooks vs. Chicago Horizon Southwest",
           "score": "PENDING"
         },
         {
-          "opponent": "Phoenix Coolidge vs. Robbins Kellar",
+          "opponent": "Harvey Brooks vs. Robbins Kellar",
           "score": "PENDING"
         },
         {
-          "opponent": "Phoenix Coolidge vs. Blue Island Kerr",
+          "opponent": "Harvey Brooks vs. Blue Island Veterans Memorial",
           "score": "PENDING"
         },
         {
-          "opponent": "Phoenix Coolidge vs. Chicago Horizon Southwest",
+          "opponent": "Harvey Brooks vs. Blue Island Kerr",
           "score": "PENDING"
         },
         {
-          "opponent": "Calumet City Dolton 149 vs. Phoenix Coolidge",
+          "opponent": "Harvey Brooks vs. Crestwood Hale",
           "score": "PENDING"
         },
         {
-          "opponent": "Calumet City Dolton 149 vs. Phoenix Coolidge",
+          "opponent": "Harvey Brooks vs. Chicago Horizon Southwest",
           "score": "PENDING"
         }
       ],
       "record": {
-        "wins": 2,
-        "losses": 1,
-        "completed": 3
+        "wins": 4,
+        "losses": 0,
+        "completed": 4
       }
     },
-    "Kankakee JHS": {
-      "sourceUrl": "https://www.iesa.org/activities/memberStats.asp?SchoolID=267&ActivityCode=BBK&GradeLevel=7",
+    "Joliet Dirksen": {
+      "sourceUrl": "https://www.iesa.org/activities/memberStats.asp?SchoolID=256&ActivityCode=BBK&GradeLevel=7",
       "games": [
         {
-          "opponent": "Ottawa Shepherd vs. Kankakee JHS",
+          "opponent": "Bolingbrook Humphrey vs. Joliet Dirksen",
           "score": "PENDING"
         },
         {
-          "opponent": "Rantoul Eater vs. Kankakee JHS",
+          "opponent": "Romeoville Lukancic vs. Joliet Dirksen",
           "score": "PENDING"
         },
         {
-          "opponent": "Minooka vs. Kankakee JHS",
+          "opponent": "Minooka vs. Joliet Dirksen",
           "score": "PENDING"
         },
         {
-          "opponent": "Frankfort Summit Hill def. Kankakee JHS",
-          "score": "45-39"
-        },
-        {
-          "opponent": "Hopkins Park Lorenzo Smith vs. Kankakee JHS",
+          "opponent": "Joliet Washington vs. Joliet Dirksen",
           "score": "PENDING"
         },
         {
-          "opponent": "Manteno vs. Kankakee JHS",
-          "score": "PENDING"
+          "opponent": "Joliet Dirksen def. Crest Hill Richland",
+          "score": "37-15"
         },
         {
-          "opponent": "Pontiac JHS vs. Kankakee JHS",
-          "score": "PENDING"
-        },
-        {
-          "opponent": "Kankakee JHS def. Forrest Prairie Central",
-          "score": "38-37"
-        },
-        {
-          "opponent": "Chicago Heights MS vs. Kankakee JHS",
-          "score": "PENDING"
-        },
-        {
-          "opponent": "Chicago Heights MS vs. Kankakee JHS",
-          "score": "PENDING"
-        },
-        {
-          "opponent": "Manhattan vs. Kankakee JHS",
-          "score": "PENDING"
-        },
-        {
-          "opponent": "Danville North Ridge vs. Kankakee JHS",
-          "score": "PENDING"
-        },
-        {
-          "opponent": "Markham Prairie-Hills vs. Kankakee JHS",
-          "score": "PENDING"
-        },
-        {
-          "opponent": "Markham Prairie-Hills vs. Kankakee JHS",
+          "opponent": "Joliet Gompers vs. Joliet Dirksen",
           "score": "PENDING"
         }
       ],
       "record": {
         "wins": 1,
-        "losses": 1,
-        "completed": 2
+        "losses": 0,
+        "completed": 1
       }
     },
-    "Matteson Colin Powell": {
-      "sourceUrl": "https://www.iesa.org/activities/memberStats.asp?SchoolID=1925&ActivityCode=BBK&GradeLevel=7",
+    "Lake Zurich North": {
+      "sourceUrl": "https://www.iesa.org/activities/memberStats.asp?SchoolID=288&ActivityCode=BBK&GradeLevel=7",
       "games": [
         {
-          "opponent": "Matteson Colin Powell def. Matteson Huth",
-          "score": "38-25"
+          "opponent": "Lake Zurich North def. Vernon Hills Hawthorn South",
+          "score": "40-31"
         },
         {
-          "opponent": "Matteson Huth vs. Matteson Colin Powell",
+          "opponent": "Lake Zurich North def. Barrington Station",
+          "score": "42-37"
+        },
+        {
+          "opponent": "Lake Zurich North def. Vernon Hills Hawthorn North",
+          "score": "37-35"
+        },
+        {
+          "opponent": "Lake Zurich North vs. Barrington Prairie",
           "score": "PENDING"
         },
         {
-          "opponent": "Matteson Colin Powell def. Glenwood Brookwood",
-          "score": "44-37"
-        },
-        {
-          "opponent": "Glenwood Brookwood vs. Matteson Colin Powell",
+          "opponent": "Lake Zurich North vs. Lake Zurich South",
           "score": "PENDING"
         },
         {
-          "opponent": "Homewood Hart vs. Matteson Colin Powell",
+          "opponent": "Lake Zurich North vs. Vernon Hills Hawthorn South",
           "score": "PENDING"
         },
         {
-          "opponent": "Flossmoor Parker vs. Matteson Colin Powell",
+          "opponent": "Lake Zurich North vs. Barrington Station",
           "score": "PENDING"
         },
         {
-          "opponent": "Matteson Colin Powell def. Chicago Heights MS",
-          "score": "35-19"
-        },
-        {
-          "opponent": "Chicago Heights MS vs. Matteson Colin Powell",
+          "opponent": "Lake Zurich North vs. Vernon Hills Hawthorn North",
           "score": "PENDING"
         },
         {
-          "opponent": "Matteson Colin Powell def. Steger Columbia",
-          "score": "48-15"
-        },
-        {
-          "opponent": "Matteson Colin Powell def. South Holland McKinley",
-          "score": "43-22"
-        },
-        {
-          "opponent": "Park Forest Michelle Obama STA def. Matteson Colin Powell",
-          "score": "48-26"
-        },
-        {
-          "opponent": "Matteson Colin Powell def. Calumet City Dolton 149",
-          "score": "49-43"
-        },
-        {
-          "opponent": "Matteson Colin Powell def. University Park Crete Monee",
-          "score": "37-33"
-        },
-        {
-          "opponent": "Matteson Colin Powell def. Lansing Memorial",
-          "score": "34-18"
-        },
-        {
-          "opponent": "Markham Prairie-Hills vs. Matteson Colin Powell",
+          "opponent": "Lake Zurich North vs. Lake Zurich South",
           "score": "PENDING"
+        },
+        {
+          "opponent": "Lake Zurich North vs. Barrington Prairie",
+          "score": "PENDING"
+        },
+        {
+          "opponent": "Lake Zurich North vs. Arlington Heights Thomas",
+          "score": "PENDING"
+        },
+        {
+          "opponent": "Lake Zurich North def. Mathews Middle School",
+          "score": "49-22"
+        },
+        {
+          "opponent": "Lake Zurich North def. Wauconda Middle School",
+          "score": "31-16"
         }
       ],
       "record": {
-        "wins": 8,
-        "losses": 1,
-        "completed": 9
+        "wins": 5,
+        "losses": 0,
+        "completed": 5
       }
     },
-    "Edwardsville Lincoln": {
-      "sourceUrl": "https://www.iesa.org/activities/memberStats.asp?SchoolID=173&ActivityCode=BBK&GradeLevel=7",
+    "Rockford Marshall": {
+      "sourceUrl": "https://www.iesa.org/activities/memberStats.asp?SchoolID=2148&ActivityCode=BBK&GradeLevel=7",
       "games": [
         {
-          "opponent": "Highland MS vs. Edwardsville Lincoln",
+          "opponent": "Rockford Kennedy def. Rockford Marshall",
+          "score": "61-18"
+        },
+        {
+          "opponent": "Rockford Kennedy vs. Rockford Marshall",
           "score": "PENDING"
         },
         {
-          "opponent": "O'Fallon Fulton def. Edwardsville Lincoln",
-          "score": "34-27"
-        },
-        {
-          "opponent": "Edwardsville Lincoln def. O'Fallon Carriel",
-          "score": "52-37"
-        },
-        {
-          "opponent": "Alton vs. Edwardsville Lincoln",
+          "opponent": "Rockford RESA vs. Rockford Marshall",
           "score": "PENDING"
         },
         {
-          "opponent": "Cahokia Wirth vs. Edwardsville Lincoln",
-          "score": "PENDING"
-        },
-        {
-          "opponent": "St. Jacob Triad vs. Edwardsville Lincoln",
-          "score": "PENDING"
-        },
-        {
-          "opponent": "Jerseyville Community vs. Edwardsville Lincoln",
-          "score": "PENDING"
-        },
-        {
-          "opponent": "Edwardsville Lincoln def. Bethalto Trimpe",
-          "score": "45-42"
-        },
-        {
-          "opponent": "Edwardsville Liberty vs. Edwardsville Lincoln",
-          "score": "PENDING"
-        }
-      ],
-      "record": {
-        "wins": 2,
-        "losses": 1,
-        "completed": 3
-      }
-    },
-    "Bolingbrook Brooks": {
-      "sourceUrl": "https://www.iesa.org/activities/memberStats.asp?SchoolID=1735&ActivityCode=BBK&GradeLevel=7",
-      "games": [
-        {
-          "opponent": "Bolingbrook Humphrey vs. Bolingbrook Brooks",
-          "score": "PENDING"
-        },
-        {
-          "opponent": "Bolingbrook Humphrey vs. Bolingbrook Brooks",
-          "score": "PENDING"
-        },
-        {
-          "opponent": "Romeoville Lukancic vs. Bolingbrook Brooks",
-          "score": "PENDING"
-        },
-        {
-          "opponent": "Romeoville Lukancic vs. Bolingbrook Brooks",
-          "score": "PENDING"
-        },
-        {
-          "opponent": "Lockport Oak Prairie vs. Bolingbrook Brooks",
-          "score": "PENDING"
-        },
-        {
-          "opponent": "Minooka vs. Bolingbrook Brooks",
-          "score": "PENDING"
-        },
-        {
-          "opponent": "Woodridge Jefferson vs. Bolingbrook Brooks",
-          "score": "PENDING"
-        },
-        {
-          "opponent": "Flossmoor Parker def. Bolingbrook Brooks",
-          "score": "41-13"
-        },
-        {
-          "opponent": "Joliet Gompers vs. Bolingbrook Brooks",
-          "score": "PENDING"
-        },
-        {
-          "opponent": "Markham Prairie-Hills vs. Bolingbrook Brooks",
-          "score": "PENDING"
+          "opponent": "Rockford Eisenhower def. Rockford Marshall",
+          "score": "51-30"
         }
       ],
       "record": {
         "wins": 0,
-        "losses": 1,
-        "completed": 1
-      }
-    },
-    "Frankfort Hickory Creek": {
-      "sourceUrl": "https://www.iesa.org/activities/memberStats.asp?SchoolID=196&ActivityCode=BBK&GradeLevel=7",
-      "games": [
-        {
-          "opponent": "Matteson Huth vs. Frankfort Hickory Creek",
-          "score": "PENDING"
-        },
-        {
-          "opponent": "Lockport Oak Prairie vs. Frankfort Hickory Creek",
-          "score": "PENDING"
-        },
-        {
-          "opponent": "Frankfort Hickory Creek def. Minooka",
-          "score": "48-22"
-        },
-        {
-          "opponent": "Frankfort Hickory Creek def. New Lenox Liberty",
-          "score": "61-28"
-        },
-        {
-          "opponent": "New Lenox Liberty vs. Frankfort Hickory Creek",
-          "score": "PENDING"
-        },
-        {
-          "opponent": "Mokena vs. Frankfort Hickory Creek",
-          "score": "PENDING"
-        },
-        {
-          "opponent": "Mokena vs. Frankfort Hickory Creek",
-          "score": "PENDING"
-        },
-        {
-          "opponent": "Shorewood Troy vs. Frankfort Hickory Creek",
-          "score": "PENDING"
-        },
-        {
-          "opponent": "Shorewood Troy vs. Frankfort Hickory Creek",
-          "score": "PENDING"
-        },
-        {
-          "opponent": "Frankfort Hickory Creek def. Homewood Hart",
-          "score": "42-38"
-        },
-        {
-          "opponent": "Manhattan vs. Frankfort Hickory Creek",
-          "score": "PENDING"
-        },
-        {
-          "opponent": "Manhattan vs. Frankfort Hickory Creek",
-          "score": "PENDING"
-        },
-        {
-          "opponent": "New Lenox Martino vs. Frankfort Hickory Creek",
-          "score": "PENDING"
-        },
-        {
-          "opponent": "New Lenox Martino vs. Frankfort Hickory Creek",
-          "score": "PENDING"
-        },
-        {
-          "opponent": "Frankfort Hickory Creek def. Crestwood Hale",
-          "score": "48-7"
-        },
-        {
-          "opponent": "Frankfort Summit Hill def. Frankfort Hickory Creek",
-          "score": "40-36"
-        }
-      ],
-      "record": {
-        "wins": 4,
-        "losses": 1,
-        "completed": 5
+        "losses": 2,
+        "completed": 2
       }
     },
     "Lockport Oak Prairie": {
@@ -2355,424 +729,6 @@ window.iesaScoreCache = {
         "completed": 11
       }
     },
-    "Jacksonville MS": {
-      "sourceUrl": "https://www.iesa.org/activities/memberStats.asp?SchoolID=253&ActivityCode=BBK&GradeLevel=7",
-      "games": [
-        {
-          "opponent": "Jacksonville MS def. Jacksonville Our Saviour",
-          "score": "56-12"
-        },
-        {
-          "opponent": "Jacksonville MS def. Springfield Lincoln",
-          "score": "48-43"
-        },
-        {
-          "opponent": "Jacksonville MS def. Quincy St. Peter",
-          "score": "37-17"
-        },
-        {
-          "opponent": "Jerseyville Community vs. Jacksonville MS",
-          "score": "PENDING"
-        },
-        {
-          "opponent": "Pleasant Plains vs. Jacksonville MS",
-          "score": "PENDING"
-        },
-        {
-          "opponent": "Jacksonville MS def. Springfield Jefferson",
-          "score": "34-24"
-        },
-        {
-          "opponent": "Springfield Franklin vs. Jacksonville MS",
-          "score": "PENDING"
-        },
-        {
-          "opponent": "Rochester vs. Jacksonville MS",
-          "score": "PENDING"
-        }
-      ],
-      "record": {
-        "wins": 4,
-        "losses": 0,
-        "completed": 4
-      }
-    },
-    "Steger Columbia": {
-      "sourceUrl": "https://www.iesa.org/activities/memberStats.asp?SchoolID=1822&ActivityCode=BBK&GradeLevel=7",
-      "games": [
-        {
-          "opponent": "Matteson Huth vs. Steger Columbia",
-          "score": "PENDING"
-        },
-        {
-          "opponent": "Glenwood Brookwood vs. Steger Columbia",
-          "score": "PENDING"
-        },
-        {
-          "opponent": "Homewood Hart def. Steger Columbia",
-          "score": "44-24"
-        },
-        {
-          "opponent": "Flossmoor Parker def. Steger Columbia",
-          "score": "51-19"
-        },
-        {
-          "opponent": "Flossmoor Parker vs. Steger Columbia",
-          "score": "PENDING"
-        },
-        {
-          "opponent": "Lansing Memorial def. Steger Columbia",
-          "score": "28-18"
-        },
-        {
-          "opponent": "Lansing Memorial vs. Steger Columbia",
-          "score": "PENDING"
-        },
-        {
-          "opponent": "Chicago Heights MS def. Steger Columbia",
-          "score": "45-29"
-        },
-        {
-          "opponent": "Chicago Heights MS vs. Steger Columbia",
-          "score": "PENDING"
-        },
-        {
-          "opponent": "Matteson Colin Powell def. Steger Columbia",
-          "score": "48-15"
-        },
-        {
-          "opponent": "Park Forest Michelle Obama STA def. Steger Columbia",
-          "score": "68-9"
-        }
-      ],
-      "record": {
-        "wins": 0,
-        "losses": 6,
-        "completed": 6
-      }
-    },
-    "Chatham Glenwood": {
-      "sourceUrl": "https://www.iesa.org/activities/memberStats.asp?SchoolID=109&ActivityCode=BBK&GradeLevel=7",
-      "games": [
-        {
-          "opponent": "Chatham Glenwood def. Williamsville",
-          "score": "41-37"
-        },
-        {
-          "opponent": "Springfield Lincoln vs. Chatham Glenwood",
-          "score": "PENDING"
-        },
-        {
-          "opponent": "Teutopolis def. Chatham Glenwood",
-          "score": "46-17"
-        },
-        {
-          "opponent": "Mt. Zion vs. Chatham Glenwood",
-          "score": "PENDING"
-        },
-        {
-          "opponent": "Normal Chiddix vs. Chatham Glenwood",
-          "score": "PENDING"
-        },
-        {
-          "opponent": "St. Jacob Triad vs. Chatham Glenwood",
-          "score": "PENDING"
-        },
-        {
-          "opponent": "Bloomington Evans vs. Chatham Glenwood",
-          "score": "PENDING"
-        },
-        {
-          "opponent": "Pleasant Plains vs. Chatham Glenwood",
-          "score": "PENDING"
-        },
-        {
-          "opponent": "Springfield Franklin vs. Chatham Glenwood",
-          "score": "PENDING"
-        },
-        {
-          "opponent": "Rochester vs. Chatham Glenwood",
-          "score": "PENDING"
-        }
-      ],
-      "record": {
-        "wins": 1,
-        "losses": 1,
-        "completed": 2
-      }
-    },
-    "Rantoul Eater": {
-      "sourceUrl": "https://www.iesa.org/activities/memberStats.asp?SchoolID=490&ActivityCode=BBK&GradeLevel=7",
-      "games": [
-        {
-          "opponent": "Mattoon vs. Rantoul Eater",
-          "score": "PENDING"
-        },
-        {
-          "opponent": "Champaign St. Matthew def. Rantoul Eater",
-          "score": "35-25"
-        },
-        {
-          "opponent": "Rantoul Eater vs. Urbana MS",
-          "score": "PENDING"
-        },
-        {
-          "opponent": "Rantoul Eater vs. Danville North Ridge",
-          "score": "PENDING"
-        },
-        {
-          "opponent": "Rantoul Eater vs. Champaign Jefferson",
-          "score": "PENDING"
-        },
-        {
-          "opponent": "Rantoul Eater vs. Champaign Franklin",
-          "score": "PENDING"
-        },
-        {
-          "opponent": "Rantoul Eater vs. Kankakee JHS",
-          "score": "PENDING"
-        },
-        {
-          "opponent": "Rantoul Eater vs. Mahomet-Seymour",
-          "score": "PENDING"
-        },
-        {
-          "opponent": "Rantoul Eater vs. Champaign International",
-          "score": "PENDING"
-        },
-        {
-          "opponent": "Rantoul Eater vs. Champaign Edison",
-          "score": "PENDING"
-        },
-        {
-          "opponent": "Rantoul Eater vs. Champaign Jefferson",
-          "score": "PENDING"
-        },
-        {
-          "opponent": "Rantoul Eater vs. Tolono Unity",
-          "score": "PENDING"
-        },
-        {
-          "opponent": "Rantoul Eater vs. Champaign Franklin",
-          "score": "PENDING"
-        },
-        {
-          "opponent": "Rantoul Eater vs. Champaign Edison",
-          "score": "PENDING"
-        },
-        {
-          "opponent": "Rantoul Eater vs. Urbana MS",
-          "score": "PENDING"
-        },
-        {
-          "opponent": "Rantoul Eater vs. Danville North Ridge",
-          "score": "PENDING"
-        },
-        {
-          "opponent": "Rantoul Eater vs. Paxton-Buckley-Loda",
-          "score": "PENDING"
-        },
-        {
-          "opponent": "Rantoul Eater vs. Lincoln JHS",
-          "score": "PENDING"
-        },
-        {
-          "opponent": "Rantoul Eater def. Champaign Next Generation",
-          "score": "30-15"
-        }
-      ],
-      "record": {
-        "wins": 1,
-        "losses": 1,
-        "completed": 2
-      }
-    },
-    "Mattoon": {
-      "sourceUrl": "https://www.iesa.org/activities/memberStats.asp?SchoolID=345&ActivityCode=BBK&GradeLevel=7",
-      "games": [
-        {
-          "opponent": "St. Joseph def. Mattoon",
-          "score": "40-32"
-        },
-        {
-          "opponent": "Mattoon vs. Champaign Edison",
-          "score": "PENDING"
-        },
-        {
-          "opponent": "Mahomet-Seymour def. Mattoon",
-          "score": "38-16"
-        },
-        {
-          "opponent": "Charleston def. Mattoon",
-          "score": "39-15"
-        },
-        {
-          "opponent": "Mattoon def. Taylorville JHS",
-          "score": "49-43"
-        },
-        {
-          "opponent": "Mattoon def. Villa Grove",
-          "score": "46-13"
-        },
-        {
-          "opponent": "Effingham St. Anthony def. Mattoon",
-          "score": "36-16"
-        },
-        {
-          "opponent": "Mattoon vs. Decatur Stephen Decatur",
-          "score": "PENDING"
-        },
-        {
-          "opponent": "Mattoon vs. Mt. Zion",
-          "score": "PENDING"
-        },
-        {
-          "opponent": "Mattoon vs. Charleston",
-          "score": "PENDING"
-        },
-        {
-          "opponent": "Mattoon vs. Champaign Jefferson",
-          "score": "PENDING"
-        },
-        {
-          "opponent": "Mattoon vs. Tolono Unity",
-          "score": "PENDING"
-        },
-        {
-          "opponent": "Mattoon vs. Teutopolis",
-          "score": "PENDING"
-        },
-        {
-          "opponent": "Mattoon vs. Effingham JHS",
-          "score": "PENDING"
-        },
-        {
-          "opponent": "Mattoon vs. Champaign Franklin",
-          "score": "PENDING"
-        },
-        {
-          "opponent": "Mattoon vs. Rantoul Eater",
-          "score": "PENDING"
-        },
-        {
-          "opponent": "Mattoon vs. Paris Crestwood",
-          "score": "PENDING"
-        },
-        {
-          "opponent": "Mattoon vs. Pana JHS",
-          "score": "PENDING"
-        },
-        {
-          "opponent": "Mattoon vs. Mattoon St. John's",
-          "score": "PENDING"
-        },
-        {
-          "opponent": "Casey-Westfield vs. Mattoon",
-          "score": "PENDING"
-        }
-      ],
-      "record": {
-        "wins": 2,
-        "losses": 4,
-        "completed": 6
-      }
-    },
-    "Melrose Park Stevenson": {
-      "sourceUrl": "https://www.iesa.org/activities/memberStats.asp?SchoolID=2420&ActivityCode=BBK&GradeLevel=7",
-      "games": [
-        {
-          "opponent": "Cicero Unity vs. Melrose Park Stevenson",
-          "score": "PENDING"
-        },
-        {
-          "opponent": "Maywood Irving vs. Melrose Park Stevenson",
-          "score": "PENDING"
-        },
-        {
-          "opponent": "Melrose Park Stevenson vs. Bellwood-Roosevelt",
-          "score": "PENDING"
-        },
-        {
-          "opponent": "Melrose Park Stevenson vs. River Forest Roosevelt (B)",
-          "score": "PENDING"
-        },
-        {
-          "opponent": "Melrose Park Stevenson vs. Berwyn-Freedom",
-          "score": "PENDING"
-        },
-        {
-          "opponent": "Melrose Park Stevenson vs. oak park Julian",
-          "score": "PENDING"
-        },
-        {
-          "opponent": "Melrose Park Stevenson vs. Summit-Heritage",
-          "score": "PENDING"
-        },
-        {
-          "opponent": "Melrose Park Stevenson vs. Berwyn-Heritage",
-          "score": "PENDING"
-        },
-        {
-          "opponent": "Melrose Park Stevenson vs. Northlake",
-          "score": "PENDING"
-        },
-        {
-          "opponent": "Melrose Park Stevenson vs. Berwyn-Lincoln",
-          "score": "PENDING"
-        },
-        {
-          "opponent": "Melrose Park Stevenson vs. Oak Park-Brooks",
-          "score": "PENDING"
-        },
-        {
-          "opponent": "Melrose Park Stevenson vs. Berkeley-MacArthur",
-          "score": "PENDING"
-        },
-        {
-          "opponent": "Bellwood Roosevelt vs. Melrose Park Stevenson",
-          "score": "PENDING"
-        },
-        {
-          "opponent": "Summit Heritage vs. Melrose Park Stevenson",
-          "score": "PENDING"
-        }
-      ],
-      "record": {
-        "wins": 0,
-        "losses": 0,
-        "completed": 0
-      }
-    },
-    "Urbana MS": {
-      "sourceUrl": "https://www.iesa.org/activities/memberStats.asp?SchoolID=571&ActivityCode=BBK&GradeLevel=7",
-      "games": [
-        {
-          "opponent": "Decatur Robertson vs. Urbana MS",
-          "score": "PENDING"
-        },
-        {
-          "opponent": "Rantoul Eater vs. Urbana MS",
-          "score": "PENDING"
-        },
-        {
-          "opponent": "Rantoul Eater vs. Urbana MS",
-          "score": "PENDING"
-        },
-        {
-          "opponent": "Danville North Ridge vs. Urbana MS",
-          "score": "PENDING"
-        },
-        {
-          "opponent": "Danville North Ridge vs. Urbana MS",
-          "score": "PENDING"
-        }
-      ],
-      "record": {
-        "wins": 0,
-        "losses": 0,
-        "completed": 0
-      }
-    },
     "Romeoville Lukancic": {
       "sourceUrl": "https://www.iesa.org/activities/memberStats.asp?SchoolID=1851&ActivityCode=BBK&GradeLevel=7",
       "games": [
@@ -2847,815 +803,67 @@ window.iesaScoreCache = {
         "completed": 1
       }
     },
-    "Harvey Brooks": {
-      "sourceUrl": "https://www.iesa.org/activities/memberStats.asp?SchoolID=231&ActivityCode=BBK&GradeLevel=7",
+    "Minooka": {
+      "sourceUrl": "https://www.iesa.org/activities/memberStats.asp?SchoolID=366&ActivityCode=BBK&GradeLevel=7",
       "games": [
         {
-          "opponent": "Harvey Brooks def. Phoenix Coolidge",
-          "score": "38-17"
-        },
-        {
-          "opponent": "Phoenix Coolidge vs. Harvey Brooks",
-          "score": "PENDING"
-        },
-        {
-          "opponent": "Harvey Brooks def. Robbins Kellar",
-          "score": "28-27"
-        },
-        {
-          "opponent": "Harvey Brooks def. Blue Island Kerr",
-          "score": "45-11"
-        },
-        {
-          "opponent": "Harvey Brooks def. Blue Island Veterans Memorial",
-          "score": "46-16"
-        },
-        {
-          "opponent": "Harvey Brooks vs. Crestwood Hale",
-          "score": "PENDING"
-        },
-        {
-          "opponent": "Harvey Brooks vs. Chicago Horizon Southwest",
-          "score": "PENDING"
-        },
-        {
-          "opponent": "Harvey Brooks vs. Robbins Kellar",
-          "score": "PENDING"
-        },
-        {
-          "opponent": "Harvey Brooks vs. Blue Island Veterans Memorial",
-          "score": "PENDING"
-        },
-        {
-          "opponent": "Harvey Brooks vs. Blue Island Kerr",
-          "score": "PENDING"
-        },
-        {
-          "opponent": "Harvey Brooks vs. Crestwood Hale",
-          "score": "PENDING"
-        },
-        {
-          "opponent": "Harvey Brooks vs. Chicago Horizon Southwest",
-          "score": "PENDING"
-        }
-      ],
-      "record": {
-        "wins": 4,
-        "losses": 0,
-        "completed": 4
-      }
-    },
-    "Granite City Coolidge": {
-      "sourceUrl": "https://www.iesa.org/activities/memberStats.asp?SchoolID=2025&ActivityCode=BBK&GradeLevel=7",
-      "games": [
-        {
-          "opponent": "Highland MS vs. Granite City Coolidge",
-          "score": "PENDING"
-        },
-        {
-          "opponent": "O'Fallon Fulton vs. Granite City Coolidge",
-          "score": "PENDING"
-        },
-        {
-          "opponent": "O'Fallon Carriel vs. Granite City Coolidge",
-          "score": "PENDING"
-        },
-        {
-          "opponent": "Alton def. Granite City Coolidge",
-          "score": "48-29"
-        },
-        {
-          "opponent": "Venice ES vs. Granite City Coolidge",
-          "score": "PENDING"
-        },
-        {
-          "opponent": "St. Jacob Triad vs. Granite City Coolidge",
-          "score": "PENDING"
-        },
-        {
-          "opponent": "Edwardsville Liberty vs. Granite City Coolidge",
-          "score": "PENDING"
-        },
-        {
-          "opponent": "Jerseyville Community vs. Granite City Coolidge",
-          "score": "PENDING"
-        },
-        {
-          "opponent": "East Alton MS vs. Granite City Coolidge",
-          "score": "PENDING"
-        }
-      ],
-      "record": {
-        "wins": 0,
-        "losses": 1,
-        "completed": 1
-      }
-    },
-    "Lansing Memorial": {
-      "sourceUrl": "https://www.iesa.org/activities/memberStats.asp?SchoolID=291&ActivityCode=BBK&GradeLevel=7",
-      "games": [
-        {
-          "opponent": "Matteson Huth vs. Lansing Memorial",
-          "score": "PENDING"
-        },
-        {
-          "opponent": "Glenwood Brookwood def. Lansing Memorial",
-          "score": "54-35"
-        },
-        {
-          "opponent": "Homewood Hart def. Lansing Memorial",
-          "score": "29-26"
-        },
-        {
-          "opponent": "Homewood Hart vs. Lansing Memorial",
-          "score": "PENDING"
-        },
-        {
-          "opponent": "Flossmoor Parker def. Lansing Memorial",
-          "score": "23-14"
-        },
-        {
-          "opponent": "Crete-Monee def. Lansing Memorial",
-          "score": "26-13"
-        },
-        {
-          "opponent": "Lansing Memorial def. Steger Columbia",
-          "score": "28-18"
-        },
-        {
-          "opponent": "Lansing Memorial vs. Colin Powell",
-          "score": "PENDING"
-        },
-        {
-          "opponent": "Lansing Memorial vs. Chicago Heights MS",
-          "score": "PENDING"
-        },
-        {
-          "opponent": "Lansing Memorial vs. Crete-Monee",
-          "score": "PENDING"
-        },
-        {
-          "opponent": "Lansing Memorial vs. Steger Columbia",
-          "score": "PENDING"
-        },
-        {
-          "opponent": "Lansing Memorial vs. Glenwood Brookwood",
-          "score": "PENDING"
-        },
-        {
-          "opponent": "Lansing Memorial vs. Colin Powell",
-          "score": "PENDING"
-        },
-        {
-          "opponent": "Lansing Memorial vs. Park Forest Michelle Obama STA",
-          "score": "PENDING"
-        },
-        {
-          "opponent": "Matteson Colin Powell def. Lansing Memorial",
-          "score": "34-18"
-        }
-      ],
-      "record": {
-        "wins": 1,
-        "losses": 5,
-        "completed": 6
-      }
-    },
-    "Macomb": {
-      "sourceUrl": "https://www.iesa.org/activities/memberStats.asp?SchoolID=324&ActivityCode=BBK&GradeLevel=7",
-      "games": [
-        {
-          "opponent": "Farmington Central vs. Macomb",
-          "score": "PENDING"
-        },
-        {
-          "opponent": "Galesburg JHS vs. Macomb",
-          "score": "PENDING"
-        },
-        {
-          "opponent": "Nauvoo-Colusa vs. Macomb",
-          "score": "PENDING"
-        },
-        {
-          "opponent": "Macomb def. Avon Abingdon Avon",
-          "score": "37-20"
-        },
-        {
-          "opponent": "Macomb def. Stronghurst West Central",
-          "score": "37-15"
-        },
-        {
-          "opponent": "Macomb def. Bushnell-Prairie City",
-          "score": "42-4"
-        },
-        {
-          "opponent": "Macomb vs. Colchester West Prairie",
-          "score": "PENDING"
-        },
-        {
-          "opponent": "Macomb vs. Hamilton ES",
-          "score": "PENDING"
-        },
-        {
-          "opponent": "Macomb vs. Carthage",
-          "score": "PENDING"
-        },
-        {
-          "opponent": "Macomb vs. Monmouth United",
-          "score": "PENDING"
-        },
-        {
-          "opponent": "Macomb vs. Taylor Ridge Rockridge",
-          "score": "PENDING"
-        },
-        {
-          "opponent": "Macomb vs. Quincy",
-          "score": "PENDING"
-        },
-        {
-          "opponent": "Macomb vs. Beardstown MS",
-          "score": "PENDING"
-        },
-        {
-          "opponent": "Macomb vs. Canton Ingersoll",
-          "score": "PENDING"
-        },
-        {
-          "opponent": "Macomb vs. Monmouth-Roseville JHS",
-          "score": "PENDING"
-        },
-        {
-          "opponent": "Macomb vs. Pekin Edison",
-          "score": "PENDING"
-        },
-        {
-          "opponent": "Macomb vs. Lewistown JHS",
-          "score": "PENDING"
-        },
-        {
-          "opponent": "Macomb def. Elmwood",
-          "score": "27-26"
-        },
-        {
-          "opponent": "Pittsfield Pikeland def. Macomb",
-          "score": "32-27"
-        }
-      ],
-      "record": {
-        "wins": 4,
-        "losses": 1,
-        "completed": 5
-      }
-    },
-    "Danville North Ridge": {
-      "sourceUrl": "https://www.iesa.org/activities/memberStats.asp?SchoolID=140&ActivityCode=BBK&GradeLevel=7",
-      "games": [
-        {
-          "opponent": "St. Joseph vs. Danville North Ridge",
-          "score": "PENDING"
-        },
-        {
-          "opponent": "Mt. Zion vs. Danville North Ridge",
-          "score": "PENDING"
-        },
-        {
-          "opponent": "Rantoul Eater vs. Danville North Ridge",
-          "score": "PENDING"
-        },
-        {
-          "opponent": "Rantoul Eater vs. Danville North Ridge",
-          "score": "PENDING"
-        },
-        {
-          "opponent": "Tolono Unity vs. Danville North Ridge",
-          "score": "PENDING"
-        },
-        {
-          "opponent": "Danville North Ridge vs. Mahomet-Seymour",
-          "score": "PENDING"
-        },
-        {
-          "opponent": "Danville North Ridge vs. Charleston",
-          "score": "PENDING"
-        },
-        {
-          "opponent": "Danville North Ridge vs. Champaign Edison",
-          "score": "PENDING"
-        },
-        {
-          "opponent": "Danville North Ridge vs. Champaign Jefferson",
-          "score": "PENDING"
-        },
-        {
-          "opponent": "Danville North Ridge vs. Urbana MS",
-          "score": "PENDING"
-        },
-        {
-          "opponent": "Danville North Ridge vs. Champaign Franklin",
-          "score": "PENDING"
-        },
-        {
-          "opponent": "Decatur Dennis vs. Danville North Ridge",
+          "opponent": "Bolingbrook Humphrey vs. Minooka",
           "score": "PENDING"
         },
         {
-          "opponent": "Danville North Ridge vs. Champaign Jefferson",
+          "opponent": "Braidwood Reed-Custer vs. Minooka",
           "score": "PENDING"
         },
         {
-          "opponent": "Danville North Ridge vs. Champaign Franklin",
+          "opponent": "Lockport Oak Prairie vs. Minooka",
           "score": "PENDING"
         },
         {
-          "opponent": "Danville North Ridge vs. Urbana MS",
+          "opponent": "Morris GS vs. Minooka",
           "score": "PENDING"
         },
         {
-          "opponent": "Danville North Ridge vs. Decatur Stephen Decatur",
-          "score": "PENDING"
-        },
-        {
-          "opponent": "Danville North Ridge vs. Kankakee JHS",
-          "score": "PENDING"
-        },
-        {
-          "opponent": "Danville North Ridge vs. Champaign Edison",
-          "score": "PENDING"
-        }
-      ],
-      "record": {
-        "wins": 0,
-        "losses": 0,
-        "completed": 0
-      }
-    },
-    "Quincy": {
-      "sourceUrl": "https://www.iesa.org/activities/memberStats.asp?SchoolID=487&ActivityCode=BBK&GradeLevel=7",
-      "games": [
-        {
-          "opponent": "Galesburg JHS vs. Quincy",
-          "score": "PENDING"
-        },
-        {
-          "opponent": "Galesburg JHS vs. Quincy",
-          "score": "PENDING"
-        },
-        {
-          "opponent": "Camp Point Central vs. Quincy",
-          "score": "PENDING"
-        },
-        {
-          "opponent": "Springfield Lincoln vs. Quincy",
-          "score": "PENDING"
-        },
-        {
-          "opponent": "Quincy def. Quincy St. Peter",
-          "score": "31-20"
-        },
-        {
-          "opponent": "Macomb vs. Quincy",
-          "score": "PENDING"
-        },
-        {
-          "opponent": "Quincy def. Pleasant Plains",
-          "score": "33-22"
-        },
-        {
-          "opponent": "Springfield Jefferson vs. Quincy",
-          "score": "PENDING"
-        },
-        {
-          "opponent": "Quincy vs. Springfield Franklin",
-          "score": "PENDING"
-        },
-        {
-          "opponent": "Rochester vs. Quincy",
-          "score": "PENDING"
-        },
-        {
-          "opponent": "Quincy def. Pittsfield Pikeland",
-          "score": "42-29"
-        }
-      ],
-      "record": {
-        "wins": 3,
-        "losses": 0,
-        "completed": 3
-      }
-    },
-    "Evanston Nichols": {
-      "sourceUrl": "https://www.iesa.org/activities/memberStats.asp?SchoolID=2549&ActivityCode=BBK&GradeLevel=7",
-      "games": [
-        {
-          "opponent": "Evanston Haven def. Evanston Nichols",
-          "score": "43-34"
-        },
-        {
-          "opponent": "Evanston Haven vs. Evanston Nichols",
-          "score": "PENDING"
-        },
-        {
-          "opponent": "Evanston Chute def. Evanston Nichols",
-          "score": "60-39"
-        },
-        {
-          "opponent": "Evanston Chute vs. Evanston Nichols",
-          "score": "PENDING"
-        }
-      ],
-      "record": {
-        "wins": 0,
-        "losses": 2,
-        "completed": 2
-      }
-    },
-    "Willowbrook Westview Hills": {
-      "sourceUrl": "https://www.iesa.org/activities/memberStats.asp?SchoolID=120&ActivityCode=BBK&GradeLevel=7",
-      "games": [
-        {
-          "opponent": "Downers Grove O'Neill vs. Willowbrook Westview Hills",
-          "score": "PENDING"
-        },
-        {
-          "opponent": "Downers Grove O'Neill vs. Willowbrook Westview Hills",
-          "score": "PENDING"
-        },
-        {
-          "opponent": "Downers Grove Herrick vs. Willowbrook Westview Hills",
-          "score": "PENDING"
-        },
-        {
-          "opponent": "Downers Grove Herrick vs. Willowbrook Westview Hills",
-          "score": "PENDING"
+          "opponent": "Minooka def. Homer Glen Homer",
+          "score": "46-19"
         },
         {
-          "opponent": "Lemont Old Quarry vs. Willowbrook Westview Hills",
-          "score": "PENDING"
+          "opponent": "Mokena def. Minooka",
+          "score": "40-24"
         },
         {
-          "opponent": "Lemont Old Quarry vs. Willowbrook Westview Hills",
-          "score": "PENDING"
+          "opponent": "Minooka def. Ottawa Shepherd",
+          "score": "40-17"
         },
-        {
-          "opponent": "Woodridge Jefferson vs. Willowbrook Westview Hills",
-          "score": "PENDING"
-        }
-      ],
-      "record": {
-        "wins": 0,
-        "losses": 0,
-        "completed": 0
-      }
-    },
-    "Highland MS": {
-      "sourceUrl": "https://www.iesa.org/activities/memberStats.asp?SchoolID=2415&ActivityCode=BBK&GradeLevel=7",
-      "games": [
         {
-          "opponent": "Highland MS def. Staunton",
+          "opponent": "Minooka def. Woodridge Jefferson",
           "score": "37-25"
         },
         {
-          "opponent": "Highland MS vs. Centralia",
+          "opponent": "Minooka def. Romeoville Martinez",
+          "score": "39-12"
+        },
+        {
+          "opponent": "Harter Invite- Charles Thompson def. Minooka",
+          "score": "38-36"
+        },
+        {
+          "opponent": "Frankfort Hickory Creek def. Minooka",
+          "score": "48-22"
+        },
+        {
+          "opponent": "Bolingbrook Jane Addams def. Minooka",
+          "score": "55-30"
+        },
+        {
+          "opponent": "Minooka vs. Bolingbrook Brooks",
           "score": "PENDING"
         },
         {
-          "opponent": "Highland MS vs. Triad Shootout",
+          "opponent": "Minooka vs. Joliet Gompers",
           "score": "PENDING"
         },
         {
-          "opponent": "Highland MS def. O'Fallon Fulton",
-          "score": "36-25"
-        },
-        {
-          "opponent": "Highland MS vs. St. Jacob Triad",
-          "score": "PENDING"
-        },
-        {
-          "opponent": "Highland MS vs. Summersville Shootout vs. TBA",
-          "score": "PENDING"
-        },
-        {
-          "opponent": "Highland MS vs. Collinsville",
-          "score": "PENDING"
-        },
-        {
-          "opponent": "Highland MS vs. Granite City Coolidge",
-          "score": "PENDING"
-        },
-        {
-          "opponent": "Highland MS vs. Wesclin",
-          "score": "PENDING"
-        },
-        {
-          "opponent": "Highland MS vs. Alton",
-          "score": "PENDING"
-        },
-        {
-          "opponent": "Highland MS vs. Edwardsville Liberty",
-          "score": "PENDING"
-        },
-        {
-          "opponent": "Highland MS vs. Highland Shootout vs. TBA",
-          "score": "PENDING"
-        },
-        {
-          "opponent": "Highland MS vs. Bethalto Trimpe",
-          "score": "PENDING"
-        },
-        {
-          "opponent": "Highland MS vs. Edwardsville Lincoln",
-          "score": "PENDING"
-        },
-        {
-          "opponent": "Highland MS vs. Mascoutah",
-          "score": "PENDING"
-        },
-        {
-          "opponent": "Highland MS vs. Waterloo",
-          "score": "PENDING"
-        },
-        {
-          "opponent": "Highland MS vs. O'Fallon Carriel",
-          "score": "PENDING"
-        },
-        {
-          "opponent": "Highland MS vs. St. Jacob Triad",
-          "score": "PENDING"
-        },
-        {
-          "opponent": "Highland MS vs. Rochester",
-          "score": "PENDING"
-        },
-        {
-          "opponent": "Highland MS vs. Maryville Christian",
-          "score": "PENDING"
-        },
-        {
-          "opponent": "Highland MS vs. Aviston",
-          "score": "PENDING"
-        },
-        {
-          "opponent": "Highland MS vs. Carlyle Jr. High",
-          "score": "PENDING"
-        }
-      ],
-      "record": {
-        "wins": 2,
-        "losses": 0,
-        "completed": 2
-      }
-    },
-    "Edwardsville Liberty": {
-      "sourceUrl": "https://www.iesa.org/activities/memberStats.asp?SchoolID=1648&ActivityCode=BBK&GradeLevel=7",
-      "games": [
-        {
-          "opponent": "Highland MS vs. Edwardsville Liberty",
-          "score": "PENDING"
-        },
-        {
-          "opponent": "Staunton vs. Edwardsville Liberty",
-          "score": "PENDING"
-        },
-        {
-          "opponent": "O'Fallon Fulton def. Edwardsville Liberty",
-          "score": "26-25"
-        },
-        {
-          "opponent": "Edwardsville Liberty def. O'Fallon Carriel",
-          "score": "40-30"
-        },
-        {
-          "opponent": "Alton vs. Edwardsville Liberty",
-          "score": "PENDING"
-        },
-        {
-          "opponent": "Cahokia Wirth vs. Edwardsville Liberty",
-          "score": "PENDING"
-        },
-        {
-          "opponent": "Edwardsville Liberty def. St. Jacob Triad",
-          "score": "27-24"
-        },
-        {
-          "opponent": "Bethalto Trimpe vs. Edwardsville Liberty",
-          "score": "PENDING"
-        },
-        {
-          "opponent": "Edwardsville Liberty def. Saint Boniface",
-          "score": "47-15"
-        },
-        {
-          "opponent": "Edwardsville Liberty vs. Collinsville",
-          "score": "PENDING"
-        },
-        {
-          "opponent": "Edwardsville Liberty vs. Maryville Christian",
-          "score": "PENDING"
-        },
-        {
-          "opponent": "Edwardsville Liberty vs. Granite City Coolidge",
-          "score": "PENDING"
-        },
-        {
-          "opponent": "Edwardsville Liberty vs. Edwardsville Lincoln",
-          "score": "PENDING"
-        },
-        {
-          "opponent": "Edwardsville Liberty vs. Mascoutah",
-          "score": "PENDING"
-        },
-        {
-          "opponent": "Edwardsville Liberty vs. East St. Louis Clark",
-          "score": "PENDING"
-        },
-        {
-          "opponent": "Edwardsville Liberty vs. Belleville West",
-          "score": "PENDING"
-        },
-        {
-          "opponent": "Edwardsville Liberty vs. Highland Shootout TBA",
-          "score": "PENDING"
-        }
-      ],
-      "record": {
-        "wins": 3,
-        "losses": 1,
-        "completed": 4
-      }
-    },
-    "Morton JHS": {
-      "sourceUrl": "https://www.iesa.org/activities/memberStats.asp?SchoolID=381&ActivityCode=BBK&GradeLevel=7",
-      "games": [
-        {
-          "opponent": "East Peoria Central vs. Morton JHS",
-          "score": "PENDING"
-        },
-        {
-          "opponent": "Morton JHS def. Williamsville",
-          "score": "38-29"
-        },
-        {
-          "opponent": "Eureka vs. Morton JHS",
-          "score": "PENDING"
-        },
-        {
-          "opponent": "Normal Chiddix vs. Morton JHS",
-          "score": "PENDING"
-        },
-        {
-          "opponent": "Washington MS vs. Morton JHS",
-          "score": "PENDING"
-        },
-        {
-          "opponent": "Morton JHS vs. Pekin Broadmoor",
-          "score": "PENDING"
-        },
-        {
-          "opponent": "Bloomington Evans vs. Morton JHS",
-          "score": "PENDING"
-        },
-        {
-          "opponent": "Pekin Edison vs. Morton JHS",
-          "score": "PENDING"
-        },
-        {
-          "opponent": "Germantown Hills vs. Morton JHS",
-          "score": "PENDING"
-        },
-        {
-          "opponent": "Morton JHS def. Mahomet-Seymour",
-          "score": "37-34"
-        },
-        {
-          "opponent": "Morton JHS def. Metamora GS",
-          "score": "41-32"
-        },
-        {
-          "opponent": "Morton JHS def. Dunlap Valley MS",
-          "score": "37-17"
-        },
-        {
-          "opponent": "Morton JHS vs. Washington Central",
-          "score": "PENDING"
-        },
-        {
-          "opponent": "Morton JHS vs. Bloomington King",
-          "score": "PENDING"
-        },
-        {
-          "opponent": "Morton JHS vs. Dunlap MS",
-          "score": "PENDING"
-        },
-        {
-          "opponent": "Canton Ingersoll vs. Morton JHS",
-          "score": "PENDING"
-        },
-        {
-          "opponent": "Morton JHS vs. Peoria Christ Lutheran",
-          "score": "PENDING"
-        },
-        {
-          "opponent": "Morton JHS def. Normal Parkside",
-          "score": "40-30"
-        }
-      ],
-      "record": {
-        "wins": 5,
-        "losses": 0,
-        "completed": 5
-      }
-    },
-    "Mahomet-Seymour": {
-      "sourceUrl": "https://www.iesa.org/activities/memberStats.asp?SchoolID=325&ActivityCode=BBK&GradeLevel=7",
-      "games": [
-        {
-          "opponent": "St. Joseph vs. Mahomet-Seymour",
-          "score": "PENDING"
-        },
-        {
-          "opponent": "Mahomet-Seymour def. Mattoon",
-          "score": "38-16"
-        },
-        {
-          "opponent": "Champaign St. Matthew vs. Mahomet-Seymour",
-          "score": "PENDING"
-        },
-        {
-          "opponent": "Teutopolis vs. Mahomet-Seymour",
-          "score": "PENDING"
-        },
-        {
-          "opponent": "Mt. Zion vs. Mahomet-Seymour",
-          "score": "PENDING"
-        },
-        {
-          "opponent": "Normal Chiddix vs. Mahomet-Seymour",
-          "score": "PENDING"
-        },
-        {
-          "opponent": "Rantoul Eater vs. Mahomet-Seymour",
-          "score": "PENDING"
-        },
-        {
-          "opponent": "Clinton vs. Mahomet-Seymour",
-          "score": "PENDING"
-        },
-        {
-          "opponent": "Tuscola East Prairie vs. Mahomet-Seymour",
-          "score": "PENDING"
-        },
-        {
-          "opponent": "Tolono Unity vs. Mahomet-Seymour",
-          "score": "PENDING"
-        },
-        {
-          "opponent": "Bloomington Evans vs. Mahomet-Seymour",
-          "score": "PENDING"
-        },
-        {
-          "opponent": "Morton JHS def. Mahomet-Seymour",
-          "score": "37-34"
-        },
-        {
-          "opponent": "Danville North Ridge vs. Mahomet-Seymour",
-          "score": "PENDING"
-        },
-        {
-          "opponent": "Monticello vs. Mahomet-Seymour",
-          "score": "PENDING"
-        },
-        {
-          "opponent": "Mahomet-Seymour def. Normal Parkside",
-          "score": "58-33"
-        }
-      ],
-      "record": {
-        "wins": 2,
-        "losses": 1,
-        "completed": 3
-      }
-    },
-    "Coal City": {
-      "sourceUrl": "https://www.iesa.org/activities/memberStats.asp?SchoolID=124&ActivityCode=BBK&GradeLevel=7",
-      "games": [
-        {
-          "opponent": "Braidwood Reed-Custer vs. Coal City",
-          "score": "PENDING"
-        },
-        {
-          "opponent": "Beecher vs. Coal City",
-          "score": "PENDING"
-        },
-        {
-          "opponent": "Ottawa Shepherd def. Coal City",
-          "score": "31-23"
-        },
-        {
-          "opponent": "Seneca def. Coal City",
-          "score": "29-24"
-        },
-        {
-          "opponent": "Morris GS vs. Coal City",
+          "opponent": "Minooka vs. Kankakee JHS",
           "score": "PENDING"
         },
         {
@@ -3663,344 +871,34 @@ window.iesaScoreCache = {
           "score": "PENDING"
         },
         {
-          "opponent": "Wilmington vs. Coal City",
+          "opponent": "Minooka vs. Joliet Dirksen",
           "score": "PENDING"
         },
         {
-          "opponent": "Manhattan vs. Coal City",
+          "opponent": "Minooka vs. Channahon",
           "score": "PENDING"
         },
         {
-          "opponent": "Manteno vs. Coal City",
+          "opponent": "Minooka vs. Shorewood Troy",
           "score": "PENDING"
+        },
+        {
+          "opponent": "Minooka vs. Manteno",
+          "score": "PENDING"
+        },
+        {
+          "opponent": "Minooka def. Harter Invite- Kaneland Silver",
+          "score": "33-16"
+        },
+        {
+          "opponent": "Harter Invite- Yorkville def. Minooka",
+          "score": "38-28"
         }
       ],
       "record": {
-        "wins": 0,
-        "losses": 2,
-        "completed": 2
-      }
-    },
-    "Barrington Prairie": {
-      "sourceUrl": "https://www.iesa.org/activities/memberStats.asp?SchoolID=25&ActivityCode=BBK&GradeLevel=7",
-      "games": [
-        {
-          "opponent": "Lake Zurich North vs. Barrington Prairie",
-          "score": "PENDING"
-        },
-        {
-          "opponent": "Lake Zurich North vs. Barrington Prairie",
-          "score": "PENDING"
-        },
-        {
-          "opponent": "Barrington Prairie vs. Vernon Hills Hawthorn South",
-          "score": "PENDING"
-        },
-        {
-          "opponent": "Barrington Prairie def. Lake Zurich South",
-          "score": "44-23"
-        },
-        {
-          "opponent": "Barrington Prairie vs. Arlington Heights South",
-          "score": "PENDING"
-        },
-        {
-          "opponent": "Barrington Prairie vs. Barrington Station",
-          "score": "PENDING"
-        },
-        {
-          "opponent": "Barrington Prairie vs. Vernon Hills Hawthorn South",
-          "score": "PENDING"
-        },
-        {
-          "opponent": "Barrington Prairie vs. Lake Zurich South",
-          "score": "PENDING"
-        },
-        {
-          "opponent": "Barrington Prairie vs. Vernon Hills Hawthorn North",
-          "score": "PENDING"
-        },
-        {
-          "opponent": "Barrington Prairie vs. Vernon Hills Hawthorn North",
-          "score": "PENDING"
-        },
-        {
-          "opponent": "Barrington Prairie vs. Arlington Heights Thomas",
-          "score": "PENDING"
-        },
-        {
-          "opponent": "Barrington Prairie vs. Barrington Station",
-          "score": "PENDING"
-        },
-        {
-          "opponent": "Barrington Prairie vs. Wauconda",
-          "score": "PENDING"
-        },
-        {
-          "opponent": "Barrington Prairie vs. Island Lake Matthews",
-          "score": "PENDING"
-        },
-        {
-          "opponent": "Barrington Prairie vs. Wauconda",
-          "score": "PENDING"
-        },
-        {
-          "opponent": "Waterman Indian Creek vs. Barrington Prairie",
-          "score": "PENDING"
-        }
-      ],
-      "record": {
-        "wins": 1,
-        "losses": 0,
-        "completed": 1
-      }
-    },
-    "Lake Zurich South": {
-      "sourceUrl": "https://www.iesa.org/activities/memberStats.asp?SchoolID=289&ActivityCode=BBK&GradeLevel=7",
-      "games": [
-        {
-          "opponent": "Lake Zurich North vs. Lake Zurich South",
-          "score": "PENDING"
-        },
-        {
-          "opponent": "Lake Zurich North vs. Lake Zurich South",
-          "score": "PENDING"
-        },
-        {
-          "opponent": "Barrington Prairie def. Lake Zurich South",
-          "score": "44-23"
-        },
-        {
-          "opponent": "Barrington Prairie vs. Lake Zurich South",
-          "score": "PENDING"
-        },
-        {
-          "opponent": "Barrington Station vs. Lake Zurich South",
-          "score": "PENDING"
-        },
-        {
-          "opponent": "Barrington Station vs. Lake Zurich South",
-          "score": "PENDING"
-        },
-        {
-          "opponent": "Twin Groves def. Lake Zurich South",
-          "score": "31-30"
-        },
-        {
-          "opponent": "Vernon Hills Hawthorn North def. Lake Zurich South",
-          "score": "40-25"
-        },
-        {
-          "opponent": "Vernon Hills Hawthorn South def. Lake Zurich South",
-          "score": "44-18"
-        },
-        {
-          "opponent": "Lake Zurich South def. Island Lake Matthews",
-          "score": "46-15"
-        },
-        {
-          "opponent": "Lake Zurich South def. Wauconda",
-          "score": "34-20"
-        },
-        {
-          "opponent": "Lake Zurich South vs. Wauconda",
-          "score": "PENDING"
-        },
-        {
-          "opponent": "Lake Zurich South vs. Vernon Hills Hawthorn North",
-          "score": "PENDING"
-        },
-        {
-          "opponent": "Lake Zurich South vs. Island Lake Matthews",
-          "score": "PENDING"
-        },
-        {
-          "opponent": "Lake Zurich South vs. Vernon Hills Hawthorn South",
-          "score": "PENDING"
-        },
-        {
-          "opponent": "Lake Zurich South vs. Arlington Heights South",
-          "score": "PENDING"
-        }
-      ],
-      "record": {
-        "wins": 2,
-        "losses": 4,
-        "completed": 6
-      }
-    },
-    "Cicero Unity": {
-      "sourceUrl": "https://www.iesa.org/activities/memberStats.asp?SchoolID=2405&ActivityCode=BBK&GradeLevel=7",
-      "games": [
-        {
-          "opponent": "Cicero Unity vs. Melrose Park Stevenson",
-          "score": "PENDING"
-        },
-        {
-          "opponent": "Cicero Unity vs. Northlake",
-          "score": "PENDING"
-        },
-        {
-          "opponent": "Cicero Unity vs. Bellwood Roosevelt",
-          "score": "PENDING"
-        },
-        {
-          "opponent": "Cicero Unity vs. Maywood Irving",
-          "score": "PENDING"
-        },
-        {
-          "opponent": "Cicero Unity vs. Heritage Berwyn",
-          "score": "PENDING"
-        },
-        {
-          "opponent": "Cicero Unity vs. Freedom",
-          "score": "PENDING"
-        },
-        {
-          "opponent": "Cicero Unity vs. Summit Heritage",
-          "score": "PENDING"
-        },
-        {
-          "opponent": "Cicero Unity vs. Oak Park Julian",
-          "score": "PENDING"
-        },
-        {
-          "opponent": "Cicero Unity vs. Mac Arthur",
-          "score": "PENDING"
-        },
-        {
-          "opponent": "Cicero Unity vs. Brooks",
-          "score": "PENDING"
-        },
-        {
-          "opponent": "Cicero Unity vs. Roosevelt River Forest",
-          "score": "PENDING"
-        },
-        {
-          "opponent": "Cicero Unity vs. Lincoln",
-          "score": "PENDING"
-        }
-      ],
-      "record": {
-        "wins": 0,
-        "losses": 0,
-        "completed": 0
-      }
-    },
-    "Markham Prairie-Hills": {
-      "sourceUrl": "https://www.iesa.org/activities/memberStats.asp?SchoolID=923&ActivityCode=BBK&GradeLevel=7",
-      "games": [
-        {
-          "opponent": "Bolingbrook Humphrey vs. Markham Prairie-Hills",
-          "score": "PENDING"
-        },
-        {
-          "opponent": "Calumet City Dolton 149 vs. Markham Prairie-Hills",
-          "score": "PENDING"
-        },
-        {
-          "opponent": "Chicago Heights MS vs. Markham Prairie-Hills",
-          "score": "PENDING"
-        },
-        {
-          "opponent": "Markham Prairie-Hills def. Sauk Village Rickover",
-          "score": "49-3"
-        },
-        {
-          "opponent": "Calumet Park Calumet vs. Markham Prairie-Hills",
-          "score": "PENDING"
-        },
-        {
-          "opponent": "Calumet Park Calumet vs. Markham Prairie-Hills",
-          "score": "PENDING"
-        },
-        {
-          "opponent": "Markham Prairie-Hills def. Sauk Village Rickover",
-          "score": "2-0"
-        },
-        {
-          "opponent": "Markham Prairie-Hills vs. Dolton Lincoln",
-          "score": "PENDING"
-        },
-        {
-          "opponent": "Markham Prairie-Hills vs. Kankakee JHS",
-          "score": "PENDING"
-        },
-        {
-          "opponent": "Markham Prairie-Hills vs. Kankakee JHS",
-          "score": "PENDING"
-        },
-        {
-          "opponent": "Markham Prairie-Hills vs. Matteson Colin Powell",
-          "score": "PENDING"
-        },
-        {
-          "opponent": "Markham Prairie-Hills vs. Bolingbrook Brooks",
-          "score": "PENDING"
-        },
-        {
-          "opponent": "Markham Prairie-Hills vs. Beasley",
-          "score": "PENDING"
-        },
-        {
-          "opponent": "Markham Prairie-Hills vs. Park Forest Michelle Obama STA",
-          "score": "PENDING"
-        },
-        {
-          "opponent": "Markham Prairie-Hills vs. Park Forest Michelle Obama STA",
-          "score": "PENDING"
-        },
-        {
-          "opponent": "South Holland McKinley vs. Markham Prairie-Hills",
-          "score": "PENDING"
-        }
-      ],
-      "record": {
-        "wins": 2,
-        "losses": 0,
-        "completed": 2
-      }
-    },
-    "Vernon Hills Hawthorn North": {
-      "sourceUrl": "https://www.iesa.org/activities/memberStats.asp?SchoolID=1850&ActivityCode=BBK&GradeLevel=7",
-      "games": [
-        {
-          "opponent": "Lake Zurich North def. Vernon Hills Hawthorn North",
-          "score": "37-35"
-        },
-        {
-          "opponent": "Lake Zurich North vs. Vernon Hills Hawthorn North",
-          "score": "PENDING"
-        },
-        {
-          "opponent": "Barrington Prairie vs. Vernon Hills Hawthorn North",
-          "score": "PENDING"
-        },
-        {
-          "opponent": "Barrington Prairie vs. Vernon Hills Hawthorn North",
-          "score": "PENDING"
-        },
-        {
-          "opponent": "Vernon Hills Hawthorn North def. Barrington Station",
-          "score": "27-26"
-        },
-        {
-          "opponent": "Barrington Station vs. Vernon Hills Hawthorn North",
-          "score": "PENDING"
-        },
-        {
-          "opponent": "Vernon Hills Hawthorn North def. Lake Zurich South",
-          "score": "40-25"
-        },
-        {
-          "opponent": "Lake Zurich South vs. Vernon Hills Hawthorn North",
-          "score": "PENDING"
-        }
-      ],
-      "record": {
-        "wins": 2,
-        "losses": 1,
-        "completed": 3
+        "wins": 5,
+        "losses": 5,
+        "completed": 10
       }
     },
     "East Peoria Central": {
@@ -4093,896 +991,6 @@ window.iesaScoreCache = {
         "completed": 7
       }
     },
-    "O'Fallon Carriel": {
-      "sourceUrl": "https://www.iesa.org/activities/memberStats.asp?SchoolID=2008&ActivityCode=BBK&GradeLevel=7",
-      "games": [
-        {
-          "opponent": "Highland MS vs. O'Fallon Carriel",
-          "score": "PENDING"
-        },
-        {
-          "opponent": "O'Fallon Carriel def. Staunton",
-          "score": "65-9"
-        },
-        {
-          "opponent": "O'Fallon Fulton vs. O'Fallon Carriel",
-          "score": "PENDING"
-        },
-        {
-          "opponent": "Teutopolis def. O'Fallon Carriel",
-          "score": "34-23"
-        },
-        {
-          "opponent": "O'Fallon Carriel def. Belle Valley",
-          "score": "46-29"
-        },
-        {
-          "opponent": "Edwardsville Liberty def. O'Fallon Carriel",
-          "score": "40-30"
-        },
-        {
-          "opponent": "Edwardsville Lincoln def. O'Fallon Carriel",
-          "score": "52-37"
-        },
-        {
-          "opponent": "O'Fallon Carriel vs. Mascoutah",
-          "score": "PENDING"
-        },
-        {
-          "opponent": "O'Fallon Carriel vs. St Clare",
-          "score": "PENDING"
-        },
-        {
-          "opponent": "Alton def. O'Fallon Carriel",
-          "score": "34-29"
-        },
-        {
-          "opponent": "O'Fallon Carriel vs. Columbia",
-          "score": "PENDING"
-        },
-        {
-          "opponent": "O'Fallon Carriel vs. Belleville West",
-          "score": "PENDING"
-        },
-        {
-          "opponent": "O'Fallon Carriel vs. St. Jacob Triad",
-          "score": "PENDING"
-        },
-        {
-          "opponent": "O'Fallon Carriel vs. TBD",
-          "score": "PENDING"
-        },
-        {
-          "opponent": "O'Fallon Carriel vs. Collinsville",
-          "score": "PENDING"
-        },
-        {
-          "opponent": "O'Fallon Carriel vs. Granite City Coolidge",
-          "score": "PENDING"
-        },
-        {
-          "opponent": "O'Fallon Carriel vs. East St. Louis Lincoln",
-          "score": "PENDING"
-        },
-        {
-          "opponent": "O'Fallon Carriel vs. Smithton",
-          "score": "PENDING"
-        },
-        {
-          "opponent": "O'Fallon Carriel vs. Whiteside",
-          "score": "PENDING"
-        },
-        {
-          "opponent": "O'Fallon Carriel vs. Belleville Central",
-          "score": "PENDING"
-        },
-        {
-          "opponent": "O'Fallon Carriel vs. Joseph Arthur",
-          "score": "PENDING"
-        },
-        {
-          "opponent": "O'Fallon Carriel vs. East St. Louis Clark",
-          "score": "PENDING"
-        }
-      ],
-      "record": {
-        "wins": 2,
-        "losses": 4,
-        "completed": 6
-      }
-    },
-    "Normal Kingsley": {
-      "sourceUrl": "https://www.iesa.org/activities/memberStats.asp?SchoolID=1150&ActivityCode=BBK&GradeLevel=7",
-      "games": [
-        {
-          "opponent": "Normal Kingsley def. East Peoria Central",
-          "score": "44-11"
-        },
-        {
-          "opponent": "Normal Kingsley def. Normal Chiddix",
-          "score": "47-34"
-        },
-        {
-          "opponent": "Normal Chiddix vs. Normal Kingsley",
-          "score": "PENDING"
-        },
-        {
-          "opponent": "Normal Kingsley def. Bloomington Corpus Christi",
-          "score": "41-19"
-        },
-        {
-          "opponent": "Pekin Broadmoor vs. Normal Kingsley",
-          "score": "PENDING"
-        },
-        {
-          "opponent": "Normal Kingsley def. Stanford Olympia",
-          "score": "44-15"
-        },
-        {
-          "opponent": "Bloomington Evans vs. Normal Kingsley",
-          "score": "PENDING"
-        },
-        {
-          "opponent": "Bloomington Evans vs. Normal Kingsley",
-          "score": "PENDING"
-        },
-        {
-          "opponent": "Pekin Edison vs. Normal Kingsley",
-          "score": "PENDING"
-        },
-        {
-          "opponent": "El Paso-Gridley vs. Normal Kingsley",
-          "score": "PENDING"
-        },
-        {
-          "opponent": "Normal Kingsley def. Normal Parkside",
-          "score": "37-20"
-        },
-        {
-          "opponent": "Dunlap Valley MS vs. Normal Kingsley",
-          "score": "PENDING"
-        },
-        {
-          "opponent": "Normal Metcalf vs. Normal Kingsley",
-          "score": "PENDING"
-        }
-      ],
-      "record": {
-        "wins": 5,
-        "losses": 0,
-        "completed": 5
-      }
-    },
-    "Evanston Chute": {
-      "sourceUrl": "https://www.iesa.org/activities/memberStats.asp?SchoolID=2427&ActivityCode=BBK&GradeLevel=7",
-      "games": [
-        {
-          "opponent": "Evanston Haven vs. Evanston Chute",
-          "score": "PENDING"
-        },
-        {
-          "opponent": "Evanston Haven vs. Evanston Chute",
-          "score": "PENDING"
-        },
-        {
-          "opponent": "Evanston Chute def. Evanston Nichols",
-          "score": "60-39"
-        },
-        {
-          "opponent": "Evanston Chute vs. Evanston King",
-          "score": "PENDING"
-        },
-        {
-          "opponent": "Evanston Chute vs. Evanston Nichols",
-          "score": "PENDING"
-        },
-        {
-          "opponent": "Evanston Chute vs. Evanston King",
-          "score": "PENDING"
-        }
-      ],
-      "record": {
-        "wins": 1,
-        "losses": 0,
-        "completed": 1
-      }
-    },
-    "Dunlap MS": {
-      "sourceUrl": "https://www.iesa.org/activities/memberStats.asp?SchoolID=165&ActivityCode=BBK&GradeLevel=7",
-      "games": [
-        {
-          "opponent": "East Peoria Central vs. Dunlap MS",
-          "score": "PENDING"
-        },
-        {
-          "opponent": "Farmington Central vs. Dunlap MS",
-          "score": "PENDING"
-        },
-        {
-          "opponent": "Kewanee Central vs. Dunlap MS",
-          "score": "PENDING"
-        },
-        {
-          "opponent": "Galesburg JHS vs. Dunlap MS",
-          "score": "PENDING"
-        },
-        {
-          "opponent": "Springfield Lincoln vs. Dunlap MS",
-          "score": "PENDING"
-        },
-        {
-          "opponent": "Washington MS vs. Dunlap MS",
-          "score": "PENDING"
-        },
-        {
-          "opponent": "Peoria St. Philomena vs. Dunlap MS",
-          "score": "PENDING"
-        },
-        {
-          "opponent": "Pekin Broadmoor vs. Dunlap MS",
-          "score": "PENDING"
-        },
-        {
-          "opponent": "Bloomington Evans vs. Dunlap MS",
-          "score": "PENDING"
-        },
-        {
-          "opponent": "Pekin Edison vs. Dunlap MS",
-          "score": "PENDING"
-        },
-        {
-          "opponent": "Germantown Hills def. Dunlap MS",
-          "score": "42-25"
-        },
-        {
-          "opponent": "Brimfield vs. Dunlap MS",
-          "score": "PENDING"
-        },
-        {
-          "opponent": "Morton JHS vs. Dunlap MS",
-          "score": "PENDING"
-        },
-        {
-          "opponent": "Canton Ingersoll vs. Dunlap MS",
-          "score": "PENDING"
-        },
-        {
-          "opponent": "Dunlap MS def. Chillicothe",
-          "score": "46-23"
-        },
-        {
-          "opponent": "Dunlap Valley MS vs. Dunlap MS",
-          "score": "PENDING"
-        },
-        {
-          "opponent": "Mossville def. Dunlap MS",
-          "score": "35-30"
-        }
-      ],
-      "record": {
-        "wins": 1,
-        "losses": 2,
-        "completed": 3
-      }
-    },
-    "Ottawa Shepherd": {
-      "sourceUrl": "https://www.iesa.org/activities/memberStats.asp?SchoolID=432&ActivityCode=BBK&GradeLevel=7",
-      "games": [
-        {
-          "opponent": "Spring Valley Kennedy vs. Ottawa Shepherd",
-          "score": "PENDING"
-        },
-        {
-          "opponent": "Ottawa Shepherd def. Mendota Northbrook",
-          "score": "39-22"
-        },
-        {
-          "opponent": "Shorewood Troy def. Ottawa Shepherd",
-          "score": "34-9"
-        },
-        {
-          "opponent": "Ottawa Shepherd def. Wenona Fieldcrest",
-          "score": "34-13"
-        },
-        {
-          "opponent": "Ottawa Shepherd def. Pontiac JHS",
-          "score": "35-26"
-        },
-        {
-          "opponent": "Peru Parkside def. Ottawa Shepherd",
-          "score": "34-18"
-        },
-        {
-          "opponent": "Ottawa Shepherd def. Coal City",
-          "score": "31-23"
-        },
-        {
-          "opponent": "Ottawa Shepherd def. Morris Saratoga",
-          "score": "45-14"
-        },
-        {
-          "opponent": "Ottawa Shepherd def. Channahon",
-          "score": "27-19"
-        },
-        {
-          "opponent": "Ottawa Shepherd def. Ottawa Wallace",
-          "score": "28-11"
-        },
-        {
-          "opponent": "Ottawa Shepherd vs. Streator Northlawn",
-          "score": "PENDING"
-        },
-        {
-          "opponent": "Ottawa Shepherd vs. LaSalle Lincoln",
-          "score": "PENDING"
-        },
-        {
-          "opponent": "Ottawa Shepherd vs. Manlius Bureau Valley JHS",
-          "score": "PENDING"
-        },
-        {
-          "opponent": "Ottawa Shepherd vs. Kankakee JHS",
-          "score": "PENDING"
-        },
-        {
-          "opponent": "Ottawa Shepherd vs. Princeton Logan",
-          "score": "PENDING"
-        },
-        {
-          "opponent": "Ottawa Shepherd vs. Plano",
-          "score": "PENDING"
-        },
-        {
-          "opponent": "Ottawa Shepherd vs. Dwight",
-          "score": "PENDING"
-        },
-        {
-          "opponent": "Ottawa Shepherd vs. Ottawa Marquette",
-          "score": "PENDING"
-        },
-        {
-          "opponent": "Minooka def. Ottawa Shepherd",
-          "score": "40-17"
-        },
-        {
-          "opponent": "Ottawa Shepherd vs. SRC Tournament",
-          "score": "PENDING"
-        },
-        {
-          "opponent": "Ottawa Shepherd vs. SRC Tournament",
-          "score": "PENDING"
-        },
-        {
-          "opponent": "Ottawa Shepherd vs. SRC Tournament",
-          "score": "PENDING"
-        }
-      ],
-      "record": {
-        "wins": 7,
-        "losses": 3,
-        "completed": 10
-      }
-    },
-    "Normal Chiddix": {
-      "sourceUrl": "https://www.iesa.org/activities/memberStats.asp?SchoolID=416&ActivityCode=BBK&GradeLevel=7",
-      "games": [
-        {
-          "opponent": "Bloomington JHS def. Normal Chiddix",
-          "score": "43-36"
-        },
-        {
-          "opponent": "Normal Chiddix def. Normal Parkside",
-          "score": "45-33"
-        },
-        {
-          "opponent": "Bloomington Evans def. Normal Chiddix",
-          "score": "37-23"
-        },
-        {
-          "opponent": "Normal Kingsley def. Normal Chiddix",
-          "score": "47-34"
-        },
-        {
-          "opponent": "Normal Chiddix def. East Peoria Central",
-          "score": "39-37"
-        },
-        {
-          "opponent": "Normal Chiddix def. Normal Parkside",
-          "score": "33-30"
-        },
-        {
-          "opponent": "Normal Chiddix def. Pekin Edison",
-          "score": "49-15"
-        },
-        {
-          "opponent": "Normal Chiddix def. Stanford Olympia",
-          "score": "39-36"
-        },
-        {
-          "opponent": "Normal Chiddix vs. Mahomet-Seymour",
-          "score": "PENDING"
-        },
-        {
-          "opponent": "Washington MS def. Normal Chiddix",
-          "score": "30-23"
-        },
-        {
-          "opponent": "Normal Chiddix vs. Normal Kingsley",
-          "score": "PENDING"
-        },
-        {
-          "opponent": "Normal Chiddix vs. Bloomington Evans",
-          "score": "PENDING"
-        },
-        {
-          "opponent": "Normal Chiddix vs. Mt. Zion",
-          "score": "PENDING"
-        },
-        {
-          "opponent": "Normal Chiddix vs. Bloomington JHS",
-          "score": "PENDING"
-        },
-        {
-          "opponent": "Normal Chiddix vs. Pekin Broadmoor",
-          "score": "PENDING"
-        },
-        {
-          "opponent": "Normal Chiddix vs. Downs Tri-Valley",
-          "score": "PENDING"
-        },
-        {
-          "opponent": "Normal Chiddix vs. Morton JHS",
-          "score": "PENDING"
-        },
-        {
-          "opponent": "Normal Chiddix vs. Chatham Glenwood",
-          "score": "PENDING"
-        },
-        {
-          "opponent": "Normal Chiddix vs. Washington Central",
-          "score": "PENDING"
-        },
-        {
-          "opponent": "Normal Chiddix vs. Heyworth",
-          "score": "PENDING"
-        },
-        {
-          "opponent": "Normal Chiddix vs. Lincoln JHS",
-          "score": "PENDING"
-        },
-        {
-          "opponent": "Normal Chiddix def. Bloomington Corpus Christi",
-          "score": "32-24"
-        }
-      ],
-      "record": {
-        "wins": 6,
-        "losses": 4,
-        "completed": 10
-      }
-    },
-    "Springfield Franklin": {
-      "sourceUrl": "https://www.iesa.org/activities/memberStats.asp?SchoolID=531&ActivityCode=BBK&GradeLevel=7",
-      "games": [
-        {
-          "opponent": "Springfield Calvary vs. Springfield Franklin",
-          "score": "PENDING"
-        },
-        {
-          "opponent": "Williamsville vs. Springfield Franklin",
-          "score": "PENDING"
-        },
-        {
-          "opponent": "Springfield Lincoln vs. Springfield Franklin",
-          "score": "PENDING"
-        },
-        {
-          "opponent": "Mt. Zion vs. Springfield Franklin",
-          "score": "PENDING"
-        },
-        {
-          "opponent": "Springfield Franklin def. Pleasant Plains",
-          "score": "56-8"
-        },
-        {
-          "opponent": "Springfield Franklin def. Springfield Jefferson",
-          "score": "47-19"
-        },
-        {
-          "opponent": "Quincy vs. Springfield Franklin",
-          "score": "PENDING"
-        },
-        {
-          "opponent": "Springfield Franklin vs. Bloomington JHS",
-          "score": "PENDING"
-        },
-        {
-          "opponent": "Springfield Franklin vs. Jacksonville MS",
-          "score": "PENDING"
-        },
-        {
-          "opponent": "Springfield Franklin vs. Springfield Grant",
-          "score": "PENDING"
-        },
-        {
-          "opponent": "Springfield Franklin vs. Decatur Montessori Academy for Peace",
-          "score": "PENDING"
-        },
-        {
-          "opponent": "Springfield Franklin vs. Rochester",
-          "score": "PENDING"
-        },
-        {
-          "opponent": "Springfield Franklin vs. Springfield Washington",
-          "score": "PENDING"
-        },
-        {
-          "opponent": "Springfield Franklin vs. Springfield Christ the King",
-          "score": "PENDING"
-        },
-        {
-          "opponent": "Springfield Franklin vs. Chatham Glenwood",
-          "score": "PENDING"
-        },
-        {
-          "opponent": "Springfield Blessed Sacrament vs. Springfield Franklin",
-          "score": "PENDING"
-        }
-      ],
-      "record": {
-        "wins": 2,
-        "losses": 0,
-        "completed": 2
-      }
-    },
-    "Bolingbrook Jane Addams": {
-      "sourceUrl": "https://www.iesa.org/activities/memberStats.asp?SchoolID=52&ActivityCode=BBK&GradeLevel=7",
-      "games": [
-        {
-          "opponent": "Bolingbrook Humphrey vs. Bolingbrook Jane Addams",
-          "score": "PENDING"
-        },
-        {
-          "opponent": "Bolingbrook Humphrey vs. Bolingbrook Jane Addams",
-          "score": "PENDING"
-        },
-        {
-          "opponent": "Romeoville Lukancic vs. Bolingbrook Jane Addams",
-          "score": "PENDING"
-        },
-        {
-          "opponent": "Romeoville Lukancic vs. Bolingbrook Jane Addams",
-          "score": "PENDING"
-        },
-        {
-          "opponent": "Bolingbrook Jane Addams def. Minooka",
-          "score": "55-30"
-        },
-        {
-          "opponent": "Bolingbrook Jane Addams def. Woodridge Jefferson",
-          "score": "35-33"
-        },
-        {
-          "opponent": "Joliet Washington vs. Bolingbrook Jane Addams",
-          "score": "PENDING"
-        },
-        {
-          "opponent": "Joliet Gompers vs. Bolingbrook Jane Addams",
-          "score": "PENDING"
-        }
-      ],
-      "record": {
-        "wins": 2,
-        "losses": 0,
-        "completed": 2
-      }
-    },
-    "O'Fallon Fulton": {
-      "sourceUrl": "https://www.iesa.org/activities/memberStats.asp?SchoolID=685&ActivityCode=BBK&GradeLevel=7",
-      "games": [
-        {
-          "opponent": "Highland MS def. O'Fallon Fulton",
-          "score": "36-25"
-        },
-        {
-          "opponent": "O'Fallon Fulton def. Maryville Christian",
-          "score": "41-23"
-        },
-        {
-          "opponent": "O'Fallon Fulton def. Pleasant Plains",
-          "score": "39-4"
-        },
-        {
-          "opponent": "O'Fallon Fulton def. Waterloo",
-          "score": "36-24"
-        },
-        {
-          "opponent": "O'Fallon Fulton def. Edwardsville Liberty",
-          "score": "26-25"
-        },
-        {
-          "opponent": "O'Fallon Fulton def. East St. Louis Clark",
-          "score": "34-24"
-        },
-        {
-          "opponent": "O'Fallon Fulton def. Edwardsville Lincoln",
-          "score": "34-27"
-        },
-        {
-          "opponent": "O'Fallon Fulton def. Mascoutah",
-          "score": "36-35"
-        },
-        {
-          "opponent": "O'Fallon Fulton def. Cahokia Wirth",
-          "score": "38-32"
-        },
-        {
-          "opponent": "O'Fallon Fulton vs. St. Boniface",
-          "score": "PENDING"
-        },
-        {
-          "opponent": "O'Fallon Fulton vs. O'Fallon Carriel",
-          "score": "PENDING"
-        },
-        {
-          "opponent": "O'Fallon Fulton vs. Alton",
-          "score": "PENDING"
-        },
-        {
-          "opponent": "O'Fallon Fulton vs. St. Jacob Triad",
-          "score": "PENDING"
-        },
-        {
-          "opponent": "O'Fallon Fulton vs. Collinsville",
-          "score": "PENDING"
-        },
-        {
-          "opponent": "O'Fallon Fulton vs. Madison",
-          "score": "PENDING"
-        },
-        {
-          "opponent": "O'Fallon Fulton vs. Granite City Coolidge",
-          "score": "PENDING"
-        },
-        {
-          "opponent": "O'Fallon Fulton vs. Belleville Whiteside",
-          "score": "PENDING"
-        },
-        {
-          "opponent": "O'Fallon Fulton vs. Joseph A Arthur",
-          "score": "PENDING"
-        },
-        {
-          "opponent": "O'Fallon Fulton vs. St. Clare",
-          "score": "PENDING"
-        },
-        {
-          "opponent": "O'Fallon Fulton vs. Belleville Central",
-          "score": "PENDING"
-        },
-        {
-          "opponent": "O'Fallon Fulton vs. Belleville West",
-          "score": "PENDING"
-        },
-        {
-          "opponent": "O'Fallon Fulton vs. TBD",
-          "score": "PENDING"
-        },
-        {
-          "opponent": "O'Fallon Fulton vs. TBA",
-          "score": "PENDING"
-        }
-      ],
-      "record": {
-        "wins": 8,
-        "losses": 1,
-        "completed": 9
-      }
-    },
-    "Rockford Flinn": {
-      "sourceUrl": "https://www.iesa.org/activities/memberStats.asp?SchoolID=2145&ActivityCode=BBK&GradeLevel=7",
-      "games": [
-        {
-          "opponent": "Rockford Kennedy def. Rockford Flinn",
-          "score": "50-41"
-        },
-        {
-          "opponent": "Rockford Kennedy vs. Rockford Flinn",
-          "score": "PENDING"
-        },
-        {
-          "opponent": "Rockford RESA vs. Rockford Flinn",
-          "score": "PENDING"
-        },
-        {
-          "opponent": "Rockford Eisenhower def. Rockford Flinn",
-          "score": "55-49"
-        }
-      ],
-      "record": {
-        "wins": 0,
-        "losses": 2,
-        "completed": 2
-      }
-    },
-    "Springfield Jefferson": {
-      "sourceUrl": "https://www.iesa.org/activities/memberStats.asp?SchoolID=876&ActivityCode=BBK&GradeLevel=7",
-      "games": [
-        {
-          "opponent": "Williamsville def. Springfield Jefferson",
-          "score": "27-11"
-        },
-        {
-          "opponent": "Taylorville JHS def. Springfield Jefferson",
-          "score": "34-19"
-        },
-        {
-          "opponent": "Springfield Jefferson def. Christ the King",
-          "score": "37-24"
-        },
-        {
-          "opponent": "Springfield Calvary def. Springfield Jefferson",
-          "score": "43-24"
-        },
-        {
-          "opponent": "Springfield Franklin def. Springfield Jefferson",
-          "score": "47-19"
-        },
-        {
-          "opponent": "Jacksonville MS def. Springfield Jefferson",
-          "score": "34-24"
-        },
-        {
-          "opponent": "Springfield Jefferson vs. Springfield Blessed Sacrament",
-          "score": "PENDING"
-        },
-        {
-          "opponent": "Springfield Jefferson vs. Springfield Lincoln",
-          "score": "PENDING"
-        },
-        {
-          "opponent": "Springfield Jefferson vs. Quincy",
-          "score": "PENDING"
-        },
-        {
-          "opponent": "Springfield Jefferson vs. Springfield Grant",
-          "score": "PENDING"
-        },
-        {
-          "opponent": "Springfield Jefferson vs. Bloomington JHS",
-          "score": "PENDING"
-        },
-        {
-          "opponent": "Springfield Jefferson vs. Decatur Dansby",
-          "score": "PENDING"
-        },
-        {
-          "opponent": "Springfield Jefferson vs. Rochester",
-          "score": "PENDING"
-        },
-        {
-          "opponent": "Springfield Jefferson vs. Decatur Stephen Decatur",
-          "score": "PENDING"
-        },
-        {
-          "opponent": "Springfield Jefferson vs. Springfield Washington",
-          "score": "PENDING"
-        },
-        {
-          "opponent": "Springfield Jefferson vs. Decatur Robertson",
-          "score": "PENDING"
-        },
-        {
-          "opponent": "Lincoln Chester-East Lincoln vs. Springfield Jefferson",
-          "score": "PENDING"
-        }
-      ],
-      "record": {
-        "wins": 1,
-        "losses": 5,
-        "completed": 6
-      }
-    },
-    "Plano": {
-      "sourceUrl": "https://www.iesa.org/activities/memberStats.asp?SchoolID=669&ActivityCode=BBK&GradeLevel=7",
-      "games": [
-        {
-          "opponent": "Mendota Northbrook vs. Plano",
-          "score": "PENDING"
-        },
-        {
-          "opponent": "Yorkville vs. Plano",
-          "score": "PENDING"
-        },
-        {
-          "opponent": "Plano def. Somonauk",
-          "score": "28-27"
-        },
-        {
-          "opponent": "Ottawa Shepherd vs. Plano",
-          "score": "PENDING"
-        },
-        {
-          "opponent": "Plano def. Seneca",
-          "score": "46-13"
-        },
-        {
-          "opponent": "Plano def. Paw Paw",
-          "score": "38-12"
-        },
-        {
-          "opponent": "Waterman Indian Creek vs. Plano",
-          "score": "PENDING"
-        },
-        {
-          "opponent": "Plano vs. Streator Northlawn",
-          "score": "PENDING"
-        },
-        {
-          "opponent": "Serena vs. Plano",
-          "score": "PENDING"
-        },
-        {
-          "opponent": "Plano def. Channahon",
-          "score": "33-28"
-        },
-        {
-          "opponent": "Plano def. Earlville",
-          "score": "35-5"
-        },
-        {
-          "opponent": "Plano def. Millbrook",
-          "score": "35-6"
-        },
-        {
-          "opponent": "Plano def. Leland",
-          "score": "46-13"
-        }
-      ],
-      "record": {
-        "wins": 7,
-        "losses": 0,
-        "completed": 7
-      }
-    },
-    "Collinsville": {
-      "sourceUrl": "https://www.iesa.org/activities/memberStats.asp?SchoolID=2078&ActivityCode=BBK&GradeLevel=7",
-      "games": [
-        {
-          "opponent": "Highland MS vs. Collinsville",
-          "score": "PENDING"
-        },
-        {
-          "opponent": "O'Fallon Fulton vs. Collinsville",
-          "score": "PENDING"
-        },
-        {
-          "opponent": "O'Fallon Carriel vs. Collinsville",
-          "score": "PENDING"
-        },
-        {
-          "opponent": "Collinsville def. Alton",
-          "score": "47-35"
-        },
-        {
-          "opponent": "Cahokia Wirth vs. Collinsville",
-          "score": "PENDING"
-        },
-        {
-          "opponent": "St. Jacob Triad vs. Collinsville",
-          "score": "PENDING"
-        },
-        {
-          "opponent": "Edwardsville Liberty vs. Collinsville",
-          "score": "PENDING"
-        }
-      ],
-      "record": {
-        "wins": 1,
-        "losses": 0,
-        "completed": 1
-      }
-    },
     "University Park Crete Monee": {
       "sourceUrl": "https://www.iesa.org/activities/memberStats.asp?SchoolID=1745&ActivityCode=BBK&GradeLevel=7",
       "games": [
@@ -5025,183 +1033,219 @@ window.iesaScoreCache = {
         "completed": 3
       }
     },
-    "Mascoutah": {
-      "sourceUrl": "https://www.iesa.org/activities/memberStats.asp?SchoolID=2207&ActivityCode=BBK&GradeLevel=7",
+    "Calumet City Dolton 149": {
+      "sourceUrl": "https://www.iesa.org/activities/memberStats.asp?SchoolID=81&ActivityCode=BBK&GradeLevel=7",
       "games": [
         {
-          "opponent": "Highland MS vs. Mascoutah",
+          "opponent": "Calumet City Dolton 149 vs. De LaSalle Crossover Classic",
           "score": "PENDING"
         },
         {
-          "opponent": "O'Fallon Fulton def. Mascoutah",
-          "score": "36-35"
-        },
-        {
-          "opponent": "O'Fallon Carriel vs. Mascoutah",
+          "opponent": "Calumet City Dolton 149 vs. De LaSalle Crossover Classic",
           "score": "PENDING"
         },
         {
-          "opponent": "Alton def. Mascoutah",
-          "score": "39-28"
-        },
-        {
-          "opponent": "St. Jacob Triad vs. Mascoutah",
+          "opponent": "Calumet City Dolton 149 vs. Markham Prairie-Hills",
           "score": "PENDING"
         },
         {
-          "opponent": "Edwardsville Liberty vs. Mascoutah",
+          "opponent": "Calumet City Dolton 149 vs. Phoenix Coolidge",
           "score": "PENDING"
         },
         {
-          "opponent": "Vandalia vs. Mascoutah",
+          "opponent": "Calumet City Dolton 149 vs. Phoenix Coolidge",
           "score": "PENDING"
+        },
+        {
+          "opponent": "Matteson Colin Powell def. Calumet City Dolton 149",
+          "score": "49-43"
         }
       ],
       "record": {
         "wins": 0,
-        "losses": 2,
-        "completed": 2
+        "losses": 1,
+        "completed": 1
       }
     },
-    "Lake Zurich North": {
-      "sourceUrl": "https://www.iesa.org/activities/memberStats.asp?SchoolID=288&ActivityCode=BBK&GradeLevel=7",
+    "Manhattan": {
+      "sourceUrl": "https://www.iesa.org/activities/memberStats.asp?SchoolID=327&ActivityCode=BBK&GradeLevel=7",
       "games": [
         {
-          "opponent": "Lake Zurich North def. Vernon Hills Hawthorn South",
-          "score": "40-31"
+          "opponent": "Lockport Oak Prairie vs. Manhattan",
+          "score": "PENDING"
         },
+        {
+          "opponent": "New Lenox Liberty vs. Manhattan",
+          "score": "PENDING"
+        },
+        {
+          "opponent": "New Lenox Liberty vs. Manhattan",
+          "score": "PENDING"
+        },
+        {
+          "opponent": "Mokena def. Manhattan",
+          "score": "41-32"
+        },
+        {
+          "opponent": "Mokena vs. Manhattan",
+          "score": "PENDING"
+        },
+        {
+          "opponent": "Shorewood Troy vs. Manhattan",
+          "score": "PENDING"
+        },
+        {
+          "opponent": "Shorewood Troy vs. Manhattan",
+          "score": "PENDING"
+        },
+        {
+          "opponent": "Manhattan vs. New Lenox Martino",
+          "score": "PENDING"
+        },
+        {
+          "opponent": "Frankfort Summit Hill def. Manhattan",
+          "score": "43-10"
+        },
+        {
+          "opponent": "Manhattan vs. Coal City",
+          "score": "PENDING"
+        },
+        {
+          "opponent": "Manhattan vs. Frankfort Hickory Creek",
+          "score": "PENDING"
+        },
+        {
+          "opponent": "Manhattan vs. Homer Glen Homer",
+          "score": "PENDING"
+        },
+        {
+          "opponent": "Manhattan vs. New Lenox Martino",
+          "score": "PENDING"
+        },
+        {
+          "opponent": "Manhattan vs. Frankfort Summit Hill",
+          "score": "PENDING"
+        },
+        {
+          "opponent": "Manhattan vs. Peotone",
+          "score": "PENDING"
+        },
+        {
+          "opponent": "Manhattan vs. Frankfort Hickory Creek",
+          "score": "PENDING"
+        },
+        {
+          "opponent": "Manhattan vs. Channahon",
+          "score": "PENDING"
+        },
+        {
+          "opponent": "Manhattan vs. Joliet Gompers",
+          "score": "PENDING"
+        },
+        {
+          "opponent": "Manhattan vs. Bourbonnais St. George",
+          "score": "PENDING"
+        },
+        {
+          "opponent": "Manhattan vs. Bourbonnais UGC",
+          "score": "PENDING"
+        },
+        {
+          "opponent": "Manhattan vs. Bourbonnais Bishop McNamara",
+          "score": "PENDING"
+        },
+        {
+          "opponent": "Manhattan vs. Kankakee JHS",
+          "score": "PENDING"
+        },
+        {
+          "opponent": "Manhattan def. Kankakee Bishop McNamara",
+          "score": "42-22"
+        },
+        {
+          "opponent": "Manhattan def. Kankakee Bishop McNamara",
+          "score": "30-21"
+        }
+      ],
+      "record": {
+        "wins": 2,
+        "losses": 2,
+        "completed": 4
+      }
+    },
+    "Barrington Station": {
+      "sourceUrl": "https://www.iesa.org/activities/memberStats.asp?SchoolID=26&ActivityCode=BBK&GradeLevel=7",
+      "games": [
         {
           "opponent": "Lake Zurich North def. Barrington Station",
           "score": "42-37"
-        },
-        {
-          "opponent": "Lake Zurich North def. Vernon Hills Hawthorn North",
-          "score": "37-35"
-        },
-        {
-          "opponent": "Lake Zurich North vs. Barrington Prairie",
-          "score": "PENDING"
-        },
-        {
-          "opponent": "Lake Zurich North vs. Lake Zurich South",
-          "score": "PENDING"
-        },
-        {
-          "opponent": "Lake Zurich North vs. Vernon Hills Hawthorn South",
-          "score": "PENDING"
         },
         {
           "opponent": "Lake Zurich North vs. Barrington Station",
           "score": "PENDING"
         },
         {
-          "opponent": "Lake Zurich North vs. Vernon Hills Hawthorn North",
+          "opponent": "Barrington Prairie vs. Barrington Station",
           "score": "PENDING"
         },
         {
-          "opponent": "Lake Zurich North vs. Lake Zurich South",
+          "opponent": "Barrington Prairie vs. Barrington Station",
           "score": "PENDING"
         },
         {
-          "opponent": "Lake Zurich North vs. Barrington Prairie",
+          "opponent": "Arlington Heights Thomas vs. Barrington Station",
           "score": "PENDING"
         },
         {
-          "opponent": "Lake Zurich North vs. Arlington Heights Thomas",
+          "opponent": "Vernon Hills Hawthorn North def. Barrington Station",
+          "score": "27-26"
+        },
+        {
+          "opponent": "Barrington Station def. Wauconda",
+          "score": "55-26"
+        },
+        {
+          "opponent": "Barrington Station def. Island Lake Matthews",
+          "score": "48-7"
+        },
+        {
+          "opponent": "Vernon Hills Hawthorn South def. Barrington Station",
+          "score": "28-26"
+        },
+        {
+          "opponent": "Barrington Station vs. Lake Zurich South",
           "score": "PENDING"
         },
         {
-          "opponent": "Lake Zurich North def. Mathews Middle School",
-          "score": "49-22"
-        },
-        {
-          "opponent": "Lake Zurich North def. Wauconda Middle School",
-          "score": "31-16"
-        }
-      ],
-      "record": {
-        "wins": 5,
-        "losses": 0,
-        "completed": 5
-      }
-    },
-    "Chicago Heights MS": {
-      "sourceUrl": "https://www.iesa.org/activities/memberStats.asp?SchoolID=2479&ActivityCode=BBK&GradeLevel=7",
-      "games": [
-        {
-          "opponent": "Matteson Huth vs. Chicago Heights MS",
+          "opponent": "Barrington Station vs. Vernon Hills Hawthorn North",
           "score": "PENDING"
         },
         {
-          "opponent": "Glenwood Brookwood vs. Chicago Heights MS",
+          "opponent": "Barrington Station vs. Wauconda",
           "score": "PENDING"
         },
         {
-          "opponent": "Glenwood Brookwood vs. Chicago Heights MS",
+          "opponent": "Barrington Station vs. Island Lake Matthews",
           "score": "PENDING"
         },
         {
-          "opponent": "Flossmoor Parker def. Chicago Heights MS",
-          "score": "63-24"
-        },
-        {
-          "opponent": "Flossmoor Parker vs. Chicago Heights MS",
+          "opponent": "Barrington Station vs. Vernon Hills Hawthorn South",
           "score": "PENDING"
         },
         {
-          "opponent": "Lansing Memorial vs. Chicago Heights MS",
+          "opponent": "Barrington Station vs. Lake Zurich South",
           "score": "PENDING"
         },
         {
-          "opponent": "Park Forest Michelle Obama STA def. Chicago Heights MS",
-          "score": "55-15"
-        },
-        {
-          "opponent": "Matteson Colin Powell def. Chicago Heights MS",
-          "score": "35-19"
-        },
-        {
-          "opponent": "Chicago Heights MS vs. Kankakee JHS",
+          "opponent": "Barrington Station vs. SMSC Tournament",
           "score": "PENDING"
         },
         {
-          "opponent": "Chicago Heights MS def. Steger Columbia",
-          "score": "45-29"
-        },
-        {
-          "opponent": "Chicago Heights MS vs. University Park Crete Monee",
+          "opponent": "Barrington Station vs. SMSC Tournament",
           "score": "PENDING"
         },
         {
-          "opponent": "Chicago Heights MS vs. Markham Prairie-Hills",
-          "score": "PENDING"
-        },
-        {
-          "opponent": "Chicago Heights MS vs. Kankakee JHS",
-          "score": "PENDING"
-        },
-        {
-          "opponent": "Chicago Heights MS vs. Park Forest Michelle Obama STA",
-          "score": "PENDING"
-        },
-        {
-          "opponent": "Chicago Heights MS vs. Matteson Colin Powell",
-          "score": "PENDING"
-        },
-        {
-          "opponent": "Chicago Heights MS vs. Steger Columbia",
-          "score": "PENDING"
-        },
-        {
-          "opponent": "Chicago Heights MS vs. Homewood Hart",
-          "score": "PENDING"
-        },
-        {
-          "opponent": "Chicago Heights MS def. South Holland McKinley",
-          "score": "31-30"
-        },
-        {
-          "opponent": "Homewood Hart vs. Chicago Heights MS",
+          "opponent": "Barrington Station vs. SMSC Tournament",
           "score": "PENDING"
         }
       ],
@@ -5209,6 +1253,158 @@ window.iesaScoreCache = {
         "wins": 2,
         "losses": 3,
         "completed": 5
+      }
+    },
+    "Maywood Irving": {
+      "sourceUrl": "https://www.iesa.org/activities/memberStats.asp?SchoolID=2271&ActivityCode=BBK&GradeLevel=7",
+      "games": [
+        {
+          "opponent": "Cicero Unity vs. Maywood Irving",
+          "score": "PENDING"
+        },
+        {
+          "opponent": "Maywood Irving vs. Oak Park Brooks (B)",
+          "score": "PENDING"
+        },
+        {
+          "opponent": "Maywood Irving vs. Berwyn-Freedom",
+          "score": "PENDING"
+        },
+        {
+          "opponent": "Maywood Irving vs. Summit-Heritage",
+          "score": "PENDING"
+        },
+        {
+          "opponent": "Maywood Irving vs. Northlake",
+          "score": "PENDING"
+        },
+        {
+          "opponent": "Maywood Irving vs. River Forest Roosevelt (B)",
+          "score": "PENDING"
+        },
+        {
+          "opponent": "Maywood Irving vs. Melrose Park Stevenson",
+          "score": "PENDING"
+        },
+        {
+          "opponent": "Maywood Irving vs. Bellwood-Roosevelt",
+          "score": "PENDING"
+        },
+        {
+          "opponent": "Maywood Irving vs. Berwyn-Lincoln",
+          "score": "PENDING"
+        },
+        {
+          "opponent": "Maywood Irving vs. Berwyn-Heritage",
+          "score": "PENDING"
+        },
+        {
+          "opponent": "Maywood Irving vs. Oak Park Julian",
+          "score": "PENDING"
+        },
+        {
+          "opponent": "Maywood Irving vs. Berkeley MacArthur",
+          "score": "PENDING"
+        },
+        {
+          "opponent": "Bellwood Roosevelt vs. Maywood Irving",
+          "score": "PENDING"
+        },
+        {
+          "opponent": "Summit Heritage vs. Maywood Irving",
+          "score": "PENDING"
+        },
+        {
+          "opponent": "Crestwood Hale def. Maywood Irving",
+          "score": "40-17"
+        }
+      ],
+      "record": {
+        "wins": 0,
+        "losses": 1,
+        "completed": 1
+      }
+    },
+    "Effingham JHS": {
+      "sourceUrl": "https://www.iesa.org/activities/memberStats.asp?SchoolID=175&ActivityCode=BBK&GradeLevel=7",
+      "games": [
+        {
+          "opponent": "Pana Sacred Heart vs. Effingham JHS",
+          "score": "PENDING"
+        },
+        {
+          "opponent": "Effingham JHS def. Sullivan",
+          "score": "28-23"
+        },
+        {
+          "opponent": "Mattoon vs. Effingham JHS",
+          "score": "PENDING"
+        },
+        {
+          "opponent": "Effingham St. Anthony vs. Effingham JHS",
+          "score": "PENDING"
+        },
+        {
+          "opponent": "Newton Jasper County vs. Effingham JHS",
+          "score": "PENDING"
+        },
+        {
+          "opponent": "Teutopolis def. Effingham JHS",
+          "score": "50-35"
+        },
+        {
+          "opponent": "Mt. Zion def. Effingham JHS",
+          "score": "49-12"
+        },
+        {
+          "opponent": "Paris Crestwood vs. Effingham JHS",
+          "score": "PENDING"
+        },
+        {
+          "opponent": "Effingham JHS def. Robinson Nuttall",
+          "score": "43-13"
+        },
+        {
+          "opponent": "Flora def. Effingham JHS",
+          "score": "32-30"
+        },
+        {
+          "opponent": "Effingham JHS def. Charleston",
+          "score": "34-29"
+        },
+        {
+          "opponent": "Effingham JHS def. Dieterich",
+          "score": "45-20"
+        },
+        {
+          "opponent": "Effingham JHS vs. Salem",
+          "score": "PENDING"
+        },
+        {
+          "opponent": "Effingham JHS vs. Marshall JHS",
+          "score": "PENDING"
+        },
+        {
+          "opponent": "Effingham JHS vs. Richland County",
+          "score": "PENDING"
+        },
+        {
+          "opponent": "Effingham JHS vs. Taylorville JHS",
+          "score": "PENDING"
+        },
+        {
+          "opponent": "Effingham JHS vs. Lawrenceville Parkview",
+          "score": "PENDING"
+        },
+        {
+          "opponent": "Effingham JHS vs. Shelbyville Moulton",
+          "score": "PENDING"
+        }
+      ],
+      "record": {
+        "wins": 4,
+        "losses": 3,
+        "completed": 7
       }
     },
     "Taylorville JHS": {
@@ -5263,6 +1459,502 @@ window.iesaScoreCache = {
         "wins": 2,
         "losses": 3,
         "completed": 5
+      }
+    },
+    "Bethalto Trimpe": {
+      "sourceUrl": "https://www.iesa.org/activities/memberStats.asp?SchoolID=1835&ActivityCode=BBK&GradeLevel=7",
+      "games": [
+        {
+          "opponent": "Highland MS vs. Bethalto Trimpe",
+          "score": "PENDING"
+        },
+        {
+          "opponent": "Bethalto Trimpe def. Litchfield",
+          "score": "51-24"
+        },
+        {
+          "opponent": "Bethalto Trimpe def. Staunton",
+          "score": "47-17"
+        },
+        {
+          "opponent": "Godfrey St. Ambrose vs. Bethalto Trimpe",
+          "score": "PENDING"
+        },
+        {
+          "opponent": "Alton vs. Bethalto Trimpe",
+          "score": "PENDING"
+        },
+        {
+          "opponent": "St. Jacob Triad vs. Bethalto Trimpe",
+          "score": "PENDING"
+        },
+        {
+          "opponent": "Bethalto Trimpe def. Jerseyville Community",
+          "score": "48-21"
+        },
+        {
+          "opponent": "Jerseyville Community vs. Bethalto Trimpe",
+          "score": "PENDING"
+        },
+        {
+          "opponent": "Bethalto Trimpe def. Wood River Lewis & Clark",
+          "score": "58-18"
+        },
+        {
+          "opponent": "Bethalto Trimpe def. East Alton MS",
+          "score": "59-36"
+        },
+        {
+          "opponent": "Edwardsville Lincoln def. Bethalto Trimpe",
+          "score": "45-42"
+        },
+        {
+          "opponent": "Bethalto Trimpe vs. Roxana",
+          "score": "PENDING"
+        },
+        {
+          "opponent": "Bethalto Trimpe vs. Wood River Lewis & Clark",
+          "score": "PENDING"
+        },
+        {
+          "opponent": "Bethalto Trimpe vs. East Alton MS",
+          "score": "PENDING"
+        },
+        {
+          "opponent": "Bethalto Trimpe vs. Maryville Christian",
+          "score": "PENDING"
+        },
+        {
+          "opponent": "Bethalto Trimpe vs. Columbia Middle School",
+          "score": "PENDING"
+        },
+        {
+          "opponent": "Bethalto Trimpe vs. Edwardsville Liberty",
+          "score": "PENDING"
+        },
+        {
+          "opponent": "Bethalto Trimpe vs. Roxana",
+          "score": "PENDING"
+        },
+        {
+          "opponent": "Bethalto Trimpe def. St Mary's-Alton",
+          "score": "37-18"
+        },
+        {
+          "opponent": "Bethalto Trimpe def. Roxana",
+          "score": "54-12"
+        },
+        {
+          "opponent": "Bethalto Trimpe def. Maryville Christian",
+          "score": "48-28"
+        }
+      ],
+      "record": {
+        "wins": 8,
+        "losses": 1,
+        "completed": 9
+      }
+    },
+    "Lake Zurich South": {
+      "sourceUrl": "https://www.iesa.org/activities/memberStats.asp?SchoolID=289&ActivityCode=BBK&GradeLevel=7",
+      "games": [
+        {
+          "opponent": "Lake Zurich North vs. Lake Zurich South",
+          "score": "PENDING"
+        },
+        {
+          "opponent": "Lake Zurich North vs. Lake Zurich South",
+          "score": "PENDING"
+        },
+        {
+          "opponent": "Barrington Prairie def. Lake Zurich South",
+          "score": "44-23"
+        },
+        {
+          "opponent": "Barrington Prairie vs. Lake Zurich South",
+          "score": "PENDING"
+        },
+        {
+          "opponent": "Barrington Station vs. Lake Zurich South",
+          "score": "PENDING"
+        },
+        {
+          "opponent": "Barrington Station vs. Lake Zurich South",
+          "score": "PENDING"
+        },
+        {
+          "opponent": "Twin Groves def. Lake Zurich South",
+          "score": "31-30"
+        },
+        {
+          "opponent": "Vernon Hills Hawthorn North def. Lake Zurich South",
+          "score": "40-25"
+        },
+        {
+          "opponent": "Vernon Hills Hawthorn South def. Lake Zurich South",
+          "score": "44-18"
+        },
+        {
+          "opponent": "Lake Zurich South def. Island Lake Matthews",
+          "score": "46-15"
+        },
+        {
+          "opponent": "Lake Zurich South def. Wauconda",
+          "score": "34-20"
+        },
+        {
+          "opponent": "Lake Zurich South vs. Wauconda",
+          "score": "PENDING"
+        },
+        {
+          "opponent": "Lake Zurich South vs. Vernon Hills Hawthorn North",
+          "score": "PENDING"
+        },
+        {
+          "opponent": "Lake Zurich South vs. Island Lake Matthews",
+          "score": "PENDING"
+        },
+        {
+          "opponent": "Lake Zurich South vs. Vernon Hills Hawthorn South",
+          "score": "PENDING"
+        },
+        {
+          "opponent": "Lake Zurich South vs. Arlington Heights South",
+          "score": "PENDING"
+        }
+      ],
+      "record": {
+        "wins": 2,
+        "losses": 4,
+        "completed": 6
+      }
+    },
+    "Jacksonville MS": {
+      "sourceUrl": "https://www.iesa.org/activities/memberStats.asp?SchoolID=253&ActivityCode=BBK&GradeLevel=7",
+      "games": [
+        {
+          "opponent": "Jacksonville MS def. Jacksonville Our Saviour",
+          "score": "56-12"
+        },
+        {
+          "opponent": "Jacksonville MS def. Springfield Lincoln",
+          "score": "48-43"
+        },
+        {
+          "opponent": "Jacksonville MS def. Quincy St. Peter",
+          "score": "37-17"
+        },
+        {
+          "opponent": "Jerseyville Community vs. Jacksonville MS",
+          "score": "PENDING"
+        },
+        {
+          "opponent": "Pleasant Plains vs. Jacksonville MS",
+          "score": "PENDING"
+        },
+        {
+          "opponent": "Jacksonville MS def. Springfield Jefferson",
+          "score": "34-24"
+        },
+        {
+          "opponent": "Springfield Franklin vs. Jacksonville MS",
+          "score": "PENDING"
+        },
+        {
+          "opponent": "Rochester vs. Jacksonville MS",
+          "score": "PENDING"
+        }
+      ],
+      "record": {
+        "wins": 4,
+        "losses": 0,
+        "completed": 4
+      }
+    },
+    "Romeoville Martinez": {
+      "sourceUrl": "https://www.iesa.org/activities/memberStats.asp?SchoolID=501&ActivityCode=BBK&GradeLevel=7",
+      "games": [
+        {
+          "opponent": "Bolingbrook Humphrey def. Romeoville Martinez",
+          "score": "52-2"
+        },
+        {
+          "opponent": "Bolingbrook Humphrey vs. Romeoville Martinez",
+          "score": "PENDING"
+        },
+        {
+          "opponent": "Romeoville Lukancic vs. Romeoville Martinez",
+          "score": "PENDING"
+        },
+        {
+          "opponent": "Romeoville Lukancic vs. Romeoville Martinez",
+          "score": "PENDING"
+        },
+        {
+          "opponent": "Lockport Oak Prairie vs. Romeoville Martinez",
+          "score": "PENDING"
+        },
+        {
+          "opponent": "Minooka def. Romeoville Martinez",
+          "score": "39-12"
+        },
+        {
+          "opponent": "Lemont Old Quarry vs. Romeoville Martinez",
+          "score": "PENDING"
+        },
+        {
+          "opponent": "Joliet Washington vs. Romeoville Martinez",
+          "score": "PENDING"
+        },
+        {
+          "opponent": "Crest Hill Richland def. Romeoville Martinez",
+          "score": "33-22"
+        },
+        {
+          "opponent": "Joliet Gompers vs. Romeoville Martinez",
+          "score": "PENDING"
+        }
+      ],
+      "record": {
+        "wins": 0,
+        "losses": 3,
+        "completed": 3
+      }
+    },
+    "Macomb": {
+      "sourceUrl": "https://www.iesa.org/activities/memberStats.asp?SchoolID=324&ActivityCode=BBK&GradeLevel=7",
+      "games": [
+        {
+          "opponent": "Farmington Central vs. Macomb",
+          "score": "PENDING"
+        },
+        {
+          "opponent": "Galesburg JHS vs. Macomb",
+          "score": "PENDING"
+        },
+        {
+          "opponent": "Nauvoo-Colusa vs. Macomb",
+          "score": "PENDING"
+        },
+        {
+          "opponent": "Macomb def. Avon Abingdon Avon",
+          "score": "37-20"
+        },
+        {
+          "opponent": "Macomb def. Stronghurst West Central",
+          "score": "37-15"
+        },
+        {
+          "opponent": "Macomb def. Bushnell-Prairie City",
+          "score": "42-4"
+        },
+        {
+          "opponent": "Macomb vs. Colchester West Prairie",
+          "score": "PENDING"
+        },
+        {
+          "opponent": "Macomb vs. Hamilton ES",
+          "score": "PENDING"
+        },
+        {
+          "opponent": "Macomb vs. Carthage",
+          "score": "PENDING"
+        },
+        {
+          "opponent": "Macomb vs. Monmouth United",
+          "score": "PENDING"
+        },
+        {
+          "opponent": "Macomb vs. Taylor Ridge Rockridge",
+          "score": "PENDING"
+        },
+        {
+          "opponent": "Macomb vs. Quincy",
+          "score": "PENDING"
+        },
+        {
+          "opponent": "Macomb vs. Beardstown MS",
+          "score": "PENDING"
+        },
+        {
+          "opponent": "Macomb vs. Canton Ingersoll",
+          "score": "PENDING"
+        },
+        {
+          "opponent": "Macomb vs. Monmouth-Roseville JHS",
+          "score": "PENDING"
+        },
+        {
+          "opponent": "Macomb vs. Pekin Edison",
+          "score": "PENDING"
+        },
+        {
+          "opponent": "Macomb vs. Lewistown JHS",
+          "score": "PENDING"
+        },
+        {
+          "opponent": "Macomb def. Elmwood",
+          "score": "27-26"
+        },
+        {
+          "opponent": "Pittsfield Pikeland def. Macomb",
+          "score": "32-27"
+        }
+      ],
+      "record": {
+        "wins": 4,
+        "losses": 1,
+        "completed": 5
+      }
+    },
+    "Joliet Hufford": {
+      "sourceUrl": "https://www.iesa.org/activities/memberStats.asp?SchoolID=259&ActivityCode=BBK&GradeLevel=7",
+      "games": [
+        {
+          "opponent": "Bolingbrook Humphrey vs. Joliet Hufford",
+          "score": "PENDING"
+        },
+        {
+          "opponent": "Bolingbrook Humphrey vs. Joliet Hufford",
+          "score": "PENDING"
+        },
+        {
+          "opponent": "Romeoville Lukancic vs. Joliet Hufford",
+          "score": "PENDING"
+        },
+        {
+          "opponent": "New Lenox Liberty def. Joliet Hufford",
+          "score": "40-25"
+        },
+        {
+          "opponent": "Joliet Washington vs. Joliet Hufford",
+          "score": "PENDING"
+        },
+        {
+          "opponent": "Joliet Hufford def. Rockdale",
+          "score": "57-6"
+        },
+        {
+          "opponent": "Joliet Gompers vs. Joliet Hufford",
+          "score": "PENDING"
+        }
+      ],
+      "record": {
+        "wins": 1,
+        "losses": 1,
+        "completed": 2
+      }
+    },
+    "Bourbonnais UGC": {
+      "sourceUrl": "https://www.iesa.org/activities/memberStats.asp?SchoolID=54&ActivityCode=BBK&GradeLevel=7",
+      "games": [
+        {
+          "opponent": "Beecher vs. Bourbonnais UGC",
+          "score": "PENDING"
+        },
+        {
+          "opponent": "New Lenox Liberty vs. Bourbonnais UGC",
+          "score": "PENDING"
+        },
+        {
+          "opponent": "Peotone vs. Bourbonnais UGC",
+          "score": "PENDING"
+        },
+        {
+          "opponent": "Manteno def. Bourbonnais UGC",
+          "score": "27-15"
+        },
+        {
+          "opponent": "Forrest Prairie Central vs. Bourbonnais UGC",
+          "score": "PENDING"
+        },
+        {
+          "opponent": "Bourbonnais UGC vs. Onarga Iroquois West",
+          "score": "PENDING"
+        },
+        {
+          "opponent": "Manhattan vs. Bourbonnais UGC",
+          "score": "PENDING"
+        },
+        {
+          "opponent": "Bourbonnais UGC def. Kankakee Bishop McNamara",
+          "score": "24-17"
+        }
+      ],
+      "record": {
+        "wins": 1,
+        "losses": 1,
+        "completed": 2
+      }
+    },
+    "Lansing Memorial": {
+      "sourceUrl": "https://www.iesa.org/activities/memberStats.asp?SchoolID=291&ActivityCode=BBK&GradeLevel=7",
+      "games": [
+        {
+          "opponent": "Matteson Huth vs. Lansing Memorial",
+          "score": "PENDING"
+        },
+        {
+          "opponent": "Glenwood Brookwood def. Lansing Memorial",
+          "score": "54-35"
+        },
+        {
+          "opponent": "Homewood Hart def. Lansing Memorial",
+          "score": "29-26"
+        },
+        {
+          "opponent": "Homewood Hart vs. Lansing Memorial",
+          "score": "PENDING"
+        },
+        {
+          "opponent": "Flossmoor Parker def. Lansing Memorial",
+          "score": "23-14"
+        },
+        {
+          "opponent": "Crete-Monee def. Lansing Memorial",
+          "score": "26-13"
+        },
+        {
+          "opponent": "Lansing Memorial def. Steger Columbia",
+          "score": "28-18"
+        },
+        {
+          "opponent": "Lansing Memorial vs. Colin Powell",
+          "score": "PENDING"
+        },
+        {
+          "opponent": "Lansing Memorial vs. Chicago Heights MS",
+          "score": "PENDING"
+        },
+        {
+          "opponent": "Lansing Memorial vs. Crete-Monee",
+          "score": "PENDING"
+        },
+        {
+          "opponent": "Lansing Memorial vs. Steger Columbia",
+          "score": "PENDING"
+        },
+        {
+          "opponent": "Lansing Memorial vs. Glenwood Brookwood",
+          "score": "PENDING"
+        },
+        {
+          "opponent": "Lansing Memorial vs. Colin Powell",
+          "score": "PENDING"
+        },
+        {
+          "opponent": "Lansing Memorial vs. Park Forest Michelle Obama STA",
+          "score": "PENDING"
+        },
+        {
+          "opponent": "Matteson Colin Powell def. Lansing Memorial",
+          "score": "34-18"
+        }
+      ],
+      "record": {
+        "wins": 1,
+        "losses": 5,
+        "completed": 6
       }
     },
     "Yorkville": {
@@ -5355,268 +2047,296 @@ window.iesaScoreCache = {
         "completed": 0
       }
     },
-    "Barrington Station": {
-      "sourceUrl": "https://www.iesa.org/activities/memberStats.asp?SchoolID=26&ActivityCode=BBK&GradeLevel=7",
+    "Frankfort Summit Hill": {
+      "sourceUrl": "https://www.iesa.org/activities/memberStats.asp?SchoolID=198&ActivityCode=BBK&GradeLevel=7",
       "games": [
         {
-          "opponent": "Lake Zurich North def. Barrington Station",
-          "score": "42-37"
+          "opponent": "Frankfort Summit Hill def. Matteson Huth",
+          "score": "41-28"
         },
         {
-          "opponent": "Lake Zurich North vs. Barrington Station",
+          "opponent": "Frankfort Summit Hill def. Lockport Oak Prairie",
+          "score": "40-22"
+        },
+        {
+          "opponent": "Frankfort Summit Hill def. Kankakee JHS",
+          "score": "45-39"
+        },
+        {
+          "opponent": "Frankfort Summit Hill def. New Lenox Liberty",
+          "score": "42-39"
+        },
+        {
+          "opponent": "Mokena vs. Frankfort Summit Hill",
           "score": "PENDING"
         },
         {
-          "opponent": "Barrington Prairie vs. Barrington Station",
+          "opponent": "Mokena vs. Frankfort Summit Hill",
           "score": "PENDING"
         },
         {
-          "opponent": "Barrington Prairie vs. Barrington Station",
+          "opponent": "Shorewood Troy vs. Frankfort Summit Hill",
           "score": "PENDING"
         },
         {
-          "opponent": "Arlington Heights Thomas vs. Barrington Station",
+          "opponent": "Shorewood Troy vs. Frankfort Summit Hill",
           "score": "PENDING"
         },
         {
-          "opponent": "Vernon Hills Hawthorn North def. Barrington Station",
-          "score": "27-26"
-        },
-        {
-          "opponent": "Barrington Station def. Wauconda",
-          "score": "55-26"
-        },
-        {
-          "opponent": "Barrington Station def. Island Lake Matthews",
-          "score": "48-7"
-        },
-        {
-          "opponent": "Vernon Hills Hawthorn South def. Barrington Station",
-          "score": "28-26"
-        },
-        {
-          "opponent": "Barrington Station vs. Lake Zurich South",
+          "opponent": "Lemont Old Quarry vs. Frankfort Summit Hill",
           "score": "PENDING"
         },
         {
-          "opponent": "Barrington Station vs. Vernon Hills Hawthorn North",
+          "opponent": "Frankfort Summit Hill vs. Lemont Old Quarry",
           "score": "PENDING"
         },
         {
-          "opponent": "Barrington Station vs. Wauconda",
+          "opponent": "Homewood Hart vs. Frankfort Summit Hill",
           "score": "PENDING"
         },
         {
-          "opponent": "Barrington Station vs. Island Lake Matthews",
+          "opponent": "Frankfort Summit Hill def. Manhattan",
+          "score": "43-10"
+        },
+        {
+          "opponent": "Manhattan vs. Frankfort Summit Hill",
           "score": "PENDING"
         },
         {
-          "opponent": "Barrington Station vs. Vernon Hills Hawthorn South",
+          "opponent": "Frankfort Summit Hill def. Kankakee Bishop McNamara",
+          "score": "26-25"
+        },
+        {
+          "opponent": "Frankfort Summit Hill def. Homer Glen Homer",
+          "score": "38-29"
+        },
+        {
+          "opponent": "New Lenox Martino vs. Frankfort Summit Hill",
           "score": "PENDING"
         },
         {
-          "opponent": "Barrington Station vs. Lake Zurich South",
+          "opponent": "New Lenox Martino vs. Frankfort Summit Hill",
           "score": "PENDING"
         },
         {
-          "opponent": "Barrington Station vs. SMSC Tournament",
-          "score": "PENDING"
-        },
-        {
-          "opponent": "Barrington Station vs. SMSC Tournament",
-          "score": "PENDING"
-        },
-        {
-          "opponent": "Barrington Station vs. SMSC Tournament",
-          "score": "PENDING"
+          "opponent": "Frankfort Summit Hill def. Frankfort Hickory Creek",
+          "score": "40-36"
         }
       ],
       "record": {
-        "wins": 2,
-        "losses": 3,
-        "completed": 5
+        "wins": 8,
+        "losses": 0,
+        "completed": 8
       }
     },
-    "Galesburg JHS": {
-      "sourceUrl": "https://www.iesa.org/activities/memberStats.asp?SchoolID=200&ActivityCode=BBK&GradeLevel=7",
+    "Mascoutah": {
+      "sourceUrl": "https://www.iesa.org/activities/memberStats.asp?SchoolID=2207&ActivityCode=BBK&GradeLevel=7",
       "games": [
         {
-          "opponent": "Galesburg JHS vs. R.I. Washington",
+          "opponent": "Highland MS vs. Mascoutah",
           "score": "PENDING"
         },
         {
-          "opponent": "Dunlap Valley MS def. Galesburg JHS",
-          "score": "47-37"
+          "opponent": "O'Fallon Fulton def. Mascoutah",
+          "score": "36-35"
         },
         {
-          "opponent": "Galesburg JHS vs. Sherrard JHS",
-          "score": "PENDING"
+          "opponent": "O'Fallon Carriel def. Mascoutah",
+          "score": "35-23"
         },
         {
-          "opponent": "Galesburg JHS vs. Quincy",
-          "score": "PENDING"
-        },
-        {
-          "opponent": "Galesburg JHS vs. Monmouth-Roseville JHS",
-          "score": "PENDING"
-        },
-        {
-          "opponent": "Galesburg JHS vs. Canton Ingersoll",
-          "score": "PENDING"
-        },
-        {
-          "opponent": "Galesburg JHS vs. Washington MS",
-          "score": "PENDING"
-        },
-        {
-          "opponent": "Galesburg JHS vs. Stronghurst West Central",
-          "score": "PENDING"
-        },
-        {
-          "opponent": "Galesburg JHS vs. Dunlap MS",
-          "score": "PENDING"
-        },
-        {
-          "opponent": "Galesburg JHS vs. Orion",
-          "score": "PENDING"
-        },
-        {
-          "opponent": "Galesburg JHS vs. Quincy",
-          "score": "PENDING"
-        },
-        {
-          "opponent": "Galesburg JHS vs. Macomb",
-          "score": "PENDING"
-        },
-        {
-          "opponent": "Orion vs. Galesburg JHS",
-          "score": "PENDING"
-        },
-        {
-          "opponent": "Galesburg Costa vs. Galesburg JHS",
-          "score": "PENDING"
-        }
-      ],
-      "record": {
-        "wins": 0,
-        "losses": 1,
-        "completed": 1
-      }
-    },
-    "St. Jacob Triad": {
-      "sourceUrl": "https://www.iesa.org/activities/memberStats.asp?SchoolID=946&ActivityCode=BBK&GradeLevel=7",
-      "games": [
-        {
-          "opponent": "Highland MS vs. St. Jacob Triad",
-          "score": "PENDING"
-        },
-        {
-          "opponent": "Highland MS vs. St. Jacob Triad",
-          "score": "PENDING"
-        },
-        {
-          "opponent": "St. Jacob Triad def. Staunton",
-          "score": "31-12"
-        },
-        {
-          "opponent": "O'Fallon Fulton vs. St. Jacob Triad",
-          "score": "PENDING"
-        },
-        {
-          "opponent": "Teutopolis def. St. Jacob Triad",
-          "score": "49-15"
-        },
-        {
-          "opponent": "Mt. Zion vs. St. Jacob Triad",
-          "score": "PENDING"
-        },
-        {
-          "opponent": "O'Fallon Carriel vs. St. Jacob Triad",
-          "score": "PENDING"
-        },
-        {
-          "opponent": "Alton vs. St. Jacob Triad",
-          "score": "PENDING"
-        },
-        {
-          "opponent": "St. Jacob Triad vs. Wesclin Middle School",
-          "score": "PENDING"
-        },
-        {
-          "opponent": "St. Jacob Triad vs. Vandalia",
-          "score": "PENDING"
-        },
-        {
-          "opponent": "St. Jacob Triad vs. Granite City Coolidge",
-          "score": "PENDING"
-        },
-        {
-          "opponent": "Edwardsville Liberty def. St. Jacob Triad",
-          "score": "27-24"
-        },
-        {
-          "opponent": "St. Jacob Triad vs. Edwardsville Lincoln",
-          "score": "PENDING"
-        },
-        {
-          "opponent": "St. Jacob Triad vs. Bethalto Trimpe",
-          "score": "PENDING"
+          "opponent": "Alton def. Mascoutah",
+          "score": "39-28"
         },
         {
           "opponent": "St. Jacob Triad vs. Mascoutah",
           "score": "PENDING"
         },
         {
-          "opponent": "St. Jacob Triad vs. Jerseyville Community",
+          "opponent": "Edwardsville Liberty vs. Mascoutah",
           "score": "PENDING"
         },
         {
-          "opponent": "St. Jacob Triad vs. Collinsville",
-          "score": "PENDING"
-        },
-        {
-          "opponent": "St. Jacob Triad vs. Waterloo Jr. High School",
-          "score": "PENDING"
-        },
-        {
-          "opponent": "St. Jacob Triad vs. Cahokia Wirth",
-          "score": "PENDING"
-        },
-        {
-          "opponent": "St. Jacob Triad vs. Chatham Glenwood",
-          "score": "PENDING"
-        },
-        {
-          "opponent": "St. Jacob Triad vs. Roxana",
-          "score": "PENDING"
-        }
-      ],
-      "record": {
-        "wins": 1,
-        "losses": 2,
-        "completed": 3
-      }
-    },
-    "Rockford Lincoln": {
-      "sourceUrl": "https://www.iesa.org/activities/memberStats.asp?SchoolID=2146&ActivityCode=BBK&GradeLevel=7",
-      "games": [
-        {
-          "opponent": "Rockford Kennedy def. Rockford Lincoln",
-          "score": "60-24"
-        },
-        {
-          "opponent": "Rockford RESA vs. Rockford Lincoln",
-          "score": "PENDING"
-        },
-        {
-          "opponent": "Rockford RESA vs. Rockford Lincoln",
+          "opponent": "Vandalia vs. Mascoutah",
           "score": "PENDING"
         }
       ],
       "record": {
         "wins": 0,
+        "losses": 3,
+        "completed": 3
+      }
+    },
+    "Lemont Old Quarry": {
+      "sourceUrl": "https://www.iesa.org/activities/memberStats.asp?SchoolID=295&ActivityCode=BBK&GradeLevel=7",
+      "games": [
+        {
+          "opponent": "Downers Grove O'Neill vs. Lemont Old Quarry",
+          "score": "PENDING"
+        },
+        {
+          "opponent": "Lockport Oak Prairie def. Lemont Old Quarry",
+          "score": "43-33"
+        },
+        {
+          "opponent": "Downers Grove Herrick vs. Lemont Old Quarry",
+          "score": "PENDING"
+        },
+        {
+          "opponent": "Downers Grove Herrick vs. Lemont Old Quarry",
+          "score": "PENDING"
+        },
+        {
+          "opponent": "Darien Eisenhower vs. Lemont Old Quarry",
+          "score": "PENDING"
+        },
+        {
+          "opponent": "Lemont Old Quarry def. Homer Glen Homer",
+          "score": "37-16"
+        },
+        {
+          "opponent": "Lemont Old Quarry def. Burr Ridge Gower",
+          "score": "36-27"
+        },
+        {
+          "opponent": "Lemont Old Quarry vs. Woodridge Jefferson",
+          "score": "PENDING"
+        },
+        {
+          "opponent": "Lemont Old Quarry vs. Romeoville Martinez",
+          "score": "PENDING"
+        },
+        {
+          "opponent": "Lemont Old Quarry vs. Willowbrook Westview Hills",
+          "score": "PENDING"
+        },
+        {
+          "opponent": "Lemont Old Quarry vs. Darien Eisenhower",
+          "score": "PENDING"
+        },
+        {
+          "opponent": "Lemont Old Quarry vs. Frankfort Summit Hill",
+          "score": "PENDING"
+        },
+        {
+          "opponent": "Lemont Old Quarry vs. Woodridge Jefferson",
+          "score": "PENDING"
+        },
+        {
+          "opponent": "Lemont Old Quarry vs. Downers Grove Lakeview",
+          "score": "PENDING"
+        },
+        {
+          "opponent": "Lemont Old Quarry vs. Willowbrook Westview Hills",
+          "score": "PENDING"
+        },
+        {
+          "opponent": "Frankfort Summit Hill vs. Lemont Old Quarry",
+          "score": "PENDING"
+        }
+      ],
+      "record": {
+        "wins": 2,
         "losses": 1,
-        "completed": 1
+        "completed": 3
+      }
+    },
+    "Normal Chiddix": {
+      "sourceUrl": "https://www.iesa.org/activities/memberStats.asp?SchoolID=416&ActivityCode=BBK&GradeLevel=7",
+      "games": [
+        {
+          "opponent": "Bloomington JHS def. Normal Chiddix",
+          "score": "43-36"
+        },
+        {
+          "opponent": "Normal Chiddix def. Normal Parkside",
+          "score": "45-33"
+        },
+        {
+          "opponent": "Bloomington Evans def. Normal Chiddix",
+          "score": "37-23"
+        },
+        {
+          "opponent": "Normal Kingsley def. Normal Chiddix",
+          "score": "47-34"
+        },
+        {
+          "opponent": "Normal Chiddix def. East Peoria Central",
+          "score": "39-37"
+        },
+        {
+          "opponent": "Normal Chiddix def. Normal Parkside",
+          "score": "33-30"
+        },
+        {
+          "opponent": "Normal Chiddix def. Pekin Edison",
+          "score": "49-15"
+        },
+        {
+          "opponent": "Normal Chiddix def. Stanford Olympia",
+          "score": "39-36"
+        },
+        {
+          "opponent": "Mahomet-Seymour def. Normal Chiddix",
+          "score": "41-25"
+        },
+        {
+          "opponent": "Washington MS def. Normal Chiddix",
+          "score": "30-23"
+        },
+        {
+          "opponent": "Normal Chiddix vs. Normal Kingsley",
+          "score": "PENDING"
+        },
+        {
+          "opponent": "Normal Chiddix vs. Bloomington Evans",
+          "score": "PENDING"
+        },
+        {
+          "opponent": "Normal Chiddix vs. Mt. Zion",
+          "score": "PENDING"
+        },
+        {
+          "opponent": "Normal Chiddix vs. Bloomington JHS",
+          "score": "PENDING"
+        },
+        {
+          "opponent": "Normal Chiddix vs. Pekin Broadmoor",
+          "score": "PENDING"
+        },
+        {
+          "opponent": "Normal Chiddix vs. Downs Tri-Valley",
+          "score": "PENDING"
+        },
+        {
+          "opponent": "Normal Chiddix vs. Morton JHS",
+          "score": "PENDING"
+        },
+        {
+          "opponent": "Normal Chiddix vs. Chatham Glenwood",
+          "score": "PENDING"
+        },
+        {
+          "opponent": "Normal Chiddix vs. Washington Central",
+          "score": "PENDING"
+        },
+        {
+          "opponent": "Normal Chiddix vs. Heyworth",
+          "score": "PENDING"
+        },
+        {
+          "opponent": "Normal Chiddix vs. Lincoln JHS",
+          "score": "PENDING"
+        },
+        {
+          "opponent": "Normal Chiddix def. Bloomington Corpus Christi",
+          "score": "32-24"
+        }
+      ],
+      "record": {
+        "wins": 6,
+        "losses": 5,
+        "completed": 11
       }
     },
     "Springfield Washington (Co-op)": {
@@ -5655,206 +2375,6 @@ window.iesaScoreCache = {
         "wins": 0,
         "losses": 3,
         "completed": 3
-      }
-    },
-    "Vernon Hills Hawthorn South": {
-      "sourceUrl": "https://www.iesa.org/activities/memberStats.asp?SchoolID=577&ActivityCode=BBK&GradeLevel=7",
-      "games": [
-        {
-          "opponent": "Lake Zurich North def. Vernon Hills Hawthorn South",
-          "score": "40-31"
-        },
-        {
-          "opponent": "Lake Zurich North vs. Vernon Hills Hawthorn South",
-          "score": "PENDING"
-        },
-        {
-          "opponent": "Barrington Prairie vs. Vernon Hills Hawthorn South",
-          "score": "PENDING"
-        },
-        {
-          "opponent": "Barrington Prairie vs. Vernon Hills Hawthorn South",
-          "score": "PENDING"
-        },
-        {
-          "opponent": "Vernon Hills Hawthorn South def. Barrington Station",
-          "score": "28-26"
-        },
-        {
-          "opponent": "Barrington Station vs. Vernon Hills Hawthorn South",
-          "score": "PENDING"
-        },
-        {
-          "opponent": "Vernon Hills Hawthorn South def. Lake Zurich South",
-          "score": "44-18"
-        },
-        {
-          "opponent": "Lake Zurich South vs. Vernon Hills Hawthorn South",
-          "score": "PENDING"
-        }
-      ],
-      "record": {
-        "wins": 2,
-        "losses": 1,
-        "completed": 3
-      }
-    },
-    "Pekin Edison": {
-      "sourceUrl": "https://www.iesa.org/activities/memberStats.asp?SchoolID=447&ActivityCode=BBK&GradeLevel=7",
-      "games": [
-        {
-          "opponent": "East Peoria Central vs. Pekin Edison",
-          "score": "PENDING"
-        },
-        {
-          "opponent": "Mackinaw Dee-Mack vs. Pekin Edison",
-          "score": "PENDING"
-        },
-        {
-          "opponent": "Normal Chiddix def. Pekin Edison",
-          "score": "49-15"
-        },
-        {
-          "opponent": "Washington MS vs. Pekin Edison",
-          "score": "PENDING"
-        },
-        {
-          "opponent": "Creve Coeur Parkview vs. Pekin Edison",
-          "score": "PENDING"
-        },
-        {
-          "opponent": "Macomb vs. Pekin Edison",
-          "score": "PENDING"
-        },
-        {
-          "opponent": "Pekin Broadmoor vs. Pekin Edison",
-          "score": "PENDING"
-        },
-        {
-          "opponent": "Canton Ingersoll def. Pekin Edison",
-          "score": "42-12"
-        },
-        {
-          "opponent": "Chillicothe def. Pekin Edison",
-          "score": "36-19"
-        },
-        {
-          "opponent": "Pekin Edison vs. Metamora GS",
-          "score": "PENDING"
-        },
-        {
-          "opponent": "Pekin Edison vs. Normal Kingsley",
-          "score": "PENDING"
-        },
-        {
-          "opponent": "Pekin Edison vs. Dunlap MS",
-          "score": "PENDING"
-        },
-        {
-          "opponent": "Pekin Edison vs. Dunlap Valley MS",
-          "score": "PENDING"
-        },
-        {
-          "opponent": "Pekin Edison vs. Morton JHS",
-          "score": "PENDING"
-        },
-        {
-          "opponent": "Pekin Edison vs. Normal Parkside",
-          "score": "PENDING"
-        },
-        {
-          "opponent": "Pekin Edison vs. Washington Central",
-          "score": "PENDING"
-        },
-        {
-          "opponent": "Pekin Edison vs. Washington Beverly Manor",
-          "score": "PENDING"
-        },
-        {
-          "opponent": "Pekin Edison vs. Bartonville Oak Grove",
-          "score": "PENDING"
-        },
-        {
-          "opponent": "Pekin Edison vs. Pekin Rankin",
-          "score": "PENDING"
-        }
-      ],
-      "record": {
-        "wins": 0,
-        "losses": 3,
-        "completed": 3
-      }
-    },
-    "Joliet Hufford": {
-      "sourceUrl": "https://www.iesa.org/activities/memberStats.asp?SchoolID=259&ActivityCode=BBK&GradeLevel=7",
-      "games": [
-        {
-          "opponent": "Bolingbrook Humphrey vs. Joliet Hufford",
-          "score": "PENDING"
-        },
-        {
-          "opponent": "Bolingbrook Humphrey vs. Joliet Hufford",
-          "score": "PENDING"
-        },
-        {
-          "opponent": "Romeoville Lukancic vs. Joliet Hufford",
-          "score": "PENDING"
-        },
-        {
-          "opponent": "New Lenox Liberty def. Joliet Hufford",
-          "score": "40-25"
-        },
-        {
-          "opponent": "Joliet Washington vs. Joliet Hufford",
-          "score": "PENDING"
-        },
-        {
-          "opponent": "Joliet Hufford def. Rockdale",
-          "score": "57-6"
-        },
-        {
-          "opponent": "Joliet Gompers vs. Joliet Hufford",
-          "score": "PENDING"
-        }
-      ],
-      "record": {
-        "wins": 1,
-        "losses": 1,
-        "completed": 2
-      }
-    },
-    "Evanston Haven": {
-      "sourceUrl": "https://www.iesa.org/activities/memberStats.asp?SchoolID=2208&ActivityCode=BBK&GradeLevel=7",
-      "games": [
-        {
-          "opponent": "Evanston Haven def. Evanston Nichols",
-          "score": "43-34"
-        },
-        {
-          "opponent": "Evanston Haven vs. Evanston King",
-          "score": "PENDING"
-        },
-        {
-          "opponent": "Evanston Haven vs. Evanston Chute",
-          "score": "PENDING"
-        },
-        {
-          "opponent": "Evanston Haven vs. Evanston Nichols",
-          "score": "PENDING"
-        },
-        {
-          "opponent": "Evanston Haven vs. Evanston Chute",
-          "score": "PENDING"
-        },
-        {
-          "opponent": "Evanston Haven vs. Evanston King",
-          "score": "PENDING"
-        }
-      ],
-      "record": {
-        "wins": 1,
-        "losses": 0,
-        "completed": 1
       }
     },
     "Manteno": {
@@ -5951,51 +2471,257 @@ window.iesaScoreCache = {
         "completed": 7
       }
     },
-    "Bloomington JHS": {
-      "sourceUrl": "https://www.iesa.org/activities/memberStats.asp?SchoolID=45&ActivityCode=BBK&GradeLevel=7",
+    "Normal Kingsley": {
+      "sourceUrl": "https://www.iesa.org/activities/memberStats.asp?SchoolID=1150&ActivityCode=BBK&GradeLevel=7",
       "games": [
         {
-          "opponent": "Springfield Lincoln vs. Bloomington JHS",
+          "opponent": "Normal Kingsley def. East Peoria Central",
+          "score": "44-11"
+        },
+        {
+          "opponent": "Normal Kingsley def. Normal Chiddix",
+          "score": "47-34"
+        },
+        {
+          "opponent": "Normal Chiddix vs. Normal Kingsley",
           "score": "PENDING"
         },
         {
-          "opponent": "Bloomington JHS def. Normal Chiddix",
-          "score": "43-36"
+          "opponent": "Normal Kingsley def. Bloomington Corpus Christi",
+          "score": "41-19"
         },
         {
-          "opponent": "Normal Chiddix vs. Bloomington JHS",
+          "opponent": "Pekin Broadmoor vs. Normal Kingsley",
           "score": "PENDING"
         },
         {
-          "opponent": "Pekin Broadmoor vs. Bloomington JHS",
+          "opponent": "Normal Kingsley def. Stanford Olympia",
+          "score": "44-15"
+        },
+        {
+          "opponent": "Bloomington Evans vs. Normal Kingsley",
           "score": "PENDING"
         },
         {
-          "opponent": "Bloomington Evans vs. Bloomington JHS",
+          "opponent": "Bloomington Evans vs. Normal Kingsley",
           "score": "PENDING"
         },
         {
-          "opponent": "Bloomington Evans vs. Bloomington JHS",
+          "opponent": "Pekin Edison vs. Normal Kingsley",
           "score": "PENDING"
         },
         {
-          "opponent": "Springfield Jefferson vs. Bloomington JHS",
+          "opponent": "El Paso-Gridley vs. Normal Kingsley",
           "score": "PENDING"
         },
         {
-          "opponent": "Bloomington JHS def. Normal Parkside",
-          "score": "38-23"
+          "opponent": "Normal Kingsley def. Normal Parkside",
+          "score": "37-20"
         },
         {
-          "opponent": "Normal Parkside def. Bloomington JHS",
-          "score": "35-31"
-        },
-        {
-          "opponent": "Springfield Franklin vs. Bloomington JHS",
+          "opponent": "Dunlap Valley MS vs. Normal Kingsley",
           "score": "PENDING"
         },
         {
-          "opponent": "Dunlap Valley MS vs. Bloomington JHS",
+          "opponent": "Normal Metcalf vs. Normal Kingsley",
+          "score": "PENDING"
+        }
+      ],
+      "record": {
+        "wins": 5,
+        "losses": 0,
+        "completed": 5
+      }
+    },
+    "Bolingbrook Humphrey": {
+      "sourceUrl": "https://www.iesa.org/activities/memberStats.asp?SchoolID=51&ActivityCode=BBK&GradeLevel=7",
+      "games": [
+        {
+          "opponent": "Bolingbrook Humphrey def. Romeoville Martinez",
+          "score": "52-2"
+        },
+        {
+          "opponent": "Bolingbrook Humphrey vs. Bolingbrook Jane Addams",
+          "score": "PENDING"
+        },
+        {
+          "opponent": "Bolingbrook Humphrey vs. Romeoville Lukancic",
+          "score": "PENDING"
+        },
+        {
+          "opponent": "Bolingbrook Humphrey vs. Joliet Dirksen",
+          "score": "PENDING"
+        },
+        {
+          "opponent": "Bolingbrook Humphrey def. Woodridge Jefferson",
+          "score": "43-34"
+        },
+        {
+          "opponent": "Bolingbrook Humphrey vs. Burr Ridge MS",
+          "score": "PENDING"
+        },
+        {
+          "opponent": "Bolingbrook Humphrey vs. New Lenox Liberty",
+          "score": "PENDING"
+        },
+        {
+          "opponent": "Bolingbrook Humphrey vs. Joliet Hufford",
+          "score": "PENDING"
+        },
+        {
+          "opponent": "Bolingbrook Humphrey vs. Markham Prairie-Hills",
+          "score": "PENDING"
+        },
+        {
+          "opponent": "Bolingbrook Humphrey vs. Bolingbrook Brooks",
+          "score": "PENDING"
+        },
+        {
+          "opponent": "Bolingbrook Humphrey vs. Lockport Oak Prairie",
+          "score": "PENDING"
+        },
+        {
+          "opponent": "Bolingbrook Humphrey vs. Minooka",
+          "score": "PENDING"
+        },
+        {
+          "opponent": "Bolingbrook Humphrey vs. Bolingbrook Jane Addams",
+          "score": "PENDING"
+        },
+        {
+          "opponent": "Bolingbrook Humphrey vs. Romeoville Martinez",
+          "score": "PENDING"
+        },
+        {
+          "opponent": "Bolingbrook Humphrey vs. Joliet Washington",
+          "score": "PENDING"
+        },
+        {
+          "opponent": "Bolingbrook Humphrey vs. Joliet Hufford",
+          "score": "PENDING"
+        },
+        {
+          "opponent": "Bolingbrook Humphrey vs. Joliet Gompers",
+          "score": "PENDING"
+        },
+        {
+          "opponent": "Bolingbrook Humphrey vs. Romeoville Lukancic",
+          "score": "PENDING"
+        },
+        {
+          "opponent": "Bolingbrook Humphrey vs. Bolingbrook Brooks",
+          "score": "PENDING"
+        }
+      ],
+      "record": {
+        "wins": 2,
+        "losses": 0,
+        "completed": 2
+      }
+    },
+    "Joliet Gompers": {
+      "sourceUrl": "https://www.iesa.org/activities/memberStats.asp?SchoolID=257&ActivityCode=BBK&GradeLevel=7",
+      "games": [
+        {
+          "opponent": "Joliet Gompers def. Lockport Kelvin Grove",
+          "score": "47-21"
+        },
+        {
+          "opponent": "Bolingbrook Humphrey vs. Joliet Gompers",
+          "score": "PENDING"
+        },
+        {
+          "opponent": "Romeoville Lukancic vs. Joliet Gompers",
+          "score": "PENDING"
+        },
+        {
+          "opponent": "Minooka vs. Joliet Gompers",
+          "score": "PENDING"
+        },
+        {
+          "opponent": "New Lenox Liberty vs. Joliet Gompers",
+          "score": "PENDING"
+        },
+        {
+          "opponent": "Manhattan vs. Joliet Gompers",
+          "score": "PENDING"
+        },
+        {
+          "opponent": "Joliet Washington vs. Joliet Gompers",
+          "score": "PENDING"
+        },
+        {
+          "opponent": "Crest Hill Richland vs. Joliet Gompers",
+          "score": "PENDING"
+        },
+        {
+          "opponent": "Joliet Gompers vs. Bolingbrook Brooks",
+          "score": "PENDING"
+        },
+        {
+          "opponent": "Joliet Gompers vs. Bolingbrook Jane Addams",
+          "score": "PENDING"
+        },
+        {
+          "opponent": "Joliet Gompers vs. Joliet Dirksen",
+          "score": "PENDING"
+        },
+        {
+          "opponent": "Joliet Gompers vs. Joliet Hufford",
+          "score": "PENDING"
+        },
+        {
+          "opponent": "Joliet Gompers vs. Romeoville Martinez",
+          "score": "PENDING"
+        },
+        {
+          "opponent": "Joliet Gompers vs. Chaney-Monge",
+          "score": "PENDING"
+        },
+        {
+          "opponent": "Joliet Gompers vs. Rockdale",
+          "score": "PENDING"
+        }
+      ],
+      "record": {
+        "wins": 1,
+        "losses": 0,
+        "completed": 1
+      }
+    },
+    "Vernon Hills Hawthorn North": {
+      "sourceUrl": "https://www.iesa.org/activities/memberStats.asp?SchoolID=1850&ActivityCode=BBK&GradeLevel=7",
+      "games": [
+        {
+          "opponent": "Lake Zurich North def. Vernon Hills Hawthorn North",
+          "score": "37-35"
+        },
+        {
+          "opponent": "Lake Zurich North vs. Vernon Hills Hawthorn North",
+          "score": "PENDING"
+        },
+        {
+          "opponent": "Barrington Prairie vs. Vernon Hills Hawthorn North",
+          "score": "PENDING"
+        },
+        {
+          "opponent": "Barrington Prairie vs. Vernon Hills Hawthorn North",
+          "score": "PENDING"
+        },
+        {
+          "opponent": "Vernon Hills Hawthorn North def. Barrington Station",
+          "score": "27-26"
+        },
+        {
+          "opponent": "Barrington Station vs. Vernon Hills Hawthorn North",
+          "score": "PENDING"
+        },
+        {
+          "opponent": "Vernon Hills Hawthorn North def. Lake Zurich South",
+          "score": "40-25"
+        },
+        {
+          "opponent": "Lake Zurich South vs. Vernon Hills Hawthorn North",
           "score": "PENDING"
         }
       ],
@@ -6005,143 +2731,203 @@ window.iesaScoreCache = {
         "completed": 3
       }
     },
-    "Champaign Edison": {
-      "sourceUrl": "https://www.iesa.org/activities/memberStats.asp?SchoolID=100&ActivityCode=BBK&GradeLevel=7",
+    "Mt. Zion": {
+      "sourceUrl": "https://www.iesa.org/activities/memberStats.asp?SchoolID=393&ActivityCode=BBK&GradeLevel=7",
       "games": [
         {
-          "opponent": "St. Joseph vs. Champaign Edison",
+          "opponent": "St. Joseph vs. Mt. Zion",
           "score": "PENDING"
         },
         {
-          "opponent": "Mattoon vs. Champaign Edison",
+          "opponent": "Mattoon vs. Mt. Zion",
           "score": "PENDING"
         },
         {
-          "opponent": "Rantoul Eater vs. Champaign Edison",
+          "opponent": "Mt. Zion def. Springfield Calvary",
+          "score": "45-19"
+        },
+        {
+          "opponent": "Effingham St. Anthony vs. Mt. Zion",
           "score": "PENDING"
         },
         {
-          "opponent": "Rantoul Eater vs. Champaign Edison",
+          "opponent": "Springfield Lincoln vs. Mt. Zion",
           "score": "PENDING"
         },
         {
-          "opponent": "Danville North Ridge vs. Champaign Edison",
+          "opponent": "Teutopolis def. Mt. Zion",
+          "score": "36-25"
+        },
+        {
+          "opponent": "Mt. Zion vs. Mahomet-Seymour",
           "score": "PENDING"
         },
         {
-          "opponent": "Decatur Dennis vs. Champaign Edison",
+          "opponent": "Mt. Zion vs. Tolono Unity",
           "score": "PENDING"
         },
         {
-          "opponent": "Danville North Ridge vs. Champaign Edison",
+          "opponent": "Mt. Zion vs. Danville North Ridge",
           "score": "PENDING"
         },
         {
-          "opponent": "Monticello vs. Champaign Edison",
+          "opponent": "Mt. Zion def. Effingham JHS",
+          "score": "49-12"
+        },
+        {
+          "opponent": "Mt. Zion vs. St. Jacob Triad",
           "score": "PENDING"
         },
         {
-          "opponent": "Champaign Edison def. Normal Parkside",
-          "score": "55-38"
+          "opponent": "Mt. Zion vs. Warrensburg-Latham",
+          "score": "PENDING"
+        },
+        {
+          "opponent": "Mt. Zion vs. Charleston",
+          "score": "PENDING"
+        },
+        {
+          "opponent": "Mt. Zion vs. Chatham Glenwood",
+          "score": "PENDING"
+        },
+        {
+          "opponent": "Mt. Zion vs. Tolono Unity",
+          "score": "PENDING"
+        },
+        {
+          "opponent": "Mt. Zion vs. Peoria St. Philomena",
+          "score": "PENDING"
+        },
+        {
+          "opponent": "Mt. Zion vs. Monticello",
+          "score": "PENDING"
+        },
+        {
+          "opponent": "Mt. Zion vs. Springfield Grant",
+          "score": "PENDING"
+        },
+        {
+          "opponent": "Mt. Zion vs. Taylorville JHS",
+          "score": "PENDING"
+        },
+        {
+          "opponent": "Mt. Zion vs. Springfield Franklin",
+          "score": "PENDING"
+        },
+        {
+          "opponent": "Mt. Zion vs. Decatur Stephen Decatur",
+          "score": "PENDING"
+        },
+        {
+          "opponent": "Normal Chiddix vs. Mt. Zion",
+          "score": "PENDING"
         }
       ],
       "record": {
-        "wins": 1,
-        "losses": 0,
-        "completed": 1
+        "wins": 2,
+        "losses": 1,
+        "completed": 3
       }
     },
-    "Park Forest Michelle Obama STA": {
-      "sourceUrl": "https://www.iesa.org/activities/memberStats.asp?SchoolID=1700&ActivityCode=BBK&GradeLevel=7",
+    "Roxana": {
+      "sourceUrl": "https://www.iesa.org/activities/memberStats.asp?SchoolID=2013&ActivityCode=BBK&GradeLevel=7",
       "games": [
         {
-          "opponent": "Park Forest Michelle Obama STA def. Matteson Huth",
-          "score": "79-29"
-        },
-        {
-          "opponent": "Matteson Huth vs. Park Forest Michelle Obama STA",
+          "opponent": "Godfrey St. Ambrose vs. Roxana",
           "score": "PENDING"
         },
         {
-          "opponent": "Glenwood Brookwood vs. Park Forest Michelle Obama STA",
+          "opponent": "Piasa Southwestern vs. Roxana",
           "score": "PENDING"
         },
         {
-          "opponent": "Glenwood Brookwood vs. Park Forest Michelle Obama STA",
+          "opponent": "St. Jacob Triad vs. Roxana",
           "score": "PENDING"
         },
         {
-          "opponent": "Homewood Hart vs. Park Forest Michelle Obama STA",
+          "opponent": "Jerseyville Community def. Roxana",
+          "score": "37-24"
+        },
+        {
+          "opponent": "Jerseyville Community vs. Roxana",
           "score": "PENDING"
         },
         {
-          "opponent": "Flossmoor Parker vs. Park Forest Michelle Obama STA",
+          "opponent": "Bethalto Trimpe vs. Roxana",
           "score": "PENDING"
         },
         {
-          "opponent": "Lansing Memorial vs. Park Forest Michelle Obama STA",
+          "opponent": "Bethalto Trimpe vs. Roxana",
           "score": "PENDING"
         },
         {
-          "opponent": "Park Forest Michelle Obama STA def. Chicago Heights MS",
-          "score": "55-15"
-        },
-        {
-          "opponent": "Chicago Heights MS vs. Park Forest Michelle Obama STA",
+          "opponent": "Gillespie vs. Roxana",
           "score": "PENDING"
         },
         {
-          "opponent": "Park Forest Michelle Obama STA def. Steger Columbia",
-          "score": "68-9"
-        },
-        {
-          "opponent": "Park Forest Michelle Obama STA def. Matteson Colin Powell",
-          "score": "48-26"
-        },
-        {
-          "opponent": "Markham Prairie-Hills vs. Park Forest Michelle Obama STA",
+          "opponent": "Pocahontas vs. Roxana",
           "score": "PENDING"
         },
         {
-          "opponent": "Markham Prairie-Hills vs. Park Forest Michelle Obama STA",
-          "score": "PENDING"
+          "opponent": "Godfrey St. Ambrose def. Roxana",
+          "score": "57-14"
+        },
+        {
+          "opponent": "Bethalto Trimpe def. Roxana",
+          "score": "54-12"
+        },
+        {
+          "opponent": "East Alton MS def. Roxana",
+          "score": "54-23"
         }
       ],
       "record": {
-        "wins": 4,
-        "losses": 0,
+        "wins": 0,
+        "losses": 4,
         "completed": 4
       }
     },
-    "Washington Central": {
-      "sourceUrl": "https://www.iesa.org/activities/memberStats.asp?SchoolID=586&ActivityCode=BBK&GradeLevel=7",
+    "Bloomington Evans": {
+      "sourceUrl": "https://www.iesa.org/activities/memberStats.asp?SchoolID=2095&ActivityCode=BBK&GradeLevel=7",
       "games": [
         {
-          "opponent": "East Peoria Central vs. Washington Central",
+          "opponent": "East Peoria Central vs. Bloomington Evans",
           "score": "PENDING"
         },
         {
-          "opponent": "Mackinaw Dee-Mack vs. Washington Central",
+          "opponent": "Bloomington Evans def. Normal Chiddix",
+          "score": "37-23"
+        },
+        {
+          "opponent": "Normal Chiddix vs. Bloomington Evans",
           "score": "PENDING"
         },
         {
-          "opponent": "Eureka vs. Washington Central",
+          "opponent": "Pekin Broadmoor vs. Bloomington Evans",
           "score": "PENDING"
         },
         {
-          "opponent": "Normal Chiddix vs. Washington Central",
+          "opponent": "Bloomington Evans def. Normal Parkside",
+          "score": "44-41"
+        },
+        {
+          "opponent": "Bloomington Evans vs. Normal Kingsley",
           "score": "PENDING"
         },
         {
-          "opponent": "Washington MS vs. Washington Central",
+          "opponent": "Bloomington Evans vs. Downs Tri-Valley",
           "score": "PENDING"
         },
         {
-          "opponent": "Peoria St. Philomena vs. Washington Central",
+          "opponent": "Bloomington Evans vs. Bloomington JHS",
           "score": "PENDING"
         },
         {
-          "opponent": "Pekin Broadmoor vs. Washington Central",
+          "opponent": "Bloomington Evans def. Forrest Prairie Central",
+          "score": "46-41"
+        },
+        {
+          "opponent": "Bloomington Evans vs. Chatham Glenwood",
           "score": "PENDING"
         },
         {
@@ -6149,378 +2935,54 @@ window.iesaScoreCache = {
           "score": "PENDING"
         },
         {
-          "opponent": "Pekin Edison vs. Washington Central",
+          "opponent": "Bloomington Evans vs. Morton JHS",
           "score": "PENDING"
         },
         {
-          "opponent": "Washington Beverly Manor vs. Washington Central",
+          "opponent": "Bloomington Evans def. Clinton",
+          "score": "32-16"
+        },
+        {
+          "opponent": "Bloomington Evans vs. Germantown Hills",
           "score": "PENDING"
         },
         {
-          "opponent": "Germantown Hills vs. Washington Central",
+          "opponent": "Bloomington Evans vs. Champaign Franklin",
           "score": "PENDING"
         },
         {
-          "opponent": "Morton JHS vs. Washington Central",
+          "opponent": "Bloomington Evans vs. Mahomet-Seymour",
           "score": "PENDING"
         },
         {
-          "opponent": "Canton Ingersoll vs. Washington Central",
+          "opponent": "Bloomington Evans vs. Normal Kingsley",
           "score": "PENDING"
         },
         {
-          "opponent": "Dunlap Valley MS vs. Washington Central",
+          "opponent": "Bloomington Evans vs. Pontiac JHS",
+          "score": "PENDING"
+        },
+        {
+          "opponent": "Bloomington Evans vs. Normal Parkside",
+          "score": "PENDING"
+        },
+        {
+          "opponent": "Bloomington Evans vs. Dunlap MS",
+          "score": "PENDING"
+        },
+        {
+          "opponent": "Bloomington Evans vs. Bloomington JHS",
+          "score": "PENDING"
+        },
+        {
+          "opponent": "Bloomington Evans vs. Dunlap Valley MS",
           "score": "PENDING"
         }
       ],
       "record": {
-        "wins": 0,
+        "wins": 4,
         "losses": 0,
-        "completed": 0
-      }
-    },
-    "Bourbonnais UGC": {
-      "sourceUrl": "https://www.iesa.org/activities/memberStats.asp?SchoolID=54&ActivityCode=BBK&GradeLevel=7",
-      "games": [
-        {
-          "opponent": "Beecher vs. Bourbonnais UGC",
-          "score": "PENDING"
-        },
-        {
-          "opponent": "New Lenox Liberty vs. Bourbonnais UGC",
-          "score": "PENDING"
-        },
-        {
-          "opponent": "Peotone vs. Bourbonnais UGC",
-          "score": "PENDING"
-        },
-        {
-          "opponent": "Manteno def. Bourbonnais UGC",
-          "score": "27-15"
-        },
-        {
-          "opponent": "Forrest Prairie Central vs. Bourbonnais UGC",
-          "score": "PENDING"
-        },
-        {
-          "opponent": "Bourbonnais UGC vs. Onarga Iroquois West",
-          "score": "PENDING"
-        },
-        {
-          "opponent": "Manhattan vs. Bourbonnais UGC",
-          "score": "PENDING"
-        },
-        {
-          "opponent": "Bourbonnais UGC def. Kankakee Bishop McNamara",
-          "score": "24-17"
-        }
-      ],
-      "record": {
-        "wins": 1,
-        "losses": 1,
-        "completed": 2
-      }
-    },
-    "Romeoville Martinez": {
-      "sourceUrl": "https://www.iesa.org/activities/memberStats.asp?SchoolID=501&ActivityCode=BBK&GradeLevel=7",
-      "games": [
-        {
-          "opponent": "Bolingbrook Humphrey def. Romeoville Martinez",
-          "score": "52-2"
-        },
-        {
-          "opponent": "Bolingbrook Humphrey vs. Romeoville Martinez",
-          "score": "PENDING"
-        },
-        {
-          "opponent": "Romeoville Lukancic vs. Romeoville Martinez",
-          "score": "PENDING"
-        },
-        {
-          "opponent": "Romeoville Lukancic vs. Romeoville Martinez",
-          "score": "PENDING"
-        },
-        {
-          "opponent": "Lockport Oak Prairie vs. Romeoville Martinez",
-          "score": "PENDING"
-        },
-        {
-          "opponent": "Minooka def. Romeoville Martinez",
-          "score": "39-12"
-        },
-        {
-          "opponent": "Lemont Old Quarry vs. Romeoville Martinez",
-          "score": "PENDING"
-        },
-        {
-          "opponent": "Joliet Washington vs. Romeoville Martinez",
-          "score": "PENDING"
-        },
-        {
-          "opponent": "Crest Hill Richland def. Romeoville Martinez",
-          "score": "33-22"
-        },
-        {
-          "opponent": "Joliet Gompers vs. Romeoville Martinez",
-          "score": "PENDING"
-        }
-      ],
-      "record": {
-        "wins": 0,
-        "losses": 3,
-        "completed": 3
-      }
-    },
-    "New Lenox Martino": {
-      "sourceUrl": "https://www.iesa.org/activities/memberStats.asp?SchoolID=404&ActivityCode=BBK&GradeLevel=7",
-      "games": [
-        {
-          "opponent": "Lockport Oak Prairie def. New Lenox Martino",
-          "score": "34-16"
-        },
-        {
-          "opponent": "New Lenox Liberty def. New Lenox Martino",
-          "score": "42-16"
-        },
-        {
-          "opponent": "New Lenox Liberty vs. New Lenox Martino",
-          "score": "PENDING"
-        },
-        {
-          "opponent": "Mokena def. New Lenox Martino",
-          "score": "41-26"
-        },
-        {
-          "opponent": "Mokena vs. New Lenox Martino",
-          "score": "PENDING"
-        },
-        {
-          "opponent": "Shorewood Troy vs. New Lenox Martino",
-          "score": "PENDING"
-        },
-        {
-          "opponent": "Shorewood Troy vs. New Lenox Martino",
-          "score": "PENDING"
-        },
-        {
-          "opponent": "Manhattan vs. New Lenox Martino",
-          "score": "PENDING"
-        },
-        {
-          "opponent": "Manhattan vs. New Lenox Martino",
-          "score": "PENDING"
-        },
-        {
-          "opponent": "New Lenox Martino vs. Homer Glen Homer",
-          "score": "PENDING"
-        },
-        {
-          "opponent": "New Lenox Martino vs. Frankfort Summit Hill",
-          "score": "PENDING"
-        },
-        {
-          "opponent": "New Lenox Martino vs. Frankfort Hickory Creek",
-          "score": "PENDING"
-        },
-        {
-          "opponent": "New Lenox Martino vs. Homer Glen Homer",
-          "score": "PENDING"
-        },
-        {
-          "opponent": "New Lenox Martino vs. Frankfort Summit Hill",
-          "score": "PENDING"
-        },
-        {
-          "opponent": "New Lenox Martino vs. Frankfort Hickory Creek",
-          "score": "PENDING"
-        }
-      ],
-      "record": {
-        "wins": 0,
-        "losses": 3,
-        "completed": 3
-      }
-    },
-    "Downers Grove O'Neill": {
-      "sourceUrl": "https://www.iesa.org/activities/memberStats.asp?SchoolID=1020&ActivityCode=BBK&GradeLevel=7",
-      "games": [
-        {
-          "opponent": "Downers Grove O'Neill vs. Darien Eisenhower",
-          "score": "PENDING"
-        },
-        {
-          "opponent": "Downers Grove O'Neill vs. Willowbrook Westview Hills",
-          "score": "PENDING"
-        },
-        {
-          "opponent": "Downers Grove O'Neill vs. Downers Grove Herrick",
-          "score": "PENDING"
-        },
-        {
-          "opponent": "Downers Grove O'Neill vs. Woodridge Jefferson",
-          "score": "PENDING"
-        },
-        {
-          "opponent": "Downers Grove O'Neill vs. Lemont Old Quarry",
-          "score": "PENDING"
-        },
-        {
-          "opponent": "Downers Grove O'Neill vs. Downers Grove Lakeview",
-          "score": "PENDING"
-        },
-        {
-          "opponent": "Downers Grove O'Neill vs. Downers Grove Lakeview",
-          "score": "PENDING"
-        },
-        {
-          "opponent": "Downers Grove O'Neill vs. Willowbrook Westview Hills",
-          "score": "PENDING"
-        },
-        {
-          "opponent": "Downers Grove O'Neill vs. Woodridge Jefferson",
-          "score": "PENDING"
-        },
-        {
-          "opponent": "Downers Grove O'Neill vs. Darien Eisenhower",
-          "score": "PENDING"
-        },
-        {
-          "opponent": "Woodridge Jefferson vs. Downers Grove O'Neill",
-          "score": "PENDING"
-        }
-      ],
-      "record": {
-        "wins": 0,
-        "losses": 0,
-        "completed": 0
-      }
-    },
-    "Summit Heritage": {
-      "sourceUrl": "https://www.iesa.org/activities/memberStats.asp?SchoolID=553&ActivityCode=BBK&GradeLevel=7",
-      "games": [
-        {
-          "opponent": "Cicero Unity vs. Summit Heritage",
-          "score": "PENDING"
-        },
-        {
-          "opponent": "Bellwood Roosevelt vs. Summit Heritage",
-          "score": "PENDING"
-        },
-        {
-          "opponent": "Summit Heritage vs. Northlake Middlle School",
-          "score": "PENDING"
-        },
-        {
-          "opponent": "Summit Heritage vs. Maywood Irving",
-          "score": "PENDING"
-        },
-        {
-          "opponent": "Summit Heritage vs. Macarthur Middle School",
-          "score": "PENDING"
-        },
-        {
-          "opponent": "Summit Heritage vs. Heritage Middle School (Berwyn)",
-          "score": "PENDING"
-        },
-        {
-          "opponent": "Summit Heritage vs. Julian Middle School",
-          "score": "PENDING"
-        },
-        {
-          "opponent": "Summit Heritage vs. Melrose Park Stevenson",
-          "score": "PENDING"
-        },
-        {
-          "opponent": "Summit Heritage vs. Roosevlet Middle School (River Forest)",
-          "score": "PENDING"
-        },
-        {
-          "opponent": "Summit Heritage vs. Freedom Middle School",
-          "score": "PENDING"
-        },
-        {
-          "opponent": "Summit Heritage vs. Linocln Middle School (Berwyn)",
-          "score": "PENDING"
-        },
-        {
-          "opponent": "Summit Heritage vs. Brooks Middle School",
-          "score": "PENDING"
-        }
-      ],
-      "record": {
-        "wins": 0,
-        "losses": 0,
-        "completed": 0
-      }
-    },
-    "Maywood Irving": {
-      "sourceUrl": "https://www.iesa.org/activities/memberStats.asp?SchoolID=2271&ActivityCode=BBK&GradeLevel=7",
-      "games": [
-        {
-          "opponent": "Cicero Unity vs. Maywood Irving",
-          "score": "PENDING"
-        },
-        {
-          "opponent": "Maywood Irving vs. Oak Park Brooks (B)",
-          "score": "PENDING"
-        },
-        {
-          "opponent": "Maywood Irving vs. Berwyn-Freedom",
-          "score": "PENDING"
-        },
-        {
-          "opponent": "Maywood Irving vs. Summit-Heritage",
-          "score": "PENDING"
-        },
-        {
-          "opponent": "Maywood Irving vs. Northlake",
-          "score": "PENDING"
-        },
-        {
-          "opponent": "Maywood Irving vs. River Forest Roosevelt (B)",
-          "score": "PENDING"
-        },
-        {
-          "opponent": "Maywood Irving vs. Melrose Park Stevenson",
-          "score": "PENDING"
-        },
-        {
-          "opponent": "Maywood Irving vs. Bellwood-Roosevelt",
-          "score": "PENDING"
-        },
-        {
-          "opponent": "Maywood Irving vs. Berwyn-Lincoln",
-          "score": "PENDING"
-        },
-        {
-          "opponent": "Maywood Irving vs. Berwyn-Heritage",
-          "score": "PENDING"
-        },
-        {
-          "opponent": "Maywood Irving vs. Oak Park Julian",
-          "score": "PENDING"
-        },
-        {
-          "opponent": "Maywood Irving vs. Berkeley MacArthur",
-          "score": "PENDING"
-        },
-        {
-          "opponent": "Bellwood Roosevelt vs. Maywood Irving",
-          "score": "PENDING"
-        },
-        {
-          "opponent": "Summit Heritage vs. Maywood Irving",
-          "score": "PENDING"
-        },
-        {
-          "opponent": "Crestwood Hale def. Maywood Irving",
-          "score": "40-17"
-        }
-      ],
-      "record": {
-        "wins": 0,
-        "losses": 1,
-        "completed": 1
+        "completed": 4
       }
     },
     "Cahokia Wirth": {
@@ -6687,62 +3149,1528 @@ window.iesaScoreCache = {
         "completed": 6
       }
     },
-    "Roxana": {
-      "sourceUrl": "https://www.iesa.org/activities/memberStats.asp?SchoolID=2013&ActivityCode=BBK&GradeLevel=7",
+    "Plano": {
+      "sourceUrl": "https://www.iesa.org/activities/memberStats.asp?SchoolID=669&ActivityCode=BBK&GradeLevel=7",
       "games": [
         {
-          "opponent": "Godfrey St. Ambrose vs. Roxana",
+          "opponent": "Mendota Northbrook vs. Plano",
           "score": "PENDING"
         },
         {
-          "opponent": "Piasa Southwestern vs. Roxana",
+          "opponent": "Yorkville vs. Plano",
           "score": "PENDING"
         },
         {
-          "opponent": "St. Jacob Triad vs. Roxana",
+          "opponent": "Plano def. Somonauk",
+          "score": "28-27"
+        },
+        {
+          "opponent": "Ottawa Shepherd vs. Plano",
           "score": "PENDING"
         },
         {
-          "opponent": "Jerseyville Community def. Roxana",
-          "score": "37-24"
+          "opponent": "Plano def. Seneca",
+          "score": "46-13"
         },
         {
-          "opponent": "Jerseyville Community vs. Roxana",
+          "opponent": "Plano def. Paw Paw",
+          "score": "38-12"
+        },
+        {
+          "opponent": "Waterman Indian Creek vs. Plano",
           "score": "PENDING"
         },
         {
-          "opponent": "Bethalto Trimpe vs. Roxana",
+          "opponent": "Plano vs. Streator Northlawn",
           "score": "PENDING"
         },
         {
-          "opponent": "Bethalto Trimpe vs. Roxana",
+          "opponent": "Serena vs. Plano",
           "score": "PENDING"
         },
         {
-          "opponent": "Gillespie vs. Roxana",
+          "opponent": "Plano def. Channahon",
+          "score": "33-28"
+        },
+        {
+          "opponent": "Plano def. Earlville",
+          "score": "35-5"
+        },
+        {
+          "opponent": "Plano def. Millbrook",
+          "score": "35-6"
+        },
+        {
+          "opponent": "Plano def. Leland",
+          "score": "46-13"
+        },
+        {
+          "opponent": "Marseilles Milton Pope vs. Plano",
+          "score": "PENDING"
+        }
+      ],
+      "record": {
+        "wins": 7,
+        "losses": 0,
+        "completed": 7
+      }
+    },
+    "Rochester": {
+      "sourceUrl": "https://www.iesa.org/activities/memberStats.asp?SchoolID=497&ActivityCode=BBK&GradeLevel=7",
+      "games": [
+        {
+          "opponent": "Highland MS vs. Rochester",
           "score": "PENDING"
         },
         {
-          "opponent": "Pocahontas vs. Roxana",
+          "opponent": "Litchfield vs. Rochester",
           "score": "PENDING"
         },
         {
-          "opponent": "Godfrey St. Ambrose def. Roxana",
-          "score": "57-14"
+          "opponent": "Rochester def. Pana Sacred Heart",
+          "score": "41-30"
         },
         {
-          "opponent": "Bethalto Trimpe def. Roxana",
-          "score": "54-12"
+          "opponent": "Springfield Calvary vs. Rochester",
+          "score": "PENDING"
         },
         {
-          "opponent": "East Alton MS def. Roxana",
-          "score": "54-23"
+          "opponent": "Williamsville vs. Rochester",
+          "score": "PENDING"
+        },
+        {
+          "opponent": "Springfield Lincoln vs. Rochester",
+          "score": "PENDING"
+        },
+        {
+          "opponent": "Clinton vs. Rochester",
+          "score": "PENDING"
+        },
+        {
+          "opponent": "Rochester def. New Berlin JHS",
+          "score": "38-17"
+        },
+        {
+          "opponent": "Pleasant Plains vs. Rochester",
+          "score": "PENDING"
+        },
+        {
+          "opponent": "Auburn JHS at Divernon vs. Rochester",
+          "score": "PENDING"
+        },
+        {
+          "opponent": "Springfield Jefferson vs. Rochester",
+          "score": "PENDING"
+        },
+        {
+          "opponent": "Rochester def. Riverton",
+          "score": "45-25"
+        },
+        {
+          "opponent": "Springfield Franklin vs. Rochester",
+          "score": "PENDING"
+        },
+        {
+          "opponent": "Springfield Blessed Sacrament vs. Rochester",
+          "score": "PENDING"
+        },
+        {
+          "opponent": "Rochester vs. Lincoln JHS",
+          "score": "PENDING"
+        },
+        {
+          "opponent": "Rochester vs. Taylorville JHS",
+          "score": "PENDING"
+        },
+        {
+          "opponent": "Rochester vs. Quincy",
+          "score": "PENDING"
+        },
+        {
+          "opponent": "Rochester vs. Chatham Glenwood",
+          "score": "PENDING"
+        },
+        {
+          "opponent": "Rochester vs. Decatur Stephen Decatur",
+          "score": "PENDING"
+        },
+        {
+          "opponent": "Rochester vs. Lincoln West Lincoln-Broadwell",
+          "score": "PENDING"
+        },
+        {
+          "opponent": "Rochester vs. Springfield Grant",
+          "score": "PENDING"
+        },
+        {
+          "opponent": "Rochester vs. Jacksonville MS",
+          "score": "PENDING"
+        },
+        {
+          "opponent": "Rochester vs. Springfield Christ the King",
+          "score": "PENDING"
+        },
+        {
+          "opponent": "Rochester vs. Springfield Washington",
+          "score": "PENDING"
+        }
+      ],
+      "record": {
+        "wins": 3,
+        "losses": 0,
+        "completed": 3
+      }
+    },
+    "Bolingbrook Brooks": {
+      "sourceUrl": "https://www.iesa.org/activities/memberStats.asp?SchoolID=1735&ActivityCode=BBK&GradeLevel=7",
+      "games": [
+        {
+          "opponent": "Bolingbrook Humphrey vs. Bolingbrook Brooks",
+          "score": "PENDING"
+        },
+        {
+          "opponent": "Bolingbrook Humphrey vs. Bolingbrook Brooks",
+          "score": "PENDING"
+        },
+        {
+          "opponent": "Romeoville Lukancic vs. Bolingbrook Brooks",
+          "score": "PENDING"
+        },
+        {
+          "opponent": "Romeoville Lukancic vs. Bolingbrook Brooks",
+          "score": "PENDING"
+        },
+        {
+          "opponent": "Lockport Oak Prairie vs. Bolingbrook Brooks",
+          "score": "PENDING"
+        },
+        {
+          "opponent": "Minooka vs. Bolingbrook Brooks",
+          "score": "PENDING"
+        },
+        {
+          "opponent": "Woodridge Jefferson vs. Bolingbrook Brooks",
+          "score": "PENDING"
+        },
+        {
+          "opponent": "Flossmoor Parker def. Bolingbrook Brooks",
+          "score": "41-13"
+        },
+        {
+          "opponent": "Joliet Gompers vs. Bolingbrook Brooks",
+          "score": "PENDING"
+        },
+        {
+          "opponent": "Markham Prairie-Hills vs. Bolingbrook Brooks",
+          "score": "PENDING"
         }
       ],
       "record": {
         "wins": 0,
+        "losses": 1,
+        "completed": 1
+      }
+    },
+    "Springfield Grant": {
+      "sourceUrl": "https://www.iesa.org/activities/memberStats.asp?SchoolID=532&ActivityCode=BBK&GradeLevel=7",
+      "games": [
+        {
+          "opponent": "Springfield Grant def. Springfield Calvary",
+          "score": "40-21"
+        },
+        {
+          "opponent": "Springfield Lincoln vs. Springfield Grant",
+          "score": "PENDING"
+        },
+        {
+          "opponent": "Mt. Zion vs. Springfield Grant",
+          "score": "PENDING"
+        },
+        {
+          "opponent": "Pleasant Plains vs. Springfield Grant",
+          "score": "PENDING"
+        },
+        {
+          "opponent": "Springfield Jefferson vs. Springfield Grant",
+          "score": "PENDING"
+        },
+        {
+          "opponent": "Springfield Franklin vs. Springfield Grant",
+          "score": "PENDING"
+        },
+        {
+          "opponent": "Springfield Blessed Sacrament vs. Springfield Grant",
+          "score": "PENDING"
+        },
+        {
+          "opponent": "Rochester vs. Springfield Grant",
+          "score": "PENDING"
+        }
+      ],
+      "record": {
+        "wins": 1,
+        "losses": 0,
+        "completed": 1
+      }
+    },
+    "Vernon Hills Hawthorn South": {
+      "sourceUrl": "https://www.iesa.org/activities/memberStats.asp?SchoolID=577&ActivityCode=BBK&GradeLevel=7",
+      "games": [
+        {
+          "opponent": "Lake Zurich North def. Vernon Hills Hawthorn South",
+          "score": "40-31"
+        },
+        {
+          "opponent": "Lake Zurich North vs. Vernon Hills Hawthorn South",
+          "score": "PENDING"
+        },
+        {
+          "opponent": "Barrington Prairie vs. Vernon Hills Hawthorn South",
+          "score": "PENDING"
+        },
+        {
+          "opponent": "Barrington Prairie vs. Vernon Hills Hawthorn South",
+          "score": "PENDING"
+        },
+        {
+          "opponent": "Vernon Hills Hawthorn South def. Barrington Station",
+          "score": "28-26"
+        },
+        {
+          "opponent": "Barrington Station vs. Vernon Hills Hawthorn South",
+          "score": "PENDING"
+        },
+        {
+          "opponent": "Vernon Hills Hawthorn South def. Lake Zurich South",
+          "score": "44-18"
+        },
+        {
+          "opponent": "Lake Zurich South vs. Vernon Hills Hawthorn South",
+          "score": "PENDING"
+        }
+      ],
+      "record": {
+        "wins": 2,
+        "losses": 1,
+        "completed": 3
+      }
+    },
+    "Mattoon": {
+      "sourceUrl": "https://www.iesa.org/activities/memberStats.asp?SchoolID=345&ActivityCode=BBK&GradeLevel=7",
+      "games": [
+        {
+          "opponent": "St. Joseph def. Mattoon",
+          "score": "40-32"
+        },
+        {
+          "opponent": "Mattoon vs. Champaign Edison",
+          "score": "PENDING"
+        },
+        {
+          "opponent": "Mahomet-Seymour def. Mattoon",
+          "score": "38-16"
+        },
+        {
+          "opponent": "Charleston def. Mattoon",
+          "score": "39-15"
+        },
+        {
+          "opponent": "Mattoon def. Taylorville JHS",
+          "score": "49-43"
+        },
+        {
+          "opponent": "Mattoon def. Villa Grove",
+          "score": "46-13"
+        },
+        {
+          "opponent": "Effingham St. Anthony def. Mattoon",
+          "score": "36-16"
+        },
+        {
+          "opponent": "Mattoon vs. Decatur Stephen Decatur",
+          "score": "PENDING"
+        },
+        {
+          "opponent": "Mattoon vs. Mt. Zion",
+          "score": "PENDING"
+        },
+        {
+          "opponent": "Mattoon vs. Charleston",
+          "score": "PENDING"
+        },
+        {
+          "opponent": "Mattoon vs. Champaign Jefferson",
+          "score": "PENDING"
+        },
+        {
+          "opponent": "Mattoon vs. Tolono Unity",
+          "score": "PENDING"
+        },
+        {
+          "opponent": "Mattoon vs. Teutopolis",
+          "score": "PENDING"
+        },
+        {
+          "opponent": "Mattoon vs. Effingham JHS",
+          "score": "PENDING"
+        },
+        {
+          "opponent": "Mattoon vs. Champaign Franklin",
+          "score": "PENDING"
+        },
+        {
+          "opponent": "Mattoon vs. Rantoul Eater",
+          "score": "PENDING"
+        },
+        {
+          "opponent": "Mattoon vs. Paris Crestwood",
+          "score": "PENDING"
+        },
+        {
+          "opponent": "Mattoon vs. Pana JHS",
+          "score": "PENDING"
+        },
+        {
+          "opponent": "Mattoon vs. Mattoon St. John's",
+          "score": "PENDING"
+        },
+        {
+          "opponent": "Casey-Westfield vs. Mattoon",
+          "score": "PENDING"
+        }
+      ],
+      "record": {
+        "wins": 2,
         "losses": 4,
+        "completed": 6
+      }
+    },
+    "Sandwich": {
+      "sourceUrl": "https://www.iesa.org/activities/memberStats.asp?SchoolID=509&ActivityCode=BBK&GradeLevel=7",
+      "games": [
+        {
+          "opponent": "Mendota Northbrook def. Sandwich",
+          "score": "32-31"
+        },
+        {
+          "opponent": "Yorkville vs. Sandwich",
+          "score": "PENDING"
+        },
+        {
+          "opponent": "Paw Paw vs. Sandwich",
+          "score": "PENDING"
+        },
+        {
+          "opponent": "Morris GS vs. Sandwich",
+          "score": "PENDING"
+        },
+        {
+          "opponent": "LaSalle Lincoln vs. Sandwich",
+          "score": "PENDING"
+        },
+        {
+          "opponent": "Waterman Indian Creek vs. Sandwich",
+          "score": "PENDING"
+        },
+        {
+          "opponent": "Waterman Indian Creek vs. Sandwich",
+          "score": "PENDING"
+        },
+        {
+          "opponent": "Serena def. Sandwich",
+          "score": "43-19"
+        }
+      ],
+      "record": {
+        "wins": 0,
+        "losses": 2,
+        "completed": 2
+      }
+    },
+    "Frankfort Hickory Creek": {
+      "sourceUrl": "https://www.iesa.org/activities/memberStats.asp?SchoolID=196&ActivityCode=BBK&GradeLevel=7",
+      "games": [
+        {
+          "opponent": "Matteson Huth vs. Frankfort Hickory Creek",
+          "score": "PENDING"
+        },
+        {
+          "opponent": "Lockport Oak Prairie vs. Frankfort Hickory Creek",
+          "score": "PENDING"
+        },
+        {
+          "opponent": "Frankfort Hickory Creek def. Minooka",
+          "score": "48-22"
+        },
+        {
+          "opponent": "Frankfort Hickory Creek def. New Lenox Liberty",
+          "score": "61-28"
+        },
+        {
+          "opponent": "New Lenox Liberty vs. Frankfort Hickory Creek",
+          "score": "PENDING"
+        },
+        {
+          "opponent": "Mokena vs. Frankfort Hickory Creek",
+          "score": "PENDING"
+        },
+        {
+          "opponent": "Mokena vs. Frankfort Hickory Creek",
+          "score": "PENDING"
+        },
+        {
+          "opponent": "Shorewood Troy vs. Frankfort Hickory Creek",
+          "score": "PENDING"
+        },
+        {
+          "opponent": "Shorewood Troy vs. Frankfort Hickory Creek",
+          "score": "PENDING"
+        },
+        {
+          "opponent": "Frankfort Hickory Creek def. Homewood Hart",
+          "score": "42-38"
+        },
+        {
+          "opponent": "Manhattan vs. Frankfort Hickory Creek",
+          "score": "PENDING"
+        },
+        {
+          "opponent": "Manhattan vs. Frankfort Hickory Creek",
+          "score": "PENDING"
+        },
+        {
+          "opponent": "New Lenox Martino vs. Frankfort Hickory Creek",
+          "score": "PENDING"
+        },
+        {
+          "opponent": "New Lenox Martino vs. Frankfort Hickory Creek",
+          "score": "PENDING"
+        },
+        {
+          "opponent": "Frankfort Hickory Creek def. Crestwood Hale",
+          "score": "48-7"
+        },
+        {
+          "opponent": "Frankfort Summit Hill def. Frankfort Hickory Creek",
+          "score": "40-36"
+        }
+      ],
+      "record": {
+        "wins": 4,
+        "losses": 1,
+        "completed": 5
+      }
+    },
+    "Galesburg JHS": {
+      "sourceUrl": "https://www.iesa.org/activities/memberStats.asp?SchoolID=200&ActivityCode=BBK&GradeLevel=7",
+      "games": [
+        {
+          "opponent": "Galesburg JHS vs. R.I. Washington",
+          "score": "PENDING"
+        },
+        {
+          "opponent": "Dunlap Valley MS def. Galesburg JHS",
+          "score": "47-37"
+        },
+        {
+          "opponent": "Galesburg JHS vs. Sherrard JHS",
+          "score": "PENDING"
+        },
+        {
+          "opponent": "Galesburg JHS vs. Quincy",
+          "score": "PENDING"
+        },
+        {
+          "opponent": "Galesburg JHS vs. Monmouth-Roseville JHS",
+          "score": "PENDING"
+        },
+        {
+          "opponent": "Galesburg JHS vs. Canton Ingersoll",
+          "score": "PENDING"
+        },
+        {
+          "opponent": "Galesburg JHS vs. Washington MS",
+          "score": "PENDING"
+        },
+        {
+          "opponent": "Galesburg JHS vs. Stronghurst West Central",
+          "score": "PENDING"
+        },
+        {
+          "opponent": "Galesburg JHS vs. Dunlap MS",
+          "score": "PENDING"
+        },
+        {
+          "opponent": "Galesburg JHS vs. Orion",
+          "score": "PENDING"
+        },
+        {
+          "opponent": "Galesburg JHS vs. Quincy",
+          "score": "PENDING"
+        },
+        {
+          "opponent": "Galesburg JHS vs. Macomb",
+          "score": "PENDING"
+        },
+        {
+          "opponent": "Orion vs. Galesburg JHS",
+          "score": "PENDING"
+        },
+        {
+          "opponent": "Galesburg Costa vs. Galesburg JHS",
+          "score": "PENDING"
+        }
+      ],
+      "record": {
+        "wins": 0,
+        "losses": 1,
+        "completed": 1
+      }
+    },
+    "Joliet Washington": {
+      "sourceUrl": "https://www.iesa.org/activities/memberStats.asp?SchoolID=264&ActivityCode=BBK&GradeLevel=7",
+      "games": [
+        {
+          "opponent": "Bolingbrook Humphrey vs. Joliet Washington",
+          "score": "PENDING"
+        },
+        {
+          "opponent": "Romeoville Lukancic vs. Joliet Washington",
+          "score": "PENDING"
+        },
+        {
+          "opponent": "Lockport Oak Prairie def. Joliet Washington",
+          "score": "46-24"
+        },
+        {
+          "opponent": "Hopkins Park Lorenzo Smith vs. Joliet Washington",
+          "score": "PENDING"
+        },
+        {
+          "opponent": "Lockport Fairmont vs. Joliet Washington",
+          "score": "PENDING"
+        },
+        {
+          "opponent": "Joliet Washington vs. Joliet Hufford",
+          "score": "PENDING"
+        },
+        {
+          "opponent": "Joliet Washington def. Crest Hill Richland",
+          "score": "32-29"
+        },
+        {
+          "opponent": "Joliet Washington vs. Lockport Taft",
+          "score": "PENDING"
+        },
+        {
+          "opponent": "Joliet Washington vs. Romeoville Martinez",
+          "score": "PENDING"
+        },
+        {
+          "opponent": "Joliet Washington vs. Bolingbrook Jane Addams",
+          "score": "PENDING"
+        },
+        {
+          "opponent": "Joliet Washington vs. Rockdale",
+          "score": "PENDING"
+        },
+        {
+          "opponent": "Joliet Washington vs. Joliet Dirksen",
+          "score": "PENDING"
+        },
+        {
+          "opponent": "Joliet Washington vs. Joliet Gompers",
+          "score": "PENDING"
+        }
+      ],
+      "record": {
+        "wins": 1,
+        "losses": 1,
+        "completed": 2
+      }
+    },
+    "Alton": {
+      "sourceUrl": "https://www.iesa.org/activities/memberStats.asp?SchoolID=1970&ActivityCode=BBK&GradeLevel=7",
+      "games": [
+        {
+          "opponent": "Highland MS vs. Alton",
+          "score": "PENDING"
+        },
+        {
+          "opponent": "O'Fallon Fulton vs. Alton",
+          "score": "PENDING"
+        },
+        {
+          "opponent": "Alton def. O'Fallon Carriel",
+          "score": "34-29"
+        },
+        {
+          "opponent": "Collinsville def. Alton",
+          "score": "47-35"
+        },
+        {
+          "opponent": "Alton def. Mascoutah",
+          "score": "39-28"
+        },
+        {
+          "opponent": "Alton def. Granite City Coolidge",
+          "score": "48-29"
+        },
+        {
+          "opponent": "Alton def. Venice ES",
+          "score": "48-12"
+        },
+        {
+          "opponent": "Alton def. East St. Louis Younge",
+          "score": "51-22"
+        },
+        {
+          "opponent": "Alton vs. Bethalto Trimpe",
+          "score": "PENDING"
+        },
+        {
+          "opponent": "Alton vs. Edwardsville Liberty",
+          "score": "PENDING"
+        },
+        {
+          "opponent": "Alton vs. St. Jacob Triad",
+          "score": "PENDING"
+        },
+        {
+          "opponent": "Alton vs. Edwardsville Lincoln",
+          "score": "PENDING"
+        },
+        {
+          "opponent": "Alton vs. Belleville West Jr. High",
+          "score": "PENDING"
+        },
+        {
+          "opponent": "Alton vs. Belleville Central",
+          "score": "PENDING"
+        },
+        {
+          "opponent": "Alton vs. East St. Louis Lincoln",
+          "score": "PENDING"
+        },
+        {
+          "opponent": "Alton vs. Cahokia Wirth",
+          "score": "PENDING"
+        }
+      ],
+      "record": {
+        "wins": 5,
+        "losses": 1,
+        "completed": 6
+      }
+    },
+    "Urbana MS": {
+      "sourceUrl": "https://www.iesa.org/activities/memberStats.asp?SchoolID=571&ActivityCode=BBK&GradeLevel=7",
+      "games": [
+        {
+          "opponent": "Decatur Robertson vs. Urbana MS",
+          "score": "PENDING"
+        },
+        {
+          "opponent": "Rantoul Eater vs. Urbana MS",
+          "score": "PENDING"
+        },
+        {
+          "opponent": "Rantoul Eater vs. Urbana MS",
+          "score": "PENDING"
+        },
+        {
+          "opponent": "Danville North Ridge vs. Urbana MS",
+          "score": "PENDING"
+        },
+        {
+          "opponent": "Danville North Ridge vs. Urbana MS",
+          "score": "PENDING"
+        }
+      ],
+      "record": {
+        "wins": 0,
+        "losses": 0,
+        "completed": 0
+      }
+    },
+    "O'Fallon Carriel": {
+      "sourceUrl": "https://www.iesa.org/activities/memberStats.asp?SchoolID=2008&ActivityCode=BBK&GradeLevel=7",
+      "games": [
+        {
+          "opponent": "Highland MS vs. O'Fallon Carriel",
+          "score": "PENDING"
+        },
+        {
+          "opponent": "O'Fallon Carriel def. Staunton",
+          "score": "65-9"
+        },
+        {
+          "opponent": "O'Fallon Fulton vs. O'Fallon Carriel",
+          "score": "PENDING"
+        },
+        {
+          "opponent": "Teutopolis def. O'Fallon Carriel",
+          "score": "34-23"
+        },
+        {
+          "opponent": "O'Fallon Carriel def. Belle Valley",
+          "score": "46-29"
+        },
+        {
+          "opponent": "Edwardsville Liberty def. O'Fallon Carriel",
+          "score": "40-30"
+        },
+        {
+          "opponent": "Edwardsville Lincoln def. O'Fallon Carriel",
+          "score": "52-37"
+        },
+        {
+          "opponent": "O'Fallon Carriel def. Mascoutah",
+          "score": "35-23"
+        },
+        {
+          "opponent": "O'Fallon Carriel vs. St Clare",
+          "score": "PENDING"
+        },
+        {
+          "opponent": "Alton def. O'Fallon Carriel",
+          "score": "34-29"
+        },
+        {
+          "opponent": "O'Fallon Carriel vs. Columbia",
+          "score": "PENDING"
+        },
+        {
+          "opponent": "O'Fallon Carriel vs. Belleville West",
+          "score": "PENDING"
+        },
+        {
+          "opponent": "O'Fallon Carriel vs. St. Jacob Triad",
+          "score": "PENDING"
+        },
+        {
+          "opponent": "O'Fallon Carriel vs. TBD",
+          "score": "PENDING"
+        },
+        {
+          "opponent": "O'Fallon Carriel vs. Collinsville",
+          "score": "PENDING"
+        },
+        {
+          "opponent": "O'Fallon Carriel vs. Granite City Coolidge",
+          "score": "PENDING"
+        },
+        {
+          "opponent": "O'Fallon Carriel vs. East St. Louis Lincoln",
+          "score": "PENDING"
+        },
+        {
+          "opponent": "O'Fallon Carriel vs. Smithton",
+          "score": "PENDING"
+        },
+        {
+          "opponent": "O'Fallon Carriel vs. Whiteside",
+          "score": "PENDING"
+        },
+        {
+          "opponent": "O'Fallon Carriel vs. Belleville Central",
+          "score": "PENDING"
+        },
+        {
+          "opponent": "O'Fallon Carriel vs. Joseph Arthur",
+          "score": "PENDING"
+        },
+        {
+          "opponent": "O'Fallon Carriel vs. East St. Louis Clark",
+          "score": "PENDING"
+        }
+      ],
+      "record": {
+        "wins": 3,
+        "losses": 4,
+        "completed": 7
+      }
+    },
+    "Quincy": {
+      "sourceUrl": "https://www.iesa.org/activities/memberStats.asp?SchoolID=487&ActivityCode=BBK&GradeLevel=7",
+      "games": [
+        {
+          "opponent": "Galesburg JHS vs. Quincy",
+          "score": "PENDING"
+        },
+        {
+          "opponent": "Galesburg JHS vs. Quincy",
+          "score": "PENDING"
+        },
+        {
+          "opponent": "Camp Point Central vs. Quincy",
+          "score": "PENDING"
+        },
+        {
+          "opponent": "Springfield Lincoln vs. Quincy",
+          "score": "PENDING"
+        },
+        {
+          "opponent": "Quincy def. Quincy St. Peter",
+          "score": "31-20"
+        },
+        {
+          "opponent": "Macomb vs. Quincy",
+          "score": "PENDING"
+        },
+        {
+          "opponent": "Quincy def. Pleasant Plains",
+          "score": "33-22"
+        },
+        {
+          "opponent": "Springfield Jefferson vs. Quincy",
+          "score": "PENDING"
+        },
+        {
+          "opponent": "Quincy vs. Springfield Franklin",
+          "score": "PENDING"
+        },
+        {
+          "opponent": "Rochester vs. Quincy",
+          "score": "PENDING"
+        },
+        {
+          "opponent": "Quincy def. Pittsfield Pikeland",
+          "score": "42-29"
+        }
+      ],
+      "record": {
+        "wins": 3,
+        "losses": 0,
+        "completed": 3
+      }
+    },
+    "Rockford Flinn": {
+      "sourceUrl": "https://www.iesa.org/activities/memberStats.asp?SchoolID=2145&ActivityCode=BBK&GradeLevel=7",
+      "games": [
+        {
+          "opponent": "Rockford Kennedy def. Rockford Flinn",
+          "score": "50-41"
+        },
+        {
+          "opponent": "Rockford Kennedy vs. Rockford Flinn",
+          "score": "PENDING"
+        },
+        {
+          "opponent": "Rockford RESA vs. Rockford Flinn",
+          "score": "PENDING"
+        },
+        {
+          "opponent": "Rockford Eisenhower def. Rockford Flinn",
+          "score": "55-49"
+        }
+      ],
+      "record": {
+        "wins": 0,
+        "losses": 2,
+        "completed": 2
+      }
+    },
+    "Springfield Franklin": {
+      "sourceUrl": "https://www.iesa.org/activities/memberStats.asp?SchoolID=531&ActivityCode=BBK&GradeLevel=7",
+      "games": [
+        {
+          "opponent": "Springfield Calvary vs. Springfield Franklin",
+          "score": "PENDING"
+        },
+        {
+          "opponent": "Williamsville vs. Springfield Franklin",
+          "score": "PENDING"
+        },
+        {
+          "opponent": "Springfield Lincoln vs. Springfield Franklin",
+          "score": "PENDING"
+        },
+        {
+          "opponent": "Mt. Zion vs. Springfield Franklin",
+          "score": "PENDING"
+        },
+        {
+          "opponent": "Springfield Franklin def. Pleasant Plains",
+          "score": "56-8"
+        },
+        {
+          "opponent": "Springfield Franklin def. Springfield Jefferson",
+          "score": "47-19"
+        },
+        {
+          "opponent": "Quincy vs. Springfield Franklin",
+          "score": "PENDING"
+        },
+        {
+          "opponent": "Springfield Franklin vs. Bloomington JHS",
+          "score": "PENDING"
+        },
+        {
+          "opponent": "Springfield Franklin vs. Jacksonville MS",
+          "score": "PENDING"
+        },
+        {
+          "opponent": "Springfield Franklin vs. Springfield Grant",
+          "score": "PENDING"
+        },
+        {
+          "opponent": "Springfield Franklin vs. Decatur Montessori Academy for Peace",
+          "score": "PENDING"
+        },
+        {
+          "opponent": "Springfield Franklin vs. Rochester",
+          "score": "PENDING"
+        },
+        {
+          "opponent": "Springfield Franklin vs. Springfield Washington",
+          "score": "PENDING"
+        },
+        {
+          "opponent": "Springfield Franklin vs. Springfield Christ the King",
+          "score": "PENDING"
+        },
+        {
+          "opponent": "Springfield Franklin vs. Chatham Glenwood",
+          "score": "PENDING"
+        },
+        {
+          "opponent": "Springfield Blessed Sacrament vs. Springfield Franklin",
+          "score": "PENDING"
+        }
+      ],
+      "record": {
+        "wins": 2,
+        "losses": 0,
+        "completed": 2
+      }
+    },
+    "Ottawa Shepherd": {
+      "sourceUrl": "https://www.iesa.org/activities/memberStats.asp?SchoolID=432&ActivityCode=BBK&GradeLevel=7",
+      "games": [
+        {
+          "opponent": "Spring Valley Kennedy vs. Ottawa Shepherd",
+          "score": "PENDING"
+        },
+        {
+          "opponent": "Ottawa Shepherd def. Mendota Northbrook",
+          "score": "39-22"
+        },
+        {
+          "opponent": "Shorewood Troy def. Ottawa Shepherd",
+          "score": "34-9"
+        },
+        {
+          "opponent": "Ottawa Shepherd def. Wenona Fieldcrest",
+          "score": "34-13"
+        },
+        {
+          "opponent": "Ottawa Shepherd def. Pontiac JHS",
+          "score": "35-26"
+        },
+        {
+          "opponent": "Peru Parkside def. Ottawa Shepherd",
+          "score": "34-18"
+        },
+        {
+          "opponent": "Ottawa Shepherd def. Coal City",
+          "score": "31-23"
+        },
+        {
+          "opponent": "Ottawa Shepherd def. Morris Saratoga",
+          "score": "45-14"
+        },
+        {
+          "opponent": "Ottawa Shepherd def. Channahon",
+          "score": "27-19"
+        },
+        {
+          "opponent": "Ottawa Shepherd def. Ottawa Wallace",
+          "score": "28-11"
+        },
+        {
+          "opponent": "Ottawa Shepherd vs. Streator Northlawn",
+          "score": "PENDING"
+        },
+        {
+          "opponent": "Ottawa Shepherd vs. LaSalle Lincoln",
+          "score": "PENDING"
+        },
+        {
+          "opponent": "Ottawa Shepherd vs. Manlius Bureau Valley JHS",
+          "score": "PENDING"
+        },
+        {
+          "opponent": "Ottawa Shepherd vs. Kankakee JHS",
+          "score": "PENDING"
+        },
+        {
+          "opponent": "Ottawa Shepherd vs. Princeton Logan",
+          "score": "PENDING"
+        },
+        {
+          "opponent": "Ottawa Shepherd vs. Plano",
+          "score": "PENDING"
+        },
+        {
+          "opponent": "Ottawa Shepherd vs. Dwight",
+          "score": "PENDING"
+        },
+        {
+          "opponent": "Ottawa Shepherd vs. Ottawa Marquette",
+          "score": "PENDING"
+        },
+        {
+          "opponent": "Minooka def. Ottawa Shepherd",
+          "score": "40-17"
+        },
+        {
+          "opponent": "Ottawa Shepherd vs. SRC Tournament",
+          "score": "PENDING"
+        },
+        {
+          "opponent": "Ottawa Shepherd vs. SRC Tournament",
+          "score": "PENDING"
+        },
+        {
+          "opponent": "Ottawa Shepherd vs. SRC Tournament",
+          "score": "PENDING"
+        }
+      ],
+      "record": {
+        "wins": 7,
+        "losses": 3,
+        "completed": 10
+      }
+    },
+    "Collinsville": {
+      "sourceUrl": "https://www.iesa.org/activities/memberStats.asp?SchoolID=2078&ActivityCode=BBK&GradeLevel=7",
+      "games": [
+        {
+          "opponent": "Highland MS vs. Collinsville",
+          "score": "PENDING"
+        },
+        {
+          "opponent": "O'Fallon Fulton vs. Collinsville",
+          "score": "PENDING"
+        },
+        {
+          "opponent": "O'Fallon Carriel vs. Collinsville",
+          "score": "PENDING"
+        },
+        {
+          "opponent": "Collinsville def. Alton",
+          "score": "47-35"
+        },
+        {
+          "opponent": "Cahokia Wirth vs. Collinsville",
+          "score": "PENDING"
+        },
+        {
+          "opponent": "St. Jacob Triad vs. Collinsville",
+          "score": "PENDING"
+        },
+        {
+          "opponent": "Edwardsville Liberty vs. Collinsville",
+          "score": "PENDING"
+        }
+      ],
+      "record": {
+        "wins": 1,
+        "losses": 0,
+        "completed": 1
+      }
+    },
+    "Summit Heritage": {
+      "sourceUrl": "https://www.iesa.org/activities/memberStats.asp?SchoolID=553&ActivityCode=BBK&GradeLevel=7",
+      "games": [
+        {
+          "opponent": "Cicero Unity vs. Summit Heritage",
+          "score": "PENDING"
+        },
+        {
+          "opponent": "Bellwood Roosevelt vs. Summit Heritage",
+          "score": "PENDING"
+        },
+        {
+          "opponent": "Summit Heritage vs. Northlake Middlle School",
+          "score": "PENDING"
+        },
+        {
+          "opponent": "Summit Heritage vs. Maywood Irving",
+          "score": "PENDING"
+        },
+        {
+          "opponent": "Summit Heritage vs. Macarthur Middle School",
+          "score": "PENDING"
+        },
+        {
+          "opponent": "Summit Heritage vs. Heritage Middle School (Berwyn)",
+          "score": "PENDING"
+        },
+        {
+          "opponent": "Summit Heritage vs. Julian Middle School",
+          "score": "PENDING"
+        },
+        {
+          "opponent": "Summit Heritage vs. Melrose Park Stevenson",
+          "score": "PENDING"
+        },
+        {
+          "opponent": "Summit Heritage vs. Roosevlet Middle School (River Forest)",
+          "score": "PENDING"
+        },
+        {
+          "opponent": "Summit Heritage vs. Freedom Middle School",
+          "score": "PENDING"
+        },
+        {
+          "opponent": "Summit Heritage vs. Linocln Middle School (Berwyn)",
+          "score": "PENDING"
+        },
+        {
+          "opponent": "Summit Heritage vs. Brooks Middle School",
+          "score": "PENDING"
+        }
+      ],
+      "record": {
+        "wins": 0,
+        "losses": 0,
+        "completed": 0
+      }
+    },
+    "O'Fallon Fulton": {
+      "sourceUrl": "https://www.iesa.org/activities/memberStats.asp?SchoolID=685&ActivityCode=BBK&GradeLevel=7",
+      "games": [
+        {
+          "opponent": "Highland MS def. O'Fallon Fulton",
+          "score": "36-25"
+        },
+        {
+          "opponent": "O'Fallon Fulton def. Maryville Christian",
+          "score": "41-23"
+        },
+        {
+          "opponent": "O'Fallon Fulton def. Pleasant Plains",
+          "score": "39-4"
+        },
+        {
+          "opponent": "O'Fallon Fulton def. Waterloo",
+          "score": "36-24"
+        },
+        {
+          "opponent": "O'Fallon Fulton def. Edwardsville Liberty",
+          "score": "26-25"
+        },
+        {
+          "opponent": "O'Fallon Fulton def. East St. Louis Clark",
+          "score": "34-24"
+        },
+        {
+          "opponent": "O'Fallon Fulton def. Edwardsville Lincoln",
+          "score": "34-27"
+        },
+        {
+          "opponent": "O'Fallon Fulton def. Mascoutah",
+          "score": "36-35"
+        },
+        {
+          "opponent": "O'Fallon Fulton def. Cahokia Wirth",
+          "score": "38-32"
+        },
+        {
+          "opponent": "O'Fallon Fulton vs. St. Boniface",
+          "score": "PENDING"
+        },
+        {
+          "opponent": "O'Fallon Fulton vs. O'Fallon Carriel",
+          "score": "PENDING"
+        },
+        {
+          "opponent": "O'Fallon Fulton vs. Alton",
+          "score": "PENDING"
+        },
+        {
+          "opponent": "O'Fallon Fulton vs. St. Jacob Triad",
+          "score": "PENDING"
+        },
+        {
+          "opponent": "O'Fallon Fulton vs. Collinsville",
+          "score": "PENDING"
+        },
+        {
+          "opponent": "O'Fallon Fulton vs. Madison",
+          "score": "PENDING"
+        },
+        {
+          "opponent": "O'Fallon Fulton vs. Granite City Coolidge",
+          "score": "PENDING"
+        },
+        {
+          "opponent": "O'Fallon Fulton vs. Belleville Whiteside",
+          "score": "PENDING"
+        },
+        {
+          "opponent": "O'Fallon Fulton vs. Joseph A Arthur",
+          "score": "PENDING"
+        },
+        {
+          "opponent": "O'Fallon Fulton vs. St. Clare",
+          "score": "PENDING"
+        },
+        {
+          "opponent": "O'Fallon Fulton vs. Belleville Central",
+          "score": "PENDING"
+        },
+        {
+          "opponent": "O'Fallon Fulton vs. Belleville West",
+          "score": "PENDING"
+        },
+        {
+          "opponent": "O'Fallon Fulton vs. TBD",
+          "score": "PENDING"
+        },
+        {
+          "opponent": "O'Fallon Fulton vs. TBA",
+          "score": "PENDING"
+        }
+      ],
+      "record": {
+        "wins": 8,
+        "losses": 1,
+        "completed": 9
+      }
+    },
+    "Edwardsville Liberty": {
+      "sourceUrl": "https://www.iesa.org/activities/memberStats.asp?SchoolID=1648&ActivityCode=BBK&GradeLevel=7",
+      "games": [
+        {
+          "opponent": "Highland MS vs. Edwardsville Liberty",
+          "score": "PENDING"
+        },
+        {
+          "opponent": "Staunton vs. Edwardsville Liberty",
+          "score": "PENDING"
+        },
+        {
+          "opponent": "O'Fallon Fulton def. Edwardsville Liberty",
+          "score": "26-25"
+        },
+        {
+          "opponent": "Edwardsville Liberty def. O'Fallon Carriel",
+          "score": "40-30"
+        },
+        {
+          "opponent": "Alton vs. Edwardsville Liberty",
+          "score": "PENDING"
+        },
+        {
+          "opponent": "Cahokia Wirth vs. Edwardsville Liberty",
+          "score": "PENDING"
+        },
+        {
+          "opponent": "Edwardsville Liberty def. St. Jacob Triad",
+          "score": "27-24"
+        },
+        {
+          "opponent": "Bethalto Trimpe vs. Edwardsville Liberty",
+          "score": "PENDING"
+        },
+        {
+          "opponent": "Edwardsville Liberty def. Saint Boniface",
+          "score": "47-15"
+        },
+        {
+          "opponent": "Edwardsville Liberty vs. Collinsville",
+          "score": "PENDING"
+        },
+        {
+          "opponent": "Edwardsville Liberty vs. Maryville Christian",
+          "score": "PENDING"
+        },
+        {
+          "opponent": "Edwardsville Liberty vs. Granite City Coolidge",
+          "score": "PENDING"
+        },
+        {
+          "opponent": "Edwardsville Liberty vs. Edwardsville Lincoln",
+          "score": "PENDING"
+        },
+        {
+          "opponent": "Edwardsville Liberty vs. Mascoutah",
+          "score": "PENDING"
+        },
+        {
+          "opponent": "Edwardsville Liberty vs. East St. Louis Clark",
+          "score": "PENDING"
+        },
+        {
+          "opponent": "Edwardsville Liberty vs. Belleville West",
+          "score": "PENDING"
+        },
+        {
+          "opponent": "Edwardsville Liberty vs. Highland Shootout TBA",
+          "score": "PENDING"
+        }
+      ],
+      "record": {
+        "wins": 3,
+        "losses": 1,
         "completed": 4
+      }
+    },
+    "Evanston Nichols": {
+      "sourceUrl": "https://www.iesa.org/activities/memberStats.asp?SchoolID=2549&ActivityCode=BBK&GradeLevel=7",
+      "games": [
+        {
+          "opponent": "Evanston Haven def. Evanston Nichols",
+          "score": "43-34"
+        },
+        {
+          "opponent": "Evanston Haven vs. Evanston Nichols",
+          "score": "PENDING"
+        },
+        {
+          "opponent": "Evanston Chute def. Evanston Nichols",
+          "score": "60-39"
+        },
+        {
+          "opponent": "Evanston Chute vs. Evanston Nichols",
+          "score": "PENDING"
+        }
+      ],
+      "record": {
+        "wins": 0,
+        "losses": 2,
+        "completed": 2
+      }
+    },
+    "Downers Grove Herrick": {
+      "sourceUrl": "https://www.iesa.org/activities/memberStats.asp?SchoolID=2552&ActivityCode=BBK&GradeLevel=7",
+      "games": [
+        {
+          "opponent": "Downers Grove O'Neill vs. Downers Grove Herrick",
+          "score": "PENDING"
+        },
+        {
+          "opponent": "Downers Grove Herrick vs. Lemont Old Quarry",
+          "score": "PENDING"
+        },
+        {
+          "opponent": "Downers Grove Herrick vs. Woodridge Jefferson",
+          "score": "PENDING"
+        },
+        {
+          "opponent": "Downers Grove Herrick vs. Darien Eisenhower",
+          "score": "PENDING"
+        },
+        {
+          "opponent": "Downers Grove Herrick vs. Willowbrook Westview Hills",
+          "score": "PENDING"
+        },
+        {
+          "opponent": "Downers Grove Herrick vs. Willowbrook Westview Hills",
+          "score": "PENDING"
+        },
+        {
+          "opponent": "Downers Grove Herrick vs. Woodridge Jefferson",
+          "score": "PENDING"
+        },
+        {
+          "opponent": "Downers Grove Herrick vs. Downers Grove Lakeview",
+          "score": "PENDING"
+        },
+        {
+          "opponent": "Downers Grove Herrick vs. Bryan Middle School",
+          "score": "PENDING"
+        },
+        {
+          "opponent": "Downers Grove Herrick vs. Darien Eisenhower",
+          "score": "PENDING"
+        },
+        {
+          "opponent": "Downers Grove Herrick vs. Lemont Old Quarry",
+          "score": "PENDING"
+        }
+      ],
+      "record": {
+        "wins": 0,
+        "losses": 0,
+        "completed": 0
+      }
+    },
+    "Barrington Prairie": {
+      "sourceUrl": "https://www.iesa.org/activities/memberStats.asp?SchoolID=25&ActivityCode=BBK&GradeLevel=7",
+      "games": [
+        {
+          "opponent": "Lake Zurich North vs. Barrington Prairie",
+          "score": "PENDING"
+        },
+        {
+          "opponent": "Lake Zurich North vs. Barrington Prairie",
+          "score": "PENDING"
+        },
+        {
+          "opponent": "Barrington Prairie vs. Vernon Hills Hawthorn South",
+          "score": "PENDING"
+        },
+        {
+          "opponent": "Barrington Prairie def. Lake Zurich South",
+          "score": "44-23"
+        },
+        {
+          "opponent": "Barrington Prairie vs. Arlington Heights South",
+          "score": "PENDING"
+        },
+        {
+          "opponent": "Barrington Prairie vs. Barrington Station",
+          "score": "PENDING"
+        },
+        {
+          "opponent": "Barrington Prairie vs. Vernon Hills Hawthorn South",
+          "score": "PENDING"
+        },
+        {
+          "opponent": "Barrington Prairie vs. Lake Zurich South",
+          "score": "PENDING"
+        },
+        {
+          "opponent": "Barrington Prairie vs. Vernon Hills Hawthorn North",
+          "score": "PENDING"
+        },
+        {
+          "opponent": "Barrington Prairie vs. Vernon Hills Hawthorn North",
+          "score": "PENDING"
+        },
+        {
+          "opponent": "Barrington Prairie vs. Arlington Heights Thomas",
+          "score": "PENDING"
+        },
+        {
+          "opponent": "Barrington Prairie vs. Barrington Station",
+          "score": "PENDING"
+        },
+        {
+          "opponent": "Barrington Prairie vs. Wauconda",
+          "score": "PENDING"
+        },
+        {
+          "opponent": "Barrington Prairie vs. Island Lake Matthews",
+          "score": "PENDING"
+        },
+        {
+          "opponent": "Barrington Prairie vs. Wauconda",
+          "score": "PENDING"
+        },
+        {
+          "opponent": "Waterman Indian Creek vs. Barrington Prairie",
+          "score": "PENDING"
+        }
+      ],
+      "record": {
+        "wins": 1,
+        "losses": 0,
+        "completed": 1
       }
     },
     "Springfield Lincoln (Co-op)": {
@@ -6831,202 +4759,286 @@ window.iesaScoreCache = {
         "completed": 4
       }
     },
-    "Sandwich": {
-      "sourceUrl": "https://www.iesa.org/activities/memberStats.asp?SchoolID=509&ActivityCode=BBK&GradeLevel=7",
+    "Rockford RESA": {
+      "sourceUrl": "https://www.iesa.org/activities/memberStats.asp?SchoolID=2147&ActivityCode=BBK&GradeLevel=7",
       "games": [
         {
-          "opponent": "Mendota Northbrook def. Sandwich",
-          "score": "32-31"
-        },
-        {
-          "opponent": "Yorkville vs. Sandwich",
+          "opponent": "Rockford Kennedy vs. Rockford RESA",
           "score": "PENDING"
         },
         {
-          "opponent": "Paw Paw vs. Sandwich",
+          "opponent": "Rockford RESA vs. Rockford Conklin",
           "score": "PENDING"
         },
         {
-          "opponent": "Morris GS vs. Sandwich",
+          "opponent": "Rockford RESA vs. Rockford Lincoln",
           "score": "PENDING"
         },
         {
-          "opponent": "LaSalle Lincoln vs. Sandwich",
+          "opponent": "Rockford RESA vs. Rockford Barbour",
           "score": "PENDING"
         },
         {
-          "opponent": "Waterman Indian Creek vs. Sandwich",
+          "opponent": "Rockford RESA vs. Rockford Montessori",
           "score": "PENDING"
         },
         {
-          "opponent": "Waterman Indian Creek vs. Sandwich",
+          "opponent": "Rockford RESA vs. Rockford Marshall",
           "score": "PENDING"
         },
         {
-          "opponent": "Serena def. Sandwich",
-          "score": "43-19"
+          "opponent": "Rockford RESA vs. Rockford Eisenhower",
+          "score": "PENDING"
+        },
+        {
+          "opponent": "Rockford RESA vs. Rockford Flinn",
+          "score": "PENDING"
+        },
+        {
+          "opponent": "Rockford RESA vs. Rockford Conklin",
+          "score": "PENDING"
+        },
+        {
+          "opponent": "Rockford RESA vs. Rockford Barbour",
+          "score": "PENDING"
+        },
+        {
+          "opponent": "Rockford RESA vs. Rockford Lincoln",
+          "score": "PENDING"
+        },
+        {
+          "opponent": "Rockford RESA vs. Rockford Montessori",
+          "score": "PENDING"
         }
       ],
       "record": {
         "wins": 0,
-        "losses": 2,
-        "completed": 2
-      }
-    },
-    "Alton": {
-      "sourceUrl": "https://www.iesa.org/activities/memberStats.asp?SchoolID=1970&ActivityCode=BBK&GradeLevel=7",
-      "games": [
-        {
-          "opponent": "Highland MS vs. Alton",
-          "score": "PENDING"
-        },
-        {
-          "opponent": "O'Fallon Fulton vs. Alton",
-          "score": "PENDING"
-        },
-        {
-          "opponent": "Alton def. O'Fallon Carriel",
-          "score": "34-29"
-        },
-        {
-          "opponent": "Collinsville def. Alton",
-          "score": "47-35"
-        },
-        {
-          "opponent": "Alton def. Mascoutah",
-          "score": "39-28"
-        },
-        {
-          "opponent": "Alton def. Granite City Coolidge",
-          "score": "48-29"
-        },
-        {
-          "opponent": "Alton def. Venice ES",
-          "score": "48-12"
-        },
-        {
-          "opponent": "Alton def. East St. Louis Younge",
-          "score": "51-22"
-        },
-        {
-          "opponent": "Alton vs. Bethalto Trimpe",
-          "score": "PENDING"
-        },
-        {
-          "opponent": "Alton vs. Edwardsville Liberty",
-          "score": "PENDING"
-        },
-        {
-          "opponent": "Alton vs. St. Jacob Triad",
-          "score": "PENDING"
-        },
-        {
-          "opponent": "Alton vs. Edwardsville Lincoln",
-          "score": "PENDING"
-        },
-        {
-          "opponent": "Alton vs. Belleville West Jr. High",
-          "score": "PENDING"
-        },
-        {
-          "opponent": "Alton vs. Belleville Central",
-          "score": "PENDING"
-        },
-        {
-          "opponent": "Alton vs. East St. Louis Lincoln",
-          "score": "PENDING"
-        },
-        {
-          "opponent": "Alton vs. Cahokia Wirth",
-          "score": "PENDING"
-        }
-      ],
-      "record": {
-        "wins": 5,
-        "losses": 1,
-        "completed": 6
-      }
-    },
-    "Frankfort Summit Hill": {
-      "sourceUrl": "https://www.iesa.org/activities/memberStats.asp?SchoolID=198&ActivityCode=BBK&GradeLevel=7",
-      "games": [
-        {
-          "opponent": "Frankfort Summit Hill def. Matteson Huth",
-          "score": "41-28"
-        },
-        {
-          "opponent": "Frankfort Summit Hill def. Lockport Oak Prairie",
-          "score": "40-22"
-        },
-        {
-          "opponent": "Frankfort Summit Hill def. Kankakee JHS",
-          "score": "45-39"
-        },
-        {
-          "opponent": "Frankfort Summit Hill def. New Lenox Liberty",
-          "score": "42-39"
-        },
-        {
-          "opponent": "Mokena vs. Frankfort Summit Hill",
-          "score": "PENDING"
-        },
-        {
-          "opponent": "Mokena vs. Frankfort Summit Hill",
-          "score": "PENDING"
-        },
-        {
-          "opponent": "Shorewood Troy vs. Frankfort Summit Hill",
-          "score": "PENDING"
-        },
-        {
-          "opponent": "Shorewood Troy vs. Frankfort Summit Hill",
-          "score": "PENDING"
-        },
-        {
-          "opponent": "Lemont Old Quarry vs. Frankfort Summit Hill",
-          "score": "PENDING"
-        },
-        {
-          "opponent": "Frankfort Summit Hill vs. Lemont Old Quarry",
-          "score": "PENDING"
-        },
-        {
-          "opponent": "Homewood Hart vs. Frankfort Summit Hill",
-          "score": "PENDING"
-        },
-        {
-          "opponent": "Frankfort Summit Hill def. Manhattan",
-          "score": "43-10"
-        },
-        {
-          "opponent": "Manhattan vs. Frankfort Summit Hill",
-          "score": "PENDING"
-        },
-        {
-          "opponent": "Frankfort Summit Hill def. Kankakee Bishop McNamara",
-          "score": "26-25"
-        },
-        {
-          "opponent": "Frankfort Summit Hill def. Homer Glen Homer",
-          "score": "38-29"
-        },
-        {
-          "opponent": "New Lenox Martino vs. Frankfort Summit Hill",
-          "score": "PENDING"
-        },
-        {
-          "opponent": "New Lenox Martino vs. Frankfort Summit Hill",
-          "score": "PENDING"
-        },
-        {
-          "opponent": "Frankfort Summit Hill def. Frankfort Hickory Creek",
-          "score": "40-36"
-        }
-      ],
-      "record": {
-        "wins": 8,
         "losses": 0,
-        "completed": 8
+        "completed": 0
+      }
+    },
+    "Phoenix Coolidge": {
+      "sourceUrl": "https://www.iesa.org/activities/memberStats.asp?SchoolID=471&ActivityCode=BBK&GradeLevel=7",
+      "games": [
+        {
+          "opponent": "Phoenix Coolidge def. Blue Island Veterans Memorial",
+          "score": "38-11"
+        },
+        {
+          "opponent": "Phoenix Coolidge def. Crestwood Hale",
+          "score": "41-27"
+        },
+        {
+          "opponent": "Phoenix Coolidge vs. Chicago Horizon Southwest",
+          "score": "PENDING"
+        },
+        {
+          "opponent": "Harvey Brooks def. Phoenix Coolidge",
+          "score": "38-17"
+        },
+        {
+          "opponent": "Phoenix Coolidge vs. Robbins Kellar",
+          "score": "PENDING"
+        },
+        {
+          "opponent": "Phoenix Coolidge vs. Blue Island Kerr",
+          "score": "PENDING"
+        },
+        {
+          "opponent": "Phoenix Coolidge vs. Harvey Brooks",
+          "score": "PENDING"
+        },
+        {
+          "opponent": "Phoenix Coolidge vs. Crestwood Hale",
+          "score": "PENDING"
+        },
+        {
+          "opponent": "Phoenix Coolidge vs. Blue Island Veterans Memorial",
+          "score": "PENDING"
+        },
+        {
+          "opponent": "Phoenix Coolidge vs. Robbins Kellar",
+          "score": "PENDING"
+        },
+        {
+          "opponent": "Phoenix Coolidge vs. Blue Island Kerr",
+          "score": "PENDING"
+        },
+        {
+          "opponent": "Phoenix Coolidge vs. Chicago Horizon Southwest",
+          "score": "PENDING"
+        },
+        {
+          "opponent": "Calumet City Dolton 149 vs. Phoenix Coolidge",
+          "score": "PENDING"
+        },
+        {
+          "opponent": "Calumet City Dolton 149 vs. Phoenix Coolidge",
+          "score": "PENDING"
+        }
+      ],
+      "record": {
+        "wins": 2,
+        "losses": 1,
+        "completed": 3
+      }
+    },
+    "Downers Grove O'Neill": {
+      "sourceUrl": "https://www.iesa.org/activities/memberStats.asp?SchoolID=1020&ActivityCode=BBK&GradeLevel=7",
+      "games": [
+        {
+          "opponent": "Downers Grove O'Neill vs. Darien Eisenhower",
+          "score": "PENDING"
+        },
+        {
+          "opponent": "Downers Grove O'Neill vs. Willowbrook Westview Hills",
+          "score": "PENDING"
+        },
+        {
+          "opponent": "Downers Grove O'Neill vs. Downers Grove Herrick",
+          "score": "PENDING"
+        },
+        {
+          "opponent": "Downers Grove O'Neill vs. Woodridge Jefferson",
+          "score": "PENDING"
+        },
+        {
+          "opponent": "Downers Grove O'Neill vs. Lemont Old Quarry",
+          "score": "PENDING"
+        },
+        {
+          "opponent": "Downers Grove O'Neill vs. Downers Grove Lakeview",
+          "score": "PENDING"
+        },
+        {
+          "opponent": "Downers Grove O'Neill vs. Downers Grove Lakeview",
+          "score": "PENDING"
+        },
+        {
+          "opponent": "Downers Grove O'Neill vs. Willowbrook Westview Hills",
+          "score": "PENDING"
+        },
+        {
+          "opponent": "Downers Grove O'Neill vs. Woodridge Jefferson",
+          "score": "PENDING"
+        },
+        {
+          "opponent": "Downers Grove O'Neill vs. Darien Eisenhower",
+          "score": "PENDING"
+        },
+        {
+          "opponent": "Woodridge Jefferson vs. Downers Grove O'Neill",
+          "score": "PENDING"
+        }
+      ],
+      "record": {
+        "wins": 0,
+        "losses": 0,
+        "completed": 0
+      }
+    },
+    "Champaign Edison": {
+      "sourceUrl": "https://www.iesa.org/activities/memberStats.asp?SchoolID=100&ActivityCode=BBK&GradeLevel=7",
+      "games": [
+        {
+          "opponent": "St. Joseph vs. Champaign Edison",
+          "score": "PENDING"
+        },
+        {
+          "opponent": "Mattoon vs. Champaign Edison",
+          "score": "PENDING"
+        },
+        {
+          "opponent": "Rantoul Eater vs. Champaign Edison",
+          "score": "PENDING"
+        },
+        {
+          "opponent": "Rantoul Eater vs. Champaign Edison",
+          "score": "PENDING"
+        },
+        {
+          "opponent": "Danville North Ridge vs. Champaign Edison",
+          "score": "PENDING"
+        },
+        {
+          "opponent": "Decatur Dennis vs. Champaign Edison",
+          "score": "PENDING"
+        },
+        {
+          "opponent": "Danville North Ridge vs. Champaign Edison",
+          "score": "PENDING"
+        },
+        {
+          "opponent": "Monticello vs. Champaign Edison",
+          "score": "PENDING"
+        },
+        {
+          "opponent": "Champaign Edison def. Normal Parkside",
+          "score": "55-38"
+        }
+      ],
+      "record": {
+        "wins": 1,
+        "losses": 0,
+        "completed": 1
+      }
+    },
+    "Bellwood Roosevelt": {
+      "sourceUrl": "https://www.iesa.org/activities/memberStats.asp?SchoolID=1015&ActivityCode=BBK&GradeLevel=7",
+      "games": [
+        {
+          "opponent": "Cicero Unity vs. Bellwood Roosevelt",
+          "score": "PENDING"
+        },
+        {
+          "opponent": "Bellwood Roosevelt vs. Summit Heritage",
+          "score": "PENDING"
+        },
+        {
+          "opponent": "Bellwood Roosevelt vs. Melrose Park Stevenson",
+          "score": "PENDING"
+        },
+        {
+          "opponent": "Bellwood Roosevelt vs. Freedom-Berwyn (B)",
+          "score": "PENDING"
+        },
+        {
+          "opponent": "Bellwood Roosevelt vs. MacArthur-Berkeley (B)",
+          "score": "PENDING"
+        },
+        {
+          "opponent": "Bellwood Roosevelt vs. Lincoln Berwyn (B)",
+          "score": "PENDING"
+        },
+        {
+          "opponent": "Bellwood Roosevelt vs. Maywood Irving",
+          "score": "PENDING"
+        },
+        {
+          "opponent": "Bellwood Roosevelt vs. Roosevelt River Forest (B)",
+          "score": "PENDING"
+        },
+        {
+          "opponent": "Bellwood Roosevelt vs. Northlake (B)",
+          "score": "PENDING"
+        },
+        {
+          "opponent": "Bellwood Roosevelt vs. Heritage Berwyn (B)",
+          "score": "PENDING"
+        },
+        {
+          "opponent": "Bellwood Roosevelt vs. Brooks Oak Park (B)",
+          "score": "PENDING"
+        },
+        {
+          "opponent": "Bellwood Roosevelt vs. Julian Oak Park (B)",
+          "score": "PENDING"
+        }
+      ],
+      "record": {
+        "wins": 0,
+        "losses": 0,
+        "completed": 0
       }
     },
     "Homewood Hart": {
@@ -7061,8 +5073,8 @@ window.iesaScoreCache = {
           "score": "44-24"
         },
         {
-          "opponent": "Homewood Hart vs. Flossmoor Parker",
-          "score": "PENDING"
+          "opponent": "Flossmoor Parker def. Homewood Hart",
+          "score": "43-25"
         },
         {
           "opponent": "Homewood Hart vs. Park Forest Michelle Obama STA",
@@ -7103,8 +5115,1302 @@ window.iesaScoreCache = {
       ],
       "record": {
         "wins": 3,
+        "losses": 4,
+        "completed": 7
+      }
+    },
+    "Channahon": {
+      "sourceUrl": "https://www.iesa.org/activities/memberStats.asp?SchoolID=106&ActivityCode=BBK&GradeLevel=7",
+      "games": [
+        {
+          "opponent": "Channahon def. Lockport Kelvin Grove",
+          "score": "36-16"
+        },
+        {
+          "opponent": "Channahon def. Lockport Kelvin Grove",
+          "score": "41-10"
+        },
+        {
+          "opponent": "Braidwood Reed-Custer vs. Channahon",
+          "score": "PENDING"
+        },
+        {
+          "opponent": "Beecher vs. Channahon",
+          "score": "PENDING"
+        },
+        {
+          "opponent": "Ottawa Shepherd def. Channahon",
+          "score": "27-19"
+        },
+        {
+          "opponent": "Seneca vs. Channahon",
+          "score": "PENDING"
+        },
+        {
+          "opponent": "Lockport Oak Prairie def. Channahon",
+          "score": "35-25"
+        },
+        {
+          "opponent": "Morris GS vs. Channahon",
+          "score": "PENDING"
+        },
+        {
+          "opponent": "Minooka vs. Channahon",
+          "score": "PENDING"
+        },
+        {
+          "opponent": "Channahon def. Peotone",
+          "score": "43-19"
+        },
+        {
+          "opponent": "Wilmington vs. Channahon",
+          "score": "PENDING"
+        },
+        {
+          "opponent": "Manhattan vs. Channahon",
+          "score": "PENDING"
+        },
+        {
+          "opponent": "Manteno def. Channahon",
+          "score": "35-22"
+        },
+        {
+          "opponent": "Plano def. Channahon",
+          "score": "33-28"
+        }
+      ],
+      "record": {
+        "wins": 3,
+        "losses": 4,
+        "completed": 7
+      }
+    },
+    "Flossmoor Parker": {
+      "sourceUrl": "https://www.iesa.org/activities/memberStats.asp?SchoolID=1742&ActivityCode=BBK&GradeLevel=7",
+      "games": [
+        {
+          "opponent": "Flossmoor Parker def. Matteson Huth",
+          "score": "75-24"
+        },
+        {
+          "opponent": "Matteson Huth vs. Flossmoor Parker",
+          "score": "PENDING"
+        },
+        {
+          "opponent": "Flossmoor Parker def. Homewood Hart",
+          "score": "43-25"
+        },
+        {
+          "opponent": "Homewood Hart vs. Flossmoor Parker",
+          "score": "PENDING"
+        },
+        {
+          "opponent": "Flossmoor Parker def. Steger Columbia",
+          "score": "51-19"
+        },
+        {
+          "opponent": "University Park Crete Monee def. Flossmoor Parker",
+          "score": "29-27"
+        },
+        {
+          "opponent": "Flossmoor Parker def. Lansing Memorial",
+          "score": "23-14"
+        },
+        {
+          "opponent": "Flossmoor Parker def. Chicago Heights MS",
+          "score": "63-24"
+        },
+        {
+          "opponent": "Flossmoor Parker vs. Matteson Colin Powell",
+          "score": "PENDING"
+        },
+        {
+          "opponent": "Flossmoor Parker vs. Burr Ridge MS",
+          "score": "PENDING"
+        },
+        {
+          "opponent": "Flossmoor Parker vs. Steger Columbia",
+          "score": "PENDING"
+        },
+        {
+          "opponent": "Flossmoor Parker vs. University Park Crete Monee",
+          "score": "PENDING"
+        },
+        {
+          "opponent": "Flossmoor Parker vs. Park Forest Michelle Obama STA",
+          "score": "PENDING"
+        },
+        {
+          "opponent": "Flossmoor Parker vs. Chicago Heights MS",
+          "score": "PENDING"
+        },
+        {
+          "opponent": "Flossmoor Parker vs. Glenwood Brookwood",
+          "score": "PENDING"
+        },
+        {
+          "opponent": "Flossmoor Parker def. Bolingbrook Brooks",
+          "score": "41-13"
+        }
+      ],
+      "record": {
+        "wins": 6,
+        "losses": 1,
+        "completed": 7
+      }
+    },
+    "Woodridge Jefferson": {
+      "sourceUrl": "https://www.iesa.org/activities/memberStats.asp?SchoolID=979&ActivityCode=BBK&GradeLevel=7",
+      "games": [
+        {
+          "opponent": "Bolingbrook Humphrey def. Woodridge Jefferson",
+          "score": "43-34"
+        },
+        {
+          "opponent": "Romeoville Lukancic vs. Woodridge Jefferson",
+          "score": "PENDING"
+        },
+        {
+          "opponent": "Downers Grove O'Neill vs. Woodridge Jefferson",
+          "score": "PENDING"
+        },
+        {
+          "opponent": "Downers Grove O'Neill vs. Woodridge Jefferson",
+          "score": "PENDING"
+        },
+        {
+          "opponent": "Minooka def. Woodridge Jefferson",
+          "score": "37-25"
+        },
+        {
+          "opponent": "Downers Grove Herrick vs. Woodridge Jefferson",
+          "score": "PENDING"
+        },
+        {
+          "opponent": "Downers Grove Herrick vs. Woodridge Jefferson",
+          "score": "PENDING"
+        },
+        {
+          "opponent": "Lemont Old Quarry vs. Woodridge Jefferson",
+          "score": "PENDING"
+        },
+        {
+          "opponent": "Lemont Old Quarry vs. Woodridge Jefferson",
+          "score": "PENDING"
+        },
+        {
+          "opponent": "Bolingbrook Jane Addams def. Woodridge Jefferson",
+          "score": "35-33"
+        },
+        {
+          "opponent": "Woodridge Jefferson vs. Willowbrook Westview Hills",
+          "score": "PENDING"
+        },
+        {
+          "opponent": "Woodridge Jefferson vs. Downers Grove Lakeview",
+          "score": "PENDING"
+        },
+        {
+          "opponent": "Woodridge Jefferson vs. Bolingbrook Brooks",
+          "score": "PENDING"
+        },
+        {
+          "opponent": "Woodridge Jefferson vs. Darien Eisenhower",
+          "score": "PENDING"
+        },
+        {
+          "opponent": "Woodridge Jefferson vs. Downers Grove O'Neill",
+          "score": "PENDING"
+        }
+      ],
+      "record": {
+        "wins": 0,
         "losses": 3,
+        "completed": 3
+      }
+    },
+    "Park Forest Michelle Obama STA": {
+      "sourceUrl": "https://www.iesa.org/activities/memberStats.asp?SchoolID=1700&ActivityCode=BBK&GradeLevel=7",
+      "games": [
+        {
+          "opponent": "Park Forest Michelle Obama STA def. Matteson Huth",
+          "score": "79-29"
+        },
+        {
+          "opponent": "Matteson Huth vs. Park Forest Michelle Obama STA",
+          "score": "PENDING"
+        },
+        {
+          "opponent": "Glenwood Brookwood vs. Park Forest Michelle Obama STA",
+          "score": "PENDING"
+        },
+        {
+          "opponent": "Glenwood Brookwood vs. Park Forest Michelle Obama STA",
+          "score": "PENDING"
+        },
+        {
+          "opponent": "Homewood Hart vs. Park Forest Michelle Obama STA",
+          "score": "PENDING"
+        },
+        {
+          "opponent": "Flossmoor Parker vs. Park Forest Michelle Obama STA",
+          "score": "PENDING"
+        },
+        {
+          "opponent": "Lansing Memorial vs. Park Forest Michelle Obama STA",
+          "score": "PENDING"
+        },
+        {
+          "opponent": "Park Forest Michelle Obama STA def. Chicago Heights MS",
+          "score": "55-15"
+        },
+        {
+          "opponent": "Chicago Heights MS vs. Park Forest Michelle Obama STA",
+          "score": "PENDING"
+        },
+        {
+          "opponent": "Park Forest Michelle Obama STA def. Steger Columbia",
+          "score": "68-9"
+        },
+        {
+          "opponent": "Park Forest Michelle Obama STA def. Matteson Colin Powell",
+          "score": "48-26"
+        },
+        {
+          "opponent": "Markham Prairie-Hills vs. Park Forest Michelle Obama STA",
+          "score": "PENDING"
+        },
+        {
+          "opponent": "Markham Prairie-Hills vs. Park Forest Michelle Obama STA",
+          "score": "PENDING"
+        }
+      ],
+      "record": {
+        "wins": 4,
+        "losses": 0,
+        "completed": 4
+      }
+    },
+    "Steger Columbia": {
+      "sourceUrl": "https://www.iesa.org/activities/memberStats.asp?SchoolID=1822&ActivityCode=BBK&GradeLevel=7",
+      "games": [
+        {
+          "opponent": "Matteson Huth vs. Steger Columbia",
+          "score": "PENDING"
+        },
+        {
+          "opponent": "Glenwood Brookwood vs. Steger Columbia",
+          "score": "PENDING"
+        },
+        {
+          "opponent": "Homewood Hart def. Steger Columbia",
+          "score": "44-24"
+        },
+        {
+          "opponent": "Flossmoor Parker def. Steger Columbia",
+          "score": "51-19"
+        },
+        {
+          "opponent": "Flossmoor Parker vs. Steger Columbia",
+          "score": "PENDING"
+        },
+        {
+          "opponent": "Lansing Memorial def. Steger Columbia",
+          "score": "28-18"
+        },
+        {
+          "opponent": "Lansing Memorial vs. Steger Columbia",
+          "score": "PENDING"
+        },
+        {
+          "opponent": "Chicago Heights MS def. Steger Columbia",
+          "score": "45-29"
+        },
+        {
+          "opponent": "Chicago Heights MS vs. Steger Columbia",
+          "score": "PENDING"
+        },
+        {
+          "opponent": "Matteson Colin Powell def. Steger Columbia",
+          "score": "48-15"
+        },
+        {
+          "opponent": "Park Forest Michelle Obama STA def. Steger Columbia",
+          "score": "68-9"
+        }
+      ],
+      "record": {
+        "wins": 0,
+        "losses": 6,
         "completed": 6
+      }
+    },
+    "Rockford Lincoln": {
+      "sourceUrl": "https://www.iesa.org/activities/memberStats.asp?SchoolID=2146&ActivityCode=BBK&GradeLevel=7",
+      "games": [
+        {
+          "opponent": "Rockford Kennedy def. Rockford Lincoln",
+          "score": "60-24"
+        },
+        {
+          "opponent": "Rockford RESA vs. Rockford Lincoln",
+          "score": "PENDING"
+        },
+        {
+          "opponent": "Rockford RESA vs. Rockford Lincoln",
+          "score": "PENDING"
+        }
+      ],
+      "record": {
+        "wins": 0,
+        "losses": 1,
+        "completed": 1
+      }
+    },
+    "Willowbrook Westview Hills": {
+      "sourceUrl": "https://www.iesa.org/activities/memberStats.asp?SchoolID=120&ActivityCode=BBK&GradeLevel=7",
+      "games": [
+        {
+          "opponent": "Downers Grove O'Neill vs. Willowbrook Westview Hills",
+          "score": "PENDING"
+        },
+        {
+          "opponent": "Downers Grove O'Neill vs. Willowbrook Westview Hills",
+          "score": "PENDING"
+        },
+        {
+          "opponent": "Downers Grove Herrick vs. Willowbrook Westview Hills",
+          "score": "PENDING"
+        },
+        {
+          "opponent": "Downers Grove Herrick vs. Willowbrook Westview Hills",
+          "score": "PENDING"
+        },
+        {
+          "opponent": "Lemont Old Quarry vs. Willowbrook Westview Hills",
+          "score": "PENDING"
+        },
+        {
+          "opponent": "Lemont Old Quarry vs. Willowbrook Westview Hills",
+          "score": "PENDING"
+        },
+        {
+          "opponent": "Woodridge Jefferson vs. Willowbrook Westview Hills",
+          "score": "PENDING"
+        }
+      ],
+      "record": {
+        "wins": 0,
+        "losses": 0,
+        "completed": 0
+      }
+    },
+    "Kankakee JHS": {
+      "sourceUrl": "https://www.iesa.org/activities/memberStats.asp?SchoolID=267&ActivityCode=BBK&GradeLevel=7",
+      "games": [
+        {
+          "opponent": "Ottawa Shepherd vs. Kankakee JHS",
+          "score": "PENDING"
+        },
+        {
+          "opponent": "Rantoul Eater vs. Kankakee JHS",
+          "score": "PENDING"
+        },
+        {
+          "opponent": "Minooka vs. Kankakee JHS",
+          "score": "PENDING"
+        },
+        {
+          "opponent": "Frankfort Summit Hill def. Kankakee JHS",
+          "score": "45-39"
+        },
+        {
+          "opponent": "Hopkins Park Lorenzo Smith vs. Kankakee JHS",
+          "score": "PENDING"
+        },
+        {
+          "opponent": "Manteno vs. Kankakee JHS",
+          "score": "PENDING"
+        },
+        {
+          "opponent": "Pontiac JHS vs. Kankakee JHS",
+          "score": "PENDING"
+        },
+        {
+          "opponent": "Kankakee JHS def. Forrest Prairie Central",
+          "score": "38-37"
+        },
+        {
+          "opponent": "Chicago Heights MS vs. Kankakee JHS",
+          "score": "PENDING"
+        },
+        {
+          "opponent": "Chicago Heights MS vs. Kankakee JHS",
+          "score": "PENDING"
+        },
+        {
+          "opponent": "Manhattan vs. Kankakee JHS",
+          "score": "PENDING"
+        },
+        {
+          "opponent": "Danville North Ridge vs. Kankakee JHS",
+          "score": "PENDING"
+        },
+        {
+          "opponent": "Markham Prairie-Hills vs. Kankakee JHS",
+          "score": "PENDING"
+        },
+        {
+          "opponent": "Markham Prairie-Hills vs. Kankakee JHS",
+          "score": "PENDING"
+        }
+      ],
+      "record": {
+        "wins": 1,
+        "losses": 1,
+        "completed": 2
+      }
+    },
+    "Washington Central": {
+      "sourceUrl": "https://www.iesa.org/activities/memberStats.asp?SchoolID=586&ActivityCode=BBK&GradeLevel=7",
+      "games": [
+        {
+          "opponent": "East Peoria Central vs. Washington Central",
+          "score": "PENDING"
+        },
+        {
+          "opponent": "Mackinaw Dee-Mack vs. Washington Central",
+          "score": "PENDING"
+        },
+        {
+          "opponent": "Eureka vs. Washington Central",
+          "score": "PENDING"
+        },
+        {
+          "opponent": "Normal Chiddix vs. Washington Central",
+          "score": "PENDING"
+        },
+        {
+          "opponent": "Washington MS vs. Washington Central",
+          "score": "PENDING"
+        },
+        {
+          "opponent": "Peoria St. Philomena vs. Washington Central",
+          "score": "PENDING"
+        },
+        {
+          "opponent": "Pekin Broadmoor vs. Washington Central",
+          "score": "PENDING"
+        },
+        {
+          "opponent": "Bloomington Evans vs. Washington Central",
+          "score": "PENDING"
+        },
+        {
+          "opponent": "Pekin Edison vs. Washington Central",
+          "score": "PENDING"
+        },
+        {
+          "opponent": "Washington Beverly Manor vs. Washington Central",
+          "score": "PENDING"
+        },
+        {
+          "opponent": "Germantown Hills vs. Washington Central",
+          "score": "PENDING"
+        },
+        {
+          "opponent": "Morton JHS vs. Washington Central",
+          "score": "PENDING"
+        },
+        {
+          "opponent": "Canton Ingersoll vs. Washington Central",
+          "score": "PENDING"
+        },
+        {
+          "opponent": "Dunlap Valley MS vs. Washington Central",
+          "score": "PENDING"
+        }
+      ],
+      "record": {
+        "wins": 0,
+        "losses": 0,
+        "completed": 0
+      }
+    },
+    "Chicago Heights MS": {
+      "sourceUrl": "https://www.iesa.org/activities/memberStats.asp?SchoolID=2479&ActivityCode=BBK&GradeLevel=7",
+      "games": [
+        {
+          "opponent": "Matteson Huth vs. Chicago Heights MS",
+          "score": "PENDING"
+        },
+        {
+          "opponent": "Glenwood Brookwood vs. Chicago Heights MS",
+          "score": "PENDING"
+        },
+        {
+          "opponent": "Glenwood Brookwood vs. Chicago Heights MS",
+          "score": "PENDING"
+        },
+        {
+          "opponent": "Flossmoor Parker def. Chicago Heights MS",
+          "score": "63-24"
+        },
+        {
+          "opponent": "Flossmoor Parker vs. Chicago Heights MS",
+          "score": "PENDING"
+        },
+        {
+          "opponent": "Lansing Memorial vs. Chicago Heights MS",
+          "score": "PENDING"
+        },
+        {
+          "opponent": "Park Forest Michelle Obama STA def. Chicago Heights MS",
+          "score": "55-15"
+        },
+        {
+          "opponent": "Matteson Colin Powell def. Chicago Heights MS",
+          "score": "35-19"
+        },
+        {
+          "opponent": "Chicago Heights MS vs. Kankakee JHS",
+          "score": "PENDING"
+        },
+        {
+          "opponent": "Chicago Heights MS def. Steger Columbia",
+          "score": "45-29"
+        },
+        {
+          "opponent": "Chicago Heights MS vs. University Park Crete Monee",
+          "score": "PENDING"
+        },
+        {
+          "opponent": "Chicago Heights MS vs. Markham Prairie-Hills",
+          "score": "PENDING"
+        },
+        {
+          "opponent": "Chicago Heights MS vs. Kankakee JHS",
+          "score": "PENDING"
+        },
+        {
+          "opponent": "Chicago Heights MS vs. Park Forest Michelle Obama STA",
+          "score": "PENDING"
+        },
+        {
+          "opponent": "Chicago Heights MS vs. Matteson Colin Powell",
+          "score": "PENDING"
+        },
+        {
+          "opponent": "Chicago Heights MS vs. Steger Columbia",
+          "score": "PENDING"
+        },
+        {
+          "opponent": "Chicago Heights MS vs. Homewood Hart",
+          "score": "PENDING"
+        },
+        {
+          "opponent": "Chicago Heights MS def. South Holland McKinley",
+          "score": "31-30"
+        },
+        {
+          "opponent": "Homewood Hart vs. Chicago Heights MS",
+          "score": "PENDING"
+        }
+      ],
+      "record": {
+        "wins": 2,
+        "losses": 3,
+        "completed": 5
+      }
+    },
+    "Shorewood Troy": {
+      "sourceUrl": "https://www.iesa.org/activities/memberStats.asp?SchoolID=517&ActivityCode=BBK&GradeLevel=7",
+      "games": [
+        {
+          "opponent": "Shorewood Troy def. Ottawa Shepherd",
+          "score": "34-9"
+        },
+        {
+          "opponent": "Morris GS vs. Shorewood Troy",
+          "score": "PENDING"
+        },
+        {
+          "opponent": "Minooka vs. Shorewood Troy",
+          "score": "PENDING"
+        },
+        {
+          "opponent": "New Lenox Liberty vs. Shorewood Troy",
+          "score": "PENDING"
+        },
+        {
+          "opponent": "New Lenox Liberty vs. Shorewood Troy",
+          "score": "PENDING"
+        },
+        {
+          "opponent": "Mokena vs. Shorewood Troy",
+          "score": "PENDING"
+        },
+        {
+          "opponent": "Mokena vs. Shorewood Troy",
+          "score": "PENDING"
+        },
+        {
+          "opponent": "Shorewood Troy vs. @ Joliet West 1",
+          "score": "PENDING"
+        },
+        {
+          "opponent": "Shorewood Troy vs. @ Joliet West 2",
+          "score": "PENDING"
+        },
+        {
+          "opponent": "Shorewood Troy vs. @ Joliet West 3",
+          "score": "PENDING"
+        },
+        {
+          "opponent": "Shorewood Troy vs. @ Joliet West 4",
+          "score": "PENDING"
+        },
+        {
+          "opponent": "Shorewood Troy vs. Frankfort Hickory Creek",
+          "score": "PENDING"
+        },
+        {
+          "opponent": "Shorewood Troy vs. Homer Glen Homer",
+          "score": "PENDING"
+        },
+        {
+          "opponent": "Shorewood Troy vs. Manhattan",
+          "score": "PENDING"
+        },
+        {
+          "opponent": "Shorewood Troy vs. New Lenox Martino",
+          "score": "PENDING"
+        },
+        {
+          "opponent": "Shorewood Troy vs. Frankfort Summit Hill",
+          "score": "PENDING"
+        },
+        {
+          "opponent": "Shorewood Troy vs. @ St Rays Tournament 1",
+          "score": "PENDING"
+        },
+        {
+          "opponent": "Shorewood Troy vs. @ St Rays Tournament 2",
+          "score": "PENDING"
+        },
+        {
+          "opponent": "Shorewood Troy vs. @ St Rays Tournament 3",
+          "score": "PENDING"
+        },
+        {
+          "opponent": "Shorewood Troy vs. Frankfort Hickory Creek",
+          "score": "PENDING"
+        },
+        {
+          "opponent": "Shorewood Troy vs. Homer Glen Homer",
+          "score": "PENDING"
+        },
+        {
+          "opponent": "Shorewood Troy vs. Manhattan",
+          "score": "PENDING"
+        },
+        {
+          "opponent": "Shorewood Troy vs. New Lenox Martino",
+          "score": "PENDING"
+        },
+        {
+          "opponent": "Shorewood Troy vs. Frankfort Summit Hill",
+          "score": "PENDING"
+        }
+      ],
+      "record": {
+        "wins": 1,
+        "losses": 0,
+        "completed": 1
+      }
+    },
+    "Granite City Coolidge": {
+      "sourceUrl": "https://www.iesa.org/activities/memberStats.asp?SchoolID=2025&ActivityCode=BBK&GradeLevel=7",
+      "games": [
+        {
+          "opponent": "Highland MS vs. Granite City Coolidge",
+          "score": "PENDING"
+        },
+        {
+          "opponent": "O'Fallon Fulton vs. Granite City Coolidge",
+          "score": "PENDING"
+        },
+        {
+          "opponent": "O'Fallon Carriel vs. Granite City Coolidge",
+          "score": "PENDING"
+        },
+        {
+          "opponent": "Alton def. Granite City Coolidge",
+          "score": "48-29"
+        },
+        {
+          "opponent": "Venice ES vs. Granite City Coolidge",
+          "score": "PENDING"
+        },
+        {
+          "opponent": "St. Jacob Triad vs. Granite City Coolidge",
+          "score": "PENDING"
+        },
+        {
+          "opponent": "Edwardsville Liberty vs. Granite City Coolidge",
+          "score": "PENDING"
+        },
+        {
+          "opponent": "Jerseyville Community vs. Granite City Coolidge",
+          "score": "PENDING"
+        },
+        {
+          "opponent": "East Alton MS vs. Granite City Coolidge",
+          "score": "PENDING"
+        }
+      ],
+      "record": {
+        "wins": 0,
+        "losses": 1,
+        "completed": 1
+      }
+    },
+    "Champaign Jefferson": {
+      "sourceUrl": "https://www.iesa.org/activities/memberStats.asp?SchoolID=103&ActivityCode=BBK&GradeLevel=7",
+      "games": [
+        {
+          "opponent": "Mattoon vs. Champaign Jefferson",
+          "score": "PENDING"
+        },
+        {
+          "opponent": "Rantoul Eater vs. Champaign Jefferson",
+          "score": "PENDING"
+        },
+        {
+          "opponent": "Rantoul Eater vs. Champaign Jefferson",
+          "score": "PENDING"
+        },
+        {
+          "opponent": "Danville North Ridge vs. Champaign Jefferson",
+          "score": "PENDING"
+        },
+        {
+          "opponent": "Danville North Ridge vs. Champaign Jefferson",
+          "score": "PENDING"
+        }
+      ],
+      "record": {
+        "wins": 0,
+        "losses": 0,
+        "completed": 0
+      }
+    },
+    "Canton Ingersoll": {
+      "sourceUrl": "https://www.iesa.org/activities/memberStats.asp?SchoolID=89&ActivityCode=BBK&GradeLevel=7",
+      "games": [
+        {
+          "opponent": "East Peoria Central vs. Canton Ingersoll",
+          "score": "PENDING"
+        },
+        {
+          "opponent": "Farmington Central def. Canton Ingersoll",
+          "score": "40-38"
+        },
+        {
+          "opponent": "Galesburg JHS vs. Canton Ingersoll",
+          "score": "PENDING"
+        },
+        {
+          "opponent": "Canton Ingersoll def. Rushville Schuyler Industry",
+          "score": "37-24"
+        },
+        {
+          "opponent": "Washington MS def. Canton Ingersoll",
+          "score": "44-28"
+        },
+        {
+          "opponent": "Canton Ingersoll def. Elmwood",
+          "score": "38-31"
+        },
+        {
+          "opponent": "Macomb vs. Canton Ingersoll",
+          "score": "PENDING"
+        },
+        {
+          "opponent": "Pekin Broadmoor vs. Canton Ingersoll",
+          "score": "PENDING"
+        },
+        {
+          "opponent": "Canton Ingersoll def. Pekin Edison",
+          "score": "42-12"
+        },
+        {
+          "opponent": "Canton Ingersoll def. Monmouth-Roseville JHS",
+          "score": "28-21"
+        },
+        {
+          "opponent": "Germantown Hills def. Canton Ingersoll",
+          "score": "43-17"
+        },
+        {
+          "opponent": "Canton Ingersoll def. Lewistown JHS",
+          "score": "37-14"
+        },
+        {
+          "opponent": "Canton Ingersoll vs. Glasford Illini Bluffs",
+          "score": "PENDING"
+        },
+        {
+          "opponent": "Canton Ingersoll vs. Dunlap MS",
+          "score": "PENDING"
+        },
+        {
+          "opponent": "Canton Ingersoll vs. Dunlap Valley MS",
+          "score": "PENDING"
+        },
+        {
+          "opponent": "Canton Ingersoll vs. Morton JHS",
+          "score": "PENDING"
+        },
+        {
+          "opponent": "Canton Ingersoll vs. Washington Central",
+          "score": "PENDING"
+        },
+        {
+          "opponent": "Canton Ingersoll def. Hamilton ES",
+          "score": "40-20"
+        },
+        {
+          "opponent": "Pittsfield Pikeland def. Canton Ingersoll",
+          "score": "49-42"
+        },
+        {
+          "opponent": "Peoria Limestone Walters vs. Canton Ingersoll",
+          "score": "PENDING"
+        }
+      ],
+      "record": {
+        "wins": 6,
+        "losses": 4,
+        "completed": 10
+      }
+    },
+    "Highland MS": {
+      "sourceUrl": "https://www.iesa.org/activities/memberStats.asp?SchoolID=2415&ActivityCode=BBK&GradeLevel=7",
+      "games": [
+        {
+          "opponent": "Highland MS def. Staunton",
+          "score": "37-25"
+        },
+        {
+          "opponent": "Highland MS vs. Centralia",
+          "score": "PENDING"
+        },
+        {
+          "opponent": "Highland MS vs. Triad Shootout",
+          "score": "PENDING"
+        },
+        {
+          "opponent": "Highland MS def. O'Fallon Fulton",
+          "score": "36-25"
+        },
+        {
+          "opponent": "Highland MS vs. St. Jacob Triad",
+          "score": "PENDING"
+        },
+        {
+          "opponent": "Highland MS vs. Summersville Shootout vs. TBA",
+          "score": "PENDING"
+        },
+        {
+          "opponent": "Highland MS vs. Collinsville",
+          "score": "PENDING"
+        },
+        {
+          "opponent": "Highland MS vs. Granite City Coolidge",
+          "score": "PENDING"
+        },
+        {
+          "opponent": "Highland MS vs. Wesclin",
+          "score": "PENDING"
+        },
+        {
+          "opponent": "Highland MS vs. Alton",
+          "score": "PENDING"
+        },
+        {
+          "opponent": "Highland MS vs. Edwardsville Liberty",
+          "score": "PENDING"
+        },
+        {
+          "opponent": "Highland MS vs. Highland Shootout vs. TBA",
+          "score": "PENDING"
+        },
+        {
+          "opponent": "Highland MS vs. Bethalto Trimpe",
+          "score": "PENDING"
+        },
+        {
+          "opponent": "Highland MS vs. Edwardsville Lincoln",
+          "score": "PENDING"
+        },
+        {
+          "opponent": "Highland MS vs. Mascoutah",
+          "score": "PENDING"
+        },
+        {
+          "opponent": "Highland MS vs. Waterloo",
+          "score": "PENDING"
+        },
+        {
+          "opponent": "Highland MS vs. O'Fallon Carriel",
+          "score": "PENDING"
+        },
+        {
+          "opponent": "Highland MS vs. St. Jacob Triad",
+          "score": "PENDING"
+        },
+        {
+          "opponent": "Highland MS vs. Rochester",
+          "score": "PENDING"
+        },
+        {
+          "opponent": "Highland MS vs. Maryville Christian",
+          "score": "PENDING"
+        },
+        {
+          "opponent": "Highland MS vs. Aviston",
+          "score": "PENDING"
+        },
+        {
+          "opponent": "Highland MS vs. Carlyle Jr. High",
+          "score": "PENDING"
+        }
+      ],
+      "record": {
+        "wins": 2,
+        "losses": 0,
+        "completed": 2
+      }
+    },
+    "Mokena": {
+      "sourceUrl": "https://www.iesa.org/activities/memberStats.asp?SchoolID=367&ActivityCode=BBK&GradeLevel=7",
+      "games": [
+        {
+          "opponent": "Matteson Huth vs. Mokena",
+          "score": "PENDING"
+        },
+        {
+          "opponent": "Lockport Oak Prairie def. Mokena",
+          "score": "32-29"
+        },
+        {
+          "opponent": "Mokena def. Minooka",
+          "score": "40-24"
+        },
+        {
+          "opponent": "Mokena def. New Lenox Liberty",
+          "score": "35-33"
+        },
+        {
+          "opponent": "New Lenox Liberty vs. Mokena",
+          "score": "PENDING"
+        },
+        {
+          "opponent": "Mokena def. New Lenox Martino",
+          "score": "41-26"
+        },
+        {
+          "opponent": "Mokena def. Homer Glen Homer",
+          "score": "37-26"
+        },
+        {
+          "opponent": "Mokena def. Manhattan",
+          "score": "41-32"
+        },
+        {
+          "opponent": "Mokena vs. Frankfort Hickory Creek",
+          "score": "PENDING"
+        },
+        {
+          "opponent": "Mokena vs. Shorewood Troy",
+          "score": "PENDING"
+        },
+        {
+          "opponent": "Mokena vs. Frankfort Summit Hill",
+          "score": "PENDING"
+        },
+        {
+          "opponent": "Mokena vs. New Lenox Martino",
+          "score": "PENDING"
+        },
+        {
+          "opponent": "Mokena vs. Homer Glen Homer",
+          "score": "PENDING"
+        },
+        {
+          "opponent": "Mokena vs. Manhattan",
+          "score": "PENDING"
+        },
+        {
+          "opponent": "Mokena vs. Frankfort Hickory Creek",
+          "score": "PENDING"
+        },
+        {
+          "opponent": "Mokena vs. Shorewood Troy",
+          "score": "PENDING"
+        },
+        {
+          "opponent": "Mokena vs. Frankfort Summit Hill",
+          "score": "PENDING"
+        },
+        {
+          "opponent": "Mokena def. Blue Island Veterans Memorial",
+          "score": "49-14"
+        },
+        {
+          "opponent": "Mokena def. Bradley Central",
+          "score": "47-26"
+        }
+      ],
+      "record": {
+        "wins": 7,
+        "losses": 1,
+        "completed": 8
+      }
+    },
+    "Cicero Unity": {
+      "sourceUrl": "https://www.iesa.org/activities/memberStats.asp?SchoolID=2405&ActivityCode=BBK&GradeLevel=7",
+      "games": [
+        {
+          "opponent": "Cicero Unity vs. Melrose Park Stevenson",
+          "score": "PENDING"
+        },
+        {
+          "opponent": "Cicero Unity vs. Northlake",
+          "score": "PENDING"
+        },
+        {
+          "opponent": "Cicero Unity vs. Bellwood Roosevelt",
+          "score": "PENDING"
+        },
+        {
+          "opponent": "Cicero Unity vs. Maywood Irving",
+          "score": "PENDING"
+        },
+        {
+          "opponent": "Cicero Unity vs. Heritage Berwyn",
+          "score": "PENDING"
+        },
+        {
+          "opponent": "Cicero Unity vs. Freedom",
+          "score": "PENDING"
+        },
+        {
+          "opponent": "Cicero Unity vs. Summit Heritage",
+          "score": "PENDING"
+        },
+        {
+          "opponent": "Cicero Unity vs. Oak Park Julian",
+          "score": "PENDING"
+        },
+        {
+          "opponent": "Cicero Unity vs. Mac Arthur",
+          "score": "PENDING"
+        },
+        {
+          "opponent": "Cicero Unity vs. Brooks",
+          "score": "PENDING"
+        },
+        {
+          "opponent": "Cicero Unity vs. Roosevelt River Forest",
+          "score": "PENDING"
+        },
+        {
+          "opponent": "Cicero Unity vs. Lincoln",
+          "score": "PENDING"
+        }
+      ],
+      "record": {
+        "wins": 0,
+        "losses": 0,
+        "completed": 0
+      }
+    },
+    "Monticello": {
+      "sourceUrl": "https://www.iesa.org/activities/memberStats.asp?SchoolID=374&ActivityCode=BBK&GradeLevel=7",
+      "games": [
+        {
+          "opponent": "Williamsville vs. Monticello",
+          "score": "PENDING"
+        },
+        {
+          "opponent": "Champaign St. Matthew vs. Monticello",
+          "score": "PENDING"
+        },
+        {
+          "opponent": "Macon Meridian vs. Monticello",
+          "score": "PENDING"
+        },
+        {
+          "opponent": "Mt. Zion vs. Monticello",
+          "score": "PENDING"
+        },
+        {
+          "opponent": "Monticello def. Clinton",
+          "score": "30-9"
+        },
+        {
+          "opponent": "Tuscola East Prairie def. Monticello",
+          "score": "35-32"
+        },
+        {
+          "opponent": "Monticello def. Maroa-Forsyth",
+          "score": "29-23"
+        },
+        {
+          "opponent": "Tolono Unity vs. Monticello",
+          "score": "PENDING"
+        },
+        {
+          "opponent": "Monticello def. Shelbyville Moulton",
+          "score": "37-25"
+        },
+        {
+          "opponent": "Downs Tri-Valley vs. Monticello",
+          "score": "PENDING"
+        },
+        {
+          "opponent": "Monticello def. Assumption Central A & M",
+          "score": "41-19"
+        },
+        {
+          "opponent": "Monticello def. Argenta-Oreana",
+          "score": "41-13"
+        },
+        {
+          "opponent": "Monticello def. Bismarck-Henning",
+          "score": "40-23"
+        },
+        {
+          "opponent": "Monticello def. Paxton-Buckley-Loda",
+          "score": "54-12"
+        },
+        {
+          "opponent": "Royal Prairieview Ogden def. Monticello",
+          "score": "38-25"
+        },
+        {
+          "opponent": "St. Joseph def. Monticello",
+          "score": "37-34"
+        },
+        {
+          "opponent": "Monticello vs. Warrensburg-Latham",
+          "score": "PENDING"
+        },
+        {
+          "opponent": "Monticello vs. Charleston",
+          "score": "PENDING"
+        },
+        {
+          "opponent": "Monticello vs. Mahomet-Seymour",
+          "score": "PENDING"
+        },
+        {
+          "opponent": "Monticello vs. Champaign Edison",
+          "score": "PENDING"
+        },
+        {
+          "opponent": "Monticello vs. Heyworth",
+          "score": "PENDING"
+        }
+      ],
+      "record": {
+        "wins": 7,
+        "losses": 3,
+        "completed": 10
+      }
+    },
+    "Danville North Ridge": {
+      "sourceUrl": "https://www.iesa.org/activities/memberStats.asp?SchoolID=140&ActivityCode=BBK&GradeLevel=7",
+      "games": [
+        {
+          "opponent": "St. Joseph vs. Danville North Ridge",
+          "score": "PENDING"
+        },
+        {
+          "opponent": "Mt. Zion vs. Danville North Ridge",
+          "score": "PENDING"
+        },
+        {
+          "opponent": "Rantoul Eater vs. Danville North Ridge",
+          "score": "PENDING"
+        },
+        {
+          "opponent": "Rantoul Eater vs. Danville North Ridge",
+          "score": "PENDING"
+        },
+        {
+          "opponent": "Tolono Unity vs. Danville North Ridge",
+          "score": "PENDING"
+        },
+        {
+          "opponent": "Danville North Ridge vs. Mahomet-Seymour",
+          "score": "PENDING"
+        },
+        {
+          "opponent": "Danville North Ridge vs. Charleston",
+          "score": "PENDING"
+        },
+        {
+          "opponent": "Danville North Ridge vs. Champaign Edison",
+          "score": "PENDING"
+        },
+        {
+          "opponent": "Danville North Ridge vs. Champaign Jefferson",
+          "score": "PENDING"
+        },
+        {
+          "opponent": "Danville North Ridge vs. Urbana MS",
+          "score": "PENDING"
+        },
+        {
+          "opponent": "Danville North Ridge vs. Champaign Franklin",
+          "score": "PENDING"
+        },
+        {
+          "opponent": "Decatur Dennis vs. Danville North Ridge",
+          "score": "PENDING"
+        },
+        {
+          "opponent": "Danville North Ridge vs. Champaign Jefferson",
+          "score": "PENDING"
+        },
+        {
+          "opponent": "Danville North Ridge vs. Champaign Franklin",
+          "score": "PENDING"
+        },
+        {
+          "opponent": "Danville North Ridge vs. Urbana MS",
+          "score": "PENDING"
+        },
+        {
+          "opponent": "Danville North Ridge vs. Decatur Stephen Decatur",
+          "score": "PENDING"
+        },
+        {
+          "opponent": "Danville North Ridge vs. Kankakee JHS",
+          "score": "PENDING"
+        },
+        {
+          "opponent": "Danville North Ridge vs. Champaign Edison",
+          "score": "PENDING"
+        }
+      ],
+      "record": {
+        "wins": 0,
+        "losses": 0,
+        "completed": 0
       }
     },
     "Matteson Huth (Co-op)": {
@@ -7189,74 +6495,546 @@ window.iesaScoreCache = {
         "completed": 6
       }
     },
-    "Joliet Gompers": {
-      "sourceUrl": "https://www.iesa.org/activities/memberStats.asp?SchoolID=257&ActivityCode=BBK&GradeLevel=7",
+    "Dunlap MS": {
+      "sourceUrl": "https://www.iesa.org/activities/memberStats.asp?SchoolID=165&ActivityCode=BBK&GradeLevel=7",
       "games": [
         {
-          "opponent": "Joliet Gompers def. Lockport Kelvin Grove",
-          "score": "47-21"
-        },
-        {
-          "opponent": "Bolingbrook Humphrey vs. Joliet Gompers",
+          "opponent": "East Peoria Central vs. Dunlap MS",
           "score": "PENDING"
         },
         {
-          "opponent": "Romeoville Lukancic vs. Joliet Gompers",
+          "opponent": "Farmington Central vs. Dunlap MS",
           "score": "PENDING"
         },
         {
-          "opponent": "Minooka vs. Joliet Gompers",
+          "opponent": "Kewanee Central vs. Dunlap MS",
           "score": "PENDING"
         },
         {
-          "opponent": "New Lenox Liberty vs. Joliet Gompers",
+          "opponent": "Galesburg JHS vs. Dunlap MS",
           "score": "PENDING"
         },
         {
-          "opponent": "Manhattan vs. Joliet Gompers",
+          "opponent": "Springfield Lincoln vs. Dunlap MS",
           "score": "PENDING"
         },
         {
-          "opponent": "Joliet Washington vs. Joliet Gompers",
+          "opponent": "Washington MS vs. Dunlap MS",
           "score": "PENDING"
         },
         {
-          "opponent": "Crest Hill Richland vs. Joliet Gompers",
+          "opponent": "Peoria St. Philomena vs. Dunlap MS",
           "score": "PENDING"
         },
         {
-          "opponent": "Joliet Gompers vs. Bolingbrook Brooks",
+          "opponent": "Pekin Broadmoor vs. Dunlap MS",
           "score": "PENDING"
         },
         {
-          "opponent": "Joliet Gompers vs. Bolingbrook Jane Addams",
+          "opponent": "Bloomington Evans vs. Dunlap MS",
           "score": "PENDING"
         },
         {
-          "opponent": "Joliet Gompers vs. Joliet Dirksen",
+          "opponent": "Pekin Edison vs. Dunlap MS",
           "score": "PENDING"
         },
         {
-          "opponent": "Joliet Gompers vs. Joliet Hufford",
+          "opponent": "Germantown Hills def. Dunlap MS",
+          "score": "42-25"
+        },
+        {
+          "opponent": "Brimfield vs. Dunlap MS",
           "score": "PENDING"
         },
         {
-          "opponent": "Joliet Gompers vs. Romeoville Martinez",
+          "opponent": "Morton JHS vs. Dunlap MS",
           "score": "PENDING"
         },
         {
-          "opponent": "Joliet Gompers vs. Chaney-Monge",
+          "opponent": "Canton Ingersoll vs. Dunlap MS",
           "score": "PENDING"
         },
         {
-          "opponent": "Joliet Gompers vs. Rockdale",
+          "opponent": "Dunlap MS def. Chillicothe",
+          "score": "46-23"
+        },
+        {
+          "opponent": "Dunlap Valley MS vs. Dunlap MS",
+          "score": "PENDING"
+        },
+        {
+          "opponent": "Mossville def. Dunlap MS",
+          "score": "35-30"
+        }
+      ],
+      "record": {
+        "wins": 1,
+        "losses": 2,
+        "completed": 3
+      }
+    },
+    "St. Jacob Triad": {
+      "sourceUrl": "https://www.iesa.org/activities/memberStats.asp?SchoolID=946&ActivityCode=BBK&GradeLevel=7",
+      "games": [
+        {
+          "opponent": "Highland MS vs. St. Jacob Triad",
+          "score": "PENDING"
+        },
+        {
+          "opponent": "Highland MS vs. St. Jacob Triad",
+          "score": "PENDING"
+        },
+        {
+          "opponent": "St. Jacob Triad def. Staunton",
+          "score": "31-12"
+        },
+        {
+          "opponent": "O'Fallon Fulton vs. St. Jacob Triad",
+          "score": "PENDING"
+        },
+        {
+          "opponent": "Teutopolis def. St. Jacob Triad",
+          "score": "49-15"
+        },
+        {
+          "opponent": "Mt. Zion vs. St. Jacob Triad",
+          "score": "PENDING"
+        },
+        {
+          "opponent": "O'Fallon Carriel vs. St. Jacob Triad",
+          "score": "PENDING"
+        },
+        {
+          "opponent": "Alton vs. St. Jacob Triad",
+          "score": "PENDING"
+        },
+        {
+          "opponent": "St. Jacob Triad vs. Wesclin Middle School",
+          "score": "PENDING"
+        },
+        {
+          "opponent": "St. Jacob Triad vs. Vandalia",
+          "score": "PENDING"
+        },
+        {
+          "opponent": "St. Jacob Triad vs. Granite City Coolidge",
+          "score": "PENDING"
+        },
+        {
+          "opponent": "Edwardsville Liberty def. St. Jacob Triad",
+          "score": "27-24"
+        },
+        {
+          "opponent": "St. Jacob Triad vs. Edwardsville Lincoln",
+          "score": "PENDING"
+        },
+        {
+          "opponent": "St. Jacob Triad vs. Bethalto Trimpe",
+          "score": "PENDING"
+        },
+        {
+          "opponent": "St. Jacob Triad vs. Mascoutah",
+          "score": "PENDING"
+        },
+        {
+          "opponent": "St. Jacob Triad vs. Jerseyville Community",
+          "score": "PENDING"
+        },
+        {
+          "opponent": "St. Jacob Triad vs. Collinsville",
+          "score": "PENDING"
+        },
+        {
+          "opponent": "St. Jacob Triad vs. Waterloo Jr. High School",
+          "score": "PENDING"
+        },
+        {
+          "opponent": "St. Jacob Triad vs. Cahokia Wirth",
+          "score": "PENDING"
+        },
+        {
+          "opponent": "St. Jacob Triad vs. Chatham Glenwood",
+          "score": "PENDING"
+        },
+        {
+          "opponent": "St. Jacob Triad vs. Roxana",
           "score": "PENDING"
         }
       ],
       "record": {
         "wins": 1,
-        "losses": 0,
-        "completed": 1
+        "losses": 2,
+        "completed": 3
+      }
+    },
+    "Bloomington JHS": {
+      "sourceUrl": "https://www.iesa.org/activities/memberStats.asp?SchoolID=45&ActivityCode=BBK&GradeLevel=7",
+      "games": [
+        {
+          "opponent": "Springfield Lincoln vs. Bloomington JHS",
+          "score": "PENDING"
+        },
+        {
+          "opponent": "Bloomington JHS def. Normal Chiddix",
+          "score": "43-36"
+        },
+        {
+          "opponent": "Normal Chiddix vs. Bloomington JHS",
+          "score": "PENDING"
+        },
+        {
+          "opponent": "Pekin Broadmoor vs. Bloomington JHS",
+          "score": "PENDING"
+        },
+        {
+          "opponent": "Bloomington Evans vs. Bloomington JHS",
+          "score": "PENDING"
+        },
+        {
+          "opponent": "Bloomington Evans vs. Bloomington JHS",
+          "score": "PENDING"
+        },
+        {
+          "opponent": "Springfield Jefferson vs. Bloomington JHS",
+          "score": "PENDING"
+        },
+        {
+          "opponent": "Bloomington JHS def. Normal Parkside",
+          "score": "38-23"
+        },
+        {
+          "opponent": "Normal Parkside def. Bloomington JHS",
+          "score": "35-31"
+        },
+        {
+          "opponent": "Springfield Franklin vs. Bloomington JHS",
+          "score": "PENDING"
+        },
+        {
+          "opponent": "Dunlap Valley MS vs. Bloomington JHS",
+          "score": "PENDING"
+        }
+      ],
+      "record": {
+        "wins": 2,
+        "losses": 1,
+        "completed": 3
+      }
+    },
+    "Normal Parkside": {
+      "sourceUrl": "https://www.iesa.org/activities/memberStats.asp?SchoolID=419&ActivityCode=BBK&GradeLevel=7",
+      "games": [
+        {
+          "opponent": "East Peoria Central vs. Normal Parkside",
+          "score": "PENDING"
+        },
+        {
+          "opponent": "St. Joseph vs. Normal Parkside",
+          "score": "PENDING"
+        },
+        {
+          "opponent": "Normal Chiddix def. Normal Parkside",
+          "score": "45-33"
+        },
+        {
+          "opponent": "Normal Chiddix def. Normal Parkside",
+          "score": "33-30"
+        },
+        {
+          "opponent": "Pekin Broadmoor vs. Normal Parkside",
+          "score": "PENDING"
+        },
+        {
+          "opponent": "Stanford Olympia vs. Normal Parkside",
+          "score": "PENDING"
+        },
+        {
+          "opponent": "Bloomington Evans def. Normal Parkside",
+          "score": "44-41"
+        },
+        {
+          "opponent": "Bloomington Evans vs. Normal Parkside",
+          "score": "PENDING"
+        },
+        {
+          "opponent": "Pekin Edison vs. Normal Parkside",
+          "score": "PENDING"
+        },
+        {
+          "opponent": "Normal Parkside def. Pontiac JHS",
+          "score": "46-26"
+        },
+        {
+          "opponent": "Normal Parkside def. Forrest Prairie Central",
+          "score": "46-36"
+        },
+        {
+          "opponent": "Downs Tri-Valley def. Normal Parkside",
+          "score": "56-26"
+        },
+        {
+          "opponent": "Bloomington JHS def. Normal Parkside",
+          "score": "38-23"
+        },
+        {
+          "opponent": "Normal Kingsley def. Normal Parkside",
+          "score": "37-20"
+        },
+        {
+          "opponent": "Normal Parkside def. Bloomington JHS",
+          "score": "35-31"
+        },
+        {
+          "opponent": "Dunlap Valley MS def. Normal Parkside",
+          "score": "43-40"
+        },
+        {
+          "opponent": "Mahomet-Seymour def. Normal Parkside",
+          "score": "58-33"
+        },
+        {
+          "opponent": "Morton JHS def. Normal Parkside",
+          "score": "40-30"
+        },
+        {
+          "opponent": "Champaign Edison def. Normal Parkside",
+          "score": "55-38"
+        }
+      ],
+      "record": {
+        "wins": 3,
+        "losses": 10,
+        "completed": 13
+      }
+    },
+    "Jerseyville Community": {
+      "sourceUrl": "https://www.iesa.org/activities/memberStats.asp?SchoolID=254&ActivityCode=BBK&GradeLevel=7",
+      "games": [
+        {
+          "opponent": "Godfrey St. Ambrose def. Jerseyville Community",
+          "score": "48-41"
+        },
+        {
+          "opponent": "Jerseyville St. Francis HG vs. Jerseyville Community",
+          "score": "PENDING"
+        },
+        {
+          "opponent": "Jerseyville Community def. Hardin Calhoun",
+          "score": "28-27"
+        },
+        {
+          "opponent": "St. Jacob Triad vs. Jerseyville Community",
+          "score": "PENDING"
+        },
+        {
+          "opponent": "Carrollton St. John def. Jerseyville Community",
+          "score": "37-29"
+        },
+        {
+          "opponent": "Jerseyville Community def. Roxana",
+          "score": "37-24"
+        },
+        {
+          "opponent": "Bethalto Trimpe def. Jerseyville Community",
+          "score": "48-21"
+        },
+        {
+          "opponent": "Jerseyville Community def. East Alton MS",
+          "score": "62-44"
+        },
+        {
+          "opponent": "Jerseyville Community vs. Maryville Christian",
+          "score": "PENDING"
+        },
+        {
+          "opponent": "Jerseyville Community vs. Roxana",
+          "score": "PENDING"
+        },
+        {
+          "opponent": "Jerseyville Community vs. Edwardsville Lincoln",
+          "score": "PENDING"
+        },
+        {
+          "opponent": "Jerseyville Community vs. East Alton MS",
+          "score": "PENDING"
+        },
+        {
+          "opponent": "Jerseyville Community vs. Maryville Christian",
+          "score": "PENDING"
+        },
+        {
+          "opponent": "Jerseyville Community vs. Bethalto Trimpe",
+          "score": "PENDING"
+        },
+        {
+          "opponent": "Jerseyville Community vs. Piasa Southwestern",
+          "score": "PENDING"
+        },
+        {
+          "opponent": "Jerseyville Community vs. Jacksonville MS",
+          "score": "PENDING"
+        },
+        {
+          "opponent": "Jerseyville Community vs. East St. Louis Younge",
+          "score": "PENDING"
+        },
+        {
+          "opponent": "Jerseyville Community def. Wood River Lewis & Clark",
+          "score": "36-15"
+        },
+        {
+          "opponent": "Jerseyville Community vs. Wood River Lewis & Clark",
+          "score": "PENDING"
+        },
+        {
+          "opponent": "Gillespie vs. Jerseyville Community",
+          "score": "PENDING"
+        },
+        {
+          "opponent": "Jerseyville Community vs. Granite City Coolidge",
+          "score": "PENDING"
+        }
+      ],
+      "record": {
+        "wins": 4,
+        "losses": 3,
+        "completed": 7
+      }
+    },
+    "Chatham Glenwood": {
+      "sourceUrl": "https://www.iesa.org/activities/memberStats.asp?SchoolID=109&ActivityCode=BBK&GradeLevel=7",
+      "games": [
+        {
+          "opponent": "Chatham Glenwood def. Williamsville",
+          "score": "41-37"
+        },
+        {
+          "opponent": "Springfield Lincoln vs. Chatham Glenwood",
+          "score": "PENDING"
+        },
+        {
+          "opponent": "Teutopolis def. Chatham Glenwood",
+          "score": "46-17"
+        },
+        {
+          "opponent": "Mt. Zion vs. Chatham Glenwood",
+          "score": "PENDING"
+        },
+        {
+          "opponent": "Normal Chiddix vs. Chatham Glenwood",
+          "score": "PENDING"
+        },
+        {
+          "opponent": "St. Jacob Triad vs. Chatham Glenwood",
+          "score": "PENDING"
+        },
+        {
+          "opponent": "Bloomington Evans vs. Chatham Glenwood",
+          "score": "PENDING"
+        },
+        {
+          "opponent": "Pleasant Plains vs. Chatham Glenwood",
+          "score": "PENDING"
+        },
+        {
+          "opponent": "Springfield Franklin vs. Chatham Glenwood",
+          "score": "PENDING"
+        },
+        {
+          "opponent": "Rochester vs. Chatham Glenwood",
+          "score": "PENDING"
+        }
+      ],
+      "record": {
+        "wins": 1,
+        "losses": 1,
+        "completed": 2
+      }
+    },
+    "Rantoul Eater": {
+      "sourceUrl": "https://www.iesa.org/activities/memberStats.asp?SchoolID=490&ActivityCode=BBK&GradeLevel=7",
+      "games": [
+        {
+          "opponent": "Mattoon vs. Rantoul Eater",
+          "score": "PENDING"
+        },
+        {
+          "opponent": "Champaign St. Matthew def. Rantoul Eater",
+          "score": "35-25"
+        },
+        {
+          "opponent": "Rantoul Eater vs. Urbana MS",
+          "score": "PENDING"
+        },
+        {
+          "opponent": "Rantoul Eater vs. Danville North Ridge",
+          "score": "PENDING"
+        },
+        {
+          "opponent": "Rantoul Eater vs. Champaign Jefferson",
+          "score": "PENDING"
+        },
+        {
+          "opponent": "Rantoul Eater vs. Champaign Franklin",
+          "score": "PENDING"
+        },
+        {
+          "opponent": "Rantoul Eater vs. Kankakee JHS",
+          "score": "PENDING"
+        },
+        {
+          "opponent": "Rantoul Eater vs. Mahomet-Seymour",
+          "score": "PENDING"
+        },
+        {
+          "opponent": "Rantoul Eater vs. Champaign International",
+          "score": "PENDING"
+        },
+        {
+          "opponent": "Rantoul Eater vs. Champaign Edison",
+          "score": "PENDING"
+        },
+        {
+          "opponent": "Rantoul Eater vs. Champaign Jefferson",
+          "score": "PENDING"
+        },
+        {
+          "opponent": "Rantoul Eater vs. Tolono Unity",
+          "score": "PENDING"
+        },
+        {
+          "opponent": "Rantoul Eater vs. Champaign Franklin",
+          "score": "PENDING"
+        },
+        {
+          "opponent": "Rantoul Eater vs. Champaign Edison",
+          "score": "PENDING"
+        },
+        {
+          "opponent": "Rantoul Eater vs. Urbana MS",
+          "score": "PENDING"
+        },
+        {
+          "opponent": "Rantoul Eater vs. Danville North Ridge",
+          "score": "PENDING"
+        },
+        {
+          "opponent": "Rantoul Eater vs. Paxton-Buckley-Loda",
+          "score": "PENDING"
+        },
+        {
+          "opponent": "Rantoul Eater vs. Lincoln JHS",
+          "score": "PENDING"
+        },
+        {
+          "opponent": "Rantoul Eater def. Champaign Next Generation",
+          "score": "30-15"
+        }
+      ],
+      "record": {
+        "wins": 1,
+        "losses": 1,
+        "completed": 2
       }
     },
     "Pekin Broadmoor": {
@@ -7357,105 +7135,153 @@ window.iesaScoreCache = {
         "completed": 3
       }
     },
-    "Rockford Eisenhower": {
-      "sourceUrl": "https://www.iesa.org/activities/memberStats.asp?SchoolID=2149&ActivityCode=BBK&GradeLevel=7",
+    "Mahomet-Seymour": {
+      "sourceUrl": "https://www.iesa.org/activities/memberStats.asp?SchoolID=325&ActivityCode=BBK&GradeLevel=7",
       "games": [
         {
-          "opponent": "Rockford Eisenhower def. Arlington Heights Thomas",
-          "score": "49-38"
-        },
-        {
-          "opponent": "Rockford Kennedy def. Rockford Eisenhower",
-          "score": "48-40"
-        },
-        {
-          "opponent": "Rockford Kennedy vs. Rockford Eisenhower",
+          "opponent": "St. Joseph vs. Mahomet-Seymour",
           "score": "PENDING"
         },
         {
-          "opponent": "Rockford RESA vs. Rockford Eisenhower",
+          "opponent": "Mahomet-Seymour def. Mattoon",
+          "score": "38-16"
+        },
+        {
+          "opponent": "Champaign St. Matthew vs. Mahomet-Seymour",
           "score": "PENDING"
         },
         {
-          "opponent": "Rockford Eisenhower def. Rockford Flinn",
-          "score": "55-49"
+          "opponent": "Teutopolis vs. Mahomet-Seymour",
+          "score": "PENDING"
         },
         {
-          "opponent": "Rockford Eisenhower def. Rockford Marshall",
-          "score": "51-30"
+          "opponent": "Mt. Zion vs. Mahomet-Seymour",
+          "score": "PENDING"
         },
         {
-          "opponent": "Sterling Challand def. Rockford Eisenhower",
-          "score": "51-32"
+          "opponent": "Mahomet-Seymour def. Normal Chiddix",
+          "score": "41-25"
+        },
+        {
+          "opponent": "Rantoul Eater vs. Mahomet-Seymour",
+          "score": "PENDING"
+        },
+        {
+          "opponent": "Clinton vs. Mahomet-Seymour",
+          "score": "PENDING"
+        },
+        {
+          "opponent": "Tuscola East Prairie vs. Mahomet-Seymour",
+          "score": "PENDING"
+        },
+        {
+          "opponent": "Tolono Unity vs. Mahomet-Seymour",
+          "score": "PENDING"
+        },
+        {
+          "opponent": "Bloomington Evans vs. Mahomet-Seymour",
+          "score": "PENDING"
+        },
+        {
+          "opponent": "Morton JHS def. Mahomet-Seymour",
+          "score": "37-34"
+        },
+        {
+          "opponent": "Danville North Ridge vs. Mahomet-Seymour",
+          "score": "PENDING"
+        },
+        {
+          "opponent": "Monticello vs. Mahomet-Seymour",
+          "score": "PENDING"
+        },
+        {
+          "opponent": "Mahomet-Seymour def. Normal Parkside",
+          "score": "58-33"
         }
       ],
       "record": {
         "wins": 3,
-        "losses": 2,
-        "completed": 5
+        "losses": 1,
+        "completed": 4
       }
     },
-    "Woodridge Jefferson": {
-      "sourceUrl": "https://www.iesa.org/activities/memberStats.asp?SchoolID=979&ActivityCode=BBK&GradeLevel=7",
+    "Pekin Edison": {
+      "sourceUrl": "https://www.iesa.org/activities/memberStats.asp?SchoolID=447&ActivityCode=BBK&GradeLevel=7",
       "games": [
         {
-          "opponent": "Bolingbrook Humphrey def. Woodridge Jefferson",
-          "score": "43-34"
-        },
-        {
-          "opponent": "Romeoville Lukancic vs. Woodridge Jefferson",
+          "opponent": "East Peoria Central vs. Pekin Edison",
           "score": "PENDING"
         },
         {
-          "opponent": "Downers Grove O'Neill vs. Woodridge Jefferson",
+          "opponent": "Mackinaw Dee-Mack vs. Pekin Edison",
           "score": "PENDING"
         },
         {
-          "opponent": "Downers Grove O'Neill vs. Woodridge Jefferson",
+          "opponent": "Normal Chiddix def. Pekin Edison",
+          "score": "49-15"
+        },
+        {
+          "opponent": "Washington MS vs. Pekin Edison",
           "score": "PENDING"
         },
         {
-          "opponent": "Minooka def. Woodridge Jefferson",
-          "score": "37-25"
-        },
-        {
-          "opponent": "Downers Grove Herrick vs. Woodridge Jefferson",
+          "opponent": "Creve Coeur Parkview vs. Pekin Edison",
           "score": "PENDING"
         },
         {
-          "opponent": "Downers Grove Herrick vs. Woodridge Jefferson",
+          "opponent": "Macomb vs. Pekin Edison",
           "score": "PENDING"
         },
         {
-          "opponent": "Lemont Old Quarry vs. Woodridge Jefferson",
+          "opponent": "Pekin Broadmoor vs. Pekin Edison",
           "score": "PENDING"
         },
         {
-          "opponent": "Lemont Old Quarry vs. Woodridge Jefferson",
+          "opponent": "Canton Ingersoll def. Pekin Edison",
+          "score": "42-12"
+        },
+        {
+          "opponent": "Chillicothe def. Pekin Edison",
+          "score": "36-19"
+        },
+        {
+          "opponent": "Pekin Edison vs. Metamora GS",
           "score": "PENDING"
         },
         {
-          "opponent": "Bolingbrook Jane Addams def. Woodridge Jefferson",
-          "score": "35-33"
-        },
-        {
-          "opponent": "Woodridge Jefferson vs. Willowbrook Westview Hills",
+          "opponent": "Pekin Edison vs. Normal Kingsley",
           "score": "PENDING"
         },
         {
-          "opponent": "Woodridge Jefferson vs. Downers Grove Lakeview",
+          "opponent": "Pekin Edison vs. Dunlap MS",
           "score": "PENDING"
         },
         {
-          "opponent": "Woodridge Jefferson vs. Bolingbrook Brooks",
+          "opponent": "Pekin Edison vs. Dunlap Valley MS",
           "score": "PENDING"
         },
         {
-          "opponent": "Woodridge Jefferson vs. Darien Eisenhower",
+          "opponent": "Pekin Edison vs. Morton JHS",
           "score": "PENDING"
         },
         {
-          "opponent": "Woodridge Jefferson vs. Downers Grove O'Neill",
+          "opponent": "Pekin Edison vs. Normal Parkside",
+          "score": "PENDING"
+        },
+        {
+          "opponent": "Pekin Edison vs. Washington Central",
+          "score": "PENDING"
+        },
+        {
+          "opponent": "Pekin Edison vs. Washington Beverly Manor",
+          "score": "PENDING"
+        },
+        {
+          "opponent": "Pekin Edison vs. Bartonville Oak Grove",
+          "score": "PENDING"
+        },
+        {
+          "opponent": "Pekin Edison vs. Pekin Rankin",
           "score": "PENDING"
         }
       ],
@@ -7465,121 +7291,313 @@ window.iesaScoreCache = {
         "completed": 3
       }
     },
-    "Channahon": {
-      "sourceUrl": "https://www.iesa.org/activities/memberStats.asp?SchoolID=106&ActivityCode=BBK&GradeLevel=7",
+    "Homer Glen Homer": {
+      "sourceUrl": "https://www.iesa.org/activities/memberStats.asp?SchoolID=818&ActivityCode=BBK&GradeLevel=7",
       "games": [
         {
-          "opponent": "Channahon def. Lockport Kelvin Grove",
-          "score": "36-16"
+          "opponent": "Homer Glen Homer def. Lockport Oak Prairie",
+          "score": "33-23"
         },
         {
-          "opponent": "Channahon def. Lockport Kelvin Grove",
-          "score": "41-10"
+          "opponent": "Minooka def. Homer Glen Homer",
+          "score": "46-19"
         },
         {
-          "opponent": "Braidwood Reed-Custer vs. Channahon",
+          "opponent": "New Lenox Liberty vs. Homer Glen Homer",
           "score": "PENDING"
         },
         {
-          "opponent": "Beecher vs. Channahon",
+          "opponent": "New Lenox Liberty vs. Homer Glen Homer",
           "score": "PENDING"
         },
         {
-          "opponent": "Ottawa Shepherd def. Channahon",
-          "score": "27-19"
+          "opponent": "Mokena def. Homer Glen Homer",
+          "score": "37-26"
         },
         {
-          "opponent": "Seneca vs. Channahon",
+          "opponent": "Mokena vs. Homer Glen Homer",
           "score": "PENDING"
         },
         {
-          "opponent": "Lockport Oak Prairie def. Channahon",
-          "score": "35-25"
-        },
-        {
-          "opponent": "Morris GS vs. Channahon",
+          "opponent": "Shorewood Troy vs. Homer Glen Homer",
           "score": "PENDING"
         },
         {
-          "opponent": "Minooka vs. Channahon",
+          "opponent": "Shorewood Troy vs. Homer Glen Homer",
           "score": "PENDING"
         },
         {
-          "opponent": "Channahon def. Peotone",
-          "score": "43-19"
+          "opponent": "Lemont Old Quarry def. Homer Glen Homer",
+          "score": "37-16"
         },
         {
-          "opponent": "Wilmington vs. Channahon",
+          "opponent": "Manhattan vs. Homer Glen Homer",
           "score": "PENDING"
         },
         {
-          "opponent": "Manhattan vs. Channahon",
+          "opponent": "Frankfort Summit Hill def. Homer Glen Homer",
+          "score": "38-29"
+        },
+        {
+          "opponent": "New Lenox Martino vs. Homer Glen Homer",
           "score": "PENDING"
         },
         {
-          "opponent": "Manteno def. Channahon",
-          "score": "35-22"
+          "opponent": "New Lenox Martino vs. Homer Glen Homer",
+          "score": "PENDING"
+        }
+      ],
+      "record": {
+        "wins": 1,
+        "losses": 4,
+        "completed": 5
+      }
+    },
+    "Arlington Heights Thomas": {
+      "sourceUrl": "https://www.iesa.org/activities/memberStats.asp?SchoolID=754&ActivityCode=BBK&GradeLevel=7",
+      "games": [
+        {
+          "opponent": "Lake Zurich North vs. Arlington Heights Thomas",
+          "score": "PENDING"
         },
         {
-          "opponent": "Plano def. Channahon",
-          "score": "33-28"
+          "opponent": "Barrington Prairie vs. Arlington Heights Thomas",
+          "score": "PENDING"
+        },
+        {
+          "opponent": "Plum Grove Junior High School def. Arlington Heights Thomas",
+          "score": "29-23"
+        },
+        {
+          "opponent": "Rockford Eisenhower def. Arlington Heights Thomas",
+          "score": "49-38"
+        },
+        {
+          "opponent": "Emerson Middle School def. Arlington Heights Thomas",
+          "score": "40-32"
+        },
+        {
+          "opponent": "Lincoln Mt. Prospect def. Arlington Heights Thomas",
+          "score": "37-22"
+        },
+        {
+          "opponent": "Arlington Heights South def. Arlington Heights Thomas",
+          "score": "34-33"
+        },
+        {
+          "opponent": "Arlington Heights Thomas vs. Lincoln - Park Ridge",
+          "score": "PENDING"
+        },
+        {
+          "opponent": "Arlington Heights Thomas vs. Plum Grove Junior High School",
+          "score": "PENDING"
+        },
+        {
+          "opponent": "Arlington Heights Thomas vs. Arlington Heights South",
+          "score": "PENDING"
+        },
+        {
+          "opponent": "Arlington Heights Thomas vs. MacArthur Middle School",
+          "score": "PENDING"
+        },
+        {
+          "opponent": "Arlington Heights Thomas vs. Barrington Station",
+          "score": "PENDING"
+        },
+        {
+          "opponent": "Arlington Heights Thomas vs. Arlington Heights South",
+          "score": "PENDING"
+        }
+      ],
+      "record": {
+        "wins": 0,
+        "losses": 5,
+        "completed": 5
+      }
+    },
+    "Edwardsville Lincoln": {
+      "sourceUrl": "https://www.iesa.org/activities/memberStats.asp?SchoolID=173&ActivityCode=BBK&GradeLevel=7",
+      "games": [
+        {
+          "opponent": "Highland MS vs. Edwardsville Lincoln",
+          "score": "PENDING"
+        },
+        {
+          "opponent": "O'Fallon Fulton def. Edwardsville Lincoln",
+          "score": "34-27"
+        },
+        {
+          "opponent": "Edwardsville Lincoln def. O'Fallon Carriel",
+          "score": "52-37"
+        },
+        {
+          "opponent": "Alton vs. Edwardsville Lincoln",
+          "score": "PENDING"
+        },
+        {
+          "opponent": "Cahokia Wirth vs. Edwardsville Lincoln",
+          "score": "PENDING"
+        },
+        {
+          "opponent": "St. Jacob Triad vs. Edwardsville Lincoln",
+          "score": "PENDING"
+        },
+        {
+          "opponent": "Jerseyville Community vs. Edwardsville Lincoln",
+          "score": "PENDING"
+        },
+        {
+          "opponent": "Edwardsville Lincoln def. Bethalto Trimpe",
+          "score": "45-42"
+        },
+        {
+          "opponent": "Edwardsville Liberty vs. Edwardsville Lincoln",
+          "score": "PENDING"
+        }
+      ],
+      "record": {
+        "wins": 2,
+        "losses": 1,
+        "completed": 3
+      }
+    },
+    "Coal City": {
+      "sourceUrl": "https://www.iesa.org/activities/memberStats.asp?SchoolID=124&ActivityCode=BBK&GradeLevel=7",
+      "games": [
+        {
+          "opponent": "Braidwood Reed-Custer vs. Coal City",
+          "score": "PENDING"
+        },
+        {
+          "opponent": "Beecher vs. Coal City",
+          "score": "PENDING"
+        },
+        {
+          "opponent": "Ottawa Shepherd def. Coal City",
+          "score": "31-23"
+        },
+        {
+          "opponent": "Seneca def. Coal City",
+          "score": "29-24"
+        },
+        {
+          "opponent": "Morris GS vs. Coal City",
+          "score": "PENDING"
+        },
+        {
+          "opponent": "Minooka vs. Coal City",
+          "score": "PENDING"
+        },
+        {
+          "opponent": "Wilmington vs. Coal City",
+          "score": "PENDING"
+        },
+        {
+          "opponent": "Manhattan vs. Coal City",
+          "score": "PENDING"
+        },
+        {
+          "opponent": "Manteno vs. Coal City",
+          "score": "PENDING"
+        }
+      ],
+      "record": {
+        "wins": 0,
+        "losses": 2,
+        "completed": 2
+      }
+    },
+    "Evanston Haven": {
+      "sourceUrl": "https://www.iesa.org/activities/memberStats.asp?SchoolID=2208&ActivityCode=BBK&GradeLevel=7",
+      "games": [
+        {
+          "opponent": "Evanston Haven def. Evanston Nichols",
+          "score": "43-34"
+        },
+        {
+          "opponent": "Evanston Haven def. Evanston King",
+          "score": "54-3"
+        },
+        {
+          "opponent": "Evanston Haven def. Evanston Chute",
+          "score": "41-36"
+        },
+        {
+          "opponent": "Evanston Haven vs. Evanston Nichols",
+          "score": "PENDING"
+        },
+        {
+          "opponent": "Evanston Haven vs. Evanston Chute",
+          "score": "PENDING"
+        },
+        {
+          "opponent": "Evanston Haven vs. Evanston King",
+          "score": "PENDING"
         }
       ],
       "record": {
         "wins": 3,
-        "losses": 4,
-        "completed": 7
+        "losses": 0,
+        "completed": 3
       }
     },
-    "Rockford RESA": {
-      "sourceUrl": "https://www.iesa.org/activities/memberStats.asp?SchoolID=2147&ActivityCode=BBK&GradeLevel=7",
+    "Melrose Park Stevenson": {
+      "sourceUrl": "https://www.iesa.org/activities/memberStats.asp?SchoolID=2420&ActivityCode=BBK&GradeLevel=7",
       "games": [
         {
-          "opponent": "Rockford Kennedy vs. Rockford RESA",
+          "opponent": "Cicero Unity vs. Melrose Park Stevenson",
           "score": "PENDING"
         },
         {
-          "opponent": "Rockford RESA vs. Rockford Conklin",
+          "opponent": "Maywood Irving vs. Melrose Park Stevenson",
           "score": "PENDING"
         },
         {
-          "opponent": "Rockford RESA vs. Rockford Lincoln",
+          "opponent": "Melrose Park Stevenson vs. Bellwood-Roosevelt",
           "score": "PENDING"
         },
         {
-          "opponent": "Rockford RESA vs. Rockford Barbour",
+          "opponent": "Melrose Park Stevenson vs. River Forest Roosevelt (B)",
           "score": "PENDING"
         },
         {
-          "opponent": "Rockford RESA vs. Rockford Montessori",
+          "opponent": "Melrose Park Stevenson vs. Berwyn-Freedom",
           "score": "PENDING"
         },
         {
-          "opponent": "Rockford RESA vs. Rockford Marshall",
+          "opponent": "Melrose Park Stevenson vs. oak park Julian",
           "score": "PENDING"
         },
         {
-          "opponent": "Rockford RESA vs. Rockford Eisenhower",
+          "opponent": "Melrose Park Stevenson vs. Summit-Heritage",
           "score": "PENDING"
         },
         {
-          "opponent": "Rockford RESA vs. Rockford Flinn",
+          "opponent": "Melrose Park Stevenson vs. Berwyn-Heritage",
           "score": "PENDING"
         },
         {
-          "opponent": "Rockford RESA vs. Rockford Conklin",
+          "opponent": "Melrose Park Stevenson vs. Northlake",
           "score": "PENDING"
         },
         {
-          "opponent": "Rockford RESA vs. Rockford Barbour",
+          "opponent": "Melrose Park Stevenson vs. Berwyn-Lincoln",
           "score": "PENDING"
         },
         {
-          "opponent": "Rockford RESA vs. Rockford Lincoln",
+          "opponent": "Melrose Park Stevenson vs. Oak Park-Brooks",
           "score": "PENDING"
         },
         {
-          "opponent": "Rockford RESA vs. Rockford Montessori",
+          "opponent": "Melrose Park Stevenson vs. Berkeley-MacArthur",
+          "score": "PENDING"
+        },
+        {
+          "opponent": "Bellwood Roosevelt vs. Melrose Park Stevenson",
+          "score": "PENDING"
+        },
+        {
+          "opponent": "Summit Heritage vs. Melrose Park Stevenson",
           "score": "PENDING"
         }
       ],
@@ -7589,55 +7607,97 @@ window.iesaScoreCache = {
         "completed": 0
       }
     },
-    "Bolingbrook Humphrey": {
-      "sourceUrl": "https://www.iesa.org/activities/memberStats.asp?SchoolID=51&ActivityCode=BBK&GradeLevel=7",
+    "New Lenox Liberty": {
+      "sourceUrl": "https://www.iesa.org/activities/memberStats.asp?SchoolID=1091&ActivityCode=BBK&GradeLevel=7",
       "games": [
-        {
-          "opponent": "Bolingbrook Humphrey def. Romeoville Martinez",
-          "score": "52-2"
-        },
-        {
-          "opponent": "Bolingbrook Humphrey vs. Bolingbrook Jane Addams",
-          "score": "PENDING"
-        },
-        {
-          "opponent": "Bolingbrook Humphrey vs. Romeoville Lukancic",
-          "score": "PENDING"
-        },
-        {
-          "opponent": "Bolingbrook Humphrey vs. Joliet Dirksen",
-          "score": "PENDING"
-        },
-        {
-          "opponent": "Bolingbrook Humphrey def. Woodridge Jefferson",
-          "score": "43-34"
-        },
-        {
-          "opponent": "Bolingbrook Humphrey vs. Burr Ridge MS",
-          "score": "PENDING"
-        },
         {
           "opponent": "Bolingbrook Humphrey vs. New Lenox Liberty",
           "score": "PENDING"
         },
         {
-          "opponent": "Bolingbrook Humphrey vs. Joliet Hufford",
+          "opponent": "New Lenox Liberty def. Lockport Oak Prairie",
+          "score": "32-24"
+        },
+        {
+          "opponent": "Lockport Oak Prairie vs. New Lenox Liberty",
           "score": "PENDING"
         },
         {
-          "opponent": "Bolingbrook Humphrey vs. Markham Prairie-Hills",
+          "opponent": "Mokena def. New Lenox Liberty",
+          "score": "35-33"
+        },
+        {
+          "opponent": "Frankfort Hickory Creek def. New Lenox Liberty",
+          "score": "61-28"
+        },
+        {
+          "opponent": "New Lenox Liberty def. Joliet Hufford",
+          "score": "40-25"
+        },
+        {
+          "opponent": "New Lenox Liberty def. New Lenox Martino",
+          "score": "42-16"
+        },
+        {
+          "opponent": "Frankfort Summit Hill def. New Lenox Liberty",
+          "score": "42-39"
+        },
+        {
+          "opponent": "New Lenox Liberty vs. Bourbonnais UGC",
           "score": "PENDING"
         },
         {
-          "opponent": "Bolingbrook Humphrey vs. Bolingbrook Brooks",
+          "opponent": "New Lenox Liberty vs. Manhattan",
           "score": "PENDING"
         },
         {
-          "opponent": "Bolingbrook Humphrey vs. Lockport Oak Prairie",
+          "opponent": "New Lenox Liberty vs. Homer Glen Homer",
           "score": "PENDING"
         },
         {
-          "opponent": "Bolingbrook Humphrey vs. Minooka",
+          "opponent": "New Lenox Liberty vs. Shorewood Troy",
+          "score": "PENDING"
+        },
+        {
+          "opponent": "New Lenox Liberty vs. Mokena",
+          "score": "PENDING"
+        },
+        {
+          "opponent": "New Lenox Liberty vs. Joliet Gompers",
+          "score": "PENDING"
+        },
+        {
+          "opponent": "New Lenox Liberty vs. Frankfort Hickory Creek",
+          "score": "PENDING"
+        },
+        {
+          "opponent": "New Lenox Liberty vs. New Lenox Martino",
+          "score": "PENDING"
+        },
+        {
+          "opponent": "New Lenox Liberty vs. Manhattan",
+          "score": "PENDING"
+        },
+        {
+          "opponent": "New Lenox Liberty vs. Homer Glen Homer",
+          "score": "PENDING"
+        },
+        {
+          "opponent": "New Lenox Liberty vs. Shorewood Troy",
+          "score": "PENDING"
+        }
+      ],
+      "record": {
+        "wins": 3,
+        "losses": 3,
+        "completed": 6
+      }
+    },
+    "Bolingbrook Jane Addams": {
+      "sourceUrl": "https://www.iesa.org/activities/memberStats.asp?SchoolID=52&ActivityCode=BBK&GradeLevel=7",
+      "games": [
+        {
+          "opponent": "Bolingbrook Humphrey vs. Bolingbrook Jane Addams",
           "score": "PENDING"
         },
         {
@@ -7645,27 +7705,27 @@ window.iesaScoreCache = {
           "score": "PENDING"
         },
         {
-          "opponent": "Bolingbrook Humphrey vs. Romeoville Martinez",
+          "opponent": "Romeoville Lukancic vs. Bolingbrook Jane Addams",
           "score": "PENDING"
         },
         {
-          "opponent": "Bolingbrook Humphrey vs. Joliet Washington",
+          "opponent": "Romeoville Lukancic vs. Bolingbrook Jane Addams",
           "score": "PENDING"
         },
         {
-          "opponent": "Bolingbrook Humphrey vs. Joliet Hufford",
+          "opponent": "Bolingbrook Jane Addams def. Minooka",
+          "score": "55-30"
+        },
+        {
+          "opponent": "Bolingbrook Jane Addams def. Woodridge Jefferson",
+          "score": "35-33"
+        },
+        {
+          "opponent": "Joliet Washington vs. Bolingbrook Jane Addams",
           "score": "PENDING"
         },
         {
-          "opponent": "Bolingbrook Humphrey vs. Joliet Gompers",
-          "score": "PENDING"
-        },
-        {
-          "opponent": "Bolingbrook Humphrey vs. Romeoville Lukancic",
-          "score": "PENDING"
-        },
-        {
-          "opponent": "Bolingbrook Humphrey vs. Bolingbrook Brooks",
+          "opponent": "Joliet Gompers vs. Bolingbrook Jane Addams",
           "score": "PENDING"
         }
       ],
@@ -7675,126 +7735,68 @@ window.iesaScoreCache = {
         "completed": 2
       }
     },
-    "Calumet City Dolton 149": {
-      "sourceUrl": "https://www.iesa.org/activities/memberStats.asp?SchoolID=81&ActivityCode=BBK&GradeLevel=7",
+    "Matteson Colin Powell": {
+      "sourceUrl": "https://www.iesa.org/activities/memberStats.asp?SchoolID=1925&ActivityCode=BBK&GradeLevel=7",
       "games": [
         {
-          "opponent": "Calumet City Dolton 149 vs. De LaSalle Crossover Classic",
+          "opponent": "Matteson Colin Powell def. Matteson Huth",
+          "score": "38-25"
+        },
+        {
+          "opponent": "Matteson Huth vs. Matteson Colin Powell",
           "score": "PENDING"
         },
         {
-          "opponent": "Calumet City Dolton 149 vs. De LaSalle Crossover Classic",
+          "opponent": "Matteson Colin Powell def. Glenwood Brookwood",
+          "score": "44-37"
+        },
+        {
+          "opponent": "Glenwood Brookwood vs. Matteson Colin Powell",
           "score": "PENDING"
         },
         {
-          "opponent": "Calumet City Dolton 149 vs. Markham Prairie-Hills",
+          "opponent": "Homewood Hart vs. Matteson Colin Powell",
           "score": "PENDING"
         },
         {
-          "opponent": "Calumet City Dolton 149 vs. Phoenix Coolidge",
+          "opponent": "Flossmoor Parker vs. Matteson Colin Powell",
           "score": "PENDING"
         },
         {
-          "opponent": "Calumet City Dolton 149 vs. Phoenix Coolidge",
+          "opponent": "Matteson Colin Powell def. Chicago Heights MS",
+          "score": "35-19"
+        },
+        {
+          "opponent": "Chicago Heights MS vs. Matteson Colin Powell",
           "score": "PENDING"
+        },
+        {
+          "opponent": "Matteson Colin Powell def. Steger Columbia",
+          "score": "48-15"
+        },
+        {
+          "opponent": "Matteson Colin Powell def. South Holland McKinley",
+          "score": "43-22"
+        },
+        {
+          "opponent": "Park Forest Michelle Obama STA def. Matteson Colin Powell",
+          "score": "48-26"
         },
         {
           "opponent": "Matteson Colin Powell def. Calumet City Dolton 149",
           "score": "49-43"
-        }
-      ],
-      "record": {
-        "wins": 0,
-        "losses": 1,
-        "completed": 1
-      }
-    },
-    "Bethalto Trimpe": {
-      "sourceUrl": "https://www.iesa.org/activities/memberStats.asp?SchoolID=1835&ActivityCode=BBK&GradeLevel=7",
-      "games": [
+        },
         {
-          "opponent": "Highland MS vs. Bethalto Trimpe",
+          "opponent": "Matteson Colin Powell def. University Park Crete Monee",
+          "score": "37-33"
+        },
+        {
+          "opponent": "Matteson Colin Powell def. Lansing Memorial",
+          "score": "34-18"
+        },
+        {
+          "opponent": "Markham Prairie-Hills vs. Matteson Colin Powell",
           "score": "PENDING"
-        },
-        {
-          "opponent": "Bethalto Trimpe def. Litchfield",
-          "score": "51-24"
-        },
-        {
-          "opponent": "Bethalto Trimpe def. Staunton",
-          "score": "47-17"
-        },
-        {
-          "opponent": "Godfrey St. Ambrose vs. Bethalto Trimpe",
-          "score": "PENDING"
-        },
-        {
-          "opponent": "Alton vs. Bethalto Trimpe",
-          "score": "PENDING"
-        },
-        {
-          "opponent": "St. Jacob Triad vs. Bethalto Trimpe",
-          "score": "PENDING"
-        },
-        {
-          "opponent": "Bethalto Trimpe def. Jerseyville Community",
-          "score": "48-21"
-        },
-        {
-          "opponent": "Jerseyville Community vs. Bethalto Trimpe",
-          "score": "PENDING"
-        },
-        {
-          "opponent": "Bethalto Trimpe def. Wood River Lewis & Clark",
-          "score": "58-18"
-        },
-        {
-          "opponent": "Bethalto Trimpe def. East Alton MS",
-          "score": "59-36"
-        },
-        {
-          "opponent": "Edwardsville Lincoln def. Bethalto Trimpe",
-          "score": "45-42"
-        },
-        {
-          "opponent": "Bethalto Trimpe vs. Roxana",
-          "score": "PENDING"
-        },
-        {
-          "opponent": "Bethalto Trimpe vs. Wood River Lewis & Clark",
-          "score": "PENDING"
-        },
-        {
-          "opponent": "Bethalto Trimpe vs. East Alton MS",
-          "score": "PENDING"
-        },
-        {
-          "opponent": "Bethalto Trimpe vs. Maryville Christian",
-          "score": "PENDING"
-        },
-        {
-          "opponent": "Bethalto Trimpe vs. Columbia Middle School",
-          "score": "PENDING"
-        },
-        {
-          "opponent": "Bethalto Trimpe vs. Edwardsville Liberty",
-          "score": "PENDING"
-        },
-        {
-          "opponent": "Bethalto Trimpe vs. Roxana",
-          "score": "PENDING"
-        },
-        {
-          "opponent": "Bethalto Trimpe def. St Mary's-Alton",
-          "score": "37-18"
-        },
-        {
-          "opponent": "Bethalto Trimpe def. Roxana",
-          "score": "54-12"
-        },
-        {
-          "opponent": "Bethalto Trimpe def. Maryville Christian",
-          "score": "48-28"
         }
       ],
       "record": {
@@ -7803,230 +7805,340 @@ window.iesaScoreCache = {
         "completed": 9
       }
     },
-    "Rockford Marshall": {
-      "sourceUrl": "https://www.iesa.org/activities/memberStats.asp?SchoolID=2148&ActivityCode=BBK&GradeLevel=7",
+    "Champaign Franklin": {
+      "sourceUrl": "https://www.iesa.org/activities/memberStats.asp?SchoolID=101&ActivityCode=BBK&GradeLevel=7",
       "games": [
         {
-          "opponent": "Rockford Kennedy def. Rockford Marshall",
-          "score": "61-18"
-        },
-        {
-          "opponent": "Rockford Kennedy vs. Rockford Marshall",
+          "opponent": "Mattoon vs. Champaign Franklin",
           "score": "PENDING"
         },
         {
-          "opponent": "Rockford RESA vs. Rockford Marshall",
+          "opponent": "Rantoul Eater vs. Champaign Franklin",
           "score": "PENDING"
         },
         {
-          "opponent": "Rockford Eisenhower def. Rockford Marshall",
-          "score": "51-30"
+          "opponent": "Rantoul Eater vs. Champaign Franklin",
+          "score": "PENDING"
+        },
+        {
+          "opponent": "Bloomington Evans vs. Champaign Franklin",
+          "score": "PENDING"
+        },
+        {
+          "opponent": "Decatur Unity vs. Champaign Franklin",
+          "score": "PENDING"
+        },
+        {
+          "opponent": "Danville North Ridge vs. Champaign Franklin",
+          "score": "PENDING"
+        },
+        {
+          "opponent": "Danville North Ridge vs. Champaign Franklin",
+          "score": "PENDING"
+        },
+        {
+          "opponent": "Champaign International vs. Champaign Franklin",
+          "score": "PENDING"
         }
       ],
       "record": {
         "wins": 0,
-        "losses": 2,
-        "completed": 2
+        "losses": 0,
+        "completed": 0
       }
     },
-    "Canton Ingersoll": {
-      "sourceUrl": "https://www.iesa.org/activities/memberStats.asp?SchoolID=89&ActivityCode=BBK&GradeLevel=7",
+    "Arlington Heights South": {
+      "sourceUrl": "https://www.iesa.org/activities/memberStats.asp?SchoolID=753&ActivityCode=BBK&GradeLevel=7",
       "games": [
         {
-          "opponent": "East Peoria Central vs. Canton Ingersoll",
+          "opponent": "Barrington Prairie vs. Arlington Heights South",
           "score": "PENDING"
         },
         {
-          "opponent": "Farmington Central def. Canton Ingersoll",
-          "score": "40-38"
+          "opponent": "Arlington Heights South def. Arlington Heights Thomas",
+          "score": "34-33"
         },
         {
-          "opponent": "Galesburg JHS vs. Canton Ingersoll",
+          "opponent": "Arlington Heights Thomas vs. Arlington Heights South",
           "score": "PENDING"
         },
         {
-          "opponent": "Canton Ingersoll def. Rushville Schuyler Industry",
+          "opponent": "Arlington Heights Thomas vs. Arlington Heights South",
+          "score": "PENDING"
+        },
+        {
+          "opponent": "Lake Zurich South vs. Arlington Heights South",
+          "score": "PENDING"
+        }
+      ],
+      "record": {
+        "wins": 1,
+        "losses": 0,
+        "completed": 1
+      }
+    },
+    "Charleston": {
+      "sourceUrl": "https://www.iesa.org/activities/memberStats.asp?SchoolID=108&ActivityCode=BBK&GradeLevel=7",
+      "games": [
+        {
+          "opponent": "Charleston def. Paris Mayo",
+          "score": "46-32"
+        },
+        {
+          "opponent": "Sullivan vs. Charleston",
+          "score": "PENDING"
+        },
+        {
+          "opponent": "St. Joseph vs. Charleston",
+          "score": "PENDING"
+        },
+        {
+          "opponent": "Charleston def. Mattoon",
+          "score": "39-15"
+        },
+        {
+          "opponent": "Mattoon vs. Charleston",
+          "score": "PENDING"
+        },
+        {
+          "opponent": "Effingham St. Anthony vs. Charleston",
+          "score": "PENDING"
+        },
+        {
+          "opponent": "Newton Jasper County vs. Charleston",
+          "score": "PENDING"
+        },
+        {
+          "opponent": "Teutopolis vs. Charleston",
+          "score": "PENDING"
+        },
+        {
+          "opponent": "Mt. Zion vs. Charleston",
+          "score": "PENDING"
+        },
+        {
+          "opponent": "Charleston def. Tuscola East Prairie",
+          "score": "42-23"
+        },
+        {
+          "opponent": "Paris Crestwood def. Charleston",
+          "score": "36-23"
+        },
+        {
+          "opponent": "Casey-Westfield vs. Charleston",
+          "score": "PENDING"
+        },
+        {
+          "opponent": "Tolono Unity vs. Charleston",
+          "score": "PENDING"
+        },
+        {
+          "opponent": "Effingham JHS def. Charleston",
+          "score": "34-29"
+        },
+        {
+          "opponent": "Danville North Ridge vs. Charleston",
+          "score": "PENDING"
+        },
+        {
+          "opponent": "Monticello vs. Charleston",
+          "score": "PENDING"
+        }
+      ],
+      "record": {
+        "wins": 3,
+        "losses": 2,
+        "completed": 5
+      }
+    },
+    "Springfield Jefferson": {
+      "sourceUrl": "https://www.iesa.org/activities/memberStats.asp?SchoolID=876&ActivityCode=BBK&GradeLevel=7",
+      "games": [
+        {
+          "opponent": "Williamsville def. Springfield Jefferson",
+          "score": "27-11"
+        },
+        {
+          "opponent": "Taylorville JHS def. Springfield Jefferson",
+          "score": "34-19"
+        },
+        {
+          "opponent": "Springfield Jefferson def. Christ the King",
           "score": "37-24"
         },
         {
-          "opponent": "Washington MS def. Canton Ingersoll",
-          "score": "44-28"
+          "opponent": "Springfield Calvary def. Springfield Jefferson",
+          "score": "43-24"
         },
         {
-          "opponent": "Canton Ingersoll def. Elmwood",
-          "score": "38-31"
+          "opponent": "Springfield Franklin def. Springfield Jefferson",
+          "score": "47-19"
         },
         {
-          "opponent": "Macomb vs. Canton Ingersoll",
+          "opponent": "Jacksonville MS def. Springfield Jefferson",
+          "score": "34-24"
+        },
+        {
+          "opponent": "Springfield Jefferson vs. Springfield Blessed Sacrament",
           "score": "PENDING"
         },
         {
-          "opponent": "Pekin Broadmoor vs. Canton Ingersoll",
+          "opponent": "Springfield Jefferson vs. Springfield Lincoln",
           "score": "PENDING"
         },
         {
-          "opponent": "Canton Ingersoll def. Pekin Edison",
-          "score": "42-12"
-        },
-        {
-          "opponent": "Canton Ingersoll def. Monmouth-Roseville JHS",
-          "score": "28-21"
-        },
-        {
-          "opponent": "Germantown Hills def. Canton Ingersoll",
-          "score": "43-17"
-        },
-        {
-          "opponent": "Canton Ingersoll def. Lewistown JHS",
-          "score": "37-14"
-        },
-        {
-          "opponent": "Canton Ingersoll vs. Glasford Illini Bluffs",
+          "opponent": "Springfield Jefferson vs. Quincy",
           "score": "PENDING"
         },
         {
-          "opponent": "Canton Ingersoll vs. Dunlap MS",
+          "opponent": "Springfield Jefferson vs. Springfield Grant",
           "score": "PENDING"
         },
         {
-          "opponent": "Canton Ingersoll vs. Dunlap Valley MS",
+          "opponent": "Springfield Jefferson vs. Bloomington JHS",
           "score": "PENDING"
         },
         {
-          "opponent": "Canton Ingersoll vs. Morton JHS",
+          "opponent": "Springfield Jefferson vs. Decatur Dansby",
           "score": "PENDING"
         },
         {
-          "opponent": "Canton Ingersoll vs. Washington Central",
+          "opponent": "Springfield Jefferson vs. Rochester",
           "score": "PENDING"
         },
         {
-          "opponent": "Canton Ingersoll def. Hamilton ES",
-          "score": "40-20"
+          "opponent": "Springfield Jefferson vs. Decatur Stephen Decatur",
+          "score": "PENDING"
         },
         {
-          "opponent": "Pittsfield Pikeland def. Canton Ingersoll",
-          "score": "49-42"
+          "opponent": "Springfield Jefferson vs. Springfield Washington",
+          "score": "PENDING"
         },
         {
-          "opponent": "Peoria Limestone Walters vs. Canton Ingersoll",
+          "opponent": "Springfield Jefferson vs. Decatur Robertson",
+          "score": "PENDING"
+        },
+        {
+          "opponent": "Lincoln Chester-East Lincoln vs. Springfield Jefferson",
           "score": "PENDING"
         }
       ],
       "record": {
-        "wins": 6,
-        "losses": 4,
-        "completed": 10
-      }
-    },
-    "Manhattan": {
-      "sourceUrl": "https://www.iesa.org/activities/memberStats.asp?SchoolID=327&ActivityCode=BBK&GradeLevel=7",
-      "games": [
-        {
-          "opponent": "Lockport Oak Prairie vs. Manhattan",
-          "score": "PENDING"
-        },
-        {
-          "opponent": "New Lenox Liberty vs. Manhattan",
-          "score": "PENDING"
-        },
-        {
-          "opponent": "New Lenox Liberty vs. Manhattan",
-          "score": "PENDING"
-        },
-        {
-          "opponent": "Mokena def. Manhattan",
-          "score": "41-32"
-        },
-        {
-          "opponent": "Mokena vs. Manhattan",
-          "score": "PENDING"
-        },
-        {
-          "opponent": "Shorewood Troy vs. Manhattan",
-          "score": "PENDING"
-        },
-        {
-          "opponent": "Shorewood Troy vs. Manhattan",
-          "score": "PENDING"
-        },
-        {
-          "opponent": "Manhattan vs. New Lenox Martino",
-          "score": "PENDING"
-        },
-        {
-          "opponent": "Frankfort Summit Hill def. Manhattan",
-          "score": "43-10"
-        },
-        {
-          "opponent": "Manhattan vs. Coal City",
-          "score": "PENDING"
-        },
-        {
-          "opponent": "Manhattan vs. Frankfort Hickory Creek",
-          "score": "PENDING"
-        },
-        {
-          "opponent": "Manhattan vs. Homer Glen Homer",
-          "score": "PENDING"
-        },
-        {
-          "opponent": "Manhattan vs. New Lenox Martino",
-          "score": "PENDING"
-        },
-        {
-          "opponent": "Manhattan vs. Frankfort Summit Hill",
-          "score": "PENDING"
-        },
-        {
-          "opponent": "Manhattan vs. Peotone",
-          "score": "PENDING"
-        },
-        {
-          "opponent": "Manhattan vs. Frankfort Hickory Creek",
-          "score": "PENDING"
-        },
-        {
-          "opponent": "Manhattan vs. Channahon",
-          "score": "PENDING"
-        },
-        {
-          "opponent": "Manhattan vs. Joliet Gompers",
-          "score": "PENDING"
-        },
-        {
-          "opponent": "Manhattan vs. Bourbonnais St. George",
-          "score": "PENDING"
-        },
-        {
-          "opponent": "Manhattan vs. Bourbonnais UGC",
-          "score": "PENDING"
-        },
-        {
-          "opponent": "Manhattan vs. Bourbonnais Bishop McNamara",
-          "score": "PENDING"
-        },
-        {
-          "opponent": "Manhattan vs. Kankakee JHS",
-          "score": "PENDING"
-        },
-        {
-          "opponent": "Manhattan def. Kankakee Bishop McNamara",
-          "score": "42-22"
-        },
-        {
-          "opponent": "Manhattan def. Kankakee Bishop McNamara",
-          "score": "30-21"
-        }
-      ],
-      "record": {
-        "wins": 2,
-        "losses": 2,
-        "completed": 4
+        "wins": 1,
+        "losses": 5,
+        "completed": 6
       }
     }
   },
   "updatedGames": [
+    {
+      "team": "Evanston Chute",
+      "opponent": "Evanston Chute def. Evanston King",
+      "previous": "PENDING",
+      "score": "45-9",
+      "firstSeenAt": "2026-12-01 00:40",
+      "latestAt": "2026-12-01 00:40",
+      "sourceUrl": "https://www.iesa.org/activities/memberStats.asp?SchoolID=2427&ActivityCode=BBK&GradeLevel=7"
+    },
+    {
+      "team": "Evanston Chute",
+      "opponent": "Evanston Haven def. Evanston Chute",
+      "previous": "PENDING",
+      "score": "41-36",
+      "firstSeenAt": "2026-12-01 00:40",
+      "latestAt": "2026-12-01 00:40",
+      "sourceUrl": "https://www.iesa.org/activities/memberStats.asp?SchoolID=2427&ActivityCode=BBK&GradeLevel=7"
+    },
+    {
+      "team": "Evanston Haven",
+      "opponent": "Evanston Haven def. Evanston Chute",
+      "previous": "PENDING",
+      "score": "41-36",
+      "firstSeenAt": "2026-12-01 00:40",
+      "latestAt": "2026-12-01 00:40",
+      "sourceUrl": "https://www.iesa.org/activities/memberStats.asp?SchoolID=2208&ActivityCode=BBK&GradeLevel=7"
+    },
+    {
+      "team": "Evanston Haven",
+      "opponent": "Evanston Haven def. Evanston King",
+      "previous": "PENDING",
+      "score": "54-3",
+      "firstSeenAt": "2026-12-01 00:40",
+      "latestAt": "2026-12-01 00:40",
+      "sourceUrl": "https://www.iesa.org/activities/memberStats.asp?SchoolID=2208&ActivityCode=BBK&GradeLevel=7"
+    },
+    {
+      "team": "Flossmoor Parker",
+      "opponent": "Flossmoor Parker def. Homewood Hart",
+      "previous": "PENDING",
+      "score": "43-25",
+      "firstSeenAt": "2026-12-01 00:40",
+      "latestAt": "2026-12-01 00:40",
+      "sourceUrl": "https://www.iesa.org/activities/memberStats.asp?SchoolID=1742&ActivityCode=BBK&GradeLevel=7"
+    },
+    {
+      "team": "Homewood Hart",
+      "opponent": "Flossmoor Parker def. Homewood Hart",
+      "previous": "PENDING",
+      "score": "43-25",
+      "firstSeenAt": "2026-12-01 00:40",
+      "latestAt": "2026-12-01 00:40",
+      "sourceUrl": "https://www.iesa.org/activities/memberStats.asp?SchoolID=1928&ActivityCode=BBK&GradeLevel=7"
+    },
+    {
+      "team": "Jerseyville Community",
+      "opponent": "Jerseyville Community def. East Alton MS",
+      "previous": "PENDING",
+      "score": "62-44",
+      "firstSeenAt": "2026-12-01 00:40",
+      "latestAt": "2026-12-01 00:40",
+      "sourceUrl": "https://www.iesa.org/activities/memberStats.asp?SchoolID=254&ActivityCode=BBK&GradeLevel=7"
+    },
+    {
+      "team": "Mahomet-Seymour",
+      "opponent": "Mahomet-Seymour def. Normal Chiddix",
+      "previous": "PENDING",
+      "score": "41-25",
+      "firstSeenAt": "2026-12-01 00:40",
+      "latestAt": "2026-12-01 00:40",
+      "sourceUrl": "https://www.iesa.org/activities/memberStats.asp?SchoolID=325&ActivityCode=BBK&GradeLevel=7"
+    },
+    {
+      "team": "Mascoutah",
+      "opponent": "O'Fallon Carriel def. Mascoutah",
+      "previous": "PENDING",
+      "score": "35-23",
+      "firstSeenAt": "2026-12-01 00:40",
+      "latestAt": "2026-12-01 00:40",
+      "sourceUrl": "https://www.iesa.org/activities/memberStats.asp?SchoolID=2207&ActivityCode=BBK&GradeLevel=7"
+    },
+    {
+      "team": "Monticello",
+      "opponent": "Monticello def. Shelbyville Moulton",
+      "previous": "PENDING",
+      "score": "37-25",
+      "firstSeenAt": "2026-12-01 00:40",
+      "latestAt": "2026-12-01 00:40",
+      "sourceUrl": "https://www.iesa.org/activities/memberStats.asp?SchoolID=374&ActivityCode=BBK&GradeLevel=7"
+    },
+    {
+      "team": "Normal Chiddix",
+      "opponent": "Mahomet-Seymour def. Normal Chiddix",
+      "previous": "PENDING",
+      "score": "41-25",
+      "firstSeenAt": "2026-12-01 00:40",
+      "latestAt": "2026-12-01 00:40",
+      "sourceUrl": "https://www.iesa.org/activities/memberStats.asp?SchoolID=416&ActivityCode=BBK&GradeLevel=7"
+    },
+    {
+      "team": "O'Fallon Carriel",
+      "opponent": "O'Fallon Carriel def. Mascoutah",
+      "previous": "PENDING",
+      "score": "35-23",
+      "firstSeenAt": "2026-12-01 00:40",
+      "latestAt": "2026-12-01 00:40",
+      "sourceUrl": "https://www.iesa.org/activities/memberStats.asp?SchoolID=2008&ActivityCode=BBK&GradeLevel=7"
+    },
     {
       "team": "Bethalto Trimpe",
       "opponent": "Bethalto Trimpe def. Maryville Christian",
@@ -8431,150 +8543,6 @@ window.iesaScoreCache = {
       "firstSeenAt": "2026-11-24 07:34",
       "latestAt": "2026-11-24 07:34",
       "sourceUrl": "https://www.iesa.org/activities/memberStats.asp?SchoolID=1745&ActivityCode=BBK&GradeLevel=7"
-    },
-    {
-      "team": "Charleston",
-      "opponent": "Effingham JHS def. Charleston",
-      "previous": "PENDING",
-      "score": "34-29",
-      "firstSeenAt": "2026-11-23 23:15",
-      "latestAt": "2026-11-23 23:15",
-      "sourceUrl": "https://www.iesa.org/activities/memberStats.asp?SchoolID=108&ActivityCode=BBK&GradeLevel=7"
-    },
-    {
-      "team": "Dunlap Valley MS",
-      "opponent": "Dunlap Valley MS def. Normal Parkside",
-      "previous": "PENDING",
-      "score": "43-40",
-      "firstSeenAt": "2026-11-23 23:15",
-      "latestAt": "2026-11-23 23:15",
-      "sourceUrl": "https://www.iesa.org/activities/memberStats.asp?SchoolID=1972&ActivityCode=BBK&GradeLevel=7"
-    },
-    {
-      "team": "Edwardsville Lincoln",
-      "opponent": "O'Fallon Fulton def. Edwardsville Lincoln",
-      "previous": "PENDING",
-      "score": "34-27",
-      "firstSeenAt": "2026-11-23 23:15",
-      "latestAt": "2026-11-23 23:15",
-      "sourceUrl": "https://www.iesa.org/activities/memberStats.asp?SchoolID=173&ActivityCode=BBK&GradeLevel=7"
-    },
-    {
-      "team": "Effingham JHS",
-      "opponent": "Effingham JHS def. Charleston",
-      "previous": "PENDING",
-      "score": "34-29",
-      "firstSeenAt": "2026-11-23 23:15",
-      "latestAt": "2026-11-23 23:15",
-      "sourceUrl": "https://www.iesa.org/activities/memberStats.asp?SchoolID=175&ActivityCode=BBK&GradeLevel=7"
-    },
-    {
-      "team": "Harvey Brooks",
-      "opponent": "Harvey Brooks def. Blue Island Veterans Memorial",
-      "previous": "PENDING",
-      "score": "46-16",
-      "firstSeenAt": "2026-11-23 23:15",
-      "latestAt": "2026-11-23 23:15",
-      "sourceUrl": "https://www.iesa.org/activities/memberStats.asp?SchoolID=231&ActivityCode=BBK&GradeLevel=7"
-    },
-    {
-      "team": "Macomb",
-      "opponent": "Pittsfield Pikeland def. Macomb",
-      "previous": "PENDING",
-      "score": "32-27",
-      "firstSeenAt": "2026-11-23 23:15",
-      "latestAt": "2026-11-23 23:15",
-      "sourceUrl": "https://www.iesa.org/activities/memberStats.asp?SchoolID=324&ActivityCode=BBK&GradeLevel=7"
-    },
-    {
-      "team": "Mascoutah",
-      "opponent": "O'Fallon Fulton def. Mascoutah",
-      "previous": "PENDING",
-      "score": "36-35",
-      "firstSeenAt": "2026-11-23 23:15",
-      "latestAt": "2026-11-23 23:15",
-      "sourceUrl": "https://www.iesa.org/activities/memberStats.asp?SchoolID=2207&ActivityCode=BBK&GradeLevel=7"
-    },
-    {
-      "team": "Mattoon",
-      "opponent": "St. Joseph def. Mattoon",
-      "previous": "PENDING",
-      "score": "40-32",
-      "firstSeenAt": "2026-11-23 23:15",
-      "latestAt": "2026-11-23 23:15",
-      "sourceUrl": "https://www.iesa.org/activities/memberStats.asp?SchoolID=345&ActivityCode=BBK&GradeLevel=7"
-    },
-    {
-      "team": "Monticello",
-      "opponent": "Monticello def. Paxton-Buckley-Loda",
-      "previous": "PENDING",
-      "score": "54-12",
-      "firstSeenAt": "2026-11-23 23:15",
-      "latestAt": "2026-11-23 23:15",
-      "sourceUrl": "https://www.iesa.org/activities/memberStats.asp?SchoolID=374&ActivityCode=BBK&GradeLevel=7"
-    },
-    {
-      "team": "Normal Kingsley",
-      "opponent": "Normal Kingsley def. Stanford Olympia",
-      "previous": "PENDING",
-      "score": "44-15",
-      "firstSeenAt": "2026-11-23 23:15",
-      "latestAt": "2026-11-23 23:15",
-      "sourceUrl": "https://www.iesa.org/activities/memberStats.asp?SchoolID=1150&ActivityCode=BBK&GradeLevel=7"
-    },
-    {
-      "team": "Normal Parkside",
-      "opponent": "Dunlap Valley MS def. Normal Parkside",
-      "previous": "PENDING",
-      "score": "43-40",
-      "firstSeenAt": "2026-11-23 23:15",
-      "latestAt": "2026-11-23 23:15",
-      "sourceUrl": "https://www.iesa.org/activities/memberStats.asp?SchoolID=419&ActivityCode=BBK&GradeLevel=7"
-    },
-    {
-      "team": "O'Fallon Fulton",
-      "opponent": "O'Fallon Fulton def. East St. Louis Clark",
-      "previous": "PENDING",
-      "score": "34-24",
-      "firstSeenAt": "2026-11-23 23:15",
-      "latestAt": "2026-11-23 23:15",
-      "sourceUrl": "https://www.iesa.org/activities/memberStats.asp?SchoolID=685&ActivityCode=BBK&GradeLevel=7"
-    },
-    {
-      "team": "O'Fallon Fulton",
-      "opponent": "O'Fallon Fulton def. Edwardsville Lincoln",
-      "previous": "PENDING",
-      "score": "34-27",
-      "firstSeenAt": "2026-11-23 23:15",
-      "latestAt": "2026-11-23 23:15",
-      "sourceUrl": "https://www.iesa.org/activities/memberStats.asp?SchoolID=685&ActivityCode=BBK&GradeLevel=7"
-    },
-    {
-      "team": "O'Fallon Fulton",
-      "opponent": "O'Fallon Fulton def. Mascoutah",
-      "previous": "PENDING",
-      "score": "36-35",
-      "firstSeenAt": "2026-11-23 23:15",
-      "latestAt": "2026-11-23 23:15",
-      "sourceUrl": "https://www.iesa.org/activities/memberStats.asp?SchoolID=685&ActivityCode=BBK&GradeLevel=7"
-    },
-    {
-      "team": "Ottawa Shepherd",
-      "opponent": "Ottawa Shepherd def. Ottawa Wallace",
-      "previous": "PENDING",
-      "score": "28-11",
-      "firstSeenAt": "2026-11-23 23:15",
-      "latestAt": "2026-11-23 23:15",
-      "sourceUrl": "https://www.iesa.org/activities/memberStats.asp?SchoolID=432&ActivityCode=BBK&GradeLevel=7"
-    },
-    {
-      "team": "Pekin Broadmoor",
-      "opponent": "Washington MS def. Pekin Broadmoor",
-      "previous": "PENDING",
-      "score": "33-7",
-      "firstSeenAt": "2026-11-23 23:15",
-      "latestAt": "2026-11-23 23:15",
-      "sourceUrl": "https://www.iesa.org/activities/memberStats.asp?SchoolID=446&ActivityCode=BBK&GradeLevel=7"
     }
   ],
   "rosterChanges": []

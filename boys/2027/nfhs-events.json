@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-11-29 12:20",
+  "updatedAt": "2026-12-01 00:56",
   "schools": {
     "altamont-high-school-altamont-il": [],
     "arcola-high-school-arcola-il": [
@@ -11,6 +11,12 @@
       }
     ],
     "argentaoreana-high-school-argenta-il": [
+      {
+        "key": "gam1b223b2427",
+        "url": "https://www.nfhsnetwork.com/events/clinton-high-school-clinton-il/gam1b223b2427",
+        "label": "Argenta-Oreana vs. Clinton",
+        "start": "2026-11-30T23:30:00.000Z"
+      },
       {
         "key": "gam8887395a06",
         "url": "https://www.nfhsnetwork.com/events/leroy-high-school-leroy-il/gam8887395a06",
@@ -349,7 +355,14 @@
         "start": "2026-12-04T00:00:00.000Z"
       }
     ],
-    "dieterich-high-school-dieterich-il": [],
+    "dieterich-high-school-dieterich-il": [
+      {
+        "key": "gamcb049303f5",
+        "url": "https://www.nfhsnetwork.com/events/windsor-high-school-windsor-il/gamcb049303f5",
+        "label": "Dieterich vs. Windsor",
+        "start": "2026-12-03T23:55:00.000Z"
+      }
+    ],
     "dwight-township-high-school-dwight-il": [],
     "east-altonwood-river-high-school-wood-river-il": [
       {
@@ -1122,7 +1135,14 @@
     "putnam-county-junior-high-school-mc-nabb-il": [],
     "schuyler-industry-middle-school-rushville-il": [],
     "seneca-high-school-seneca-il": [],
-    "serena-middle-school-serena-il": [],
+    "serena-middle-school-serena-il": [
+      {
+        "key": "gam1dcd8ffb94",
+        "url": "https://www.nfhsnetwork.com/events/earlville-high-school-earlville-il/gam1dcd8ffb94",
+        "label": "Serena MS vs. Earlville",
+        "start": "2026-12-15T22:30:00.000Z"
+      }
+    ],
     "somonauk-middle-school-somonauk-il": [
       {
         "key": "gamd9cfaf3f91",
