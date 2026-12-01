@@ -1,5 +1,5 @@
 window.iesaRegionalSeedCache = {
-  "updatedAt": "2026-11-24 07:28",
+  "updatedAt": "2026-12-01 00:28",
   "year": 2026,
   "grade": "8th",
   "regionalBrackets": {
@@ -50,11 +50,12 @@ window.iesaRegionalSeedCache = {
               "Riverdale Washington"
             ],
             "scores": [
-              null,
-              null
+              0,
+              2
             ],
-            "winner": null,
-            "bye": false
+            "winner": "Riverdale Washington",
+            "bye": false,
+            "annotation": "FORFEIT"
           },
           {
             "teams": [
@@ -85,7 +86,7 @@ window.iesaRegionalSeedCache = {
           {
             "teams": [
               "Morton Grove MCC",
-              null
+              "Riverdale Washington"
             ],
             "scores": [
               null,
@@ -177,10 +178,10 @@ window.iesaRegionalSeedCache = {
               "Momence JHS"
             ],
             "scores": [
-              null,
-              null
+              38,
+              19
             ],
-            "winner": null,
+            "winner": "Dwight",
             "bye": false
           },
           {
@@ -212,7 +213,7 @@ window.iesaRegionalSeedCache = {
           {
             "teams": [
               "Seneca",
-              null
+              "Dwight"
             ],
             "scores": [
               null,
@@ -304,10 +305,10 @@ window.iesaRegionalSeedCache = {
               "Serena"
             ],
             "scores": [
-              null,
-              null
+              21,
+              16
             ],
-            "winner": null,
+            "winner": "Rockford Montessori",
             "bye": false
           },
           {
@@ -339,7 +340,7 @@ window.iesaRegionalSeedCache = {
           {
             "teams": [
               "Ottawa Wallace",
-              null
+              "Rockford Montessori"
             ],
             "scores": [
               null,
@@ -935,10 +936,10 @@ window.iesaRegionalSeedCache = {
               "London Mills Valley (Co-op)"
             ],
             "scores": [
-              null,
-              null
+              29,
+              27
             ],
-            "winner": null,
+            "winner": "Brimfield",
             "bye": false
           },
           {
@@ -970,7 +971,7 @@ window.iesaRegionalSeedCache = {
           {
             "teams": [
               "Knoxville JHS",
-              null
+              "Brimfield"
             ],
             "scores": [
               null,

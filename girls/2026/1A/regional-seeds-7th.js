@@ -1,5 +1,5 @@
 window.iesaRegionalSeedCache = {
-  "updatedAt": "2026-11-24 07:28",
+  "updatedAt": "2026-11-28 04:39",
   "year": 2026,
   "grade": "7th",
   "regionalBrackets": {
@@ -229,10 +229,10 @@ window.iesaRegionalSeedCache = {
               "Milford"
             ],
             "scores": [
-              null,
-              null
+              11,
+              16
             ],
-            "winner": null,
+            "winner": "Milford",
             "bye": false
           }
         ]
@@ -468,10 +468,10 @@ window.iesaRegionalSeedCache = {
               "Marseilles Milton Pope (Co-op)"
             ],
             "scores": [
-              null,
-              null
+              28,
+              36
             ],
-            "winner": null,
+            "winner": "Marseilles Milton Pope (Co-op)",
             "bye": false
           }
         ]
@@ -595,10 +595,10 @@ window.iesaRegionalSeedCache = {
               "LaSalle St. Acutis"
             ],
             "scores": [
-              null,
-              null
+              28,
+              20
             ],
-            "winner": null,
+            "winner": "Utica Waltham",
             "bye": false
           }
         ]
@@ -722,10 +722,10 @@ window.iesaRegionalSeedCache = {
               "Kewanee Wethersfield"
             ],
             "scores": [
-              null,
-              null
+              38,
+              19
             ],
-            "winner": null,
+            "winner": "Woodhull AlWood",
             "bye": false
           }
         ]
@@ -849,10 +849,10 @@ window.iesaRegionalSeedCache = {
               "Normal Calvary"
             ],
             "scores": [
-              null,
-              null
+              30,
+              9
             ],
-            "winner": null,
+            "winner": "Flanagan (Co-op)",
             "bye": false
           }
         ]
@@ -968,10 +968,10 @@ window.iesaRegionalSeedCache = {
               "Bloomington Trinity Lutheran"
             ],
             "scores": [
-              null,
-              null
+              30,
+              42
             ],
-            "winner": null,
+            "winner": "Bloomington Trinity Lutheran",
             "bye": false
           }
         ]
@@ -1084,10 +1084,10 @@ window.iesaRegionalSeedCache = {
               "Peoria Christ Lutheran"
             ],
             "scores": [
-              null,
-              null
+              42,
+              22
             ],
-            "winner": null,
+            "winner": "Washington St. Patrick",
             "bye": false
           }
         ]
@@ -1211,10 +1211,10 @@ window.iesaRegionalSeedCache = {
               "Bartonville Monroe"
             ],
             "scores": [
-              null,
-              null
+              33,
+              22
             ],
-            "winner": null,
+            "winner": "Bartonville Oak Grove",
             "bye": false
           }
         ]
@@ -1312,10 +1312,10 @@ window.iesaRegionalSeedCache = {
               "Chrisman Scottland"
             ],
             "scores": [
-              null,
-              null
+              18,
+              10
             ],
-            "winner": null,
+            "winner": "Potomac (Co-op)",
             "bye": false
           },
           {
@@ -1324,24 +1324,24 @@ window.iesaRegionalSeedCache = {
               "Royal Prairieview Ogden"
             ],
             "scores": [
-              null,
-              null
+              28,
+              16
             ],
-            "winner": null,
+            "winner": "Oakland Lake Crest (Co-op)",
             "bye": false
           }
         ],
         [
           {
             "teams": [
-              null,
-              null
+              "Potomac (Co-op)",
+              "Oakland Lake Crest (Co-op)"
             ],
             "scores": [
-              null,
-              null
+              18,
+              13
             ],
-            "winner": null,
+            "winner": "Potomac (Co-op)",
             "bye": false
           }
         ]
@@ -1466,10 +1466,10 @@ window.iesaRegionalSeedCache = {
               "Champaign Next Generation"
             ],
             "scores": [
-              null,
-              null
+              13,
+              0
             ],
-            "winner": null,
+            "winner": "Rantoul St. Malachy",
             "bye": false
           }
         ]
@@ -1581,10 +1581,10 @@ window.iesaRegionalSeedCache = {
               "Ashland A-C Central"
             ],
             "scores": [
-              null,
-              null
+              31,
+              11
             ],
-            "winner": null,
+            "winner": "Carrollton St. John",
             "bye": false
           }
         ]
@@ -1700,10 +1700,10 @@ window.iesaRegionalSeedCache = {
               "La Harpe (Co-op)"
             ],
             "scores": [
-              null,
-              null
+              18,
+              16
             ],
-            "winner": null,
+            "winner": "Kinderhook Western",
             "bye": false
           }
         ]
@@ -1823,10 +1823,10 @@ window.iesaRegionalSeedCache = {
               "Palestine (Co-op)"
             ],
             "scores": [
-              null,
-              null
+              34,
+              15
             ],
-            "winner": null,
+            "winner": "Sigel St. Michael's",
             "bye": false
           }
         ]
@@ -1916,10 +1916,10 @@ window.iesaRegionalSeedCache = {
               "Ramsey (Co-op)"
             ],
             "scores": [
-              null,
-              null
+              27,
+              12
             ],
-            "winner": null,
+            "winner": "Pana Sacred Heart",
             "bye": false
           },
           {
@@ -1928,24 +1928,24 @@ window.iesaRegionalSeedCache = {
               "Pocahontas"
             ],
             "scores": [
-              null,
-              null
+              32,
+              23
             ],
-            "winner": null,
+            "winner": "Mt. Olive",
             "bye": false
           }
         ],
         [
           {
             "teams": [
-              null,
-              null
+              "Pana Sacred Heart",
+              "Mt. Olive"
             ],
             "scores": [
-              null,
-              null
+              38,
+              18
             ],
-            "winner": null,
+            "winner": "Pana Sacred Heart",
             "bye": false
           }
         ]
