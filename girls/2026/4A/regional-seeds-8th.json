@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-01 00:28",
+  "updatedAt": "2026-12-01 20:37",
   "year": 2026,
   "grade": "8th",
   "regionalBrackets": {
@@ -46,16 +46,54 @@
               "Vernon Hills Hawthorn South"
             ],
             "scores": [
-              null,
-              null
+              57,
+              17
             ],
-            "winner": null,
+            "winner": "Arlington Heights Thomas",
             "bye": false
           },
           {
             "teams": [
               "Arlington Heights South",
               "Barrington Station"
+            ],
+            "scores": [
+              43,
+              21
+            ],
+            "winner": "Arlington Heights South",
+            "bye": false
+          },
+          {
+            "teams": [
+              "Barrington Prairie",
+              "Vernon Hills Hawthorn North"
+            ],
+            "scores": [
+              38,
+              16
+            ],
+            "winner": "Barrington Prairie",
+            "bye": false
+          },
+          {
+            "teams": [
+              "Lake Zurich South",
+              "Lake Zurich North"
+            ],
+            "scores": [
+              21,
+              19
+            ],
+            "winner": "Lake Zurich South",
+            "bye": false
+          }
+        ],
+        [
+          {
+            "teams": [
+              "Arlington Heights Thomas",
+              "Arlington Heights South"
             ],
             "scores": [
               null,
@@ -67,45 +105,7 @@
           {
             "teams": [
               "Barrington Prairie",
-              "Vernon Hills Hawthorn North"
-            ],
-            "scores": [
-              null,
-              null
-            ],
-            "winner": null,
-            "bye": false
-          },
-          {
-            "teams": [
-              "Lake Zurich South",
-              "Lake Zurich North"
-            ],
-            "scores": [
-              null,
-              null
-            ],
-            "winner": null,
-            "bye": false
-          }
-        ],
-        [
-          {
-            "teams": [
-              null,
-              null
-            ],
-            "scores": [
-              null,
-              null
-            ],
-            "winner": null,
-            "bye": false
-          },
-          {
-            "teams": [
-              null,
-              null
+              "Lake Zurich South"
             ],
             "scores": [
               null,
@@ -185,6 +185,44 @@
               "Rockford West"
             ],
             "scores": [
+              41,
+              28
+            ],
+            "winner": "Ottawa Shepherd",
+            "bye": false
+          },
+          {
+            "teams": [
+              "Rockford Flinn",
+              "Rockford RESA"
+            ],
+            "scores": [
+              40,
+              15
+            ],
+            "winner": "Rockford Flinn",
+            "bye": false
+          },
+          {
+            "teams": [
+              "Rockford Lincoln",
+              "Plano"
+            ],
+            "scores": [
+              38,
+              28
+            ],
+            "winner": "Rockford Lincoln",
+            "bye": false
+          }
+        ],
+        [
+          {
+            "teams": [
+              "Rockford Eisenhower",
+              "Ottawa Shepherd"
+            ],
+            "scores": [
               null,
               null
             ],
@@ -194,45 +232,7 @@
           {
             "teams": [
               "Rockford Flinn",
-              "Rockford RESA"
-            ],
-            "scores": [
-              null,
-              null
-            ],
-            "winner": null,
-            "bye": false
-          },
-          {
-            "teams": [
-              "Rockford Lincoln",
-              "Plano"
-            ],
-            "scores": [
-              null,
-              null
-            ],
-            "winner": null,
-            "bye": false
-          }
-        ],
-        [
-          {
-            "teams": [
-              "Rockford Eisenhower",
-              null
-            ],
-            "scores": [
-              null,
-              null
-            ],
-            "winner": null,
-            "bye": false
-          },
-          {
-            "teams": [
-              null,
-              null
+              "Rockford Lincoln"
             ],
             "scores": [
               null,
@@ -312,6 +312,44 @@
               "Maywood Irving"
             ],
             "scores": [
+              26,
+              29
+            ],
+            "winner": "Maywood Irving",
+            "bye": false
+          },
+          {
+            "teams": [
+              "Evanston Haven",
+              "Evanston Nichols"
+            ],
+            "scores": [
+              47,
+              17
+            ],
+            "winner": "Evanston Haven",
+            "bye": false
+          },
+          {
+            "teams": [
+              "Melrose Park Stevenson",
+              "Cicero Unity"
+            ],
+            "scores": [
+              30,
+              16
+            ],
+            "winner": "Melrose Park Stevenson",
+            "bye": false
+          }
+        ],
+        [
+          {
+            "teams": [
+              "Bellwood Roosevelt",
+              "Maywood Irving"
+            ],
+            "scores": [
               null,
               null
             ],
@@ -321,45 +359,7 @@
           {
             "teams": [
               "Evanston Haven",
-              "Evanston Nichols"
-            ],
-            "scores": [
-              null,
-              null
-            ],
-            "winner": null,
-            "bye": false
-          },
-          {
-            "teams": [
-              "Melrose Park Stevenson",
-              "Cicero Unity"
-            ],
-            "scores": [
-              null,
-              null
-            ],
-            "winner": null,
-            "bye": false
-          }
-        ],
-        [
-          {
-            "teams": [
-              "Bellwood Roosevelt",
-              null
-            ],
-            "scores": [
-              null,
-              null
-            ],
-            "winner": null,
-            "bye": false
-          },
-          {
-            "teams": [
-              null,
-              null
+              "Melrose Park Stevenson"
             ],
             "scores": [
               null,
@@ -435,10 +435,10 @@
               "Downers Grove O'Neill"
             ],
             "scores": [
-              null,
-              null
+              34,
+              17
             ],
-            "winner": null,
+            "winner": "Homer Glen Homer",
             "bye": false
           },
           {
@@ -459,10 +459,10 @@
               "Woodridge Jefferson"
             ],
             "scores": [
-              null,
-              null
+              39,
+              22
             ],
-            "winner": null,
+            "winner": "Lemont Old Quarry",
             "bye": false
           }
         ],
@@ -470,7 +470,7 @@
           {
             "teams": [
               "Downers Grove Herrick",
-              null
+              "Homer Glen Homer"
             ],
             "scores": [
               null,
@@ -482,7 +482,7 @@
           {
             "teams": [
               "Willowbrook Westview Hills",
-              null
+              "Lemont Old Quarry"
             ],
             "scores": [
               null,
@@ -562,6 +562,44 @@
               "Homewood Hart"
             ],
             "scores": [
+              2,
+              51
+            ],
+            "winner": "Homewood Hart",
+            "bye": false
+          },
+          {
+            "teams": [
+              "Markham Prairie-Hills",
+              "Steger Columbia"
+            ],
+            "scores": [
+              46,
+              8
+            ],
+            "winner": "Markham Prairie-Hills",
+            "bye": false
+          },
+          {
+            "teams": [
+              "Lansing Memorial",
+              "Calumet City Dolton 149"
+            ],
+            "scores": [
+              34,
+              31
+            ],
+            "winner": "Lansing Memorial",
+            "bye": false
+          }
+        ],
+        [
+          {
+            "teams": [
+              "Phoenix Coolidge",
+              "Homewood Hart"
+            ],
+            "scores": [
               null,
               null
             ],
@@ -571,45 +609,7 @@
           {
             "teams": [
               "Markham Prairie-Hills",
-              "Steger Columbia"
-            ],
-            "scores": [
-              null,
-              null
-            ],
-            "winner": null,
-            "bye": false
-          },
-          {
-            "teams": [
-              "Lansing Memorial",
-              "Calumet City Dolton 149"
-            ],
-            "scores": [
-              null,
-              null
-            ],
-            "winner": null,
-            "bye": false
-          }
-        ],
-        [
-          {
-            "teams": [
-              "Phoenix Coolidge",
-              null
-            ],
-            "scores": [
-              null,
-              null
-            ],
-            "winner": null,
-            "bye": false
-          },
-          {
-            "teams": [
-              null,
-              null
+              "Lansing Memorial"
             ],
             "scores": [
               null,
@@ -701,10 +701,10 @@
               "Frankfort Summit Hill"
             ],
             "scores": [
-              null,
-              null
+              19,
+              18
             ],
-            "winner": null,
+            "winner": "Mokena",
             "bye": false
           },
           {
@@ -713,10 +713,10 @@
               "Chicago Heights MS"
             ],
             "scores": [
-              null,
-              null
+              41,
+              23
             ],
-            "winner": null,
+            "winner": "Frankfort Hickory Creek",
             "bye": false
           }
         ],
@@ -735,8 +735,8 @@
           },
           {
             "teams": [
-              null,
-              null
+              "Mokena",
+              "Frankfort Hickory Creek"
             ],
             "scores": [
               null,
@@ -836,10 +836,10 @@
               "Romeoville Lukancic"
             ],
             "scores": [
-              null,
-              null
+              31,
+              4
             ],
-            "winner": null,
+            "winner": "Bolingbrook Brooks",
             "bye": false
           }
         ],
@@ -859,7 +859,7 @@
           {
             "teams": [
               "Bolingbrook Humphrey",
-              null
+              "Bolingbrook Brooks"
             ],
             "scores": [
               null,
@@ -963,10 +963,10 @@
               "Joliet Dirksen"
             ],
             "scores": [
-              null,
-              null
+              45,
+              8
             ],
-            "winner": null,
+            "winner": "Lockport Oak Prairie",
             "bye": false
           }
         ],
@@ -986,7 +986,7 @@
           {
             "teams": [
               "New Lenox Liberty",
-              null
+              "Lockport Oak Prairie"
             ],
             "scores": [
               null,
@@ -1193,6 +1193,44 @@
               "Champaign Edison"
             ],
             "scores": [
+              18,
+              32
+            ],
+            "winner": "Champaign Edison",
+            "bye": false
+          },
+          {
+            "teams": [
+              "Urbana MS",
+              "Rantoul Eater"
+            ],
+            "scores": [
+              48,
+              31
+            ],
+            "winner": "Urbana MS",
+            "bye": false
+          },
+          {
+            "teams": [
+              "Champaign Franklin (Co-op)",
+              "Danville North Ridge"
+            ],
+            "scores": [
+              32,
+              44
+            ],
+            "winner": "Danville North Ridge",
+            "bye": false
+          }
+        ],
+        [
+          {
+            "teams": [
+              "Mahomet-Seymour",
+              "Champaign Edison"
+            ],
+            "scores": [
               null,
               null
             ],
@@ -1202,45 +1240,7 @@
           {
             "teams": [
               "Urbana MS",
-              "Rantoul Eater"
-            ],
-            "scores": [
-              null,
-              null
-            ],
-            "winner": null,
-            "bye": false
-          },
-          {
-            "teams": [
-              "Champaign Franklin (Co-op)",
               "Danville North Ridge"
-            ],
-            "scores": [
-              null,
-              null
-            ],
-            "winner": null,
-            "bye": false
-          }
-        ],
-        [
-          {
-            "teams": [
-              "Mahomet-Seymour",
-              null
-            ],
-            "scores": [
-              null,
-              null
-            ],
-            "winner": null,
-            "bye": false
-          },
-          {
-            "teams": [
-              null,
-              null
             ],
             "scores": [
               null,
@@ -1332,10 +1332,10 @@
               "Normal Parkside"
             ],
             "scores": [
-              null,
-              null
+              45,
+              17
             ],
-            "winner": null,
+            "winner": "Normal Kingsley",
             "bye": false
           },
           {
@@ -1344,10 +1344,10 @@
               "Bloomington JHS"
             ],
             "scores": [
-              null,
-              null
+              32,
+              30
             ],
-            "winner": null,
+            "winner": "Morton JHS",
             "bye": false
           }
         ],
@@ -1366,8 +1366,8 @@
           },
           {
             "teams": [
-              null,
-              null
+              "Normal Kingsley",
+              "Morton JHS"
             ],
             "scores": [
               null,
@@ -1447,10 +1447,10 @@
               "Dunlap Valley MS"
             ],
             "scores": [
-              null,
-              null
+              19,
+              22
             ],
-            "winner": null,
+            "winner": "Dunlap Valley MS",
             "bye": false
           },
           {
@@ -1482,7 +1482,7 @@
           {
             "teams": [
               "Galesburg JHS",
-              null
+              "Dunlap Valley MS"
             ],
             "scores": [
               null,
@@ -1599,10 +1599,10 @@
               "Charleston"
             ],
             "scores": [
-              null,
-              null
+              42,
+              21
             ],
-            "winner": null,
+            "winner": "Mattoon",
             "bye": false
           }
         ],
@@ -1622,7 +1622,7 @@
           {
             "teams": [
               "Chatham Glenwood",
-              null
+              "Mattoon"
             ],
             "scores": [
               null,
@@ -1714,10 +1714,10 @@
               "Springfield Jefferson"
             ],
             "scores": [
-              null,
-              null
+              50,
+              8
             ],
-            "winner": null,
+            "winner": "Springfield Lincoln (Co-op)",
             "bye": false
           },
           {
@@ -1726,10 +1726,10 @@
               "Springfield Washington (Co-op)"
             ],
             "scores": [
-              null,
-              null
+              39,
+              13
             ],
-            "winner": null,
+            "winner": "Springfield Franklin",
             "bye": false
           }
         ],
@@ -1748,8 +1748,8 @@
           },
           {
             "teams": [
-              null,
-              null
+              "Springfield Lincoln (Co-op)",
+              "Springfield Franklin"
             ],
             "scores": [
               null,
@@ -1841,10 +1841,10 @@
               "Highland MS"
             ],
             "scores": [
-              null,
-              null
+              33,
+              10
             ],
-            "winner": null,
+            "winner": "Edwardsville Lincoln",
             "bye": false
           },
           {
@@ -1853,10 +1853,10 @@
               "Jerseyville Community"
             ],
             "scores": [
-              null,
-              null
+              48,
+              8
             ],
-            "winner": null,
+            "winner": "Edwardsville Liberty",
             "bye": false
           }
         ],
@@ -1875,8 +1875,8 @@
           },
           {
             "teams": [
-              null,
-              null
+              "Edwardsville Lincoln",
+              "Edwardsville Liberty"
             ],
             "scores": [
               null,
@@ -1968,10 +1968,10 @@
               "Granite City Coolidge"
             ],
             "scores": [
-              null,
-              null
+              37,
+              12
             ],
-            "winner": null,
+            "winner": "East St. Louis Clark (Co-op)",
             "bye": false
           },
           {
@@ -1980,10 +1980,10 @@
               "Cahokia Wirth"
             ],
             "scores": [
-              null,
-              null
+              47,
+              19
             ],
-            "winner": null,
+            "winner": "O'Fallon Carriel",
             "bye": false
           }
         ],
@@ -2002,8 +2002,8 @@
           },
           {
             "teams": [
-              null,
-              null
+              "East St. Louis Clark (Co-op)",
+              "O'Fallon Carriel"
             ],
             "scores": [
               null,

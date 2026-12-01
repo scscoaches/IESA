@@ -1,5 +1,5 @@
 window.iesaRegionalSeedCache = {
-  "updatedAt": "2026-12-01 00:28",
+  "updatedAt": "2026-12-01 20:37",
   "year": 2026,
   "grade": "8th",
   "regionalBrackets": {
@@ -75,10 +75,10 @@ window.iesaRegionalSeedCache = {
               "Burr Ridge MS"
             ],
             "scores": [
-              null,
-              null
+              16,
+              17
             ],
-            "winner": null,
+            "winner": "Burr Ridge MS",
             "bye": false
           }
         ],
@@ -98,7 +98,7 @@ window.iesaRegionalSeedCache = {
           {
             "teams": [
               "Lockport Kelvin Grove",
-              null
+              "Burr Ridge MS"
             ],
             "scores": [
               null,
@@ -190,10 +190,10 @@ window.iesaRegionalSeedCache = {
               "Marseilles ES"
             ],
             "scores": [
-              null,
-              null
+              44,
+              19
             ],
-            "winner": null,
+            "winner": "Kankakee Bishop McNamara",
             "bye": false
           },
           {
@@ -202,10 +202,10 @@ window.iesaRegionalSeedCache = {
               "Bourbonnais St. George"
             ],
             "scores": [
-              null,
-              null
+              31,
+              20
             ],
-            "winner": null,
+            "winner": "Joliet Laraway",
             "bye": false
           }
         ],
@@ -224,8 +224,8 @@ window.iesaRegionalSeedCache = {
           },
           {
             "teams": [
-              null,
-              null
+              "Kankakee Bishop McNamara",
+              "Joliet Laraway"
             ],
             "scores": [
               null,
@@ -317,10 +317,10 @@ window.iesaRegionalSeedCache = {
               "Rockford Barbour"
             ],
             "scores": [
-              null,
-              null
+              34,
+              2
             ],
-            "winner": null,
+            "winner": "Oglesby Washington",
             "bye": false
           },
           {
@@ -329,10 +329,10 @@ window.iesaRegionalSeedCache = {
               "Waterman Indian Creek"
             ],
             "scores": [
-              null,
-              null
+              45,
+              20
             ],
-            "winner": null,
+            "winner": "Somonauk",
             "bye": false
           }
         ],
@@ -351,8 +351,8 @@ window.iesaRegionalSeedCache = {
           },
           {
             "teams": [
-              null,
-              null
+              "Oglesby Washington",
+              "Somonauk"
             ],
             "scores": [
               null,
@@ -432,6 +432,44 @@ window.iesaRegionalSeedCache = {
               "Toulon Stark County"
             ],
             "scores": [
+              20,
+              21
+            ],
+            "winner": "Toulon Stark County",
+            "bye": false
+          },
+          {
+            "teams": [
+              "Princeville",
+              "McNabb Putnam County"
+            ],
+            "scores": [
+              48,
+              10
+            ],
+            "winner": "Princeville",
+            "bye": false
+          },
+          {
+            "teams": [
+              "Wenona Fieldcrest",
+              "Spring Valley Kennedy"
+            ],
+            "scores": [
+              22,
+              13
+            ],
+            "winner": "Wenona Fieldcrest",
+            "bye": false
+          }
+        ],
+        [
+          {
+            "teams": [
+              "Manlius Bureau Valley JHS",
+              "Toulon Stark County"
+            ],
+            "scores": [
               null,
               null
             ],
@@ -441,45 +479,7 @@ window.iesaRegionalSeedCache = {
           {
             "teams": [
               "Princeville",
-              "McNabb Putnam County"
-            ],
-            "scores": [
-              null,
-              null
-            ],
-            "winner": null,
-            "bye": false
-          },
-          {
-            "teams": [
-              "Wenona Fieldcrest",
-              "Spring Valley Kennedy"
-            ],
-            "scores": [
-              null,
-              null
-            ],
-            "winner": null,
-            "bye": false
-          }
-        ],
-        [
-          {
-            "teams": [
-              "Manlius Bureau Valley JHS",
-              null
-            ],
-            "scores": [
-              null,
-              null
-            ],
-            "winner": null,
-            "bye": false
-          },
-          {
-            "teams": [
-              null,
-              null
+              "Wenona Fieldcrest"
             ],
             "scores": [
               null,
@@ -555,10 +555,10 @@ window.iesaRegionalSeedCache = {
               "Champaign International"
             ],
             "scores": [
-              null,
-              null
+              33,
+              23
             ],
-            "winner": null,
+            "winner": "Champaign St. Matthew",
             "bye": false
           },
           {
@@ -579,10 +579,10 @@ window.iesaRegionalSeedCache = {
               "Georgetown Mary Miller"
             ],
             "scores": [
-              null,
-              null
+              33,
+              25
             ],
-            "winner": null,
+            "winner": "Oakwood GS",
             "bye": false
           }
         ],
@@ -590,7 +590,7 @@ window.iesaRegionalSeedCache = {
           {
             "teams": [
               "Fisher",
-              null
+              "Champaign St. Matthew"
             ],
             "scores": [
               null,
@@ -602,7 +602,7 @@ window.iesaRegionalSeedCache = {
           {
             "teams": [
               "Bismarck-Henning",
-              null
+              "Oakwood GS"
             ],
             "scores": [
               null,
@@ -682,10 +682,10 @@ window.iesaRegionalSeedCache = {
               "Normal Metcalf"
             ],
             "scores": [
-              null,
-              null
+              16,
+              23
             ],
-            "winner": null,
+            "winner": "Normal Metcalf",
             "bye": false
           },
           {
@@ -717,7 +717,7 @@ window.iesaRegionalSeedCache = {
           {
             "teams": [
               "Normal Epiphany",
-              null
+              "Normal Metcalf"
             ],
             "scores": [
               null,
@@ -809,10 +809,10 @@ window.iesaRegionalSeedCache = {
               "Peoria St. Vincent de Paul (Co-op)"
             ],
             "scores": [
-              null,
-              null
+              8,
+              14
             ],
-            "winner": null,
+            "winner": "Peoria St. Vincent de Paul (Co-op)",
             "bye": false
           },
           {
@@ -821,10 +821,10 @@ window.iesaRegionalSeedCache = {
               "Creve Coeur Parkview"
             ],
             "scores": [
-              null,
-              null
+              52,
+              11
             ],
-            "winner": null,
+            "winner": "Peoria St. Philomena",
             "bye": false
           },
           {
@@ -844,7 +844,7 @@ window.iesaRegionalSeedCache = {
           {
             "teams": [
               "Green Valley Midwest Central",
-              null
+              "Peoria St. Vincent de Paul (Co-op)"
             ],
             "scores": [
               null,
@@ -855,7 +855,7 @@ window.iesaRegionalSeedCache = {
           },
           {
             "teams": [
-              null,
+              "Peoria St. Philomena",
               null
             ],
             "scores": [
@@ -948,10 +948,10 @@ window.iesaRegionalSeedCache = {
               "Bartonville GS (Co-op)"
             ],
             "scores": [
-              null,
-              null
+              41,
+              3
             ],
-            "winner": null,
+            "winner": "Glasford Illini Bluffs",
             "bye": false
           },
           {
@@ -960,10 +960,10 @@ window.iesaRegionalSeedCache = {
               "Elmwood"
             ],
             "scores": [
-              null,
-              null
+              26,
+              15
             ],
-            "winner": null,
+            "winner": "Williamsfield (Co-op)",
             "bye": false
           }
         ],
@@ -982,8 +982,8 @@ window.iesaRegionalSeedCache = {
           },
           {
             "teams": [
-              null,
-              null
+              "Glasford Illini Bluffs",
+              "Williamsfield (Co-op)"
             ],
             "scores": [
               null,
@@ -1063,6 +1063,44 @@ window.iesaRegionalSeedCache = {
               "Havana"
             ],
             "scores": [
+              17,
+              30
+            ],
+            "winner": "Havana",
+            "bye": false
+          },
+          {
+            "teams": [
+              "Bushnell-Prairie City",
+              "Table Grove VIT (Co-op)"
+            ],
+            "scores": [
+              34,
+              2
+            ],
+            "winner": "Bushnell-Prairie City",
+            "bye": false
+          },
+          {
+            "teams": [
+              "Lewistown JHS",
+              "Stronghurst West Central"
+            ],
+            "scores": [
+              42,
+              24
+            ],
+            "winner": "Lewistown JHS",
+            "bye": false
+          }
+        ],
+        [
+          {
+            "teams": [
+              "Rushville Schuyler Industry",
+              "Havana"
+            ],
+            "scores": [
               null,
               null
             ],
@@ -1072,45 +1110,7 @@ window.iesaRegionalSeedCache = {
           {
             "teams": [
               "Bushnell-Prairie City",
-              "Table Grove VIT (Co-op)"
-            ],
-            "scores": [
-              null,
-              null
-            ],
-            "winner": null,
-            "bye": false
-          },
-          {
-            "teams": [
-              "Lewistown JHS",
-              "Stronghurst West Central"
-            ],
-            "scores": [
-              null,
-              null
-            ],
-            "winner": null,
-            "bye": false
-          }
-        ],
-        [
-          {
-            "teams": [
-              "Rushville Schuyler Industry",
-              null
-            ],
-            "scores": [
-              null,
-              null
-            ],
-            "winner": null,
-            "bye": false
-          },
-          {
-            "teams": [
-              null,
-              null
+              "Lewistown JHS"
             ],
             "scores": [
               null,
@@ -1186,10 +1186,10 @@ window.iesaRegionalSeedCache = {
               "Mendon Unity"
             ],
             "scores": [
-              null,
-              null
+              29,
+              27
             ],
-            "winner": null,
+            "winner": "Liberty",
             "bye": false
           },
           {
@@ -1210,10 +1210,10 @@ window.iesaRegionalSeedCache = {
               "Nauvoo-Colusa"
             ],
             "scores": [
-              null,
-              null
+              45,
+              15
             ],
-            "winner": null,
+            "winner": "Camp Point Central",
             "bye": false
           }
         ],
@@ -1221,7 +1221,7 @@ window.iesaRegionalSeedCache = {
           {
             "teams": [
               "Mt. Sterling Brown County (Co-op)",
-              null
+              "Liberty"
             ],
             "scores": [
               null,
@@ -1233,7 +1233,7 @@ window.iesaRegionalSeedCache = {
           {
             "teams": [
               "Carthage",
-              null
+              "Camp Point Central"
             ],
             "scores": [
               null,
@@ -1313,6 +1313,44 @@ window.iesaRegionalSeedCache = {
               "Argenta-Oreana"
             ],
             "scores": [
+              25,
+              23
+            ],
+            "winner": "Decatur Robertson",
+            "bye": false
+          },
+          {
+            "teams": [
+              "Cerro Gordo (Co-op)",
+              "Decatur Hope"
+            ],
+            "scores": [
+              33,
+              6
+            ],
+            "winner": "Cerro Gordo (Co-op)",
+            "bye": false
+          },
+          {
+            "teams": [
+              "Warrensburg-Latham",
+              "Mt. Pulaski (Co-op)"
+            ],
+            "scores": [
+              31,
+              22
+            ],
+            "winner": "Warrensburg-Latham",
+            "bye": false
+          }
+        ],
+        [
+          {
+            "teams": [
+              "Lincoln Chester-East Lincoln (Co-op)",
+              "Decatur Robertson"
+            ],
+            "scores": [
               null,
               null
             ],
@@ -1322,45 +1360,7 @@ window.iesaRegionalSeedCache = {
           {
             "teams": [
               "Cerro Gordo (Co-op)",
-              "Decatur Hope"
-            ],
-            "scores": [
-              null,
-              null
-            ],
-            "winner": null,
-            "bye": false
-          },
-          {
-            "teams": [
-              "Warrensburg-Latham",
-              "Mt. Pulaski (Co-op)"
-            ],
-            "scores": [
-              null,
-              null
-            ],
-            "winner": null,
-            "bye": false
-          }
-        ],
-        [
-          {
-            "teams": [
-              "Lincoln Chester-East Lincoln (Co-op)",
-              null
-            ],
-            "scores": [
-              null,
-              null
-            ],
-            "winner": null,
-            "bye": false
-          },
-          {
-            "teams": [
-              null,
-              null
+              "Warrensburg-Latham"
             ],
             "scores": [
               null,
@@ -1440,6 +1440,45 @@ window.iesaRegionalSeedCache = {
               "Decatur Dansby"
             ],
             "scores": [
+              24,
+              20
+            ],
+            "winner": "Decatur Our Lady of Lourdes (Co-op)",
+            "bye": false,
+            "annotation": "OT"
+          },
+          {
+            "teams": [
+              "Nokomis JHS (Co-op)",
+              "Decatur Dennis"
+            ],
+            "scores": [
+              43,
+              8
+            ],
+            "winner": "Nokomis JHS (Co-op)",
+            "bye": false
+          },
+          {
+            "teams": [
+              "Decatur Montessori Academy for Peace",
+              "Assumption Central A & M"
+            ],
+            "scores": [
+              44,
+              35
+            ],
+            "winner": "Decatur Montessori Academy for Peace",
+            "bye": false
+          }
+        ],
+        [
+          {
+            "teams": [
+              "Macon Meridian",
+              "Decatur Our Lady of Lourdes (Co-op)"
+            ],
+            "scores": [
               null,
               null
             ],
@@ -1449,45 +1488,7 @@ window.iesaRegionalSeedCache = {
           {
             "teams": [
               "Nokomis JHS (Co-op)",
-              "Decatur Dennis"
-            ],
-            "scores": [
-              null,
-              null
-            ],
-            "winner": null,
-            "bye": false
-          },
-          {
-            "teams": [
-              "Decatur Montessori Academy for Peace",
-              "Assumption Central A & M"
-            ],
-            "scores": [
-              null,
-              null
-            ],
-            "winner": null,
-            "bye": false
-          }
-        ],
-        [
-          {
-            "teams": [
-              "Macon Meridian",
-              null
-            ],
-            "scores": [
-              null,
-              null
-            ],
-            "winner": null,
-            "bye": false
-          },
-          {
-            "teams": [
-              null,
-              null
+              "Decatur Montessori Academy for Peace"
             ],
             "scores": [
               null,
@@ -1567,6 +1568,44 @@ window.iesaRegionalSeedCache = {
               "Casey-Westfield"
             ],
             "scores": [
+              21,
+              32
+            ],
+            "winner": "Casey-Westfield",
+            "bye": false
+          },
+          {
+            "teams": [
+              "Paris Crestwood",
+              "Arcola"
+            ],
+            "scores": [
+              48,
+              11
+            ],
+            "winner": "Paris Crestwood",
+            "bye": false
+          },
+          {
+            "teams": [
+              "Mattoon St. John's",
+              "Oblong"
+            ],
+            "scores": [
+              36,
+              8
+            ],
+            "winner": "Mattoon St. John's",
+            "bye": false
+          }
+        ],
+        [
+          {
+            "teams": [
+              "Albion (Co-op)",
+              "Casey-Westfield"
+            ],
+            "scores": [
               null,
               null
             ],
@@ -1576,45 +1615,7 @@ window.iesaRegionalSeedCache = {
           {
             "teams": [
               "Paris Crestwood",
-              "Arcola"
-            ],
-            "scores": [
-              null,
-              null
-            ],
-            "winner": null,
-            "bye": false
-          },
-          {
-            "teams": [
-              "Mattoon St. John's",
-              "Oblong"
-            ],
-            "scores": [
-              null,
-              null
-            ],
-            "winner": null,
-            "bye": false
-          }
-        ],
-        [
-          {
-            "teams": [
-              "Albion (Co-op)",
-              null
-            ],
-            "scores": [
-              null,
-              null
-            ],
-            "winner": null,
-            "bye": false
-          },
-          {
-            "teams": [
-              null,
-              null
+              "Mattoon St. John's"
             ],
             "scores": [
               null,
@@ -1690,10 +1691,10 @@ window.iesaRegionalSeedCache = {
               "Altamont (Co-op)"
             ],
             "scores": [
-              null,
-              null
+              34,
+              19
             ],
-            "winner": null,
+            "winner": "Brownstown (Co-op)",
             "bye": false
           },
           {
@@ -1714,10 +1715,10 @@ window.iesaRegionalSeedCache = {
               "Effingham St. Anthony"
             ],
             "scores": [
-              null,
-              null
+              21,
+              15
             ],
-            "winner": null,
+            "winner": "Beecher City (Co-op)",
             "bye": false
           }
         ],
@@ -1725,7 +1726,7 @@ window.iesaRegionalSeedCache = {
           {
             "teams": [
               "Kinmundy South Central (Co-op)",
-              null
+              "Brownstown (Co-op)"
             ],
             "scores": [
               null,
@@ -1737,7 +1738,7 @@ window.iesaRegionalSeedCache = {
           {
             "teams": [
               "Stewardson-Strasburg (Co-op)",
-              null
+              "Beecher City (Co-op)"
             ],
             "scores": [
               null,
