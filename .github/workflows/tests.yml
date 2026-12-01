@@ -19,3 +19,7 @@ jobs:
       - name: Run tests for both sports (no IESA requests)
         shell: powershell
         run: ./tests/Run-Tests.ps1
+      - name: Test streaming links
+        run: node girls\tests\Test-StreamLinks.js
+      - name: Test bracket navigation
+        run: node girls\tests\Test-BracketNavigation.js

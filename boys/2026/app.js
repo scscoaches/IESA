@@ -243,6 +243,7 @@
         }
         n.appendChild(heading);
         if (o.meta) n.appendChild(el("div", "meta", o.meta));
+        if (o.time) n.appendChild(el("div", "entry time", o.time));
         o.entries.forEach(function(e) {
             var entry = typeof e === "string" ? { text: e } : e;
             var row = el("div", "entry " + (o.path ? "path" : "") +
@@ -281,7 +282,6 @@
             n.appendChild(projection);
         }
         if (o.note) n.appendChild(el("div", "regional-note", o.note));
-        if (o.time) n.appendChild(el("div", "entry time", o.time));
         b.appendChild(n)
     }
 

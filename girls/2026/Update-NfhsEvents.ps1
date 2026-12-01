@@ -14,7 +14,7 @@ $bannerSport = (Get-Culture).TextInfo.ToTitleCase($gender) + ' Basketball'
 $outputPath = Join-Path $SitePath "nfhs-events.json"
 # team-links.js is shared code beside this script; $SitePath is the season folder.
 $links = Get-Content -Raw -LiteralPath (Join-Path $PSScriptRoot "team-links.js")
-$slugs = @([regex]::Matches($links, 'nfhs:\s*"https://www\.nfhsnetwork\.com/schools/([^/"]+)') |
+$slugs = @([regex]::Matches($links, '"https://www\.nfhsnetwork\.com/schools/([^/"]+)') |
     ForEach-Object { $_.Groups[1].Value } | Sort-Object -Unique)
 
 $previous = @{}
@@ -40,12 +40,14 @@ foreach ($slug in $slugs) {
             $start = [regex]::Match($card.Groups[4].Value, 'datetime="([^"]+)"').Groups[1].Value
             # Pages without a middle-school section for this sport fall back to every school event.
             if ($events.Contains($key) -or $banner -notmatch 'Middle School' -or $banner -notmatch $bannerSport -or !$start) { continue }
+            $label = [Net.WebUtility]::HtmlDecode($card.Groups[3].Value)
+            if ($label -match '\b6th\b' -and $label -notmatch '\b(?:7th|8th)\b') { continue }
             $startTime = [datetime]::Parse($start, [Globalization.CultureInfo]::InvariantCulture, [Globalization.DateTimeStyles]::RoundtripKind)
             if ($startTime -lt $SeasonStart) { continue }
             $events[$key] = [pscustomobject]@{
                 key = $key
                 url = "https://www.nfhsnetwork.com" + $card.Groups[1].Value
-                label = [Net.WebUtility]::HtmlDecode($card.Groups[3].Value)
+                label = $label
                 start = $start
             }
         }

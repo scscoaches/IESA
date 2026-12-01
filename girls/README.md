@@ -40,6 +40,9 @@ Historical pages show published seeds, bracket results and state pairings.
 Sectional cards show each qualifying school's pre-sectional W–L record when
 IESA prints it on the sectional-pairings page; missing records stay blank.
 Older regular-season scores and team-by-team histories are not available.
+State-game dates appear immediately below each game heading. Team search
+shows the regional number without its host; results in other classes show
+their class.
 
 ## Add or refresh a season
 
@@ -464,7 +467,8 @@ only; to pause the GitHub copy, disable the `update-scores` workflow under
 Each 2026 team dialog can also link to the school's streaming page
 (`2026\team-links.js`, read by `score-cache.js`). Entries are keyed by the
 exact team name in `data.js` and hold any of an `nfhs`, `youtube` and `hudl`
-URL (shown in that order after the IESA link); a button
+URL (shown in that order after the IESA link); `nfhs` can also be an array
+when the junior high and high school have separate pages. A button
 appears only for the services a school has, so unmatched schools show none.
 YouTube links are the school's athletics channel, added by hand (Bluffs
 (Co-op), the Winchester/Bluffs co-op, uses "WC Athletics"); there are no
@@ -482,30 +486,39 @@ Hudl URLs are the school's `fan.hudl.com/.../organization/<id>/...` page. Hudl
 has no documented API, but its fan site's public GraphQL endpoint
 (`https://www.hudl.com/api/public/graphql/query`, no login) answers
 `fanSearch(input:{searchTerm, types:[ORGANIZATION], organizationClassificationIds:[],
-resultStartIndex:0, resultSize:40})`; a search of every bracket team found
-only Greenfield, Arcola, Effingham St. Anthony and Liberty with junior-high
-girls basketball broadcasts, and those four were added. Search results lean
+resultStartIndex:0, resultSize:40})`; the initial search found Greenfield,
+Arcola, Effingham St. Anthony and Liberty with junior-high girls basketball
+broadcasts. Later searches added schools from all classes. Search results lean
 toward colleges and other states, so new Hudl URLs are still added by hand.
 
 Beside each score the team dialog can show an NFHS icon that opens that game's
 broadcast (`https://www.nfhsnetwork.com/events/<host>/gam...`). NFHS refuses
 cross-site browser requests, so `Update-IesaScores.ps1` finishes each run by
 calling `2026\Update-NfhsEvents.ps1`, which reads the girls middle-school page
-of every school in `team-links.js` (about 63 requests, one second apart) and
+of every school in `team-links.js` (one request per school, one second apart) and
 writes `nfhs-events.json`; a failure only warns, and a school that cannot be
 read keeps its previous games. Only cards bannered "Middle School Girls
-Basketball" and starting on or after August 1 are kept - pages without a
+Basketball" and starting on or after August 1 are kept; sixth-grade-only
+titles are excluded. Pages without a
 middle-school section fall back to every school event, and the school pages
 still show last season's tournament streams. IESA lists no game dates, so
 `score-cache.js` matches on names: a card such as "Sangamon Valley vs.
 Morrisonville" fits a row when each side's words (ignoring words like "JHS",
 "Middle School" and "Co-op") appear in one of the two IESA team names, and a
 tournament prefix ("2026 ... Championship — A vs. B") is dropped first. A
-link is shown only when exactly one card fits the row and no other row fits
-that card, so a team met twice is left unlinked rather than guessed. Because
+full opponent-name match takes precedence over a shorter word match. A
+link is shown when exactly one card fits the row and no other row fits that
+card. When repeated matchups have the same number of dated broadcasts as
+score rows, broadcasts are paired in date order with IESA's schedule order;
+these links are labeled as estimates because IESA provides no game dates.
+Other broadcasts for the selected team, including games not in the score
+cache and ambiguous matches, appear separately as opponent and date. Because
 every school's cards are pooled, a team with no NFHS page still gets links for
 games against linked schools. The page does not distinguish seventh from
 eighth grade, so both grades link the same broadcast.
+
+Run `node tests\Test-StreamLinks.js` to check stream matching against the
+Somonauk game example and additional offline cases.
 
 Hudl game links work the same way. `Update-IesaScores.ps1` then calls
 `2026\Update-HudlEvents.ps1`, which asks the GraphQL endpoint above for
@@ -513,10 +526,14 @@ Hudl game links work the same way. `Update-IesaScores.ps1` then calls
 of each school with a Hudl URL and writes `hudl-events.json` in the
 `nfhs-events.json` shape. It keeps broadcasts from August 1 on whose team is
 women's basketball **and** whose team name says JH/Jr./Junior/Middle/7th/8th
-(one school files volleyball under a basketball team). Hudl titles use the
+(one school files volleyball under a basketball team). Titles that identify
+only sixth grade are excluded. Hudl titles use the
 high school's name ("Greenfield/Northwestern High School vs North Greene
 Womens Other Basketball"), so the label is rewritten as "<bracket team> vs.
-<opponent>" with the sport suffix, "JH" and "Lady ..." removed. The watch
+<opponent>" with the sport suffix, "JH", "GBB"/"BBB" and "Lady ..." removed.
+Vandalia's "EJHS" means Effingham JHS.
+Junior-high broadcasts without a matchup in the title appear in the team's
+other broadcasts list without being matched to a score. The watch
 link is `<organizationProfileUrl>/watch?b=<broadcast id>`. Each provider is
 matched separately, so a row can show both icons.
 

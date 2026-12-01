@@ -14,6 +14,7 @@ $ErrorActionPreference = "Stop"
 $hudlGender = $IesaSport.hudlGender
 # Words Hudl titles add after the opponent's name for this sport's teams.
 $genderWords = if ($IesaIsGirls) { "Womens|Women's|Girls'?" } else { "Mens|Men's|Boys'?" }
+$genderAbbreviation = if ($IesaIsGirls) { "GBB" } else { "BBB" }
 $endpoint = "https://www.hudl.com/api/public/graphql/query"
 $outputPath = Join-Path $SitePath "hudl-events.json"
 # team-links.js is shared code beside this script; $SitePath is the season folder.
@@ -47,7 +48,7 @@ function Get-Opponent([string]$title) {
     $sides = $matchup -split '\s+vs\.?\s+', 2
     if ($sides.Count -ne 2) { return $null }
     $opponent = $sides[1] -replace "\s*\b(?:$genderWords)?\s*(?:Other|Varsity|JV|Junior\s*Varsity)?\s*Basketball\s*$", ''
-    $opponent = $opponent -replace '\b(?:JH|Jr\.? High|Lady \w+)\b', ' ' -replace '\s+', ' '
+    $opponent = $opponent -replace "\b(?:JH|Jr\.? High|Lady \w+|$genderAbbreviation)\b", ' ' -replace '\s+', ' '
     $opponent = $opponent.Trim()
     if ($opponent) { return $opponent } else { return $null }
 }
@@ -73,15 +74,19 @@ foreach ($team in $teams) {
                 # Some schools file other sports under a basketball team, so the team name is checked too.
                 if ($events.Contains($node.id) -or $header.gender -ne $hudlGender -or $header.sport -ne "BASKETBALL" -or
                     $header.name -notmatch 'Basketball' -or $header.name -notmatch '\b(?:JH|Jr\.?|Junior|Middle|7th|8th)\b') { continue }
+                if ($node.title -match '\b6th\b' -and $node.title -notmatch '\b(?:7th|8th)\b') { continue }
                 $startTime = [datetime]::Parse($node.broadcastDateUtc, [Globalization.CultureInfo]::InvariantCulture, [Globalization.DateTimeStyles]::RoundtripKind)
                 if ($startTime -lt $SeasonStart) { continue }
                 $opponent = Get-Opponent $node.title
+                if ($team.name -eq 'Vandalia' -and $opponent -eq 'EJHS') { $opponent = 'Effingham JHS' }
                 $profile = $node.organization.organizationProfileUrl
-                if (!$opponent -or !$profile) { continue }
+                if (!$node.title -or !$profile) { continue }
+                $label = if ($opponent) { "$ownName vs. $opponent" } else { $node.title }
                 $events[$node.id] = [pscustomobject]@{
                     key = $node.id
                     url = $profile.TrimEnd("/") + "/watch?b=" + [Uri]::EscapeDataString($node.id)
-                    label = "$ownName vs. $opponent"
+                    label = $label
+                    team = $team.name
                     title = $node.title
                     start = $node.broadcastDateUtc
                 }

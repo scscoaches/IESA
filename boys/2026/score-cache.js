@@ -34,12 +34,15 @@
     scrollArea.className = "record-scroll";
     strengthNote.insertAdjacentElement("afterend", scrollArea);
     scrollArea.appendChild(document.getElementById("score-history"));
+    var otherBroadcasts = document.createElement("section");
+    otherBroadcasts.setAttribute("aria-label", "Other broadcasts");
+    scrollArea.appendChild(otherBroadcasts);
 
     official.onclick = null;
 
     // Each link is inserted directly after the IESA link, so build them in reverse.
     var streamLabels = { nfhs: "NFHS Network", youtube: "YouTube", hudl: "Hudl" };
-    var streamLinks = ["hudl", "youtube", "nfhs"].map(function (kind) {
+    function createStreamLink(kind) {
         var link = document.createElement("a");
         link.className = "stream-link";
         link.target = "_blank";
@@ -51,17 +54,37 @@
         icon.alt = "";
         link.title = label;
         link.appendChild(icon);
+        return link;
+    }
+    var streamLinks = ["hudl", "youtube", "nfhs"].map(function (kind) {
+        var link = createStreamLink(kind);
         official.insertAdjacentElement("afterend", link);
-        return { kind: kind, label: label, link: link };
+        return { kind: kind, label: streamLabels[kind], links: [link] };
     });
 
     function showStreamLinks() {
         var links = (window.iesaTeamLinks || {})[selected] || {};
         streamLinks.forEach(function (entry) {
-            var url = links[entry.kind];
-            entry.link.hidden = !url;
-            entry.link.href = url || "#";
-            entry.link.setAttribute("aria-label", selected + " on " + entry.label);
+            var urls = [].concat(links[entry.kind] || []).filter(Boolean);
+            while (entry.links.length < urls.length) {
+                var link = createStreamLink(entry.kind);
+                entry.links[entry.links.length - 1].insertAdjacentElement("afterend", link);
+                entry.links.push(link);
+            }
+            entry.links.forEach(function (link, index) {
+                link.hidden = !urls[index];
+                link.href = urls[index] || "#";
+                var label = entry.label;
+                if (urls.length > 1) {
+                    var slug = (urls[index] || "").match(/\/schools\/([^/?#]+)/);
+                    var schoolType = slug && (/junior-high|jr-high/.test(slug[1]) ? "Junior High" :
+                        /middle-school/.test(slug[1]) ? "Middle School" :
+                        /high-school/.test(slug[1]) ? "High School" : "");
+                    label += " (" + (schoolType || ((index + 1) + " of " + urls.length)) + ")";
+                }
+                link.title = label;
+                link.setAttribute("aria-label", selected + " on " + label);
+            });
         });
     }
 
@@ -91,30 +114,28 @@
     async function loadStreamGames(source) {
         try {
             var response = await fetch(source.file + "?v=" + Date.now(), { cache: "no-store" });
-            if (!response.ok) { return; }
+            if (!response.ok) { throw new Error("HTTP " + response.status); }
             var loaded = await response.json();
             var seen = {};
             var games = [];
             Object.keys(loaded.schools || {}).forEach(function (school) {
                 [].concat(loaded.schools[school] || []).forEach(function (game) {
                     if (!game || !game.key || !game.url || seen[game.key]) { return; }
+                    if (/\b6th\b/i.test(game.label) && !/\b(?:7th|8th)\b/i.test(game.label)) { return; }
                     // Tournament streams prefix the matchup: "2026 ... Championship — A vs. B".
-                    var sides = String(game.label).split(/\s+[\u2014\u2013]\s+/).pop().split(/\s+vs\.?\s+/i);
-                    if (sides.length !== 2) { return; }
+                    var sides = String(game.label).split(/\s+(?:[\u2014\u2013]|\u00e2\u20ac[\u201c\u201d]|\u00e2\u0080[\u0093\u0094])\s+/).pop().split(/\s+vs\.?\s+/i);
+                    if (sides.length !== 2 && !game.team) { return; }
                     seen[game.key] = true;
-                    games.push({ url: game.url, sides: sides.map(nameWords) });
+                    games.push({ url: game.url, label: game.label, start: game.start, team: game.team, names: sides,
+                        sides: sides.length === 2 ? sides.map(nameWords) : [] });
                 });
             });
             streamGames[source.kind] = games;
             if (selected && dialog.open) { showSelectedTeam(); }
         } catch (error) {
             delete streamGames[source.kind];
+            console.warn("Could not load " + source.label + " broadcasts:", error);
         }
-    }
-
-    function opponentWords(matchup, ownWords) {
-        var name = opponentName(matchup, ownWords);
-        return name === null ? null : nameWords(name);
     }
 
     function opponentName(matchup, ownWords) {
@@ -238,31 +259,113 @@
         return bits.join(" · ");
     }
 
-    // Only link a game when exactly one card from a provider fits the row and no
-    // other row fits that card, so repeat opponents are left unlinked rather than guessed.
     function streamLinksFor(games) {
         var links = new Map();
         var ownWords = nameWords(selected);
-        var opponents = games.map(function (game) { return opponentWords(game.opponent, ownWords); });
+        var opponentNames = games.map(function (game) { return opponentName(game.opponent, ownWords); });
+        var opponents = opponentNames.map(function (name) { return name === null ? null : nameWords(name); });
         streamKinds.forEach(function (source) {
             var cards = streamGames[source.kind];
             if (!cards || !cards.length) { return; }
             var candidates = opponents.map(function (opponent) {
                 if (!opponent || !opponent.length) { return []; }
                 return cards.filter(function (card) {
+                    if (card.sides.length !== 2) { return false; }
                     return (sideMatches(card.sides[0], ownWords) && sideMatches(card.sides[1], opponent)) ||
                         (sideMatches(card.sides[1], ownWords) && sideMatches(card.sides[0], opponent));
                 });
             });
+            function exactName(name) {
+                return String(name).toLowerCase().replace(/[^a-z0-9]+/g, " ").trim();
+            }
+            function exactOpponent(card, name) {
+                return name && ((sideMatches(card.sides[0], ownWords) && exactName(card.names[1]) === exactName(name)) ||
+                    (sideMatches(card.sides[1], ownWords) && exactName(card.names[0]) === exactName(name)));
+            }
+            var exactCards = new Set();
+            candidates.forEach(function (list, index) {
+                list.forEach(function (card) {
+                    if (exactOpponent(card, opponentNames[index])) { exactCards.add(card); }
+                });
+            });
+            candidates = candidates.map(function (list, index) {
+                return list.filter(function (card) {
+                    return !exactCards.has(card) || exactOpponent(card, opponentNames[index]);
+                });
+            });
             candidates.forEach(function (list, index) {
                 if (list.length !== 1) { return; }
-                var shared = candidates.filter(function (other) { return other.indexOf(list[0]) >= 0; }).length;
-                if (shared !== 1) { return; }
+                if (candidates.filter(function (other) { return other.indexOf(list[0]) >= 0; }).length !== 1) { return; }
                 if (!links.has(games[index])) { links.set(games[index], []); }
                 links.get(games[index]).push({ url: list[0].url, source: source });
             });
+            candidates.forEach(function (list, index) {
+                if (!list.length) { return; }
+                var matchingRows = [];
+                var overlappingRows = [];
+                candidates.forEach(function (other, otherIndex) {
+                    if (other.some(function (card) { return list.indexOf(card) >= 0; })) {
+                        overlappingRows.push(otherIndex);
+                        if (other.length === list.length && other.every(function (card) { return list.indexOf(card) >= 0; })) {
+                            matchingRows.push(otherIndex);
+                        }
+                    }
+                });
+                if (matchingRows.length < 2 || matchingRows[0] !== index ||
+                    matchingRows.length !== overlappingRows.length || matchingRows.length !== list.length ||
+                    list.some(function (card) { return !card.start || isNaN(new Date(card.start).getTime()); })) { return; }
+                var sorted = list.slice().sort(function (a, b) { return new Date(a.start) - new Date(b.start); });
+                matchingRows.forEach(function (row, position) {
+                    if (!links.has(games[row])) { links.set(games[row], []); }
+                    links.get(games[row]).push({ url: sorted[position].url, source: source, estimated: true });
+                });
+            });
         });
         return links;
+    }
+
+    function showOtherBroadcasts(watchLinks) {
+        otherBroadcasts.textContent = "";
+        var linked = new Set();
+        watchLinks.forEach(function (entries) {
+            entries.forEach(function (entry) { linked.add(entry.url); });
+        });
+        var ownWords = nameWords(selected);
+        var broadcasts = [];
+        streamKinds.forEach(function (source) {
+            (streamGames[source.kind] || []).forEach(function (game) {
+                if (!linked.has(game.url) && (game.team === selected ||
+                    game.sides.some(function (side) { return sideMatches(side, ownWords); }))) {
+                    broadcasts.push({ game: game, source: source });
+                }
+            });
+        });
+        if (!broadcasts.length) { return; }
+        broadcasts.sort(function (a, b) { return String(a.game.start || "").localeCompare(String(b.game.start || "")); });
+        otherBroadcasts.appendChild(el("p", "", "Other broadcasts (not matched to a score):"));
+        var list = document.createElement("ul");
+        broadcasts.forEach(function (entry) {
+            var item = document.createElement("li");
+            var link = document.createElement("a");
+            var date = new Date(entry.game.start);
+            var when = isNaN(date.getTime()) ? "Date unavailable" : date.toLocaleDateString("en-US", {
+                year: "numeric", month: "short", day: "numeric", timeZone: "America/Chicago"
+            });
+            link.href = entry.game.url;
+            link.target = "_blank";
+            link.rel = "noopener";
+            var title = entry.game.label;
+            if (entry.game.sides.length === 2) {
+                var ownSide = entry.game.sides.findIndex(function (side) { return sideMatches(side, ownWords); });
+                if (ownSide >= 0) { title = entry.game.names[1 - ownSide].trim(); }
+            }
+            link.textContent = title.replace(/^vs\.?\s+/i, "") + " (" + when + ")";
+            link.title = "Watch on " + entry.source.label;
+            link.setAttribute("aria-label", link.textContent + " on " + entry.source.label);
+            item.appendChild(link);
+            list.appendChild(item);
+        });
+        otherBroadcasts.appendChild(list);
     }
 
     // Show the most recently posted scores first. Only games whose score changed
@@ -297,24 +400,28 @@
         var team = cache.teams[selected];
         name.textContent = selected;
         body.innerHTML = "";
+        otherBroadcasts.textContent = "";
         showStreamLinks();
         showStrength();
         if (!cacheLoaded) {
             record.textContent = "Loading latest IESA score cache...";
             note.textContent = "Retrieving the most recent overnight IESA update.";
             official.hidden = true;
+            showOtherBroadcasts(new Map());
             return;
         }
         if (!team) {
             record.textContent = "Official IESA record unavailable";
             note.textContent = "No official IESA school match is available in the latest nightly score cache.";
             official.hidden = true;
+            showOtherBroadcasts(new Map());
             return;
         }
 
         record.textContent = "Official IESA record: " + team.record.wins + "-" + team.record.losses;
         var ordered = orderGames(team.games);
-        var watchLinks = streamLinksFor(ordered);
+        var watchLinks = streamLinksFor(team.games || []);
+        showOtherBroadcasts(watchLinks);
         ordered.forEach(function (game) {
             var row = document.createElement("tr");
             var opponent = document.createElement("td");
@@ -355,8 +462,9 @@
                     link.href = entry.url;
                     link.target = "_blank";
                     link.rel = "noopener";
-                    link.title = "Watch on " + entry.source.label;
-                    link.setAttribute("aria-label", "Watch " + game.opponent + " on " + entry.source.label);
+                    var estimate = entry.estimated ? " (estimated matchup)" : "";
+                    link.title = "Watch on " + entry.source.label + estimate;
+                    link.setAttribute("aria-label", "Watch " + game.opponent + " on " + entry.source.label + estimate);
                     var icon = document.createElement("img");
                     icon.src = new URL("icons/" + entry.source.kind + ".svg", shared).href;
                     icon.alt = "";

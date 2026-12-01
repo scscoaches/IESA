@@ -52,7 +52,7 @@ $placeholders = @($pages | Where-Object { (Get-Content -Raw $_.FullName) -match 
 Assert-Equal 0 $placeholders.Count 'no unreplaced template placeholders'
 $stale = @($pages | Where-Object { (Get-Content -Raw $_.FullName) -notmatch "name=`"iesa-site-version`" content=`"$siteVersion`"" })
 Assert-Equal 0 $stale.Count "every page stamped with site version $siteVersion ($(@($stale | Select-Object -First 3 | ForEach-Object { $_.FullName.Replace($root, '') }) -join '; '))"
-foreach ($asset in 'styles\.css', 'app\.js', 'season-selector\.js', 'my-team\.js') {
+foreach ($asset in 'styles\.css', 'app\.js', 'season-selector\.js', 'my-team\.js', 'bracket-navigation\.js', 'score-cache\.js', 'team-links\.js') {
     $versions = @($pages | ForEach-Object { [regex]::Match((Get-Content -Raw $_.FullName), "$asset\?v=\d+").Value } | Where-Object { $_ } | Select-Object -Unique)
     Assert-True ($versions.Count -le 1) "one $($asset -replace '\\', '') version across pages ($($versions -join ', '))"
 }
@@ -74,6 +74,9 @@ $tripShort = @($allTime.schools | ForEach-Object { $s = $_; $s.g.PSObject.Proper
 Assert-Equal '' ($tripShort -join ', ') 'every all-time state finish counts as a state trip'
 
 Write-Host 'Data the browser reads'
+foreach ($icon in 'nfhs', 'hudl', 'youtube') {
+    Assert-True (Test-Path -LiteralPath (Join-Path $root "2026\icons\$icon.svg")) "$icon streaming icon exists"
+}
 $teams = Get-Content -Raw (Join-Path $root 'teams.json') | ConvertFrom-Json
 Assert-Equal @($teams.names).Count @($teams.names | Select-Object -Unique).Count 'team names unique'
 $badAlias = @($teams.aliases.PSObject.Properties | Where-Object { $_.Value -lt 0 -or $_.Value -ge @($teams.names).Count })

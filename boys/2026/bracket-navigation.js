@@ -76,7 +76,9 @@
         matches.forEach(function (entry) {
             var button = document.createElement("button");
             button.type = "button";
-            button.textContent = entry.name + " — " + document.querySelector("#" + entry.cardId + " .head").textContent;
+            var head = document.querySelector("#" + entry.cardId + " .head");
+            var regionalName = head.querySelector(".regional-name");
+            button.textContent = entry.name + " — " + (regionalName || head).textContent;
             button.addEventListener("click", function () { navigate(entry.cardId, entry.name); });
             results.appendChild(button);
         });

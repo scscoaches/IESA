@@ -37,7 +37,9 @@ function Get-IesaSharedFiles([string]$root) {
     $assets = @(Get-ChildItem -File -LiteralPath (Join-Path $root '2026') |
         Where-Object { $_.Extension -in '.js', '.css', '.svg', '.png', '.ps1', '.ashx' -and $_.Name -notmatch $dataPattern } |
         ForEach-Object { "2026\$($_.Name)" })
-    @($rootFiles) + $assets | Sort-Object
+    $icons = @(Get-ChildItem -File -LiteralPath (Join-Path $root '2026\icons') |
+        ForEach-Object { "2026\icons\$($_.Name)" })
+    @($rootFiles) + $assets + $icons | Sort-Object
 }
 
 $files = Get-IesaSharedFiles $From

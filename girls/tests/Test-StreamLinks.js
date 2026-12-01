@@ -1,0 +1,163 @@
+"use strict";
+
+const assert = require("node:assert/strict");
+const fs = require("node:fs");
+const path = require("node:path");
+const vm = require("node:vm");
+
+const season = path.join(__dirname, "..", "2026");
+const script = fs.readFileSync(path.join(season, "score-cache.js"), "utf8");
+
+class Element {
+    constructor(tag) {
+        this.tagName = tag;
+        this.children = [];
+        this.attributes = {};
+        this.classList = { add() {} };
+        this.open = false;
+    }
+    set textContent(value) { this.text = value; this.children = []; }
+    get textContent() { return (this.text || "") + this.children.map(child => child.textContent || "").join(""); }
+    set innerHTML(value) { this.textContent = value; }
+    appendChild(child) { this.children.push(child); return child; }
+    append(...children) { children.forEach(child => this.appendChild(child)); }
+    insertAdjacentElement() {}
+    setAttribute(name, value) { this.attributes[name] = value; }
+    addEventListener() {}
+    showModal() { this.open = true; }
+}
+
+async function openTeam(cache, streams, selected, grade = "7th", teamLinks = {}) {
+    const elements = {};
+    for (const id of ["record-dialog", "team-name", "team-record", "score-history", "record-note", "official-scores", "refresh-scores"]) {
+        elements[id] = new Element(id);
+    }
+    const tbody = new Element("tbody");
+    const created = [];
+    let click;
+    const location = new URL("http://localhost/girls/2026/7th/");
+    const document = {
+        currentScript: { src: "http://localhost/girls/2026/score-cache.js" },
+        getElementById: id => elements[id],
+        querySelector: () => tbody,
+        createElement(tag) { const element = new Element(tag); created.push(element); return element; },
+        addEventListener(type, handler) { if (type === "click") { click = handler; } },
+        dispatchEvent() {}
+    };
+    const window = { tournamentData: { grade }, location, iesaScoreCache: cache, iesaTeamLinks: teamLinks };
+    const fetch = async url => {
+        const name = String(url).split("?")[0].split("/").pop();
+        return streams[name] ? { ok: true, json: async () => streams[name] } : { ok: false, status: 404 };
+    };
+    vm.runInNewContext(script, {
+        window, document, location, fetch, URL, URLSearchParams, console, Map, Set,
+        CustomEvent: class { constructor(type, options) { this.type = type; this.detail = options.detail; } }
+    });
+    await new Promise(resolve => setImmediate(resolve));
+    click({ target: { closest: () => ({ dataset: { team: selected } }) }, stopImmediatePropagation() {} });
+    const section = created.find(element => element.attributes["aria-label"] === "Other broadcasts");
+    return {
+        tbody, section, streamLinks: created.filter(element => element.className === "stream-link"),
+        selectTeam(team) { click({ target: { closest: () => ({ dataset: { team } }) }, stopImmediatePropagation() {} }); }
+    };
+}
+
+function descendants(element, tag) {
+    return element.children.flatMap(child => typeof child === "string" ? [] :
+        (child.tagName === tag ? [child] : []).concat(descendants(child, tag)));
+}
+
+async function main() {
+    const nfhs = { schools: { somonauk: [
+        { key: "gam9c7cf83120", url: "https://example.test/gam9c7cf83120", label: "Somonauk MS vs. Leland", start: "2026-10-27T21:30:00Z" },
+        { key: "gam751d8f5ad8", url: "https://example.test/gam751d8f5ad8", label: "Somonauk MS vs. Leland", start: "2026-10-30T21:30:00Z" }
+    ] } };
+    for (const grade of ["7th", "8th"]) {
+        const cache = { teams: { Somonauk: { record: { wins: 1, losses: 1 }, games: [
+            { opponent: "Somonauk def. Leland", score: "19-16" },
+            { opponent: "Leland def. Somonauk", score: "19-10" }
+        ] } } };
+        const result = await openTeam(cache, { "nfhs-events.json": nfhs, "hudl-events.json": { schools: {} } }, "Somonauk", grade);
+        const leland = result.tbody.children.filter(row => row.textContent.includes("Leland"));
+        assert.equal(leland.length, 2);
+        assert.deepEqual(leland.map(row => descendants(row, "a")[0].href.split("/").pop()), ["gam9c7cf83120", "gam751d8f5ad8"]);
+        assert.ok(leland.every(row => descendants(row, "a")[0].title.includes("estimated matchup")));
+        assert.equal(descendants(result.section, "a").length, 0);
+    }
+
+    const cache = { teams: { Alpha: { record: { wins: 1, losses: 0 }, games: [
+        { opponent: "Alpha def. Beta", score: "10-5" },
+        { opponent: "Alpha vs. Gamma", score: "PENDING" },
+        { opponent: "Alpha def. Gamma", score: "12-8" }
+    ] } } };
+    const streams = { "nfhs-events.json": { schools: { alpha: [
+        { key: "one", url: "https://example.test/one", label: "Alpha vs. Beta", start: "2026-10-01T22:00:00Z" },
+        { key: "two", url: "https://example.test/two", label: "Alpha vs. Gamma", start: "2026-10-02T22:00:00Z" },
+        { key: "three", url: "https://example.test/three", label: "7th Grade Basketball \u00e2\u20ac\u201d Alpha vs. Delta", start: "2026-10-03T22:00:00Z" }
+    ] } }, "hudl-events.json": { schools: { Alpha: [
+        { key: "tournament", url: "https://example.test/tournament", label: "7th Grade GBB Tournament", team: "Alpha", start: "2026-10-04T22:00:00Z" },
+        { key: "zeta", url: "https://example.test/zeta", label: "Alpha vs. Zeta", team: "Alpha", start: "2026-10-05T22:00:00Z" }
+    ] } } };
+    const result = await openTeam(cache, streams, "Alpha");
+    assert.equal(descendants(result.tbody, "a").length, 1);
+    assert.equal(descendants(result.tbody, "a")[0].href, "https://example.test/one");
+    assert.deepEqual(descendants(result.section, "a").map(link => link.href), ["https://example.test/two", "https://example.test/three", "https://example.test/tournament", "https://example.test/zeta"]);
+    assert.match(result.section.textContent, /Oct 2, 2026/);
+    assert.equal(descendants(result.section, "a")[0].textContent, "Gamma (Oct 2, 2026)");
+    assert.equal(descendants(result.section, "a")[1].textContent, "Delta (Oct 3, 2026)");
+    assert.equal(descendants(result.section, "a")[2].textContent, "7th Grade GBB Tournament (Oct 4, 2026)");
+    assert.equal(descendants(result.section, "a")[3].textContent, "Zeta (Oct 5, 2026)");
+    assert.equal(descendants(result.section, "a")[3].title, "Watch on Hudl");
+
+    const noScores = await openTeam({ teams: {} }, streams, "Alpha");
+    assert.equal(descendants(noScores.section, "a").length, 5);
+    const otherTeam = await openTeam({ teams: {} }, streams, "Omega");
+    assert.equal(descendants(otherTeam.section, "a").length, 0);
+
+    const vandalia = { teams: { Vandalia: { record: { wins: 1, losses: 1 }, games: [
+        { opponent: "Vandalia def. Effingham JHS", score: "17-13" },
+        { opponent: "Effingham Sacred Heart def. Vandalia", score: "11-9" }
+    ] } } };
+    const ejhs = { "hudl-events.json": { schools: { Vandalia: [
+        { key: "ejhs", url: "https://example.test/ejhs", label: "Vandalia vs. Effingham JHS", start: "2026-10-05T22:00:00Z" }
+    ] } }, "nfhs-events.json": { schools: {} } };
+    const exact = await openTeam(vandalia, ejhs, "Vandalia");
+    assert.equal(descendants(exact.tbody.children[0], "a")[0].href, "https://example.test/ejhs");
+    assert.equal(descendants(exact.tbody.children[1], "a").length, 0);
+    assert.equal(descendants(exact.section, "a").length, 0);
+    const multiple = await openTeam(vandalia, ejhs, "Vandalia", "7th", { Vandalia: {
+        nfhs: ["https://example.test/high", "https://example.test/junior"]
+    } });
+    const visible = multiple.streamLinks.filter(link => !link.hidden);
+    assert.deepEqual(visible.map(link => link.href), ["https://example.test/high", "https://example.test/junior"]);
+    assert.match(visible[0].attributes["aria-label"], /1 of 2/);
+    assert.match(visible[1].attributes["aria-label"], /2 of 2/);
+    multiple.selectTeam("Other");
+    assert.equal(multiple.streamLinks.filter(link => !link.hidden).length, 0);
+    multiple.selectTeam("Vandalia");
+    assert.deepEqual(multiple.streamLinks.filter(link => !link.hidden).map(link => link.href),
+        ["https://example.test/high", "https://example.test/junior"]);
+    const named = await openTeam(vandalia, ejhs, "Vandalia", "7th", { Vandalia: {
+        nfhs: ["https://www.nfhsnetwork.com/schools/vandalia-high-school-vandalia-il/basketball/girls/middle-school",
+            "https://www.nfhsnetwork.com/schools/vandalia-junior-high-school-vandalia-il"]
+    } });
+    const namedLinks = named.streamLinks.filter(link => !link.hidden);
+    assert.match(namedLinks[0].attributes["aria-label"], /High School/);
+    assert.match(namedLinks[1].attributes["aria-label"], /Junior High/);
+    const single = await openTeam(vandalia, ejhs, "Vandalia", "7th", { Vandalia: {
+        nfhs: "https://example.test/school"
+    } });
+    assert.deepEqual(single.streamLinks.filter(link => !link.hidden).map(link => link.href), ["https://example.test/school"]);
+    const sixthGrade = await openTeam(vandalia, { "nfhs-events.json": { schools: { x: [
+        { key: "sixth", url: "https://example.test/sixth", label: "6th Grade Girls Basketball — Vandalia vs. Effingham", start: "2026-10-05" }
+    ] } }, "hudl-events.json": { schools: {} } }, "Vandalia");
+    assert.equal(descendants(sixthGrade.tbody, "a").length, 0);
+    assert.equal(descendants(sixthGrade.section, "a").length, 0);
+    const standalone = await openTeam(vandalia, { "nfhs-events.json": { schools: {} }, "hudl-events.json": { schools: { Vandalia: [
+        { key: "altamont", url: "https://example.test/altamont", label: "vs Altamont", team: "Vandalia", start: "2026-10-02T22:00:00Z" }
+    ] } } }, "Vandalia");
+    assert.equal(descendants(standalone.section, "a")[0].textContent, "Altamont (Oct 2, 2026)");
+    console.log("Stream link tests passed.");
+}
+
+main().catch(error => { console.error(error); process.exitCode = 1; });
