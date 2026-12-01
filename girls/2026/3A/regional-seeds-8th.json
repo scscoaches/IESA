@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-11-29 12:00",
+  "updatedAt": "2026-12-01 00:28",
   "year": 2026,
   "grade": "8th",
   "regionalBrackets": {
@@ -74,11 +74,12 @@
               "Calumet City Wentworth"
             ],
             "scores": [
-              null,
-              null
+              2,
+              0
             ],
-            "winner": null,
-            "bye": false
+            "winner": "Calumet City Schrum",
+            "bye": false,
+            "annotation": "FORFEIT"
           }
         ],
         [
@@ -97,7 +98,7 @@
           {
             "teams": [
               "Calumet Park Calumet",
-              null
+              "Calumet City Schrum"
             ],
             "scores": [
               null,
@@ -296,10 +297,10 @@
               "Blue Island Kerr"
             ],
             "scores": [
-              null,
-              null
+              45,
+              10
             ],
-            "winner": null,
+            "winner": "Crestwood Hale",
             "bye": false
           },
           {
@@ -342,7 +343,7 @@
         [
           {
             "teams": [
-              null,
+              "Crestwood Hale",
               null
             ],
             "scores": [
@@ -435,11 +436,12 @@
               "Rockford Kennedy"
             ],
             "scores": [
-              null,
-              null
+              26,
+              24
             ],
-            "winner": null,
-            "bye": false
+            "winner": "Lisle",
+            "bye": false,
+            "annotation": "OT"
           },
           {
             "teams": [
@@ -470,7 +472,7 @@
           {
             "teams": [
               "Channahon",
-              null
+              "Lisle"
             ],
             "scores": [
               null,
@@ -812,10 +814,10 @@
               "Herscher Limestone"
             ],
             "scores": [
-              null,
-              null
+              22,
+              12
             ],
-            "winner": null,
+            "winner": "Pontiac JHS",
             "bye": false
           },
           {
@@ -847,7 +849,7 @@
           {
             "teams": [
               "El Paso-Gridley",
-              null
+              "Pontiac JHS"
             ],
             "scores": [
               null,
@@ -1820,10 +1822,10 @@
               "Litchfield"
             ],
             "scores": [
-              null,
-              null
+              17,
+              15
             ],
-            "winner": null,
+            "winner": "Pana JHS",
             "bye": false
           },
           {
@@ -1855,7 +1857,7 @@
           {
             "teams": [
               "Hillsboro",
-              null
+              "Pana JHS"
             ],
             "scores": [
               null,

@@ -1,5 +1,5 @@
 window.iesaRegionalSeedCache = {
-  "updatedAt": "2026-11-29 12:00",
+  "updatedAt": "2026-12-01 00:28",
   "year": 2026,
   "grade": "8th",
   "regionalBrackets": {
@@ -689,10 +689,10 @@ window.iesaRegionalSeedCache = {
               "Matteson Huth (Co-op)"
             ],
             "scores": [
-              null,
-              null
+              32,
+              28
             ],
-            "winner": null,
+            "winner": "Flossmoor Parker",
             "bye": false
           },
           {
@@ -724,7 +724,7 @@ window.iesaRegionalSeedCache = {
           {
             "teams": [
               "Matteson Colin Powell",
-              null
+              "Flossmoor Parker"
             ],
             "scores": [
               null,
@@ -812,10 +812,10 @@ window.iesaRegionalSeedCache = {
               "Romeoville Martinez"
             ],
             "scores": [
-              null,
-              null
+              27,
+              9
             ],
-            "winner": null,
+            "winner": "Shorewood Troy",
             "bye": false
           },
           {
@@ -847,7 +847,7 @@ window.iesaRegionalSeedCache = {
           {
             "teams": [
               "Bolingbrook Jane Addams",
-              null
+              "Shorewood Troy"
             ],
             "scores": [
               null,
@@ -939,10 +939,10 @@ window.iesaRegionalSeedCache = {
               "Joliet Gompers"
             ],
             "scores": [
-              null,
-              null
+              29,
+              13
             ],
-            "winner": null,
+            "winner": "Joliet Hufford",
             "bye": false
           },
           {
@@ -951,10 +951,10 @@ window.iesaRegionalSeedCache = {
               "Joliet Washington"
             ],
             "scores": [
-              null,
-              null
+              38,
+              0
             ],
-            "winner": null,
+            "winner": "New Lenox Liberty",
             "bye": false
           },
           {
@@ -974,7 +974,7 @@ window.iesaRegionalSeedCache = {
           {
             "teams": [
               "New Lenox Martino",
-              null
+              "Joliet Hufford"
             ],
             "scores": [
               null,
@@ -985,7 +985,7 @@ window.iesaRegionalSeedCache = {
           },
           {
             "teams": [
-              null,
+              "New Lenox Liberty",
               null
             ],
             "scores": [
@@ -1320,10 +1320,10 @@ window.iesaRegionalSeedCache = {
               "Bloomington Evans"
             ],
             "scores": [
-              null,
-              null
+              25,
+              15
             ],
-            "winner": null,
+            "winner": "Normal Chiddix",
             "bye": false
           },
           {
@@ -1355,7 +1355,7 @@ window.iesaRegionalSeedCache = {
           {
             "teams": [
               "Washington Central",
-              null
+              "Normal Chiddix"
             ],
             "scores": [
               null,
@@ -1574,10 +1574,10 @@ window.iesaRegionalSeedCache = {
               "Effingham JHS"
             ],
             "scores": [
-              null,
-              null
+              31,
+              16
             ],
-            "winner": null,
+            "winner": "Taylorville JHS",
             "bye": false
           },
           {
@@ -1586,11 +1586,12 @@ window.iesaRegionalSeedCache = {
               "Decatur Stephen Decatur"
             ],
             "scores": [
-              null,
-              null
+              2,
+              0
             ],
-            "winner": null,
-            "bye": false
+            "winner": "Chatham Glenwood",
+            "bye": false,
+            "annotation": "FORFEIT"
           },
           {
             "teams": [
@@ -1609,7 +1610,7 @@ window.iesaRegionalSeedCache = {
           {
             "teams": [
               "Mt. Zion",
-              null
+              "Taylorville JHS"
             ],
             "scores": [
               null,
@@ -1620,7 +1621,7 @@ window.iesaRegionalSeedCache = {
           },
           {
             "teams": [
-              null,
+              "Chatham Glenwood",
               null
             ],
             "scores": [
@@ -1701,10 +1702,10 @@ window.iesaRegionalSeedCache = {
               "Jacksonville MS"
             ],
             "scores": [
-              null,
-              null
+              34,
+              11
             ],
-            "winner": null,
+            "winner": "Quincy",
             "bye": false
           },
           {
@@ -1736,7 +1737,7 @@ window.iesaRegionalSeedCache = {
           {
             "teams": [
               "Springfield Grant",
-              null
+              "Quincy"
             ],
             "scores": [
               null,
@@ -1828,10 +1829,10 @@ window.iesaRegionalSeedCache = {
               "Alton"
             ],
             "scores": [
-              null,
-              null
+              30,
+              17
             ],
-            "winner": null,
+            "winner": "St. Jacob Triad",
             "bye": false
           },
           {
@@ -1863,7 +1864,7 @@ window.iesaRegionalSeedCache = {
           {
             "teams": [
               "Bethalto Trimpe",
-              null
+              "St. Jacob Triad"
             ],
             "scores": [
               null,
@@ -1955,10 +1956,10 @@ window.iesaRegionalSeedCache = {
               "Mascoutah"
             ],
             "scores": [
-              null,
-              null
+              31,
+              27
             ],
-            "winner": null,
+            "winner": "Collinsville",
             "bye": false
           },
           {
@@ -1990,7 +1991,7 @@ window.iesaRegionalSeedCache = {
           {
             "teams": [
               "O'Fallon Fulton",
-              null
+              "Collinsville"
             ],
             "scores": [
               null,

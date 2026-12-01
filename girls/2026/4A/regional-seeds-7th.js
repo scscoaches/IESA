@@ -1,5 +1,5 @@
 window.iesaRegionalSeedCache = {
-  "updatedAt": "2026-11-29 12:00",
+  "updatedAt": "2026-12-01 00:28",
   "year": 2026,
   "grade": "7th",
   "regionalBrackets": {
@@ -750,10 +750,10 @@ window.iesaRegionalSeedCache = {
               "Matteson Colin Powell"
             ],
             "scores": [
-              null,
-              null
+              19,
+              49
             ],
-            "winner": null,
+            "winner": "Matteson Colin Powell",
             "bye": false
           }
         ]

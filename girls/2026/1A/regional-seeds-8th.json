@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-11-29 12:00",
+  "updatedAt": "2026-12-01 00:28",
   "year": 2026,
   "grade": "8th",
   "regionalBrackets": {
@@ -177,10 +177,10 @@
               "Buckley St. John's"
             ],
             "scores": [
-              null,
-              null
+              25,
+              40
             ],
-            "winner": null,
+            "winner": "Buckley St. John's",
             "bye": false
           },
           {
@@ -212,7 +212,7 @@
           {
             "teams": [
               "Milford",
-              null
+              "Buckley St. John's"
             ],
             "scores": [
               null,
@@ -300,10 +300,10 @@
               "Elwood GS"
             ],
             "scores": [
-              null,
-              null
+              27,
+              10
             ],
-            "winner": null,
+            "winner": "Rockdale",
             "bye": false
           },
           {
@@ -335,7 +335,7 @@
           {
             "teams": [
               "Newark Lisbon",
-              null
+              "Rockdale"
             ],
             "scores": [
               null,
@@ -419,10 +419,10 @@
               "Earlville"
             ],
             "scores": [
-              null,
-              null
+              35,
+              9
             ],
-            "winner": null,
+            "winner": "Ottawa Marquette",
             "bye": false
           },
           {
@@ -431,10 +431,10 @@
               "Mendota Holy Cross"
             ],
             "scores": [
-              null,
-              null
+              21,
+              20
             ],
-            "winner": null,
+            "winner": "Marseilles Milton Pope (Co-op)",
             "bye": false
           },
           {
@@ -465,8 +465,8 @@
         [
           {
             "teams": [
-              null,
-              null
+              "Ottawa Marquette",
+              "Marseilles Milton Pope (Co-op)"
             ],
             "scores": [
               null,
@@ -558,10 +558,10 @@
               "Ladd (Co-op)"
             ],
             "scores": [
-              null,
-              null
+              19,
+              38
             ],
-            "winner": null,
+            "winner": "Ladd (Co-op)",
             "bye": false
           },
           {
@@ -593,7 +593,7 @@
           {
             "teams": [
               "LaSalle St. Acutis",
-              null
+              "Ladd (Co-op)"
             ],
             "scores": [
               null,
@@ -1435,10 +1435,10 @@
               "Champaign Holy Cross"
             ],
             "scores": [
-              null,
-              null
+              19,
+              20
             ],
-            "winner": null,
+            "winner": "Champaign Holy Cross",
             "bye": false
           },
           {
@@ -1470,7 +1470,7 @@
           {
             "teams": [
               "Decatur Unity",
-              null
+              "Champaign Holy Cross"
             ],
             "scores": [
               null,
@@ -1816,10 +1816,10 @@
               "Palestine (Co-op)"
             ],
             "scores": [
-              null,
-              null
+              18,
+              27
             ],
-            "winner": null,
+            "winner": "Palestine (Co-op)",
             "bye": false
           },
           {
@@ -1851,7 +1851,7 @@
           {
             "teams": [
               "Sigel St. Michael's",
-              null
+              "Palestine (Co-op)"
             ],
             "scores": [
               null,

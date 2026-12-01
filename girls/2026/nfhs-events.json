@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-11-29 11:59",
+  "updatedAt": "2026-12-01 00:28",
   "schools": {
     "altamont-high-school-altamont-il": [],
     "arcola-high-school-arcola-il": [
@@ -578,6 +578,12 @@
         "url": "https://www.nfhsnetwork.com/events/rockridge-high-school-taylor-ridge-il/gam3a253562b4",
         "label": "Knoxville vs. Rockridge",
         "start": "2026-11-16T23:30:00.000Z"
+      },
+      {
+        "key": "gamf3afd8fbee",
+        "url": "https://www.nfhsnetwork.com/events/knoxville-high-school-knoxville-il/gamf3afd8fbee",
+        "label": "2026 IHSA Girls Basketball Playoffs — Knoxville",
+        "start": "2026-11-30T23:00:00.000Z"
       }
     ],
     "leroy-high-school-leroy-il": [
