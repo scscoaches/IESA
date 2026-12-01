@@ -534,7 +534,10 @@ Womens Other Basketball"), so the label is rewritten as "<bracket team> vs.
 Vandalia's "EJHS" means Effingham JHS.
 Junior-high broadcasts without a matchup in the title appear in the team's
 other broadcasts list without being matched to a score. The watch
-link is `<organizationProfileUrl>/watch?b=<broadcast id>`. Each provider is
+link is `<teamHeader.teamProfileUrl>/watch?b=<encoded player id>`, where the
+player ID is Base64 of `Broadcast` plus the API's `broadcastId`, URL-escaped.
+The listing's `id` (`FanBroadcast...` when decoded) stays the cache key; it is
+not a player ID. Each provider is
 matched separately, so a row can show both icons.
 
 ### Strength of schedule (unofficial, weekly)

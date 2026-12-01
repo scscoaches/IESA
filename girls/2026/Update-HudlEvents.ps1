@@ -25,7 +25,7 @@ $teams = @([regex]::Matches($links, '"([^"]+)":\s*\{[^}]*hudl:\s*"https://fan\.h
 $query = @'
 query($input: GetFanBroadcastsPaginatedInput!) {
   fanBroadcasts(input: $input) {
-    edges { node { id title broadcastDateUtc teamHeader { gender sport name } organization { organizationProfileUrl } } }
+    edges { node { id broadcastId title broadcastDateUtc teamHeader { gender sport name teamProfileUrl } } }
   }
 }
 '@
@@ -79,12 +79,14 @@ foreach ($team in $teams) {
                 if ($startTime -lt $SeasonStart) { continue }
                 $opponent = Get-Opponent $node.title
                 if ($team.name -eq 'Vandalia' -and $opponent -eq 'EJHS') { $opponent = 'Effingham JHS' }
-                $profile = $node.organization.organizationProfileUrl
-                if (!$node.title -or !$profile) { continue }
+                if (!$node.title) { continue }
+                $profile = $header.teamProfileUrl
+                if (!$profile -or !$node.broadcastId) { throw "Broadcast $($node.id) has no team profile or player broadcast ID." }
+                $playerId = [Convert]::ToBase64String([Text.Encoding]::UTF8.GetBytes("Broadcast$($node.broadcastId)"))
                 $label = if ($opponent) { "$ownName vs. $opponent" } else { $node.title }
                 $events[$node.id] = [pscustomobject]@{
                     key = $node.id
-                    url = $profile.TrimEnd("/") + "/watch?b=" + [Uri]::EscapeDataString($node.id)
+                    url = $profile.TrimEnd("/") + "/watch?b=" + [Uri]::EscapeDataString($playerId)
                     label = $label
                     team = $team.name
                     title = $node.title

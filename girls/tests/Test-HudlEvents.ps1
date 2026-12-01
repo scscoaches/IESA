@@ -5,6 +5,8 @@ $season = Join-Path $root '2026'
 
 function Invoke-RestMethod {
     param($Method, $Uri, $ContentType, $Body, $TimeoutSec)
+    $query = (ConvertFrom-Json $Body).query
+    Assert-True ($query -match '\bbroadcastId\b' -and $query -match '\bteamProfileUrl\b') 'request player ID and team profile'
     $input = (ConvertFrom-Json $Body).variables.input
     if ($input.broadcastStatusFilter -eq 'ARCHIVED') {
         $nodes = @(
@@ -27,6 +29,20 @@ function Invoke-RestMethod {
                teamHeader = @{ gender = 'WOMENS'; sport = 'BASKETBALL'; name = 'Basketball - Girls V' }
                organization = @{ organizationProfileUrl = 'https://fan.hudl.com/vandalia' } }
         )
+        $number = 100
+        foreach ($node in $nodes) {
+            $node.broadcastId = [string]$number++
+            $node.teamHeader.teamProfileUrl = 'https://fan.hudl.com/vandalia/team/123/jh-basketball/'
+        }
+        if ($input.schoolIds -contains 'U2Nob29sMTE1NA==') {
+            $nodes = @(@{
+                id = 'RmFuQnJvYWRjYXN0NDc2NTUxNQ=='; broadcastId = '4765515'
+                title = "Pawnee High School vs porta Girls' JuniorVarsity Basketball"
+                broadcastDateUtc = '2026-11-06T00:22:00Z'
+                teamHeader = @{ gender = 'WOMENS'; sport = 'BASKETBALL'; name = 'Girls Jr High Basketball'
+                    teamProfileUrl = 'https://fan.hudl.com/usa/il/pawnee/organization/1154/pawnee-high-school/team/566466/girls-junior-varsity-basketball' }
+            })
+        }
     } else { $nodes = @() }
     $edges = @($nodes | ForEach-Object { @{ node = $_ } })
     return [pscustomobject]@{ data = [pscustomobject]@{ fanBroadcasts = [pscustomobject]@{ edges = $edges } } }
@@ -37,7 +53,10 @@ try {
     New-Item -ItemType Directory -Force -Path $season | Out-Null
     Copy-Item (Join-Path $script:RepoRoot '2026\Update-HudlEvents.ps1') $season
     Copy-Item (Join-Path $script:RepoRoot '2026\IesaSport.ps1') $season
-    '"Vandalia": { hudl: "https://fan.hudl.com/usa/il/vandalia/organization/6033/vandalia-high-school" }' |
+    @'
+"Vandalia": { hudl: "https://fan.hudl.com/usa/il/vandalia/organization/6033/vandalia-high-school" },
+"Pawnee": { hudl: "https://fan.hudl.com/usa/il/pawnee/organization/1154/pawnee-high-school" }
+'@ |
         Set-Content -Encoding UTF8 (Join-Path $season 'team-links.js')
     & (Join-Path $season 'Update-HudlEvents.ps1') -SeasonStart ([datetime]'2026-08-01')
     $events = @((Get-Content -Raw (Join-Path $season 'hudl-events.json') | ConvertFrom-Json).schools.Vandalia)
@@ -47,6 +66,10 @@ try {
     Assert-Equal 'Vandalia' $events[2].team 'tournament retains its owning team'
     Assert-Equal 'Old Capital Classic - 7th Grade GBB' $events[2].label 'tournament title is preserved'
     Assert-Equal 'mixed' $events[3].key 'mixed sixth- and seventh-grade tournament retained'
+    Assert-Equal 'https://fan.hudl.com/vandalia/team/123/jh-basketball/watch?b=QnJvYWRjYXN0MTAw' $events[0].url 'team URL with trimmed slash and encoded player ID'
+    $pawnee = (Get-Content -Raw (Join-Path $season 'hudl-events.json') | ConvertFrom-Json).schools.Pawnee[0]
+    Assert-Equal 'RmFuQnJvYWRjYXN0NDc2NTUxNQ==' $pawnee.key 'listing ID remains the stable cache key'
+    Assert-Equal 'https://fan.hudl.com/usa/il/pawnee/organization/1154/pawnee-high-school/team/566466/girls-junior-varsity-basketball/watch?b=QnJvYWRjYXN0NDc2NTUxNQ%3D%3D' $pawnee.url 'reported Pawnee game uses the working player URL'
     Get-TestResult
 } finally {
     if (Test-Path -LiteralPath $root) { Remove-Item -LiteralPath $root -Recurse -Force }
