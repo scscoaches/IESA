@@ -51,15 +51,18 @@ started by hand. The setting carries over when the next season is created.
 each morning September–December, makes no request while 2027 is current, and
 creates the 2028 season once IESA publishes it.
 
+## Team watch links
+
+The team dialog matches NFHS events to score rows by matchup. Grade-labeled
+events are shown only on the matching grade page, so Williamsville's seventh-
+and eighth-grade Pleasant Plains games link beside their respective scores.
+NFHS events that cannot be matched to a score remain under *Other broadcasts*.
+
 ## Not available for boys
 
 - The single-school *Update* button in the team dialog: it needs the score
   cache beside `2026\team-scores.ashx`, which only the girls' hand-maintained
   Class 2A pages have.
-- Watch links: `2026\team-links.js` starts from the girls' schools with
-  school-level NFHS pages; add `/basketball/boys/middle-school` where NFHS has a
-  boys' page, and Hudl/YouTube links by hand. Use an array for `nfhs` when a
-  team has separate high-school and junior-high pages; both are refreshed.
 
 ## Tests
 

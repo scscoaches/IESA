@@ -131,7 +131,7 @@ window.iesaTeamLinks = {
     "Pana JHS": { nfhs: "https://www.nfhsnetwork.com/schools/pana-high-school-pana-il/basketball/girls/middle-school" },
     "Paris Crestwood": { nfhs: "https://www.nfhsnetwork.com/schools/paris-high-school-paris-il/basketball/girls/middle-school" },
     "Paw Paw": { nfhs: "https://www.nfhsnetwork.com/schools/paw-paw-junior-high-paw-paw-il/basketball/girls/middle-school" },
-    "Pawnee": { hudl: "https://fan.hudl.com/usa/il/pawnee/organization/1154/pawnee-high-school", nfhs: "https://www.nfhsnetwork.com/schools/pawnee-high-school-pawnee-il/basketball/girls/middle-school" },
+    "Pawnee": { hudl: "https://fan.hudl.com/usa/il/pawnee/organization/1154/pawnee-high-school/team/566466/girls-junior-varsity-basketball", nfhs: "https://www.nfhsnetwork.com/schools/pawnee-high-school-pawnee-il/basketball/girls/middle-school" },
     "Paxton-Buckley-Loda": { nfhs: "https://www.nfhsnetwork.com/schools/paxtonbuckleyloda-high-school-paxton-il/basketball/girls/middle-school" },
     "Pekin Broadmoor": { nfhs: "https://www.nfhsnetwork.com/schools/broadmoor-junior-high-school-pekin-il/basketball/girls/middle-school" },
     "Peoria St. Vincent de Paul (Co-op)": { nfhs: "https://www.nfhsnetwork.com/schools/st-vincent-de-paul-catholic-school-peoria-il/basketball/girls/middle-school" },

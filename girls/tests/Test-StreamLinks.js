@@ -144,6 +144,48 @@ async function main() {
     const namedLinks = named.streamLinks.filter(link => !link.hidden);
     assert.match(namedLinks[0].attributes["aria-label"], /High School/);
     assert.match(namedLinks[1].attributes["aria-label"], /Junior High/);
+    const gradeStreams = { "nfhs-events.json": { schools: { "pleasant-plains": [
+        { key: "williamsville-7th", url: "https://example.test/7th", label: "7th Grade Boys Basketball — Pleasant Plains Middle School vs. Williamsville Junior High", start: "2026-11-30T23:45:00Z" },
+        { key: "williamsville-8th", url: "https://example.test/8th", label: "8th Grade Boys Basketball — Pleasant Plains Middle School vs. Williamsville Junior High", start: "2026-12-01T01:15:00Z" }
+    ] } }, "hudl-events.json": { schools: {} } };
+    const williamsville = { teams: { Williamsville: { record: { wins: 0, losses: 0 }, games: [
+        { opponent: "Pleasant Plains vs. Williamsville", score: "PENDING" }
+    ] } } };
+    for (const [grade, expectedUrl] of [
+        ["7th", "https://example.test/7th"],
+        ["8th", "https://example.test/8th"]
+    ]) {
+        const result = await openTeam(williamsville, gradeStreams, "Williamsville", grade);
+        assert.equal(descendants(result.tbody.children[0], "a")[0].href, expectedUrl);
+        assert.equal(descendants(result.section, "a").length, 0);
+    }
+    const newBerlinStreams = { "nfhs-events.json": { schools: { "new-berlin": [
+        { key: "gam666fbfef89", url: "https://www.nfhsnetwork.com/events/new-berlin-elementary-school-new-berlin-il/gam666fbfef89",
+            label: "Williamsville vs. New Berlin Elem", start: "2026-11-17T23:55:00Z" },
+        { key: "gam9c42756d94", url: "https://www.nfhsnetwork.com/events/new-berlin-elementary-school-new-berlin-il/gam9c42756d94",
+            label: "Pleasant Plains vs. New Berlin Elem", start: "2027-01-11T23:55:00Z" }
+    ] } }, "hudl-events.json": { schools: {} } };
+    const newBerlinWilliamsville = await openTeam({ teams: { Williamsville: { record: { wins: 1, losses: 0 }, games: [
+        { opponent: "Williamsville def. New Berlin JHS", score: "36-34" }
+    ] } } }, newBerlinStreams, "Williamsville", "8th");
+    assert.equal(descendants(newBerlinWilliamsville.tbody.children[0], "a")[0].href,
+        "https://www.nfhsnetwork.com/events/new-berlin-elementary-school-new-berlin-il/gam666fbfef89");
+    assert.equal(descendants(newBerlinWilliamsville.section, "a").length, 0);
+    const newBerlinPleasantPlains = await openTeam({ teams: { "Pleasant Plains": { record: { wins: 0, losses: 0 }, games: [
+        { opponent: "Pleasant Plains vs. New Berlin JHS", score: "PENDING" }
+    ] } } }, newBerlinStreams, "Pleasant Plains", "8th");
+    assert.equal(descendants(newBerlinPleasantPlains.tbody.children[0], "a")[0].href,
+        "https://www.nfhsnetwork.com/events/new-berlin-elementary-school-new-berlin-il/gam9c42756d94");
+    assert.equal(descendants(newBerlinPleasantPlains.section, "a").length, 0);
+    const warrensburg = await openTeam({ teams: { "Warrensburg-Latham": { record: { wins: 1, losses: 0 }, games: [
+        { opponent: "Warrensburg-Latham def. New Berlin JHS", score: "37-34" }
+    ] } } }, { "nfhs-events.json": { schools: { warrensburglatham: [
+        { key: "gam458df38c7a", url: "https://www.nfhsnetwork.com/events/new-berlin-high-school-new-berlin-il/gam458df38c7a",
+            label: "W'burg-Latham vs. New Berlin", start: "2026-11-02T23:55:00Z" }
+    ] } }, "hudl-events.json": { schools: {} } }, "Warrensburg-Latham", "8th");
+    assert.equal(descendants(warrensburg.tbody.children[0], "a")[0].href,
+        "https://www.nfhsnetwork.com/events/new-berlin-high-school-new-berlin-il/gam458df38c7a");
+    assert.equal(descendants(warrensburg.section, "a").length, 0);
     const single = await openTeam(vandalia, ejhs, "Vandalia", "7th", { Vandalia: {
         nfhs: "https://example.test/school"
     } });

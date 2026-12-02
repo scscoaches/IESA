@@ -151,7 +151,7 @@ window.iesaTeamLinks = {
     "Pana JHS": { nfhs: "https://www.nfhsnetwork.com/schools/pana-junior-high-school-pana-il/basketball/boys/middle-school" },
     "Paris Crestwood": { nfhs: "https://www.nfhsnetwork.com/schools/paris-high-school-paris-il" },
     "Paw Paw": { nfhs: "https://www.nfhsnetwork.com/schools/paw-paw-high-school-paw-paw-il/basketball/boys/middle-school" },
-    "Pawnee": { hudl: "https://fan.hudl.com/usa/il/pawnee/organization/1154/pawnee-high-school", nfhs: "https://www.nfhsnetwork.com/schools/pawnee-high-school-pawnee-il/basketball/boys/middle-school" },
+    "Pawnee": { hudl: "https://fan.hudl.com/usa/il/pawnee/organization/1154/pawnee-high-school/team/566465/boys-junior-varsity-basketball/video", nfhs: "https://www.nfhsnetwork.com/schools/pawnee-high-school-pawnee-il/basketball/boys/middle-school" },
     "Paxton-Buckley-Loda": { nfhs: "https://www.nfhsnetwork.com/schools/paxtonbuckleyloda-high-school-paxton-il/basketball/boys/middle-school" },
     "Pekin Broadmoor": { nfhs: "https://www.nfhsnetwork.com/schools/broadmoor-junior-high-school-pekin-il/basketball/boys/middle-school" },
     "Peoria Christian": { nfhs: "https://www.nfhsnetwork.com/schools/peoria-christian-high-school-peoria-il/basketball/boys/middle-school" },

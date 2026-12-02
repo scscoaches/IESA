@@ -55,7 +55,7 @@ try {
     Copy-Item (Join-Path $script:RepoRoot '2026\IesaSport.ps1') $season
     @'
 "Vandalia": { hudl: "https://fan.hudl.com/usa/il/vandalia/organization/6033/vandalia-high-school" },
-"Pawnee": { hudl: "https://fan.hudl.com/usa/il/pawnee/organization/1154/pawnee-high-school" }
+"Pawnee": { hudl: "https://fan.hudl.com/usa/il/pawnee/organization/1154/pawnee-high-school/team/566466/girls-junior-varsity-basketball" }
 '@ |
         Set-Content -Encoding UTF8 (Join-Path $season 'team-links.js')
     & (Join-Path $season 'Update-HudlEvents.ps1') -SeasonStart ([datetime]'2026-08-01')
@@ -69,7 +69,7 @@ try {
     Assert-Equal 'https://fan.hudl.com/vandalia/team/123/jh-basketball/watch?b=QnJvYWRjYXN0MTAw' $events[0].url 'team URL with trimmed slash and encoded player ID'
     $pawnee = (Get-Content -Raw (Join-Path $season 'hudl-events.json') | ConvertFrom-Json).schools.Pawnee[0]
     Assert-Equal 'RmFuQnJvYWRjYXN0NDc2NTUxNQ==' $pawnee.key 'listing ID remains the stable cache key'
-    Assert-Equal 'https://fan.hudl.com/usa/il/pawnee/organization/1154/pawnee-high-school/team/566466/girls-junior-varsity-basketball/watch?b=QnJvYWRjYXN0NDc2NTUxNQ%3D%3D' $pawnee.url 'reported Pawnee game uses the working player URL'
+    Assert-Equal 'https://fan.hudl.com/usa/il/pawnee/organization/1154/pawnee-high-school/team/566466/girls-junior-varsity-basketball/watch?b=QnJvYWRjYXN0NDc2NTUxNQ%3D%3D' $pawnee.url 'Pawnee PORTA game uses the direct broadcast URL'
     Get-TestResult
 } finally {
     if (Test-Path -LiteralPath $root) { Remove-Item -LiteralPath $root -Recurse -Force }

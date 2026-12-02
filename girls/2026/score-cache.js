@@ -100,10 +100,10 @@
         { kind: "hudl", label: "Hudl", file: new URL("hudl-events.json", seasonBase).href }
     ];
     var streamGames = {};
-    var genericWords = /\b(?:middle|school|schools|jr|junior|high|jhs|ms|gs|hs|grade|co ?op|elementary|the|and)\b/g;
+    var genericWords = /\b(?:middle|school|schools|jr|junior|high|jhs|ms|gs|hs|grade|co ?op|elem|elementary|the|and)\b/g;
 
     function nameWords(text) {
-        return String(text).toLowerCase().replace(/[^a-z0-9]+/g, " ")
+        return String(text).toLowerCase().replace(/\bw['’]burg\b/g, "warrensburg").replace(/[^a-z0-9]+/g, " ")
             .replace(genericWords, " ").split(" ").filter(Boolean);
     }
 
@@ -122,6 +122,10 @@
                 [].concat(loaded.schools[school] || []).forEach(function (game) {
                     if (!game || !game.key || !game.url || seen[game.key]) { return; }
                     if (/\b6th\b/i.test(game.label) && !/\b(?:7th|8th)\b/i.test(game.label)) { return; }
+                    var eventGrades = String(game.label).match(/\b(?:7th|8th)\b/gi) || [];
+                    if (eventGrades.length && !eventGrades.some(function (eventGrade) {
+                        return eventGrade.toLowerCase() === grade.toLowerCase();
+                    })) { return; }
                     // Tournament streams prefix the matchup: "2026 ... Championship — A vs. B".
                     var sides = String(game.label).split(/\s+(?:[\u2014\u2013]|\u00e2\u20ac[\u201c\u201d]|\u00e2\u0080[\u0093\u0094])\s+/).pop().split(/\s+vs\.?\s+/i);
                     if (sides.length !== 2 && !game.team) { return; }
