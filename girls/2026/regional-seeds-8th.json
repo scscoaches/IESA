@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-01 20:37",
+  "updatedAt": "2026-12-02 08:56",
   "year": 2026,
   "grade": "8th",
   "regionalBrackets": {
@@ -216,10 +216,10 @@
               "Dwight"
             ],
             "scores": [
-              null,
-              null
+              27,
+              31
             ],
-            "winner": null,
+            "winner": "Dwight",
             "bye": false
           },
           {
@@ -228,18 +228,18 @@
               "Joliet Laraway"
             ],
             "scores": [
-              null,
-              null
+              28,
+              18
             ],
-            "winner": null,
+            "winner": "Kankakee Bishop McNamara",
             "bye": false
           }
         ],
         [
           {
             "teams": [
-              null,
-              null
+              "Dwight",
+              "Kankakee Bishop McNamara"
             ],
             "scores": [
               null,
@@ -343,10 +343,10 @@
               "Rockford Montessori"
             ],
             "scores": [
-              null,
-              null
+              39,
+              28
             ],
-            "winner": null,
+            "winner": "Ottawa Wallace",
             "bye": false
           },
           {
@@ -355,18 +355,18 @@
               "Somonauk"
             ],
             "scores": [
-              null,
-              null
+              30,
+              24
             ],
-            "winner": null,
+            "winner": "Oglesby Washington",
             "bye": false
           }
         ],
         [
           {
             "teams": [
-              null,
-              null
+              "Ottawa Wallace",
+              "Oglesby Washington"
             ],
             "scores": [
               null,
@@ -470,10 +470,10 @@
               "Toulon Stark County"
             ],
             "scores": [
-              null,
-              null
+              44,
+              7
             ],
-            "winner": null,
+            "winner": "Manlius Bureau Valley JHS",
             "bye": false
           },
           {
@@ -482,18 +482,18 @@
               "Wenona Fieldcrest"
             ],
             "scores": [
-              null,
-              null
+              42,
+              21
             ],
-            "winner": null,
+            "winner": "Princeville",
             "bye": false
           }
         ],
         [
           {
             "teams": [
-              null,
-              null
+              "Manlius Bureau Valley JHS",
+              "Princeville"
             ],
             "scores": [
               null,
@@ -593,10 +593,10 @@
               "Champaign St. Matthew"
             ],
             "scores": [
-              null,
-              null
+              18,
+              26
             ],
-            "winner": null,
+            "winner": "Champaign St. Matthew",
             "bye": false
           },
           {
@@ -615,7 +615,7 @@
         [
           {
             "teams": [
-              null,
+              "Champaign St. Matthew",
               null
             ],
             "scores": [
@@ -694,10 +694,10 @@
               "Bloomington Cornerstone"
             ],
             "scores": [
-              null,
-              null
+              38,
+              13
             ],
-            "winner": null,
+            "winner": "Bloomington Corpus Christi",
             "bye": false
           },
           {
@@ -706,10 +706,10 @@
               "LeRoy"
             ],
             "scores": [
-              null,
-              null
+              33,
+              22
             ],
-            "winner": null,
+            "winner": "Gibson City GCMS",
             "bye": false
           }
         ],
@@ -728,8 +728,8 @@
           },
           {
             "teams": [
-              null,
-              null
+              "Bloomington Corpus Christi",
+              "Gibson City GCMS"
             ],
             "scores": [
               null,
@@ -833,10 +833,10 @@
               "Washington Beverly Manor"
             ],
             "scores": [
-              null,
-              null
+              29,
+              5
             ],
-            "winner": null,
+            "winner": "Peoria Heights GS",
             "bye": false
           }
         ],
@@ -856,7 +856,7 @@
           {
             "teams": [
               "Peoria St. Philomena",
-              null
+              "Peoria Heights GS"
             ],
             "scores": [
               null,
@@ -1101,10 +1101,10 @@
               "Havana"
             ],
             "scores": [
-              null,
-              null
+              38,
+              7
             ],
-            "winner": null,
+            "winner": "Rushville Schuyler Industry",
             "bye": false
           },
           {
@@ -1113,18 +1113,18 @@
               "Lewistown JHS"
             ],
             "scores": [
-              null,
-              null
+              37,
+              29
             ],
-            "winner": null,
+            "winner": "Bushnell-Prairie City",
             "bye": false
           }
         ],
         [
           {
             "teams": [
-              null,
-              null
+              "Rushville Schuyler Industry",
+              "Bushnell-Prairie City"
             ],
             "scores": [
               null,
@@ -1224,10 +1224,10 @@
               "Liberty"
             ],
             "scores": [
-              null,
-              null
+              40,
+              7
             ],
-            "winner": null,
+            "winner": "Mt. Sterling Brown County (Co-op)",
             "bye": false
           },
           {
@@ -1236,18 +1236,18 @@
               "Camp Point Central"
             ],
             "scores": [
-              null,
-              null
+              37,
+              39
             ],
-            "winner": null,
+            "winner": "Camp Point Central",
             "bye": false
           }
         ],
         [
           {
             "teams": [
-              null,
-              null
+              "Mt. Sterling Brown County (Co-op)",
+              "Camp Point Central"
             ],
             "scores": [
               null,
@@ -1351,10 +1351,10 @@
               "Decatur Robertson"
             ],
             "scores": [
-              null,
-              null
+              49,
+              23
             ],
-            "winner": null,
+            "winner": "Lincoln Chester-East Lincoln (Co-op)",
             "bye": false
           },
           {
@@ -1363,18 +1363,18 @@
               "Warrensburg-Latham"
             ],
             "scores": [
-              null,
-              null
+              26,
+              23
             ],
-            "winner": null,
+            "winner": "Cerro Gordo (Co-op)",
             "bye": false
           }
         ],
         [
           {
             "teams": [
-              null,
-              null
+              "Lincoln Chester-East Lincoln (Co-op)",
+              "Cerro Gordo (Co-op)"
             ],
             "scores": [
               null,
@@ -1479,10 +1479,10 @@
               "Decatur Our Lady of Lourdes (Co-op)"
             ],
             "scores": [
-              null,
-              null
+              33,
+              16
             ],
-            "winner": null,
+            "winner": "Macon Meridian",
             "bye": false
           },
           {
@@ -1491,18 +1491,18 @@
               "Decatur Montessori Academy for Peace"
             ],
             "scores": [
-              null,
-              null
+              44,
+              31
             ],
-            "winner": null,
+            "winner": "Nokomis JHS (Co-op)",
             "bye": false
           }
         ],
         [
           {
             "teams": [
-              null,
-              null
+              "Macon Meridian",
+              "Nokomis JHS (Co-op)"
             ],
             "scores": [
               null,
@@ -1729,10 +1729,10 @@
               "Brownstown (Co-op)"
             ],
             "scores": [
-              null,
-              null
+              42,
+              18
             ],
-            "winner": null,
+            "winner": "Kinmundy South Central (Co-op)",
             "bye": false
           },
           {
@@ -1741,18 +1741,18 @@
               "Beecher City (Co-op)"
             ],
             "scores": [
-              null,
-              null
+              25,
+              8
             ],
-            "winner": null,
+            "winner": "Stewardson-Strasburg (Co-op)",
             "bye": false
           }
         ],
         [
           {
             "teams": [
-              null,
-              null
+              "Kinmundy South Central (Co-op)",
+              "Stewardson-Strasburg (Co-op)"
             ],
             "scores": [
               null,
@@ -1810,10 +1810,10 @@
               "Springfield Christ the King"
             ],
             "scores": [
-              null,
-              null
+              29,
+              25
             ],
-            "winner": null,
+            "winner": "Springfield Blessed Sacrament",
             "bye": false
           },
           {
@@ -1845,7 +1845,7 @@
           {
             "teams": [
               "Morrisonville JHS (Co-op)",
-              null
+              "Springfield Blessed Sacrament"
             ],
             "scores": [
               null,
@@ -1937,6 +1937,44 @@
               "White Hall North Greene"
             ],
             "scores": [
+              37,
+              16
+            ],
+            "winner": "Maryville Christian",
+            "bye": false
+          },
+          {
+            "teams": [
+              "Greenfield (Co-op)",
+              "Bunker Hill Wolf Ridge"
+            ],
+            "scores": [
+              37,
+              5
+            ],
+            "winner": "Greenfield (Co-op)",
+            "bye": false
+          },
+          {
+            "teams": [
+              "East Alton MS",
+              "Wood River Lewis & Clark"
+            ],
+            "scores": [
+              41,
+              27
+            ],
+            "winner": "East Alton MS",
+            "bye": false
+          }
+        ],
+        [
+          {
+            "teams": [
+              "Hardin Calhoun (Co-op)",
+              "Maryville Christian"
+            ],
+            "scores": [
               null,
               null
             ],
@@ -1946,45 +1984,7 @@
           {
             "teams": [
               "Greenfield (Co-op)",
-              "Bunker Hill Wolf Ridge"
-            ],
-            "scores": [
-              null,
-              null
-            ],
-            "winner": null,
-            "bye": false
-          },
-          {
-            "teams": [
-              "East Alton MS",
-              "Wood River Lewis & Clark"
-            ],
-            "scores": [
-              null,
-              null
-            ],
-            "winner": null,
-            "bye": false
-          }
-        ],
-        [
-          {
-            "teams": [
-              "Hardin Calhoun (Co-op)",
-              null
-            ],
-            "scores": [
-              null,
-              null
-            ],
-            "winner": null,
-            "bye": false
-          },
-          {
-            "teams": [
-              null,
-              null
+              "East Alton MS"
             ],
             "scores": [
               null,

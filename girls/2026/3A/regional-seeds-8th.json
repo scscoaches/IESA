@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-01 20:37",
+  "updatedAt": "2026-12-02 08:56",
   "year": 2026,
   "grade": "8th",
   "regionalBrackets": {
@@ -89,10 +89,10 @@
               "Dolton Roosevelt"
             ],
             "scores": [
-              null,
-              null
+              33,
+              15
             ],
-            "winner": null,
+            "winner": "Country Club Hills Southwood",
             "bye": false
           },
           {
@@ -101,18 +101,18 @@
               "Calumet City Schrum"
             ],
             "scores": [
-              null,
-              null
+              37,
+              16
             ],
-            "winner": null,
+            "winner": "Calumet Park Calumet",
             "bye": false
           }
         ],
         [
           {
             "teams": [
-              null,
-              null
+              "Country Club Hills Southwood",
+              "Calumet Park Calumet"
             ],
             "scores": [
               null,
@@ -216,11 +216,12 @@
               "Manteno"
             ],
             "scores": [
-              null,
-              null
+              27,
+              30
             ],
-            "winner": null,
-            "bye": false
+            "winner": "Manteno",
+            "bye": false,
+            "annotation": "OT"
           },
           {
             "teams": [
@@ -228,18 +229,18 @@
               "Peotone"
             ],
             "scores": [
-              null,
-              null
+              23,
+              25
             ],
-            "winner": null,
+            "winner": "Peotone",
             "bye": false
           }
         ],
         [
           {
             "teams": [
-              null,
-              null
+              "Manteno",
+              "Peotone"
             ],
             "scores": [
               null,
@@ -347,10 +348,10 @@
               "Chicago Horizon Southwest"
             ],
             "scores": [
-              null,
-              null
+              22,
+              7
             ],
-            "winner": null,
+            "winner": "Crestwood Hale",
             "bye": false
           },
           {
@@ -359,18 +360,18 @@
               "Burr Ridge Gower"
             ],
             "scores": [
-              null,
-              null
+              34,
+              44
             ],
-            "winner": null,
+            "winner": "Burr Ridge Gower",
             "bye": false
           }
         ],
         [
           {
             "teams": [
-              null,
-              null
+              "Crestwood Hale",
+              "Burr Ridge Gower"
             ],
             "scores": [
               null,
@@ -475,10 +476,10 @@
               "Lisle"
             ],
             "scores": [
-              null,
-              null
+              34,
+              10
             ],
-            "winner": null,
+            "winner": "Channahon",
             "bye": false
           },
           {
@@ -487,18 +488,18 @@
               "Sandwich"
             ],
             "scores": [
-              null,
-              null
+              21,
+              24
             ],
-            "winner": null,
+            "winner": "Sandwich",
             "bye": false
           }
         ],
         [
           {
             "teams": [
-              null,
-              null
+              "Channahon",
+              "Sandwich"
             ],
             "scores": [
               null,
@@ -602,10 +603,10 @@
               "Orion"
             ],
             "scores": [
-              null,
-              null
+              39,
+              12
             ],
-            "winner": null,
+            "winner": "Princeton Logan",
             "bye": false
           },
           {
@@ -614,18 +615,18 @@
               "Peru Parkside"
             ],
             "scores": [
-              null,
-              null
+              19,
+              28
             ],
-            "winner": null,
+            "winner": "Peru Parkside",
             "bye": false
           }
         ],
         [
           {
             "teams": [
-              null,
-              null
+              "Princeton Logan",
+              "Peru Parkside"
             ],
             "scores": [
               null,
@@ -725,10 +726,10 @@
               "Monmouth-Roseville JHS"
             ],
             "scores": [
-              null,
-              null
+              32,
+              2
             ],
-            "winner": null,
+            "winner": "Avon Abingdon Avon",
             "bye": false
           },
           {
@@ -737,18 +738,18 @@
               "Chillicothe (Co-op)"
             ],
             "scores": [
-              null,
-              null
+              39,
+              21
             ],
-            "winner": null,
+            "winner": "Farmington Central",
             "bye": false
           }
         ],
         [
           {
             "teams": [
-              null,
-              null
+              "Avon Abingdon Avon",
+              "Farmington Central"
             ],
             "scores": [
               null,
@@ -852,10 +853,10 @@
               "Pontiac JHS"
             ],
             "scores": [
-              null,
-              null
+              43,
+              29
             ],
-            "winner": null,
+            "winner": "El Paso-Gridley",
             "bye": false
           },
           {
@@ -864,18 +865,18 @@
               "Clifton Nash"
             ],
             "scores": [
-              null,
-              null
+              25,
+              10
             ],
-            "winner": null,
+            "winner": "Forrest Prairie Central",
             "bye": false
           }
         ],
         [
           {
             "teams": [
-              null,
-              null
+              "El Paso-Gridley",
+              "Forrest Prairie Central"
             ],
             "scores": [
               null,
@@ -979,10 +980,10 @@
               "Eureka"
             ],
             "scores": [
-              null,
-              null
+              38,
+              20
             ],
-            "winner": null,
+            "winner": "Metamora GS (Co-op)",
             "bye": false
           },
           {
@@ -991,18 +992,18 @@
               "Germantown Hills"
             ],
             "scores": [
-              null,
-              null
+              47,
+              28
             ],
-            "winner": null,
+            "winner": "Washington MS",
             "bye": false
           }
         ],
         [
           {
             "teams": [
-              null,
-              null
+              "Metamora GS (Co-op)",
+              "Washington MS"
             ],
             "scores": [
               null,
@@ -1106,10 +1107,10 @@
               "Watseka JHS"
             ],
             "scores": [
-              null,
-              null
+              43,
+              0
             ],
-            "winner": null,
+            "winner": "St. Joseph",
             "bye": false
           },
           {
@@ -1118,18 +1119,18 @@
               "Onarga Iroquois West"
             ],
             "scores": [
-              null,
-              null
+              35,
+              24
             ],
-            "winner": null,
+            "winner": "Tolono Unity",
             "bye": false
           }
         ],
         [
           {
             "teams": [
-              null,
-              null
+              "St. Joseph",
+              "Tolono Unity"
             ],
             "scores": [
               null,
@@ -1233,10 +1234,10 @@
               "Heyworth"
             ],
             "scores": [
-              null,
-              null
+              32,
+              18
             ],
-            "winner": null,
+            "winner": "Downs Tri-Valley",
             "bye": false
           },
           {
@@ -1245,18 +1246,18 @@
               "Monticello"
             ],
             "scores": [
-              null,
-              null
+              35,
+              18
             ],
-            "winner": null,
+            "winner": "Maroa-Forsyth",
             "bye": false
           }
         ],
         [
           {
             "teams": [
-              null,
-              null
+              "Downs Tri-Valley",
+              "Maroa-Forsyth"
             ],
             "scores": [
               null,
@@ -1360,10 +1361,10 @@
               "Rochester"
             ],
             "scores": [
-              null,
-              null
+              40,
+              14
             ],
-            "winner": null,
+            "winner": "Williamsville",
             "bye": false
           },
           {
@@ -1372,18 +1373,18 @@
               "Riverton"
             ],
             "scores": [
-              null,
-              null
+              26,
+              23
             ],
-            "winner": null,
+            "winner": "Illiopolis Sangamon Valley (Co-op)",
             "bye": false
           }
         ],
         [
           {
             "teams": [
-              null,
-              null
+              "Williamsville",
+              "Illiopolis Sangamon Valley (Co-op)"
             ],
             "scores": [
               null,
@@ -1610,10 +1611,10 @@
               "Tuscola East Prairie"
             ],
             "scores": [
-              null,
-              null
+              34,
+              20
             ],
-            "winner": null,
+            "winner": "Paris Mayo",
             "bye": false
           },
           {
@@ -1622,18 +1623,18 @@
               "Sullivan"
             ],
             "scores": [
-              null,
-              null
+              27,
+              25
             ],
-            "winner": null,
+            "winner": "Sidell Salt Fork",
             "bye": false
           }
         ],
         [
           {
             "teams": [
-              null,
-              null
+              "Paris Mayo",
+              "Sidell Salt Fork"
             ],
             "scores": [
               null,
@@ -1699,6 +1700,44 @@
               "Bridgeport Red Hill"
             ],
             "scores": [
+              26,
+              34
+            ],
+            "winner": "Bridgeport Red Hill",
+            "bye": false
+          },
+          {
+            "teams": [
+              "Teutopolis",
+              "Lawrenceville Parkview"
+            ],
+            "scores": [
+              49,
+              2
+            ],
+            "winner": "Teutopolis",
+            "bye": false
+          },
+          {
+            "teams": [
+              "Newton Jasper County (Co-op)",
+              "Marshall JHS"
+            ],
+            "scores": [
+              20,
+              19
+            ],
+            "winner": "Newton Jasper County (Co-op)",
+            "bye": false
+          }
+        ],
+        [
+          {
+            "teams": [
+              "Robinson Nuttall",
+              "Bridgeport Red Hill"
+            ],
+            "scores": [
               null,
               null
             ],
@@ -1708,45 +1747,7 @@
           {
             "teams": [
               "Teutopolis",
-              "Lawrenceville Parkview"
-            ],
-            "scores": [
-              null,
-              null
-            ],
-            "winner": null,
-            "bye": false
-          },
-          {
-            "teams": [
-              "Newton Jasper County (Co-op)",
-              "Marshall JHS"
-            ],
-            "scores": [
-              null,
-              null
-            ],
-            "winner": null,
-            "bye": false
-          }
-        ],
-        [
-          {
-            "teams": [
-              "Robinson Nuttall",
-              null
-            ],
-            "scores": [
-              null,
-              null
-            ],
-            "winner": null,
-            "bye": false
-          },
-          {
-            "teams": [
-              null,
-              null
+              "Newton Jasper County (Co-op)"
             ],
             "scores": [
               null,
@@ -1860,10 +1861,10 @@
               "Pana JHS"
             ],
             "scores": [
-              null,
-              null
+              54,
+              8
             ],
-            "winner": null,
+            "winner": "Hillsboro",
             "bye": false
           },
           {
@@ -1872,18 +1873,18 @@
               "Auburn JHS at Divernon"
             ],
             "scores": [
-              null,
-              null
+              31,
+              19
             ],
-            "winner": null,
+            "winner": "Carlinville",
             "bye": false
           }
         ],
         [
           {
             "teams": [
-              null,
-              null
+              "Hillsboro",
+              "Carlinville"
             ],
             "scores": [
               null,
@@ -1973,10 +1974,10 @@
               "East St. Louis Lincoln"
             ],
             "scores": [
-              null,
-              null
+              32,
+              27
             ],
-            "winner": null,
+            "winner": "Greenville",
             "bye": false
           }
         ],
@@ -1996,7 +1997,7 @@
           {
             "teams": [
               "Gillespie",
-              null
+              "Greenville"
             ],
             "scores": [
               null,

@@ -1,1283 +1,1365 @@
-﻿{
-    "updatedAt": "2026-12-01 00:28",
-    "schools": {
-        "Arcola": [
-            {
-                "key": "RmFuQnJvYWRjYXN0Mzc5NzAwNw==",
-                "url": "https://fan.hudl.com/usa/il/arcola/organization/78055/arcola-high-school/team/570992/girls-jr-high-basketball/watch?b=QnJvYWRjYXN0Mzc5NzAwNw%3D%3D",
-                "label": "Arcola vs. Shiloh High School",
-                "title": "Arcola High School vs Shiloh High School Womens Other Basketball",
-                "start": "2026-09-28T22:55:00Z"
-            },
-            {
-                "key": "RmFuQnJvYWRjYXN0Mzc5NzAxNw==",
-                "url": "https://fan.hudl.com/usa/il/arcola/organization/78055/arcola-high-school/team/570992/girls-jr-high-basketball/watch?b=QnJvYWRjYXN0Mzc5NzAxNw%3D%3D",
-                "label": "Arcola vs. Sullivan High School",
-                "title": "Arcola High School vs Sullivan High School Womens Other Basketball",
-                "start": "2026-10-05T22:55:00Z"
-            },
-            {
-                "key": "RmFuQnJvYWRjYXN0Mzc5NzAyMQ==",
-                "url": "https://fan.hudl.com/usa/il/arcola/organization/78055/arcola-high-school/team/570992/girls-jr-high-basketball/watch?b=QnJvYWRjYXN0Mzc5NzAyMQ%3D%3D",
-                "label": "Arcola vs. Tuscola High School",
-                "title": "Arcola High School vs Tuscola High School Womens Other Basketball",
-                "start": "2026-10-15T22:55:00Z"
-            },
-            {
-                "key": "RmFuQnJvYWRjYXN0Mzc5NzAyNw==",
-                "url": "https://fan.hudl.com/usa/il/arcola/organization/78055/arcola-high-school/team/570992/girls-jr-high-basketball/watch?b=QnJvYWRjYXN0Mzc5NzAyNw%3D%3D",
-                "label": "Arcola vs. ALAH School",
-                "title": "Arcola High School vs ALAH JH School Womens Other Basketball",
-                "start": "2026-10-19T22:55:00Z"
-            },
-            {
-                "key": "RmFuQnJvYWRjYXN0Mzc5NzAzNg==",
-                "url": "https://fan.hudl.com/usa/il/arcola/organization/78055/arcola-high-school/team/570992/girls-jr-high-basketball/watch?b=QnJvYWRjYXN0Mzc5NzAzNg%3D%3D",
-                "label": "Arcola vs. St Johns Luthern School",
-                "title": "Arcola High School vs St Johns Luthern School Womens Other Basketball",
-                "start": "2026-11-02T23:55:00Z"
-            },
-            {
-                "key": "RmFuQnJvYWRjYXN0Mzc5NzAzOQ==",
-                "url": "https://fan.hudl.com/usa/il/arcola/organization/78055/arcola-high-school/team/570992/girls-jr-high-basketball/watch?b=QnJvYWRjYXN0Mzc5NzAzOQ%3D%3D",
-                "label": "Arcola vs. Okaw Valley High School",
-                "title": "Arcola High School vs Okaw Valley High School Womens Other Basketball",
-                "start": "2026-11-09T23:55:00Z"
-            },
-            {
-                "key": "RmFuQnJvYWRjYXN0Mzc5NzA0Mw==",
-                "url": "https://fan.hudl.com/usa/il/arcola/organization/78055/arcola-high-school/team/570992/girls-jr-high-basketball/watch?b=QnJvYWRjYXN0Mzc5NzA0Mw%3D%3D",
-                "label": "Arcola vs. Martinsville High School",
-                "title": "Arcola High School vs Martinsville High School Womens Other Basketball",
-                "start": "2026-11-11T23:55:00Z"
-            },
-            {
-                "key": "RmFuQnJvYWRjYXN0Mzc5NzA0OQ==",
-                "url": "https://fan.hudl.com/usa/il/arcola/organization/78055/arcola-high-school/team/570992/girls-jr-high-basketball/watch?b=QnJvYWRjYXN0Mzc5NzA0OQ%3D%3D",
-                "label": "Arcola vs. Paris Crestwood",
-                "title": "Arcola High School vs Paris Crestwood Womens Other Basketball",
-                "start": "2026-11-16T23:55:00Z"
-            }
-        ],
-        "Effingham St. Anthony": [],
-        "Greenfield (Co-op)": [],
-        "Liberty": [
-            {
-                "key": "RmFuQnJvYWRjYXN0NDUzMjAzNg==",
-                "url": "https://fan.hudl.com/usa/il/liberty/organization/132676/liberty-high-school/team/917020/jh-girls-basketball-7th--8th/watch?b=QnJvYWRjYXN0NDUzMjAzNg%3D%3D",
-                "label": "Liberty vs. LaHarpe",
-                "title": "Liberty JH vs LaHarpe JH Girls Basketball",
-                "start": "2026-09-28T22:25:00Z"
-            },
-            {
-                "key": "RmFuQnJvYWRjYXN0NDY0MjY4OA==",
-                "url": "https://fan.hudl.com/usa/il/liberty/organization/132676/liberty-high-school/team/917020/jh-girls-basketball-7th--8th/watch?b=QnJvYWRjYXN0NDY0MjY4OA%3D%3D",
-                "label": "Liberty vs. Carthage",
-                "title": "Liberty Junior High School Girls Basketball vs Carthage JH Girls Basketball",
-                "start": "2026-10-16T22:50:00Z"
-            },
-            {
-                "key": "RmFuQnJvYWRjYXN0NDc0MDk5Ng==",
-                "url": "https://fan.hudl.com/usa/il/liberty/organization/132676/liberty-high-school/team/917020/jh-girls-basketball-7th--8th/watch?b=QnJvYWRjYXN0NDc0MDk5Ng%3D%3D",
-                "label": "Liberty vs. Quincy Notre Dame",
-                "title": "Liberty JH vs Quincy Notre Dame JH Basketball",
-                "start": "2026-11-02T23:25:00Z"
-            },
-            {
-                "key": "RmFuQnJvYWRjYXN0NDc2NTMxOA==",
-                "url": "https://fan.hudl.com/usa/il/liberty/organization/132676/liberty-high-school/team/917020/jh-girls-basketball-7th--8th/watch?b=QnJvYWRjYXN0NDc2NTMxOA%3D%3D",
-                "label": "Liberty vs. Beardstown",
-                "title": "Liberty JH vs Beardstown JH  GIrls Basketball",
-                "start": "2026-11-05T23:55:00Z"
-            },
-            {
-                "key": "RmFuQnJvYWRjYXN0NDc4ODQ2MA==",
-                "url": "https://fan.hudl.com/usa/il/liberty/organization/132676/liberty-high-school/team/917020/jh-girls-basketball-7th--8th/watch?b=QnJvYWRjYXN0NDc4ODQ2MA%3D%3D",
-                "label": "Liberty vs. Palmyra Junior High",
-                "title": "Liberty Junior High School vs Palmyra Junior High Girls Basketball",
-                "start": "2026-11-09T23:52:00Z"
-            },
-            {
-                "key": "RmFuQnJvYWRjYXN0NDc5ODc1Nw==",
-                "url": "https://fan.hudl.com/usa/il/liberty/organization/132676/liberty-high-school/team/917020/jh-girls-basketball-7th--8th/watch?b=QnJvYWRjYXN0NDc5ODc1Nw%3D%3D",
-                "label": "Liberty vs. Unity",
-                "title": "Liberty JH vs Unity JH Girls Basketball",
-                "start": "2026-11-10T23:55:00Z"
-            },
-            {
-                "key": "RmFuQnJvYWRjYXN0NDgwNDIzMQ==",
-                "url": "https://fan.hudl.com/usa/il/liberty/organization/132676/liberty-high-school/team/917020/jh-girls-basketball-7th--8th/watch?b=QnJvYWRjYXN0NDgwNDIzMQ%3D%3D",
-                "label": "Liberty vs. Jacksonville Junior High School",
-                "title": "Liberty Junior High School vs Jacksonville Junior High School Girls Basketball",
-                "start": "2026-11-11T23:53:00Z"
-            },
-            {
-                "key": "RmFuQnJvYWRjYXN0NDgwNDI0MQ==",
-                "url": "https://fan.hudl.com/usa/il/liberty/organization/132676/liberty-high-school/team/917020/jh-girls-basketball-7th--8th/watch?b=QnJvYWRjYXN0NDgwNDI0MQ%3D%3D",
-                "label": "Liberty vs. Quincy Junior High",
-                "title": "Liberty JH School vs Quincy Junior High Girls Basketball",
-                "start": "2026-11-12T23:53:00Z"
-            },
-            {
-                "key": "RmFuQnJvYWRjYXN0NDgxMjE3Nw==",
-                "url": "https://fan.hudl.com/usa/il/liberty/organization/132676/liberty-high-school/team/917020/jh-girls-basketball-7th--8th/watch?b=QnJvYWRjYXN0NDgxMjE3Nw%3D%3D",
-                "label": "Liberty vs. Nauvoo",
-                "title": "Liberty JH vs Nauvoo JH Girls Basketball",
-                "start": "2026-11-17T23:55:00Z"
-            },
-            {
-                "key": "RmFuQnJvYWRjYXN0NDg5MjA2Ng==",
-                "url": "https://fan.hudl.com/usa/il/liberty/organization/132676/liberty-high-school/team/917020/jh-girls-basketball-7th--8th/watch?b=QnJvYWRjYXN0NDg5MjA2Ng%3D%3D",
-                "label": "Liberty vs. Unity Junior High School",
-                "title": "Liberty Junior High School vs Unity Junior High School Womens Other Basketball",
-                "start": "2026-11-21T15:55:00Z"
-            },
-            {
-                "key": "RmFuQnJvYWRjYXN0NDkwODQ4NQ==",
-                "url": "https://fan.hudl.com/usa/il/liberty/organization/132676/liberty-high-school/team/917020/jh-girls-basketball-7th--8th/watch?b=QnJvYWRjYXN0NDkwODQ4NQ%3D%3D",
-                "label": "Liberty vs. Brown County Junior High School",
-                "title": "Liberty Junior High School vs Brown County Junior High School Girls Basketball",
-                "start": "2026-11-23T23:53:00Z"
-            }
-        ],
-        "Pawnee": [
-            {
-                "key": "RmFuQnJvYWRjYXN0NDUzMTg3NA==",
-                "url": "https://fan.hudl.com/usa/il/pawnee/organization/1154/pawnee-high-school/team/566466/girls-junior-varsity-basketball/watch?b=QnJvYWRjYXN0NDUzMTg3NA%3D%3D",
-                "label": "Pawnee vs. calvary",
-                "title": "Pawnee Jr. High School vs calvary Girls' JuniorVarsity Basketball",
-                "start": "2026-09-28T23:00:00Z"
-            },
-            {
-                "key": "RmFuQnJvYWRjYXN0NDU0Nzk2Ng==",
-                "url": "https://fan.hudl.com/usa/il/pawnee/organization/1154/pawnee-high-school/team/566466/girls-junior-varsity-basketball/watch?b=QnJvYWRjYXN0NDU0Nzk2Ng%3D%3D",
-                "label": "Pawnee vs. Nokomis High School",
-                "title": "Pawnee High School vs Nokomis High School Girls' JuniorVarsity Basketball",
-                "start": "2026-09-30T23:00:00Z"
-            },
-            {
-                "key": "RmFuQnJvYWRjYXN0NDU2Njk3Mg==",
-                "url": "https://fan.hudl.com/usa/il/pawnee/organization/1154/pawnee-high-school/team/566466/girls-junior-varsity-basketball/watch?b=QnJvYWRjYXN0NDU2Njk3Mg%3D%3D",
-                "label": "Pawnee vs. pana",
-                "title": "Pawnee High School vs pana Girls' JuniorVarsity Basketball",
-                "start": "2026-10-03T14:54:20Z"
-            },
-            {
-                "key": "RmFuQnJvYWRjYXN0NDU3ODMwMw==",
-                "url": "https://fan.hudl.com/usa/il/pawnee/organization/1154/pawnee-high-school/team/566466/girls-junior-varsity-basketball/watch?b=QnJvYWRjYXN0NDU3ODMwMw%3D%3D",
-                "label": "Pawnee vs. Blessed Sacrament",
-                "title": "Pawnee High School vs Blessed Sacrament Girls' JuniorVarsity Basketball",
-                "start": "2026-10-05T23:00:00Z"
-            },
-            {
-                "key": "RmFuQnJvYWRjYXN0NDU5ODY1MQ==",
-                "url": "https://fan.hudl.com/usa/il/pawnee/organization/1154/pawnee-high-school/team/566466/girls-junior-varsity-basketball/watch?b=QnJvYWRjYXN0NDU5ODY1MQ%3D%3D",
-                "label": "Pawnee vs. Lincoln Magnet",
-                "title": "Pawnee High School vs Lincoln Magnet Girls' JuniorVarsity Basketball",
-                "start": "2026-10-08T23:00:00Z"
-            },
-            {
-                "key": "RmFuQnJvYWRjYXN0NDY0Njg0MQ==",
-                "url": "https://fan.hudl.com/usa/il/pawnee/organization/1154/pawnee-high-school/team/566466/girls-junior-varsity-basketball/watch?b=QnJvYWRjYXN0NDY0Njg0MQ%3D%3D",
-                "label": "Pawnee vs. Auburn",
-                "title": "Pawnee High School vs Auburn Girls' JuniorVarsity Basketball",
-                "start": "2026-10-17T14:55:00Z"
-            },
-            {
-                "key": "RmFuQnJvYWRjYXN0NDc2NTUxNQ==",
-                "url": "https://fan.hudl.com/usa/il/pawnee/organization/1154/pawnee-high-school/team/566466/girls-junior-varsity-basketball/watch?b=QnJvYWRjYXN0NDc2NTUxNQ%3D%3D",
-                "label": "Pawnee vs. porta",
-                "title": "Pawnee High School vs porta Girls' JuniorVarsity Basketball",
-                "start": "2026-11-06T00:22:43Z"
-            },
-            {
-                "key": "RmFuQnJvYWRjYXN0NDg2OTA4MQ==",
-                "url": "https://fan.hudl.com/usa/il/pawnee/organization/1154/pawnee-high-school/team/566466/girls-junior-varsity-basketball/watch?b=QnJvYWRjYXN0NDg2OTA4MQ%3D%3D",
-                "label": "Pawnee vs. Athens High School",
-                "title": "Pawnee High School vs Athens High School Girls' JuniorVarsity Basketball",
-                "start": "2026-11-18T23:58:00Z"
-            }
-        ],
-        "Riverton": [
-            {
-                "key": "RmFuQnJvYWRjYXN0NDUxOTkwNw==",
-                "url": "https://fan.hudl.com/usa/il/riverton/organization/17915/riverton-high-school/team/565037/girls-7th-grade-basketball/watch?b=QnJvYWRjYXN0NDUxOTkwNw%3D%3D",
-                "label": "Riverton vs. New Berlin middle school",
-                "title": "7th grade Riverton vs New Berlin middle school Girls' Basketball",
-                "start": "2026-09-28T22:50:00Z"
-            },
-            {
-                "key": "RmFuQnJvYWRjYXN0NDUxOTkxMw==",
-                "url": "https://fan.hudl.com/usa/il/riverton/organization/17915/riverton-high-school/team/565036/girls-varsity-basketball/watch?b=QnJvYWRjYXN0NDUxOTkxMw%3D%3D",
-                "label": "Riverton vs. New Berlin middle School",
-                "title": "8th grade Riverton vs New Berlin middle School Basketball",
-                "start": "2026-09-28T23:55:00Z"
-            },
-            {
-                "key": "RmFuQnJvYWRjYXN0NDY1NzM4NQ==",
-                "url": "https://fan.hudl.com/usa/il/riverton/organization/17915/riverton-high-school/team/565037/girls-7th-grade-basketball/watch?b=QnJvYWRjYXN0NDY1NzM4NQ%3D%3D",
-                "label": "Riverton vs. Mt. Pulaski Girls' High School",
-                "title": "Riverton vs Mt. Pulaski Girls' High School Basketball",
-                "start": "2026-10-19T23:00:00Z"
-            },
-            {
-                "key": "RmFuQnJvYWRjYXN0NDY1NzM4OA==",
-                "url": "https://fan.hudl.com/usa/il/riverton/organization/17915/riverton-high-school/team/565036/girls-varsity-basketball/watch?b=QnJvYWRjYXN0NDY1NzM4OA%3D%3D",
-                "label": "Riverton vs. Mt. Pulaski",
-                "title": "Riverton vs Mt. Pulaski Girls' Varsity Basketball",
-                "start": "2026-10-20T00:00:00Z"
-            },
-            {
-                "key": "RmFuQnJvYWRjYXN0NDY5OTk1MQ==",
-                "url": "https://fan.hudl.com/usa/il/riverton/organization/17915/riverton-high-school/team/565037/girls-7th-grade-basketball/watch?b=QnJvYWRjYXN0NDY5OTk1MQ%3D%3D",
-                "label": "Riverton vs. Sangamon Valley 7th grade Girls' High School",
-                "title": "Riverton vs Sangamon Valley 7th grade Girls' High School Basketball",
-                "start": "2026-10-26T23:00:00Z"
-            },
-            {
-                "key": "RmFuQnJvYWRjYXN0NDY5OTk1OA==",
-                "url": "https://fan.hudl.com/usa/il/riverton/organization/17915/riverton-high-school/team/565036/girls-varsity-basketball/watch?b=QnJvYWRjYXN0NDY5OTk1OA%3D%3D",
-                "label": "Riverton vs. Sangamon Valley 8th grade",
-                "title": "Riverton vs Sangamon Valley 8th grade Girls' Varsity Basketball",
-                "start": "2026-10-27T00:00:00Z"
-            },
-            {
-                "key": "RmFuQnJvYWRjYXN0NDc1NDExNw==",
-                "url": "https://fan.hudl.com/usa/il/riverton/organization/17915/riverton-high-school/team/565037/girls-7th-grade-basketball/watch?b=QnJvYWRjYXN0NDc1NDExNw%3D%3D",
-                "label": "Riverton vs. Riverton High School",
-                "title": "Riverton High School vs Riverton High School Womens Other Basketball",
-                "start": "2026-11-04T18:46:00Z"
-            },
-            {
-                "key": "RmFuQnJvYWRjYXN0NDc1NDEyMw==",
-                "url": "https://fan.hudl.com/usa/il/riverton/organization/17915/riverton-high-school/team/565037/girls-7th-grade-basketball/watch?b=QnJvYWRjYXN0NDc1NDEyMw%3D%3D",
-                "label": "Riverton vs. Riverton High School",
-                "title": "Riverton High School vs Riverton High School Womens Other Basketball",
-                "start": "2026-11-04T18:47:00Z"
-            },
-            {
-                "key": "RmFuQnJvYWRjYXN0NDc1NDEyOQ==",
-                "url": "https://fan.hudl.com/usa/il/riverton/organization/17915/riverton-high-school/team/565037/girls-7th-grade-basketball/watch?b=QnJvYWRjYXN0NDc1NDEyOQ%3D%3D",
-                "label": "Riverton vs. Riverton High School",
-                "title": "Riverton High School vs Riverton High School Womens Other Basketball",
-                "start": "2026-11-04T18:50:00Z"
-            },
-            {
-                "key": "RmFuQnJvYWRjYXN0NDc4OTAwNA==",
-                "url": "https://fan.hudl.com/usa/il/riverton/organization/17915/riverton-high-school/team/565037/girls-7th-grade-basketball/watch?b=QnJvYWRjYXN0NDc4OTAwNA%3D%3D",
-                "label": "Riverton vs. Pleasant Plains 7th grade",
-                "title": "Riverton vs Pleasant Plains 7th grade girls Basketball",
-                "start": "2026-11-10T00:00:00Z"
-            },
-            {
-                "key": "RmFuQnJvYWRjYXN0NDc4OTAwNw==",
-                "url": "https://fan.hudl.com/usa/il/riverton/organization/17915/riverton-high-school/team/565036/girls-varsity-basketball/watch?b=QnJvYWRjYXN0NDc4OTAwNw%3D%3D",
-                "label": "Riverton vs. Pleasant Plains 8th grade",
-                "title": "Riverton vs Pleasant Plains 8th grade Girls' Basketball",
-                "start": "2026-11-10T01:00:00Z"
-            },
-            {
-                "key": "RmFuQnJvYWRjYXN0NDgyNTMyOA==",
-                "url": "https://fan.hudl.com/usa/il/riverton/organization/17915/riverton-high-school/team/565036/girls-varsity-basketball/watch?b=QnJvYWRjYXN0NDgyNTMyOA%3D%3D",
-                "label": "Riverton vs. Springfield Calvary",
-                "title": "Riverton vs Springfield Calvary  Girls' Varsity Basketball",
-                "start": "2026-11-14T15:00:00Z"
-            },
-            {
-                "key": "RmFuQnJvYWRjYXN0NDgyNTMyNQ==",
-                "url": "https://fan.hudl.com/usa/il/riverton/organization/17915/riverton-high-school/team/565037/girls-7th-grade-basketball/watch?b=QnJvYWRjYXN0NDgyNTMyNQ%3D%3D",
-                "label": "Riverton vs. Warrensburg-Latham High School Girls' High School",
-                "title": "Riverton vs Warrensburg-Latham High School Girls' High School Basketball",
-                "start": "2026-11-14T16:00:00Z"
-            },
-            {
-                "key": "RmFuQnJvYWRjYXN0NDgyNTMyOQ==",
-                "url": "https://fan.hudl.com/usa/il/riverton/organization/17915/riverton-high-school/team/565036/girls-varsity-basketball/watch?b=QnJvYWRjYXN0NDgyNTMyOQ%3D%3D",
-                "label": "Riverton vs. Warrensburg-Latham High School",
-                "title": "Riverton vs Warrensburg-Latham High School Girls' Varsity Basketball",
-                "start": "2026-11-14T17:00:00Z"
-            },
-            {
-                "key": "RmFuQnJvYWRjYXN0NDgyNTMzMg==",
-                "url": "https://fan.hudl.com/usa/il/riverton/organization/17915/riverton-high-school/team/565037/girls-7th-grade-basketball/watch?b=QnJvYWRjYXN0NDgyNTMzMg%3D%3D",
-                "label": "Riverton vs. Warrensburg-Latham High School Girls' High School",
-                "title": "Springfield Calvary vs Warrensburg-Latham High School Girls' High School Basketball",
-                "start": "2026-11-14T18:00:00Z"
-            }
-        ],
-        "Vandalia": [
-            {
-                "key": "RmFuQnJvYWRjYXN0NDU2MzAyNg==",
-                "url": "https://fan.hudl.com/usa/il/vandalia/organization/6033/vandalia-high-school/team/967717/girls-sophomore-basketball/watch?b=QnJvYWRjYXN0NDU2MzAyNg%3D%3D",
-                "label": "Vandalia vs. Altamont",
-                "team": "Vandalia",
-                "title": "VJHS vs Altamont JH Girls Basketball",
-                "start": "2026-10-02T21:17:50.000Z"
-            },
-            {
-                "key": "RmFuQnJvYWRjYXN0NDU2MzAwMw==",
-                "url": "https://fan.hudl.com/usa/il/vandalia/organization/6033/vandalia-high-school/team/967717/girls-sophomore-basketball/watch?b=QnJvYWRjYXN0NDU2MzAwMw%3D%3D",
-                "label": "Vandalia vs. Effingham JHS",
-                "team": "Vandalia",
-                "title": "VJHS vs EJHS ",
-                "start": "2026-10-05T22:00:00.000Z"
-            },
-            {
-                "key": "RmFuQnJvYWRjYXN0NDU2MzA1Mw==",
-                "url": "https://fan.hudl.com/usa/il/vandalia/organization/6033/vandalia-high-school/team/967717/girls-sophomore-basketball/watch?b=QnJvYWRjYXN0NDU2MzA1Mw%3D%3D",
-                "label": "Vandalia vs. Altamont",
-                "team": "Vandalia",
-                "title": "VJHS vs Altamont JH Girls Basketball",
-                "start": "2026-10-06T22:00:00.000Z"
-            },
-            {
-                "key": "RmFuQnJvYWRjYXN0NDU3NDE0MQ==",
-                "url": "https://fan.hudl.com/usa/il/vandalia/organization/6033/vandalia-high-school/team/967717/girls-sophomore-basketball/watch?b=QnJvYWRjYXN0NDU3NDE0MQ%3D%3D",
-                "label": "Vandalia vs. Litchfield",
-                "team": "Vandalia",
-                "title": "VJHS GBB vs Litchfield JH GBB",
-                "start": "2026-10-15T22:00:00.000Z"
-            },
-            {
-                "key": "RmFuQnJvYWRjYXN0NDU3NDE2Mw==",
-                "url": "https://fan.hudl.com/usa/il/vandalia/organization/6033/vandalia-high-school/team/967717/girls-sophomore-basketball/watch?b=QnJvYWRjYXN0NDU3NDE2Mw%3D%3D",
-                "label": "Vandalia vs. Mulberry Grove",
-                "team": "Vandalia",
-                "title": "VJHS GBB vs Mulberry Grove ",
-                "start": "2026-10-16T23:00:00.000Z"
-            },
-            {
-                "key": "RmFuQnJvYWRjYXN0NDU3NDE4Mg==",
-                "url": "https://fan.hudl.com/usa/il/vandalia/organization/6033/vandalia-high-school/team/967717/girls-sophomore-basketball/watch?b=QnJvYWRjYXN0NDU3NDE4Mg%3D%3D",
-                "label": "Vandalia vs. Salem",
-                "team": "Vandalia",
-                "title": "VJHS GBB vs Salem ",
-                "start": "2026-10-19T22:00:00.000Z"
-            },
-            {
-                "key": "RmFuQnJvYWRjYXN0NDU3NDE5Mw==",
-                "url": "https://fan.hudl.com/usa/il/vandalia/organization/6033/vandalia-high-school/team/967717/girls-sophomore-basketball/watch?b=QnJvYWRjYXN0NDU3NDE5Mw%3D%3D",
-                "label": "Vandalia vs. Hillsboro",
-                "team": "Vandalia",
-                "title": "VJHS GBB vs Hillsboro ",
-                "start": "2026-10-22T22:00:00.000Z"
-            },
-            {
-                "key": "RmFuQnJvYWRjYXN0NDU3NDIwOQ==",
-                "url": "https://fan.hudl.com/usa/il/vandalia/organization/6033/vandalia-high-school/team/967717/girls-sophomore-basketball/watch?b=QnJvYWRjYXN0NDU3NDIwOQ%3D%3D",
-                "label": "Vandalia vs. Pana",
-                "team": "Vandalia",
-                "title": "VJHS GBB vs Pana",
-                "start": "2026-10-26T22:00:00.000Z"
-            },
-            {
-                "key": "RmFuQnJvYWRjYXN0NDU3NDIxOQ==",
-                "url": "https://fan.hudl.com/usa/il/vandalia/organization/6033/vandalia-high-school/team/967717/girls-sophomore-basketball/watch?b=QnJvYWRjYXN0NDU3NDIxOQ%3D%3D",
-                "label": "Vandalia vs. Greenville",
-                "team": "Vandalia",
-                "title": "VJHS GBB vs Greenville ",
-                "start": "2026-11-06T00:00:00.000Z"
-            },
-            {
-                "key": "RmFuQnJvYWRjYXN0NDU3NDIzMQ==",
-                "url": "https://fan.hudl.com/usa/il/vandalia/organization/6033/vandalia-high-school/team/967717/girls-sophomore-basketball/watch?b=QnJvYWRjYXN0NDU3NDIzMQ%3D%3D",
-                "label": "Vandalia vs. Ramsey",
-                "team": "Vandalia",
-                "title": "VJHS GBB vs Ramsey ",
-                "start": "2026-11-07T00:00:00.000Z"
-            },
-            {
-                "key": "RmFuQnJvYWRjYXN0NDU3NDI1MQ==",
-                "url": "https://fan.hudl.com/usa/il/vandalia/organization/6033/vandalia-high-school/team/967717/girls-sophomore-basketball/watch?b=QnJvYWRjYXN0NDU3NDI1MQ%3D%3D",
-                "label": "Vandalia vs. Nokomis",
-                "team": "Vandalia",
-                "title": "VJHS GBB vs Nokomis ",
-                "start": "2026-11-08T00:00:00.000Z"
-            },
-            {
-                "key": "RmFuQnJvYWRjYXN0NDU3NDc2Nw==",
-                "url": "https://fan.hudl.com/usa/il/vandalia/organization/6033/vandalia-high-school/team/967717/girls-sophomore-basketball/watch?b=QnJvYWRjYXN0NDU3NDc2Nw%3D%3D",
-                "label": "Vandalia vs. Nokomis",
-                "team": "Vandalia",
-                "title": "VJHS GBB vs Nokomis ",
-                "start": "2026-11-13T00:00:00.000Z"
-            },
-            {
-                "key": "RmFuQnJvYWRjYXN0NDU3NDc1OA==",
-                "url": "https://fan.hudl.com/usa/il/vandalia/organization/6033/vandalia-high-school/team/967717/girls-sophomore-basketball/watch?b=QnJvYWRjYXN0NDU3NDc1OA%3D%3D",
-                "label": "Old Capital Classic - 7th Grade GBB",
-                "team": "Vandalia",
-                "title": "Old Capital Classic - 7th Grade GBB",
-                "start": "2026-11-18T22:45:00.000Z"
-            },
-            {
-                "key": "RmFuQnJvYWRjYXN0NDU3NDc4MQ==",
-                "url": "https://fan.hudl.com/usa/il/vandalia/organization/6033/vandalia-high-school/team/967717/girls-varsity-basketball/watch?b=QnJvYWRjYXN0NDU3NDc4MQ%3D%3D",
-                "label": "Old Capital Classic - 8th Grade GBB",
-                "team": "Vandalia",
-                "title": "Old Capital Classic - 8th Grade GBB",
-                "start": "2026-11-24T22:45:00.000Z"
-            }
-        ],
-        "Champaign Franklin (Co-op)": [
-            {
-                "key": "RmFuQnJvYWRjYXN0NDU4MDExNQ==",
-                "url": "https://fan.hudl.com/usa/il/champaign/organization/178038/franklin-steam-acade/team/779346/7th-grade-girls-basketball/watch?b=QnJvYWRjYXN0NDU4MDExNQ%3D%3D",
-                "label": "Champaign Franklin vs. Jefferson Middle School",
-                "team": "Champaign Franklin (Co-op)",
-                "title": "Franklin STEAM Academy vs Jefferson Middle School Womens Other Basketball",
-                "start": "2026-10-06T21:30:00.000Z"
-            },
-            {
-                "key": "RmFuQnJvYWRjYXN0NDU4MDExMQ==",
-                "url": "https://fan.hudl.com/usa/il/champaign/organization/178038/franklin-steam-acade/team/779346/7th-grade-girls-basketball/watch?b=QnJvYWRjYXN0NDU4MDExMQ%3D%3D",
-                "label": "Champaign Franklin vs. Rantoul High School",
-                "team": "Champaign Franklin (Co-op)",
-                "title": "Franklin STEAM Academy vs Rantoul High School Womens Other Basketball",
-                "start": "2026-10-06T21:30:00.000Z"
-            },
-            {
-                "key": "RmFuQnJvYWRjYXN0NDY2NDAxMQ==",
-                "url": "https://fan.hudl.com/usa/il/champaign/organization/178038/franklin-steam-acade/team/779346/7th-grade-girls-basketball/watch?b=QnJvYWRjYXN0NDY2NDAxMQ%3D%3D",
-                "label": "Champaign Franklin vs. Danville North Ridge",
-                "team": "Champaign Franklin (Co-op)",
-                "title": "Franklin STEAM Academy vs Danville North Ridge",
-                "start": "2026-10-20T21:30:00.000Z"
-            },
-            {
-                "key": "RmFuQnJvYWRjYXN0NDYyODk5Nw==",
-                "url": "https://fan.hudl.com/usa/il/champaign/organization/178038/franklin-steam-acade/team/779346/7th-grade-girls-basketball/watch?b=QnJvYWRjYXN0NDYyODk5Nw%3D%3D",
-                "label": "Champaign Franklin vs. Urbana Womens",
-                "team": "Champaign Franklin (Co-op)",
-                "title": "Franklin STEAM Academy vs Urbana Womens ",
-                "start": "2026-10-21T21:30:00.000Z"
-            },
-            {
-                "key": "RmFuQnJvYWRjYXN0NDYyODk5OA==",
-                "url": "https://fan.hudl.com/usa/il/champaign/organization/178038/franklin-steam-acade/team/779346/7th-grade-girls-basketball/watch?b=QnJvYWRjYXN0NDYyODk5OA%3D%3D",
-                "label": "Champaign Franklin vs. Dansby Ellsworth",
-                "team": "Champaign Franklin (Co-op)",
-                "title": "Franklin STEAM Academy vs Dansby Ellsworth ",
-                "start": "2026-10-22T21:30:00.000Z"
-            },
-            {
-                "key": "RmFuQnJvYWRjYXN0NDYyODk5Mg==",
-                "url": "https://fan.hudl.com/usa/il/champaign/organization/178038/franklin-steam-acade/team/779346/7th-grade-girls-basketball/watch?b=QnJvYWRjYXN0NDYyODk5Mg%3D%3D",
-                "label": "Champaign Franklin vs. Mattoon Middle School",
-                "team": "Champaign Franklin (Co-op)",
-                "title": "Franklin STEAM Academy vs Mattoon Middle School ",
-                "start": "2026-10-26T22:00:00.000Z"
-            },
-            {
-                "key": "RmFuQnJvYWRjYXN0NDYyOTAwNg==",
-                "url": "https://fan.hudl.com/usa/il/champaign/organization/178038/franklin-steam-acade/team/779346/7th-grade-girls-basketball/watch?b=QnJvYWRjYXN0NDYyOTAwNg%3D%3D",
-                "label": "Champaign Franklin vs. Edison Middle School",
-                "team": "Champaign Franklin (Co-op)",
-                "title": "Franklin STEAM Academy vs Edison Middle School Womens Other Basketball",
-                "start": "2026-11-02T22:30:00.000Z"
-            },
-            {
-                "key": "RmFuQnJvYWRjYXN0NDYyOTAxMg==",
-                "url": "https://fan.hudl.com/usa/il/champaign/organization/178038/franklin-steam-acade/team/779346/7th-grade-girls-basketball/watch?b=QnJvYWRjYXN0NDYyOTAxMg%3D%3D",
-                "label": "Champaign Franklin vs. Stephen Decatur",
-                "team": "Champaign Franklin (Co-op)",
-                "title": "Franklin STEAM Academy vs Stephen Decatur Womens Other Basketball",
-                "start": "2026-11-07T15:30:00.000Z"
-            }
-        ],
-        "Dieterich": [
-            {
-                "key": "RmFuQnJvYWRjYXN0NDU0MDAzMA==",
-                "url": "https://fan.hudl.com/usa/il/dieterich/organization/135164/dieterichschoo-high-school/team/784613/girls-junior-varsity-basketball/watch?b=QnJvYWRjYXN0NDU0MDAzMA%3D%3D",
-                "label": "Dieterich vs. Altamont",
-                "team": "Dieterich",
-                "title": "Dieterich Jr. High School vs Altamont Womens Basketball",
-                "start": "2026-09-29T22:55:00.000Z"
-            },
-            {
-                "key": "RmFuQnJvYWRjYXN0NDU3NzU0Mw==",
-                "url": "https://fan.hudl.com/usa/il/dieterich/organization/135164/dieterichschoo-high-school/team/784613/girls-junior-varsity-basketball/watch?b=QnJvYWRjYXN0NDU3NzU0Mw%3D%3D",
-                "label": "Dieterich vs. Oblong Womens",
-                "team": "Dieterich",
-                "title": "Dieterich JR. High School vs Oblong Womens JH Basketball",
-                "start": "2026-10-05T22:55:00.000Z"
-            },
-            {
-                "key": "RmFuQnJvYWRjYXN0NDYyMjIwNA==",
-                "url": "https://fan.hudl.com/usa/il/dieterich/organization/135164/dieterichschoo-high-school/team/784613/girls-junior-varsity-basketball/watch?b=QnJvYWRjYXN0NDYyMjIwNA%3D%3D",
-                "label": "Dieterich vs. Neoga",
-                "team": "Dieterich",
-                "title": "Dieterich Jr. High School vs Neoga Womens Basketball",
-                "start": "2026-10-13T21:55:00.000Z"
-            },
-            {
-                "key": "RmFuQnJvYWRjYXN0NDY3MTkxNg==",
-                "url": "https://fan.hudl.com/usa/il/dieterich/organization/135164/dieterichschoo-high-school/team/784613/girls-junior-varsity-basketball/watch?b=QnJvYWRjYXN0NDY3MTkxNg%3D%3D",
-                "label": "Dieterich vs. Stew Stras Womens 7th Grade",
-                "team": "Dieterich",
-                "title": "Dieterich Jr. High School vs Stew Stras Womens 7th Grade Basketball",
-                "start": "2026-10-22T00:30:00.000Z"
-            },
-            {
-                "key": "RmFuQnJvYWRjYXN0NDcwMDM3OA==",
-                "url": "https://fan.hudl.com/usa/il/dieterich/organization/135164/dieterichschoo-high-school/team/784613/girls-junior-varsity-basketball/watch?b=QnJvYWRjYXN0NDcwMDM3OA%3D%3D",
-                "label": "Dieterich vs. CHBC",
-                "team": "Dieterich",
-                "title": "Dieterich Jr. High School vs CHBC Womens Basketball",
-                "start": "2026-10-26T22:55:00.000Z"
-            },
-            {
-                "key": "RmFuQnJvYWRjYXN0NDcwMjIxNw==",
-                "url": "https://fan.hudl.com/usa/il/dieterich/organization/135164/dieterichschoo-high-school/team/784613/girls-junior-varsity-basketball/watch?b=QnJvYWRjYXN0NDcwMjIxNw%3D%3D",
-                "label": "Dieterich vs. Sigel",
-                "team": "Dieterich",
-                "title": "Dieterich Jr. High School vs Sigel Womens Basketball",
-                "start": "2026-11-03T23:55:00.000Z"
-            },
-            {
-                "key": "RmFuQnJvYWRjYXN0NDcwMjI1OA==",
-                "url": "https://fan.hudl.com/usa/il/dieterich/organization/135164/dieterichschoo-high-school/team/784613/girls-junior-varsity-basketball/watch?b=QnJvYWRjYXN0NDcwMjI1OA%3D%3D",
-                "label": "Dieterich vs. Robinson Nuttall",
-                "team": "Dieterich",
-                "title": "Dieterich Jr. High School vs Robinson Nuttall Womens Basketball",
-                "start": "2026-11-12T23:00:00.000Z"
-            },
-            {
-                "key": "RmFuQnJvYWRjYXN0NDcwMjI4Nw==",
-                "url": "https://fan.hudl.com/usa/il/dieterich/organization/135164/dieterichschoo-high-school/team/784613/girls-junior-varsity-basketball/watch?b=QnJvYWRjYXN0NDcwMjI4Nw%3D%3D",
-                "label": "Dieterich vs. Sacred Heart",
-                "team": "Dieterich",
-                "title": "Dieterich Jr. High School vs Sacred Heart Womens Basketball",
-                "start": "2026-11-19T23:15:00.000Z"
-            },
-            {
-                "key": "RmFuQnJvYWRjYXN0NDcwMjI5NA==",
-                "url": "https://fan.hudl.com/usa/il/dieterich/organization/135164/dieterichschoo-high-school/team/784613/girls-junior-varsity-basketball/watch?b=QnJvYWRjYXN0NDcwMjI5NA%3D%3D",
-                "label": "Dieterich vs. Teutopolis Junior High School",
-                "team": "Dieterich",
-                "title": "Dieterich Jr. High School vs Teutopolis Junior High School Womens Basketball",
-                "start": "2026-11-21T00:00:00.000Z"
-            }
-        ],
-        "El Paso-Gridley": [
-            {
-                "key": "RmFuQnJvYWRjYXN0NDg3NTEyNA==",
-                "url": "https://fan.hudl.com/usa/il/el-paso/organization/2677/el-paso-gridley-high-school/team/977721/girls-junior-varsity-basketball/watch?b=QnJvYWRjYXN0NDg3NTEyNA%3D%3D",
-                "label": "El Paso-Gridley vs. Ridgeview JV",
-                "team": "El Paso-Gridley",
-                "title": "El Paso-Gridley High School vs Ridgeview JV Womens JV Basketball",
-                "start": "2026-12-07T23:30:00.000Z"
-            },
-            {
-                "key": "RmFuQnJvYWRjYXN0NDg3NTMyMw==",
-                "url": "https://fan.hudl.com/usa/il/el-paso/organization/2677/el-paso-gridley-high-school/team/977721/girls-junior-varsity-basketball/watch?b=QnJvYWRjYXN0NDg3NTMyMw%3D%3D",
-                "label": "El Paso-Gridley vs. Clinton High School",
-                "team": "El Paso-Gridley",
-                "title": "El Paso-Gridley High School vs Clinton High School Womens JV Basketball",
-                "start": "2027-01-04T23:30:00.000Z"
-            },
-            {
-                "key": "RmFuQnJvYWRjYXN0NDg3NTM0OQ==",
-                "url": "https://fan.hudl.com/usa/il/el-paso/organization/2677/el-paso-gridley-high-school/team/977721/girls-junior-varsity-basketball/watch?b=QnJvYWRjYXN0NDg3NTM0OQ%3D%3D",
-                "label": "El Paso-Gridley vs. Tri-Valley High School",
-                "team": "El Paso-Gridley",
-                "title": "El Paso-Gridley High School vs Tri-Valley High School Womens JV Basketball",
-                "start": "2027-01-07T23:30:00.000Z"
-            },
-            {
-                "key": "RmFuQnJvYWRjYXN0NDg3NTM4OQ==",
-                "url": "https://fan.hudl.com/usa/il/el-paso/organization/2677/el-paso-gridley-high-school/team/977721/girls-junior-varsity-basketball/watch?b=QnJvYWRjYXN0NDg3NTM4OQ%3D%3D",
-                "label": "El Paso-Gridley vs. Heyworth JV",
-                "team": "El Paso-Gridley",
-                "title": "El Paso-Gridley High School vs Heyworth JV Womens JV Basketball",
-                "start": "2027-01-11T23:30:00.000Z"
-            },
-            {
-                "key": "RmFuQnJvYWRjYXN0NDg3NTQzOQ==",
-                "url": "https://fan.hudl.com/usa/il/el-paso/organization/2677/el-paso-gridley-high-school/team/977721/girls-junior-varsity-basketball/watch?b=QnJvYWRjYXN0NDg3NTQzOQ%3D%3D",
-                "label": "El Paso-Gridley vs. Tri-Valley High School",
-                "team": "El Paso-Gridley",
-                "title": "El Paso-Gridley High School vs Tri-Valley High School Womens JV Basketball",
-                "start": "2027-01-14T00:00:00.000Z"
-            },
-            {
-                "key": "RmFuQnJvYWRjYXN0NDg3NTUyOA==",
-                "url": "https://fan.hudl.com/usa/il/el-paso/organization/2677/el-paso-gridley-high-school/team/977721/girls-junior-varsity-basketball/watch?b=QnJvYWRjYXN0NDg3NTUyOA%3D%3D",
-                "label": "El Paso-Gridley vs. Fieldcrest JV",
-                "team": "El Paso-Gridley",
-                "title": "El Paso-Gridley High School vs Fieldcrest JV Womens JV Basketball",
-                "start": "2027-01-28T23:30:00.000Z"
-            }
-        ],
-        "Eureka": [
-            {
-                "key": "RmFuQnJvYWRjYXN0NDUwNjQxOA==",
-                "url": "https://fan.hudl.com/usa/il/eureka/organization/2103/eureka-high-school/team/930617/girls-freshman-basketball/watch?b=QnJvYWRjYXN0NDUwNjQxOA%3D%3D",
-                "label": "Eureka vs. Green & White Scrimmage",
-                "team": "Eureka",
-                "title": "Eureka High School vs Green & White Scrimmage",
-                "start": "2026-09-24T22:30:00.000Z"
-            },
-            {
-                "key": "RmFuQnJvYWRjYXN0NDU1NTQ2Ng==",
-                "url": "https://fan.hudl.com/usa/il/eureka/organization/2103/eureka-high-school/team/930617/girls-freshman-basketball/watch?b=QnJvYWRjYXN0NDU1NTQ2Ng%3D%3D",
-                "label": "Eureka vs. Illini Bluffs",
-                "team": "Eureka",
-                "title": "Eureka Middle School vs Illini Bluffs Girls Basketball",
-                "start": "2026-10-01T22:30:00.000Z"
-            },
-            {
-                "key": "RmFuQnJvYWRjYXN0NDU4NTY3Nw==",
-                "url": "https://fan.hudl.com/usa/il/eureka/organization/2103/eureka-high-school/team/930617/girls-freshman-basketball/watch?b=QnJvYWRjYXN0NDU4NTY3Nw%3D%3D",
-                "label": "Eureka vs. Heyworth",
-                "team": "Eureka",
-                "title": "Eureka Middle School vs Heyworth Girls Basketball",
-                "start": "2026-10-06T22:30:00.000Z"
-            },
-            {
-                "key": "RmFuQnJvYWRjYXN0NDU2MTcwMg==",
-                "url": "https://fan.hudl.com/usa/il/eureka/organization/2103/eureka-high-school/team/930617/girls-freshman-basketball/watch?b=QnJvYWRjYXN0NDU2MTcwMg%3D%3D",
-                "label": "Eureka vs. Olympia",
-                "team": "Eureka",
-                "title": "Eureka Middle School vs Olympia Girls Basketball",
-                "start": "2026-10-15T22:30:00.000Z"
-            },
-            {
-                "key": "RmFuQnJvYWRjYXN0NDU2MTg1OQ==",
-                "url": "https://fan.hudl.com/usa/il/eureka/organization/2103/eureka-high-school/team/930617/girls-freshman-basketball/watch?b=QnJvYWRjYXN0NDU2MTg1OQ%3D%3D",
-                "label": "Eureka vs. Washington Central",
-                "team": "Eureka",
-                "title": "Eureka Middle School vs Washington Central Girls Basketball",
-                "start": "2026-10-19T22:30:00.000Z"
-            },
-            {
-                "key": "RmFuQnJvYWRjYXN0NDU2MTg2Mg==",
-                "url": "https://fan.hudl.com/usa/il/eureka/organization/2103/eureka-high-school/team/930617/girls-freshman-basketball/watch?b=QnJvYWRjYXN0NDU2MTg2Mg%3D%3D",
-                "label": "Eureka vs. Dunlap Valley",
-                "team": "Eureka",
-                "title": "Eureka Middle School vs Dunlap Valley Girls Basketball",
-                "start": "2026-10-31T15:00:00.000Z"
-            },
-            {
-                "key": "RmFuQnJvYWRjYXN0NDU2MTg3MQ==",
-                "url": "https://fan.hudl.com/usa/il/eureka/organization/2103/eureka-high-school/team/930617/girls-freshman-basketball/watch?b=QnJvYWRjYXN0NDU2MTg3MQ%3D%3D",
-                "label": "Eureka vs. Tremont Middle School",
-                "team": "Eureka",
-                "title": "Eureka Middle School vs Tremont Middle School Girls Basketball",
-                "start": "2026-11-02T23:30:00.000Z"
-            },
-            {
-                "key": "RmFuQnJvYWRjYXN0NDU2MTkwNg==",
-                "url": "https://fan.hudl.com/usa/il/eureka/organization/2103/eureka-high-school/team/930617/girls-freshman-basketball/watch?b=QnJvYWRjYXN0NDU2MTkwNg%3D%3D",
-                "label": "Eureka vs. Pontiac Junior High",
-                "team": "Eureka",
-                "title": "Eureka Middle School vs Pontiac Junior High Girls Basketball",
-                "start": "2026-11-06T00:00:00.000Z"
-            },
-            {
-                "key": "RmFuQnJvYWRjYXN0NDU2MjIyOQ==",
-                "url": "https://fan.hudl.com/usa/il/eureka/organization/2103/eureka-high-school/team/930617/girls-freshman-basketball/watch?b=QnJvYWRjYXN0NDU2MjIyOQ%3D%3D",
-                "label": "Eureka vs. Dee-Mack Intermediate",
-                "team": "Eureka",
-                "title": "Eureka Middle School vs Dee-Mack Intermediate Girls Basketball",
-                "start": "2026-11-09T23:30:00.000Z"
-            },
-            {
-                "key": "RmFuQnJvYWRjYXN0NDU2MjI0MQ==",
-                "url": "https://fan.hudl.com/usa/il/eureka/organization/2103/eureka-high-school/team/930617/girls-freshman-basketball/watch?b=QnJvYWRjYXN0NDU2MjI0MQ%3D%3D",
-                "label": "Eureka vs. Roanoke-Benson Junior High",
-                "team": "Eureka",
-                "title": "Eureka Middle School vs Roanoke-Benson Junior High Girls Basketball",
-                "start": "2026-11-14T16:00:00.000Z"
-            },
-            {
-                "key": "RmFuQnJvYWRjYXN0NDk1NTU1Mw==",
-                "url": "https://fan.hudl.com/usa/il/eureka/organization/2103/eureka-high-school/team/930617/girls-freshman-basketball/watch?b=QnJvYWRjYXN0NDk1NTU1Mw%3D%3D",
-                "label": "Eureka vs. Pekin Edison",
-                "team": "Eureka",
-                "title": "IESA Regional - EMS vs Pekin Edison",
-                "start": "2026-11-30T22:30:00.000Z"
-            },
-            {
-                "key": "RmFuQnJvYWRjYXN0NDk1NTkzMw==",
-                "url": "https://fan.hudl.com/usa/il/eureka/organization/2103/eureka-high-school/team/930617/girls-freshman-basketball/watch?b=QnJvYWRjYXN0NDk1NTkzMw%3D%3D",
-                "label": "Eureka vs. Tremont",
-                "team": "Eureka",
-                "title": "IESA Regional - Washington MS vs Tremont",
-                "start": "2026-11-30T23:45:00.000Z"
-            },
-            {
-                "key": "RmFuQnJvYWRjYXN0NDk1NTk3MQ==",
-                "url": "https://fan.hudl.com/usa/il/eureka/organization/2103/eureka-high-school/team/930617/girls-freshman-basketball/watch?b=QnJvYWRjYXN0NDk1NTk3MQ%3D%3D",
-                "label": "Eureka vs. Dee-Mack",
-                "team": "Eureka",
-                "title": "IESA Regional - Germantown Hills vs Dee-Mack",
-                "start": "2026-12-01T01:00:00.000Z"
-            }
-        ],
-        "Hillsboro": [
-            {
-                "key": "RmFuQnJvYWRjYXN0NDQ2OTEwMg==",
-                "url": "https://fan.hudl.com/usa/il/hillsboro/organization/5839/hillsboro-high-school/team/571693/8th-grade-girls-basketball/watch?b=QnJvYWRjYXN0NDQ2OTEwMg%3D%3D",
-                "label": "Hillsboro vs. Carlinville",
-                "team": "Hillsboro",
-                "title": "Hillsboro High School vs Carlinville Jr. High Womens Other Basketball",
-                "start": "2026-09-29T22:30:00.000Z"
-            },
-            {
-                "key": "RmFuQnJvYWRjYXN0NDQ2OTEwOQ==",
-                "url": "https://fan.hudl.com/usa/il/hillsboro/organization/5839/hillsboro-high-school/team/571693/8th-grade-girls-basketball/watch?b=QnJvYWRjYXN0NDQ2OTEwOQ%3D%3D",
-                "label": "Hillsboro vs. Nokomis High School",
-                "team": "Hillsboro",
-                "title": "Hillsboro High School vs Nokomis High School Womens Other Basketball",
-                "start": "2026-10-01T22:30:00.000Z"
-            },
-            {
-                "key": "RmFuQnJvYWRjYXN0NDQ2OTEyNw==",
-                "url": "https://fan.hudl.com/usa/il/hillsboro/organization/5839/hillsboro-high-school/team/571693/8th-grade-girls-basketball/watch?b=QnJvYWRjYXN0NDQ2OTEyNw%3D%3D",
-                "label": "Hillsboro vs. Highland",
-                "team": "Hillsboro",
-                "title": "Hillsboro High School vs Highland Jr. High Womens Other Basketball",
-                "start": "2026-10-05T22:30:00.000Z"
-            },
-            {
-                "key": "RmFuQnJvYWRjYXN0NDQ2OTEzMw==",
-                "url": "https://fan.hudl.com/usa/il/hillsboro/organization/5839/hillsboro-high-school/team/571693/8th-grade-girls-basketball/watch?b=QnJvYWRjYXN0NDQ2OTEzMw%3D%3D",
-                "label": "Hillsboro vs. Greenville",
-                "team": "Hillsboro",
-                "title": "Hillsboro High School vs Greenville Jr. High Womens Other Basketball",
-                "start": "2026-10-08T22:30:00.000Z"
-            },
-            {
-                "key": "RmFuQnJvYWRjYXN0NDQ2OTE0MQ==",
-                "url": "https://fan.hudl.com/usa/il/hillsboro/organization/5839/hillsboro-high-school/team/571693/8th-grade-girls-basketball/watch?b=QnJvYWRjYXN0NDQ2OTE0MQ%3D%3D",
-                "label": "Hillsboro vs. Litchfield",
-                "team": "Hillsboro",
-                "title": "Hillsboro High School vs Litchfield Jr. High Womens Other Basketball",
-                "start": "2026-10-13T22:30:00.000Z"
-            },
-            {
-                "key": "RmFuQnJvYWRjYXN0NDQ2OTE1MQ==",
-                "url": "https://fan.hudl.com/usa/il/hillsboro/organization/5839/hillsboro-high-school/team/571693/8th-grade-girls-basketball/watch?b=QnJvYWRjYXN0NDQ2OTE1MQ%3D%3D",
-                "label": "Hillsboro vs. Morrisonville",
-                "team": "Hillsboro",
-                "title": "Hillsboro High School vs Morrisonville Jr. High Womens Other Basketball",
-                "start": "2026-10-15T22:30:00.000Z"
-            },
-            {
-                "key": "RmFuQnJvYWRjYXN0NDQ2OTE1Nw==",
-                "url": "https://fan.hudl.com/usa/il/hillsboro/organization/5839/hillsboro-high-school/team/571693/8th-grade-girls-basketball/watch?b=QnJvYWRjYXN0NDQ2OTE1Nw%3D%3D",
-                "label": "Hillsboro vs. Taylorville",
-                "team": "Hillsboro",
-                "title": "Hillsboro High School vs Taylorville Jr. High Womens Other Basketball",
-                "start": "2026-10-26T22:30:00.000Z"
-            },
-            {
-                "key": "RmFuQnJvYWRjYXN0NDQ2OTE2OA==",
-                "url": "https://fan.hudl.com/usa/il/hillsboro/organization/5839/hillsboro-high-school/team/571693/8th-grade-girls-basketball/watch?b=QnJvYWRjYXN0NDQ2OTE2OA%3D%3D",
-                "label": "Hillsboro vs. Vandalia",
-                "team": "Hillsboro",
-                "title": "Hillsboro High School vs Vandalia Jr. High Womens Other Basketball",
-                "start": "2026-11-10T23:30:00.000Z"
-            }
-        ],
-        "Hoopeston Area": [
-            {
-                "key": "RmFuQnJvYWRjYXN0NDE5ODA1Mg==",
-                "url": "https://fan.hudl.com/usa/il/hoopeston/organization/15065/hasaap-high-school/team/866975/middle-school-girls-basketball/watch?b=QnJvYWRjYXN0NDE5ODA1Mg%3D%3D",
-                "label": "Hoopeston Area vs. A-P/G",
-                "team": "Hoopeston Area",
-                "title": "Hoopeston Area vs A-P/G Womens Other Basketball",
-                "start": "2026-09-29T22:30:00.000Z"
-            },
-            {
-                "key": "RmFuQnJvYWRjYXN0NDE5ODA1Nw==",
-                "url": "https://fan.hudl.com/usa/il/hoopeston/organization/15065/hasaap-high-school/team/866975/middle-school-girls-basketball/watch?b=QnJvYWRjYXN0NDE5ODA1Nw%3D%3D",
-                "label": "Hoopeston Area vs. Oakwood IL",
-                "team": "Hoopeston Area",
-                "title": "Hoopeston Area vs Oakwood IL Womens Other Basketball",
-                "start": "2026-10-05T23:00:00.000Z"
-            },
-            {
-                "key": "RmFuQnJvYWRjYXN0NDE5ODA2MQ==",
-                "url": "https://fan.hudl.com/usa/il/hoopeston/organization/15065/hasaap-high-school/team/866975/middle-school-girls-basketball/watch?b=QnJvYWRjYXN0NDE5ODA2MQ%3D%3D",
-                "label": "Hoopeston Area vs. GRF",
-                "team": "Hoopeston Area",
-                "title": "Hoopeston Area vs GRF Womens Other Basketball",
-                "start": "2026-10-15T23:00:00.000Z"
-            },
-            {
-                "key": "RmFuQnJvYWRjYXN0NDY1ODc5MQ==",
-                "url": "https://fan.hudl.com/usa/il/hoopeston/organization/15065/hasaap-high-school/team/866975/middle-school-girls-basketball/watch?b=QnJvYWRjYXN0NDY1ODc5MQ%3D%3D",
-                "label": "Hoopeston Area vs. TBA",
-                "team": "Hoopeston Area",
-                "title": "Hoopeston Area vs TBA Womens Other Basketball",
-                "start": "2026-10-20T00:30:00.000Z"
-            },
-            {
-                "key": "RmFuQnJvYWRjYXN0NDE5ODA3OA==",
-                "url": "https://fan.hudl.com/usa/il/hoopeston/organization/15065/hasaap-high-school/team/866975/middle-school-girls-basketball/watch?b=QnJvYWRjYXN0NDE5ODA3OA%3D%3D",
-                "label": "Hoopeston Area vs. Chrisman IL",
-                "team": "Hoopeston Area",
-                "title": "Hoopeston Area vs Chrisman IL Womens Other Basketball",
-                "start": "2026-10-29T23:00:00.000Z"
-            },
-            {
-                "key": "RmFuQnJvYWRjYXN0NDE5ODA5NQ==",
-                "url": "https://fan.hudl.com/usa/il/hoopeston/organization/15065/hasaap-high-school/team/866975/middle-school-girls-basketball/watch?b=QnJvYWRjYXN0NDE5ODA5NQ%3D%3D",
-                "label": "Hoopeston Area vs. IW",
-                "team": "Hoopeston Area",
-                "title": "Hoopeston Area vs IW Womens Other Basketball",
-                "start": "2026-11-07T15:00:00.000Z"
-            },
-            {
-                "key": "RmFuQnJvYWRjYXN0NDE5ODEwMQ==",
-                "url": "https://fan.hudl.com/usa/il/hoopeston/organization/15065/hasaap-high-school/team/866975/middle-school-girls-basketball/watch?b=QnJvYWRjYXN0NDE5ODEwMQ%3D%3D",
-                "label": "Hoopeston Area vs. Salt Fork",
-                "team": "Hoopeston Area",
-                "title": "Hoopeston Area vs Salt Fork Womens Other Basketball",
-                "start": "2026-11-10T00:00:00.000Z"
-            },
-            {
-                "key": "RmFuQnJvYWRjYXN0NDE5ODExMw==",
-                "url": "https://fan.hudl.com/usa/il/hoopeston/organization/15065/hasaap-high-school/team/866975/middle-school-girls-basketball/watch?b=QnJvYWRjYXN0NDE5ODExMw%3D%3D",
-                "label": "Hoopeston Area vs. St. Joe",
-                "team": "Hoopeston Area",
-                "title": "Hoopeston Area vs St. Joe Womens Other Basketball",
-                "start": "2026-11-12T00:00:00.000Z"
-            },
-            {
-                "key": "RmFuQnJvYWRjYXN0NDE5ODEyMA==",
-                "url": "https://fan.hudl.com/usa/il/hoopeston/organization/15065/hasaap-high-school/team/866975/middle-school-girls-basketball/watch?b=QnJvYWRjYXN0NDE5ODEyMA%3D%3D",
-                "label": "Hoopeston Area vs. PBL",
-                "team": "Hoopeston Area",
-                "title": "Hoopeston Area vs PBL Womens Other Basketball",
-                "start": "2026-11-13T00:00:00.000Z"
-            },
-            {
-                "key": "RmFuQnJvYWRjYXN0NDE5ODEyOA==",
-                "url": "https://fan.hudl.com/usa/il/hoopeston/organization/15065/hasaap-high-school/team/866975/middle-school-girls-basketball/watch?b=QnJvYWRjYXN0NDE5ODEyOA%3D%3D",
-                "label": "Hoopeston Area vs. Milford",
-                "team": "Hoopeston Area",
-                "title": "Hoopeston Area vs Milford Womens Other Basketball",
-                "start": "2026-11-18T00:00:00.000Z"
-            }
-        ],
-        "Hume Shiloh": [
-            {
-                "key": "RmFuQnJvYWRjYXN0NDUwMzEzOQ==",
-                "url": "https://fan.hudl.com/usa/il/hume/organization/48101/shilohheritage-high-school/team/870998/jr-high-girls-basketball/watch?b=QnJvYWRjYXN0NDUwMzEzOQ%3D%3D",
-                "label": "Hume Shiloh vs. Mary Miller",
-                "team": "Hume Shiloh",
-                "title": "Shiloh High School vs Mary Miller Womens Other Basketball",
-                "start": "2026-10-01T22:50:00.000Z"
-            },
-            {
-                "key": "RmFuQnJvYWRjYXN0NDUwMzE1Mw==",
-                "url": "https://fan.hudl.com/usa/il/hume/organization/48101/shilohheritage-high-school/team/870998/jr-high-girls-basketball/watch?b=QnJvYWRjYXN0NDUwMzE1Mw%3D%3D",
-                "label": "Hume Shiloh vs. Crestwood School",
-                "team": "Hume Shiloh",
-                "title": "Shiloh High School vs Crestwood Jr. High School Womens Other Basketball",
-                "start": "2026-10-05T22:50:00.000Z"
-            },
-            {
-                "key": "RmFuQnJvYWRjYXN0NDUwMzE2Ng==",
-                "url": "https://fan.hudl.com/usa/il/hume/organization/48101/shilohheritage-high-school/team/870998/jr-high-girls-basketball/watch?b=QnJvYWRjYXN0NDUwMzE2Ng%3D%3D",
-                "label": "Hume Shiloh vs. St. John's Mattoon",
-                "team": "Hume Shiloh",
-                "title": "Shiloh High School vs St. John's Mattoon Womens Other Basketball",
-                "start": "2026-10-10T14:50:00.000Z"
-            },
-            {
-                "key": "RmFuQnJvYWRjYXN0NDUwMzIyNg==",
-                "url": "https://fan.hudl.com/usa/il/hume/organization/48101/shilohheritage-high-school/team/870998/jr-high-girls-basketball/watch?b=QnJvYWRjYXN0NDUwMzIyNg%3D%3D",
-                "label": "Hume Shiloh vs. Heritage Il",
-                "team": "Hume Shiloh",
-                "title": "Shiloh High School vs Heritage Il Womens Other Basketball",
-                "start": "2026-10-19T22:50:00.000Z"
-            },
-            {
-                "key": "RmFuQnJvYWRjYXN0NDUwMzI0Mg==",
-                "url": "https://fan.hudl.com/usa/il/hume/organization/48101/shilohheritage-high-school/team/870998/jr-high-girls-basketball/watch?b=QnJvYWRjYXN0NDUwMzI0Mg%3D%3D",
-                "label": "Hume Shiloh vs. Marshall High School",
-                "team": "Hume Shiloh",
-                "title": "Shiloh High School vs Marshall High School Womens Other Basketball",
-                "start": "2026-10-22T22:50:00.000Z"
-            },
-            {
-                "key": "RmFuQnJvYWRjYXN0NDUwMzI2MQ==",
-                "url": "https://fan.hudl.com/usa/il/hume/organization/48101/shilohheritage-high-school/team/870998/jr-high-girls-basketball/watch?b=QnJvYWRjYXN0NDUwMzI2MQ%3D%3D",
-                "label": "Hume Shiloh vs. St. Thomas",
-                "team": "Hume Shiloh",
-                "title": "Jr. High Girl's Basketball vs St. Thomas",
-                "start": "2026-10-26T22:50:00.000Z"
-            },
-            {
-                "key": "RmFuQnJvYWRjYXN0NDUwMzI4Mg==",
-                "url": "https://fan.hudl.com/usa/il/hume/organization/48101/shilohheritage-high-school/team/870998/jr-high-girls-basketball/watch?b=QnJvYWRjYXN0NDUwMzI4Mg%3D%3D",
-                "label": "Hume Shiloh vs. Chrisman",
-                "team": "Hume Shiloh",
-                "title": "Shiloh High School vs Chrisman Womens Other Basketball",
-                "start": "2026-11-04T23:50:00.000Z"
-            },
-            {
-                "key": "RmFuQnJvYWRjYXN0NDUwMzI5Nw==",
-                "url": "https://fan.hudl.com/usa/il/hume/organization/48101/shilohheritage-high-school/team/870998/jr-high-girls-basketball/watch?b=QnJvYWRjYXN0NDUwMzI5Nw%3D%3D",
-                "label": "Hume Shiloh vs. Tuscola East Prairie",
-                "team": "Hume Shiloh",
-                "title": "Shiloh High School vs Tuscola East Prairie Womens Other Basketball",
-                "start": "2026-11-05T23:50:00.000Z"
-            },
-            {
-                "key": "RmFuQnJvYWRjYXN0NDUwMzMwNg==",
-                "url": "https://fan.hudl.com/usa/il/hume/organization/48101/shilohheritage-high-school/team/870998/jr-high-girls-basketball/watch?b=QnJvYWRjYXN0NDUwMzMwNg%3D%3D",
-                "label": "Hume Shiloh vs. Tri County",
-                "team": "Hume Shiloh",
-                "title": "Shiloh High School vs Tri County JH Womens Other Basketball",
-                "start": "2026-11-10T23:50:00.000Z"
-            },
-            {
-                "key": "RmFuQnJvYWRjYXN0NDUwMzMxMQ==",
-                "url": "https://fan.hudl.com/usa/il/hume/organization/48101/shilohheritage-high-school/team/870998/jr-high-girls-basketball/watch?b=QnJvYWRjYXN0NDUwMzMxMQ%3D%3D",
-                "label": "Hume Shiloh vs. Casey",
-                "team": "Hume Shiloh",
-                "title": "Shiloh High School vs Casey JH Womens Other Basketball",
-                "start": "2026-11-16T23:50:00.000Z"
-            }
-        ],
-        "Mahomet-Seymour": [
-            {
-                "key": "RmFuQnJvYWRjYXN0NDU0NTYwMw==",
-                "url": "https://fan.hudl.com/usa/il/mahomet/organization/6146/mahomet-seymour-high-school/team/572900/girls-jr-high-basketball/watch?b=QnJvYWRjYXN0NDU0NTYwMw%3D%3D",
-                "label": "Mahomet-Seymour vs. Effingham",
-                "team": "Mahomet-Seymour",
-                "title": "MSJH GBKB vs Effingham",
-                "start": "2026-10-01T21:59:00.000Z"
-            },
-            {
-                "key": "RmFuQnJvYWRjYXN0NDU0NTYwNQ==",
-                "url": "https://fan.hudl.com/usa/il/mahomet/organization/6146/mahomet-seymour-high-school/team/572900/girls-jr-high-basketball/watch?b=QnJvYWRjYXN0NDU0NTYwNQ%3D%3D",
-                "label": "Mahomet-Seymour vs. St Joseph",
-                "team": "Mahomet-Seymour",
-                "title": "MSJH GBKB vs St Joseph",
-                "start": "2026-10-05T21:29:00.000Z"
-            },
-            {
-                "key": "RmFuQnJvYWRjYXN0NDU0NTYxMw==",
-                "url": "https://fan.hudl.com/usa/il/mahomet/organization/6146/mahomet-seymour-high-school/team/572900/girls-jr-high-basketball/watch?b=QnJvYWRjYXN0NDU0NTYxMw%3D%3D",
-                "label": "Mahomet-Seymour vs. Mt. Zion",
-                "team": "Mahomet-Seymour",
-                "title": "MSJH GBKB vs Mt. Zion",
-                "start": "2026-10-06T21:29:00.000Z"
-            },
-            {
-                "key": "RmFuQnJvYWRjYXN0NDU0NTYxNQ==",
-                "url": "https://fan.hudl.com/usa/il/mahomet/organization/6146/mahomet-seymour-high-school/team/572900/girls-jr-high-basketball/watch?b=QnJvYWRjYXN0NDU0NTYxNQ%3D%3D",
-                "label": "Mahomet-Seymour vs. Unity",
-                "team": "Mahomet-Seymour",
-                "title": "MSJH GBKB vs Unity",
-                "start": "2026-10-08T21:29:00.000Z"
-            },
-            {
-                "key": "RmFuQnJvYWRjYXN0NDYyMzgxMA==",
-                "url": "https://fan.hudl.com/usa/il/mahomet/organization/6146/mahomet-seymour-high-school/team/572900/girls-jr-high-basketball/watch?b=QnJvYWRjYXN0NDYyMzgxMA%3D%3D",
-                "label": "Mahomet-Seymour vs. Rantoul Eater",
-                "team": "Mahomet-Seymour",
-                "title": "MSJH GBKB vs Rantoul Eater Womens Other Basketball",
-                "start": "2026-10-26T21:30:00.000Z"
-            },
-            {
-                "key": "RmFuQnJvYWRjYXN0NDYyMzgyNA==",
-                "url": "https://fan.hudl.com/usa/il/mahomet/organization/6146/mahomet-seymour-high-school/team/572900/girls-jr-high-basketball/watch?b=QnJvYWRjYXN0NDYyMzgyNA%3D%3D",
-                "label": "Mahomet-Seymour vs. Normal Parkside",
-                "team": "Mahomet-Seymour",
-                "title": "MSJH GBKB vs Normal Parkside ",
-                "start": "2026-11-02T22:29:00.000Z"
-            },
-            {
-                "key": "RmFuQnJvYWRjYXN0NDYyMzgzNw==",
-                "url": "https://fan.hudl.com/usa/il/mahomet/organization/6146/mahomet-seymour-high-school/team/572900/girls-jr-high-basketball/watch?b=QnJvYWRjYXN0NDYyMzgzNw%3D%3D",
-                "label": "Mahomet-Seymour vs. Champaign Edison",
-                "team": "Mahomet-Seymour",
-                "title": "MSJH GBKB vs Champaign Edison",
-                "start": "2026-11-07T14:59:00.000Z"
-            },
-            {
-                "key": "RmFuQnJvYWRjYXN0NDYyMzg0Nw==",
-                "url": "https://fan.hudl.com/usa/il/mahomet/organization/6146/mahomet-seymour-high-school/team/572900/girls-jr-high-basketball/watch?b=QnJvYWRjYXN0NDYyMzg0Nw%3D%3D",
-                "label": "Mahomet-Seymour vs. Kankakee",
-                "team": "Mahomet-Seymour",
-                "title": "MSJH GBKB vs Kankakee",
-                "start": "2026-11-10T22:29:00.000Z"
-            },
-            {
-                "key": "RmFuQnJvYWRjYXN0NDYyMzg2MA==",
-                "url": "https://fan.hudl.com/usa/il/mahomet/organization/6146/mahomet-seymour-high-school/team/572900/girls-jr-high-basketball/watch?b=QnJvYWRjYXN0NDYyMzg2MA%3D%3D",
-                "label": "Mahomet-Seymour vs. Normal Kingsley",
-                "team": "Mahomet-Seymour",
-                "title": "MSJH GBKB vs Normal Kingsley",
-                "start": "2026-11-12T22:29:00.000Z"
-            },
-            {
-                "key": "RmFuQnJvYWRjYXN0NDYyMzg2OA==",
-                "url": "https://fan.hudl.com/usa/il/mahomet/organization/6146/mahomet-seymour-high-school/team/572900/girls-jr-high-basketball/watch?b=QnJvYWRjYXN0NDYyMzg2OA%3D%3D",
-                "label": "Mahomet-Seymour vs. George Evans",
-                "team": "Mahomet-Seymour",
-                "title": "MSJH GBKB vs George Evans",
-                "start": "2026-11-17T22:29:00.000Z"
-            },
-            {
-                "key": "RmFuQnJvYWRjYXN0NDYyMzg3Ng==",
-                "url": "https://fan.hudl.com/usa/il/mahomet/organization/6146/mahomet-seymour-high-school/team/572900/girls-jr-high-basketball/watch?b=QnJvYWRjYXN0NDYyMzg3Ng%3D%3D",
-                "label": "Mahomet-Seymour vs. Charleston",
-                "team": "Mahomet-Seymour",
-                "title": "MSJH GBKB vs Charleston",
-                "start": "2026-11-18T22:29:00.000Z"
-            },
-            {
-                "key": "RmFuQnJvYWRjYXN0NDg5MTk2NQ==",
-                "url": "https://fan.hudl.com/usa/il/mahomet/organization/6146/mahomet-seymour-high-school/team/572900/girls-jr-high-basketball/watch?b=QnJvYWRjYXN0NDg5MTk2NQ%3D%3D",
-                "label": "MSJH 7th GBKB Regional",
-                "team": "Mahomet-Seymour",
-                "title": "MSJH 7th GBKB Regional",
-                "start": "2026-11-21T19:20:00.000Z"
-            },
-            {
-                "key": "RmFuQnJvYWRjYXN0NDk0MzQ4Nw==",
-                "url": "https://fan.hudl.com/usa/il/mahomet/organization/6146/mahomet-seymour-high-school/team/572900/girls-jr-high-basketball/watch?b=QnJvYWRjYXN0NDk0MzQ4Nw%3D%3D",
-                "label": "Mahomet-Seymour vs. 8th GBKB Regionals",
-                "team": "Mahomet-Seymour",
-                "title": "MSJH vs 8th GBKB Regionals ",
-                "start": "2026-11-30T22:29:00.000Z"
-            },
-            {
-                "key": "RmFuQnJvYWRjYXN0NDk0MzQ4OA==",
-                "url": "https://fan.hudl.com/usa/il/mahomet/organization/6146/mahomet-seymour-high-school/team/572900/girls-jr-high-basketball/watch?b=QnJvYWRjYXN0NDk0MzQ4OA%3D%3D",
-                "label": "Mahomet-Seymour vs. 8th GBKB Regionals",
-                "team": "Mahomet-Seymour",
-                "title": "MSJH  vs 8th GBKB Regionals ",
-                "start": "2026-12-01T22:29:00.000Z"
-            },
-            {
-                "key": "RmFuQnJvYWRjYXN0NDk0MzQ5MA==",
-                "url": "https://fan.hudl.com/usa/il/mahomet/organization/6146/mahomet-seymour-high-school/team/572900/girls-jr-high-basketball/watch?b=QnJvYWRjYXN0NDk0MzQ5MA%3D%3D",
-                "label": "Mahomet-Seymour vs. 8th GBKB Regional Championship",
-                "team": "Mahomet-Seymour",
-                "title": "MSJH vs 8th GBKB Regional Championship",
-                "start": "2026-12-04T22:29:00.000Z"
-            }
-        ],
-        "Manlius Bureau Valley JHS": [
-            {
-                "key": "RmFuQnJvYWRjYXN0NDc5NzEyOQ==",
-                "url": "https://fan.hudl.com/usa/il/manlius/organization/20307/bureau-valley-high-school/team/842633/girls-freshman-basketball/watch?b=QnJvYWRjYXN0NDc5NzEyOQ%3D%3D",
-                "label": "Manlius Bureau Valley JHS vs. Sherrard High School Womens Freshman",
-                "team": "Manlius Bureau Valley JHS",
-                "title": "Bureau Valley High School vs Sherrard High School Womens Freshman Basketball",
-                "start": "2026-11-12T23:30:00.000Z"
-            },
-            {
-                "key": "RmFuQnJvYWRjYXN0NDc5MjA3NQ==",
-                "url": "https://fan.hudl.com/usa/il/manlius/organization/20307/bureau-valley-high-school/team/842633/girls-freshman-basketball/watch?b=QnJvYWRjYXN0NDc5MjA3NQ%3D%3D",
-                "label": "Manlius Bureau Valley JHS vs. Oglesby Washington Womens Freshman",
-                "team": "Manlius Bureau Valley JHS",
-                "title": "Bureau Valley High School vs Oglesby Washington Womens Freshman Basketball",
-                "start": "2026-11-17T22:15:00.000Z"
-            },
-            {
-                "key": "RmFuQnJvYWRjYXN0NDk1NjcyMw==",
-                "url": "https://fan.hudl.com/usa/il/manlius/organization/20307/bureau-valley-high-school/team/842633/girls-freshman-basketball/watch?b=QnJvYWRjYXN0NDk1NjcyMw%3D%3D",
-                "label": "Bureau Valley Junior High Regional Tournament Womens  Basketball",
-                "team": "Manlius Bureau Valley JHS",
-                "title": "Bureau Valley Junior High Regional Tournament Womens  Basketball",
-                "start": "2026-11-30T22:25:00.000Z"
-            }
-        ],
-        "Marshall JHS": [
-            {
-                "key": "RmFuQnJvYWRjYXN0NDc0MjM5OA==",
-                "url": "https://fan.hudl.com/usa/il/marshall/organization/14708/marshall-high-school/team/855145/junior-high-girls-basketball/watch?b=QnJvYWRjYXN0NDc0MjM5OA%3D%3D",
-                "label": "Marshall JHS vs. Robinson Girls' High School",
-                "team": "Marshall JHS",
-                "title": "Marshall vs Robinson Girls' High School Basketball",
-                "start": "2026-11-03T00:15:00.000Z"
-            },
-            {
-                "key": "RmFuQnJvYWRjYXN0NDU3MTIzNQ==",
-                "url": "https://fan.hudl.com/usa/il/marshall/organization/14708/marshall-high-school/team/855145/junior-high-girls-basketball/watch?b=QnJvYWRjYXN0NDU3MTIzNQ%3D%3D",
-                "label": "Marshall JHS vs. Casey-Westfield Girls' School",
-                "team": "Marshall JHS",
-                "title": "Marshall vs Casey-Westfield Girls' Jr High School Basketball",
-                "start": "2026-11-05T23:55:00.000Z"
-            }
-        ],
-        "Peotone": [
-            {
-                "key": "RmFuQnJvYWRjYXN0NDUzMzgzMg==",
-                "url": "https://fan.hudl.com/usa/il/peotone/organization/8012/peotone-high-school/team/907365/girls-sophomore-basketball/watch?b=QnJvYWRjYXN0NDUzMzgzMg%3D%3D",
-                "label": "Peotone vs. 7/8",
-                "team": "Peotone",
-                "title": "Peotone Jr High School vs 7/8 Girls' Basketball",
-                "start": "2026-09-28T21:25:00.000Z"
-            },
-            {
-                "key": "RmFuQnJvYWRjYXN0NDU1NjI0MQ==",
-                "url": "https://fan.hudl.com/usa/il/peotone/organization/8012/peotone-high-school/team/907365/girls-sophomore-basketball/watch?b=QnJvYWRjYXN0NDU1NjI0MQ%3D%3D",
-                "label": "Peotone vs. B Girls' Sophomore",
-                "team": "Peotone",
-                "title": "Peotone High School vs B Girls' Sophomore Basketball",
-                "start": "2026-10-01T21:58:23.000Z"
-            },
-            {
-                "key": "RmFuQnJvYWRjYXN0NDU3ODEwOQ==",
-                "url": "https://fan.hudl.com/usa/il/peotone/organization/8012/peotone-high-school/team/907365/girls-sophomore-basketball/watch?b=QnJvYWRjYXN0NDU3ODEwOQ%3D%3D",
-                "label": "Peotone vs. girls bkb",
-                "team": "Peotone",
-                "title": "Peotone Jr High School vs jr high girls bkb Girls' Basketball",
-                "start": "2026-10-05T22:21:51.000Z"
-            }
-        ],
-        "Toulon Stark County": [
-            {
-                "key": "RmFuQnJvYWRjYXN0NDU4NTgxOA==",
-                "url": "https://fan.hudl.com/usa/il/toulon/organization/13304/stark-county-high-school/team/683607/girls-freshman-basketball/watch?b=QnJvYWRjYXN0NDU4NTgxOA%3D%3D",
-                "label": "Toulon Stark County vs. Bureau Valley Girls Womens Freshman",
-                "team": "Toulon Stark County",
-                "title": "Stark County High School vs Bureau Valley JH Girls Womens Freshman Basketball",
-                "start": "2026-10-06T22:45:00.000Z"
-            }
-        ],
-        "University Park Crete Monee": [
-            {
-                "key": "RmFuQnJvYWRjYXN0NDY3MDQzOA==",
-                "url": "https://fan.hudl.com/usa/il/university-park/organization/179752/crete-monee-middle-s/team/784800/7th-grade-girls-basketball/watch?b=QnJvYWRjYXN0NDY3MDQzOA%3D%3D",
-                "label": "University Park Crete Monee vs. Steger Columbia Central",
-                "team": "University Park Crete Monee",
-                "title": "Crete-Monee Middle School vs Steger Columbia Central Womens Other Basketball",
-                "start": "2026-10-21T21:15:00.000Z"
-            },
-            {
-                "key": "RmFuQnJvYWRjYXN0NDY3MDQ1MA==",
-                "url": "https://fan.hudl.com/usa/il/university-park/organization/179752/crete-monee-middle-s/team/784678/girls-varsity-basketball/watch?b=QnJvYWRjYXN0NDY3MDQ1MA%3D%3D",
-                "label": "University Park Crete Monee vs. Steger Columbia Central",
-                "team": "University Park Crete Monee",
-                "title": "Crete-Monee Middle School vs Steger Columbia Central Womens Varsity Basketball",
-                "start": "2026-10-21T22:15:00.000Z"
-            },
-            {
-                "key": "RmFuQnJvYWRjYXN0NDY5OTEwNw==",
-                "url": "https://fan.hudl.com/usa/il/university-park/organization/179752/crete-monee-middle-s/team/784800/7th-grade-girls-basketball/watch?b=QnJvYWRjYXN0NDY5OTEwNw%3D%3D",
-                "label": "University Park Crete Monee vs. Brookwood Junior High",
-                "team": "University Park Crete Monee",
-                "title": "Crete-Monee Middle School vs Brookwood Junior High Womens Other Basketball",
-                "start": "2026-10-26T21:15:00.000Z"
-            },
-            {
-                "key": "RmFuQnJvYWRjYXN0NDY5OTExNQ==",
-                "url": "https://fan.hudl.com/usa/il/university-park/organization/179752/crete-monee-middle-s/team/784678/girls-varsity-basketball/watch?b=QnJvYWRjYXN0NDY5OTExNQ%3D%3D",
-                "label": "University Park Crete Monee vs. Brookwood Junior High",
-                "team": "University Park Crete Monee",
-                "title": "Crete-Monee Middle School vs Brookwood Junior High Womens Varsity Basketball",
-                "start": "2026-10-26T22:15:00.000Z"
-            }
-        ],
-        "Warrensburg-Latham": [
-            {
-                "key": "RmFuQnJvYWRjYXN0NDQ4NTIxMQ==",
-                "url": "https://fan.hudl.com/usa/il/warrensburg/organization/5253/warrensburg-latham-high-school/team/945186/girls-varsity-basketball/watch?b=QnJvYWRjYXN0NDQ4NTIxMQ%3D%3D",
-                "label": "Warrensburg-Latham vs. MFMS GBKB",
-                "team": "Warrensburg-Latham",
-                "title": "WLMS GBKB vs MFMS GBKB",
-                "start": "2026-09-28T22:55:00.000Z"
-            },
-            {
-                "key": "RmFuQnJvYWRjYXN0NDUzMDUxNQ==",
-                "url": "https://fan.hudl.com/usa/il/warrensburg/organization/5253/warrensburg-latham-high-school/team/945186/girls-varsity-basketball/watch?b=QnJvYWRjYXN0NDUzMDUxNQ%3D%3D",
-                "label": "Warrensburg-Latham vs. Central A&M MS",
-                "team": "Warrensburg-Latham",
-                "title": "WLMS GBKB vs Central  A&M MS ",
-                "start": "2026-10-05T22:55:00.000Z"
-            },
-            {
-                "key": "RmFuQnJvYWRjYXN0NDUzMDUyNA==",
-                "url": "https://fan.hudl.com/usa/il/warrensburg/organization/5253/warrensburg-latham-high-school/team/945186/girls-varsity-basketball/watch?b=QnJvYWRjYXN0NDUzMDUyNA%3D%3D",
-                "label": "Warrensburg-Latham vs. Lincoln",
-                "team": "Warrensburg-Latham",
-                "title": "WLMS GBKB vs Lincoln JH ",
-                "start": "2026-10-06T22:55:00.000Z"
-            },
-            {
-                "key": "RmFuQnJvYWRjYXN0NDU5ODkyMQ==",
-                "url": "https://fan.hudl.com/usa/il/warrensburg/organization/5253/warrensburg-latham-high-school/team/945186/girls-varsity-basketball/watch?b=QnJvYWRjYXN0NDU5ODkyMQ%3D%3D",
-                "label": "Warrensburg-Latham vs. Warrensburg-Latham High School Girls' Freshman",
-                "team": "Warrensburg-Latham",
-                "title": "Argenta-Oreana High vs Warrensburg-Latham High School Girls' Freshman Basketball",
-                "start": "2026-10-08T22:30:35.000Z"
-            },
-            {
-                "key": "RmFuQnJvYWRjYXN0NDUzNjQwMg==",
-                "url": "https://fan.hudl.com/usa/il/warrensburg/organization/5253/warrensburg-latham-high-school/team/945186/girls-varsity-basketball/watch?b=QnJvYWRjYXN0NDUzNjQwMg%3D%3D",
-                "label": "Warrensburg-Latham vs. Decatur Catholic",
-                "team": "Warrensburg-Latham",
-                "title": "WLMS GBKB vs Decatur Catholic JH ",
-                "start": "2026-10-12T22:55:00.000Z"
-            },
-            {
-                "key": "RmFuQnJvYWRjYXN0NDUzNjQwNw==",
-                "url": "https://fan.hudl.com/usa/il/warrensburg/organization/5253/warrensburg-latham-high-school/team/945186/girls-varsity-basketball/watch?b=QnJvYWRjYXN0NDUzNjQwNw%3D%3D",
-                "label": "Warrensburg-Latham vs. Meridian MS",
-                "team": "Warrensburg-Latham",
-                "title": "WLMS GBKB vs Meridian MS ",
-                "start": "2026-10-13T22:55:00.000Z"
-            },
-            {
-                "key": "RmFuQnJvYWRjYXN0NDUzNjQxMQ==",
-                "url": "https://fan.hudl.com/usa/il/warrensburg/organization/5253/warrensburg-latham-high-school/team/945186/girls-varsity-basketball/watch?b=QnJvYWRjYXN0NDUzNjQxMQ%3D%3D",
-                "label": "Warrensburg-Latham vs. Monticello MS",
-                "team": "Warrensburg-Latham",
-                "title": "WLMS GBKB vs Monticello MS ",
-                "start": "2026-10-15T22:55:00.000Z"
-            },
-            {
-                "key": "RmFuQnJvYWRjYXN0NDUzNjQxNA==",
-                "url": "https://fan.hudl.com/usa/il/warrensburg/organization/5253/warrensburg-latham-high-school/team/945186/girls-varsity-basketball/watch?b=QnJvYWRjYXN0NDUzNjQxNA%3D%3D",
-                "label": "Warrensburg-Latham vs. Sangamon Valley MS",
-                "team": "Warrensburg-Latham",
-                "title": "WLMS GBKB vs Sangamon Valley MS Womens Varsity Basketball",
-                "start": "2026-10-20T22:55:00.000Z"
-            },
-            {
-                "key": "RmFuQnJvYWRjYXN0NDUzNjQxNg==",
-                "url": "https://fan.hudl.com/usa/il/warrensburg/organization/5253/warrensburg-latham-high-school/team/945186/girls-varsity-basketball/watch?b=QnJvYWRjYXN0NDUzNjQxNg%3D%3D",
-                "label": "Warrensburg-Latham vs. Coop ALAH MS",
-                "team": "Warrensburg-Latham",
-                "title": "WLMS GBKB vs Coop ALAH MS",
-                "start": "2026-11-02T23:55:00.000Z"
-            },
-            {
-                "key": "RmFuQnJvYWRjYXN0NDUzNjQxOQ==",
-                "url": "https://fan.hudl.com/usa/il/warrensburg/organization/5253/warrensburg-latham-high-school/team/945186/girls-varsity-basketball/watch?b=QnJvYWRjYXN0NDUzNjQxOQ%3D%3D",
-                "label": "Warrensburg-Latham vs. Williamsville",
-                "team": "Warrensburg-Latham",
-                "title": "WLMS GBKB vs Williamsville JH ",
-                "start": "2026-11-03T23:55:00.000Z"
-            },
-            {
-                "key": "RmFuQnJvYWRjYXN0NDUzNzg4NQ==",
-                "url": "https://fan.hudl.com/usa/il/warrensburg/organization/5253/warrensburg-latham-high-school/team/945186/girls-varsity-basketball/watch?b=QnJvYWRjYXN0NDUzNzg4NQ%3D%3D",
-                "label": "Warrensburg-Latham vs. Sullivan MS",
-                "team": "Warrensburg-Latham",
-                "title": "MS GBKB vs Sullivan MS",
-                "start": "2026-11-09T23:55:00.000Z"
-            },
-            {
-                "key": "RmFuQnJvYWRjYXN0NDkzMjU1Mw==",
-                "url": "https://fan.hudl.com/usa/il/warrensburg/organization/5253/warrensburg-latham-high-school/team/945186/girls-varsity-basketball/watch?b=QnJvYWRjYXN0NDkzMjU1Mw%3D%3D",
-                "label": "Warrensburg-Latham vs. Macon Meridian MS",
-                "team": "Warrensburg-Latham",
-                "title": "7th GBKB- IESA Sectional: Chester East Lincoln MS vs Macon Meridian MS ",
-                "start": "2026-12-02T23:50:00.000Z"
-            }
-        ]
-    }
+{
+  "updatedAt": "2026-12-02 08:56",
+  "schools": {
+    "Arcola": [
+      {
+        "key": "RmFuQnJvYWRjYXN0Mzc5NzAwNw==",
+        "url": "https://fan.hudl.com/usa/il/arcola/organization/78055/arcola-high-school/team/570992/girls-jr-high-basketball/watch?b=QnJvYWRjYXN0Mzc5NzAwNw%3D%3D",
+        "label": "Arcola vs. Shiloh High School",
+        "team": "Arcola",
+        "title": "Arcola High School vs Shiloh High School Womens Other Basketball",
+        "start": "2026-09-28T22:55:00Z"
+      },
+      {
+        "key": "RmFuQnJvYWRjYXN0Mzc5NzAxNw==",
+        "url": "https://fan.hudl.com/usa/il/arcola/organization/78055/arcola-high-school/team/570992/girls-jr-high-basketball/watch?b=QnJvYWRjYXN0Mzc5NzAxNw%3D%3D",
+        "label": "Arcola vs. Sullivan High School",
+        "team": "Arcola",
+        "title": "Arcola High School vs Sullivan High School Womens Other Basketball",
+        "start": "2026-10-05T22:55:00Z"
+      },
+      {
+        "key": "RmFuQnJvYWRjYXN0Mzc5NzAyMQ==",
+        "url": "https://fan.hudl.com/usa/il/arcola/organization/78055/arcola-high-school/team/570992/girls-jr-high-basketball/watch?b=QnJvYWRjYXN0Mzc5NzAyMQ%3D%3D",
+        "label": "Arcola vs. Tuscola High School",
+        "team": "Arcola",
+        "title": "Arcola High School vs Tuscola High School Womens Other Basketball",
+        "start": "2026-10-15T22:55:00Z"
+      },
+      {
+        "key": "RmFuQnJvYWRjYXN0Mzc5NzAyNw==",
+        "url": "https://fan.hudl.com/usa/il/arcola/organization/78055/arcola-high-school/team/570992/girls-jr-high-basketball/watch?b=QnJvYWRjYXN0Mzc5NzAyNw%3D%3D",
+        "label": "Arcola vs. ALAH School",
+        "team": "Arcola",
+        "title": "Arcola High School vs ALAH JH School Womens Other Basketball",
+        "start": "2026-10-19T22:55:00Z"
+      },
+      {
+        "key": "RmFuQnJvYWRjYXN0Mzc5NzAzNg==",
+        "url": "https://fan.hudl.com/usa/il/arcola/organization/78055/arcola-high-school/team/570992/girls-jr-high-basketball/watch?b=QnJvYWRjYXN0Mzc5NzAzNg%3D%3D",
+        "label": "Arcola vs. St Johns Luthern School",
+        "team": "Arcola",
+        "title": "Arcola High School vs St Johns Luthern School Womens Other Basketball",
+        "start": "2026-11-02T23:55:00Z"
+      },
+      {
+        "key": "RmFuQnJvYWRjYXN0Mzc5NzAzOQ==",
+        "url": "https://fan.hudl.com/usa/il/arcola/organization/78055/arcola-high-school/team/570992/girls-jr-high-basketball/watch?b=QnJvYWRjYXN0Mzc5NzAzOQ%3D%3D",
+        "label": "Arcola vs. Okaw Valley High School",
+        "team": "Arcola",
+        "title": "Arcola High School vs Okaw Valley High School Womens Other Basketball",
+        "start": "2026-11-09T23:55:00Z"
+      },
+      {
+        "key": "RmFuQnJvYWRjYXN0Mzc5NzA0Mw==",
+        "url": "https://fan.hudl.com/usa/il/arcola/organization/78055/arcola-high-school/team/570992/girls-jr-high-basketball/watch?b=QnJvYWRjYXN0Mzc5NzA0Mw%3D%3D",
+        "label": "Arcola vs. Martinsville High School",
+        "team": "Arcola",
+        "title": "Arcola High School vs Martinsville High School Womens Other Basketball",
+        "start": "2026-11-11T23:55:00Z"
+      },
+      {
+        "key": "RmFuQnJvYWRjYXN0Mzc5NzA0OQ==",
+        "url": "https://fan.hudl.com/usa/il/arcola/organization/78055/arcola-high-school/team/570992/girls-jr-high-basketball/watch?b=QnJvYWRjYXN0Mzc5NzA0OQ%3D%3D",
+        "label": "Arcola vs. Paris Crestwood",
+        "team": "Arcola",
+        "title": "Arcola High School vs Paris Crestwood Womens Other Basketball",
+        "start": "2026-11-16T23:55:00Z"
+      }
+    ],
+    "Champaign Franklin (Co-op)": [
+      {
+        "key": "RmFuQnJvYWRjYXN0NDU4MDExNQ==",
+        "url": "https://fan.hudl.com/usa/il/champaign/organization/178038/franklin-steam-acade/team/779346/7th-grade-girls-basketball/watch?b=QnJvYWRjYXN0NDU4MDExNQ%3D%3D",
+        "label": "Champaign Franklin vs. Jefferson Middle School",
+        "team": "Champaign Franklin (Co-op)",
+        "title": "Franklin STEAM Academy vs Jefferson Middle School Womens Other Basketball",
+        "start": "2026-10-06T21:30:00Z"
+      },
+      {
+        "key": "RmFuQnJvYWRjYXN0NDU4MDExMQ==",
+        "url": "https://fan.hudl.com/usa/il/champaign/organization/178038/franklin-steam-acade/team/779346/7th-grade-girls-basketball/watch?b=QnJvYWRjYXN0NDU4MDExMQ%3D%3D",
+        "label": "Champaign Franklin vs. Rantoul High School",
+        "team": "Champaign Franklin (Co-op)",
+        "title": "Franklin STEAM Academy vs Rantoul High School Womens Other Basketball",
+        "start": "2026-10-06T21:30:00Z"
+      },
+      {
+        "key": "RmFuQnJvYWRjYXN0NDY2NDAxMQ==",
+        "url": "https://fan.hudl.com/usa/il/champaign/organization/178038/franklin-steam-acade/team/779346/7th-grade-girls-basketball/watch?b=QnJvYWRjYXN0NDY2NDAxMQ%3D%3D",
+        "label": "Champaign Franklin vs. Danville North Ridge",
+        "team": "Champaign Franklin (Co-op)",
+        "title": "Franklin STEAM Academy vs Danville North Ridge",
+        "start": "2026-10-20T21:30:00Z"
+      },
+      {
+        "key": "RmFuQnJvYWRjYXN0NDYyODk5Nw==",
+        "url": "https://fan.hudl.com/usa/il/champaign/organization/178038/franklin-steam-acade/team/779346/7th-grade-girls-basketball/watch?b=QnJvYWRjYXN0NDYyODk5Nw%3D%3D",
+        "label": "Champaign Franklin vs. Urbana Womens",
+        "team": "Champaign Franklin (Co-op)",
+        "title": "Franklin STEAM Academy vs Urbana Womens ",
+        "start": "2026-10-21T21:30:00Z"
+      },
+      {
+        "key": "RmFuQnJvYWRjYXN0NDYyODk5OA==",
+        "url": "https://fan.hudl.com/usa/il/champaign/organization/178038/franklin-steam-acade/team/779346/7th-grade-girls-basketball/watch?b=QnJvYWRjYXN0NDYyODk5OA%3D%3D",
+        "label": "Champaign Franklin vs. Dansby Ellsworth",
+        "team": "Champaign Franklin (Co-op)",
+        "title": "Franklin STEAM Academy vs Dansby Ellsworth ",
+        "start": "2026-10-22T21:30:00Z"
+      },
+      {
+        "key": "RmFuQnJvYWRjYXN0NDYyODk5Mg==",
+        "url": "https://fan.hudl.com/usa/il/champaign/organization/178038/franklin-steam-acade/team/779346/7th-grade-girls-basketball/watch?b=QnJvYWRjYXN0NDYyODk5Mg%3D%3D",
+        "label": "Champaign Franklin vs. Mattoon Middle School",
+        "team": "Champaign Franklin (Co-op)",
+        "title": "Franklin STEAM Academy vs Mattoon Middle School ",
+        "start": "2026-10-26T22:00:00Z"
+      },
+      {
+        "key": "RmFuQnJvYWRjYXN0NDYyOTAwNg==",
+        "url": "https://fan.hudl.com/usa/il/champaign/organization/178038/franklin-steam-acade/team/779346/7th-grade-girls-basketball/watch?b=QnJvYWRjYXN0NDYyOTAwNg%3D%3D",
+        "label": "Champaign Franklin vs. Edison Middle School",
+        "team": "Champaign Franklin (Co-op)",
+        "title": "Franklin STEAM Academy vs Edison Middle School Womens Other Basketball",
+        "start": "2026-11-02T22:30:00Z"
+      },
+      {
+        "key": "RmFuQnJvYWRjYXN0NDYyOTAxMg==",
+        "url": "https://fan.hudl.com/usa/il/champaign/organization/178038/franklin-steam-acade/team/779346/7th-grade-girls-basketball/watch?b=QnJvYWRjYXN0NDYyOTAxMg%3D%3D",
+        "label": "Champaign Franklin vs. Stephen Decatur",
+        "team": "Champaign Franklin (Co-op)",
+        "title": "Franklin STEAM Academy vs Stephen Decatur Womens Other Basketball",
+        "start": "2026-11-07T15:30:00Z"
+      }
+    ],
+    "Dieterich": [
+      {
+        "key": "RmFuQnJvYWRjYXN0NDU0MDAzMA==",
+        "url": "https://fan.hudl.com/usa/il/dieterich/organization/135164/dieterichschoo-high-school/team/784613/girls-junior-varsity-basketball/watch?b=QnJvYWRjYXN0NDU0MDAzMA%3D%3D",
+        "label": "Dieterich vs. Altamont",
+        "team": "Dieterich",
+        "title": "Dieterich Jr. High School vs Altamont Womens Basketball",
+        "start": "2026-09-29T22:55:00Z"
+      },
+      {
+        "key": "RmFuQnJvYWRjYXN0NDU3NzU0Mw==",
+        "url": "https://fan.hudl.com/usa/il/dieterich/organization/135164/dieterichschoo-high-school/team/784613/girls-junior-varsity-basketball/watch?b=QnJvYWRjYXN0NDU3NzU0Mw%3D%3D",
+        "label": "Dieterich vs. Oblong Womens",
+        "team": "Dieterich",
+        "title": "Dieterich JR. High School vs Oblong Womens JH Basketball",
+        "start": "2026-10-05T22:55:00Z"
+      },
+      {
+        "key": "RmFuQnJvYWRjYXN0NDYyMjIwNA==",
+        "url": "https://fan.hudl.com/usa/il/dieterich/organization/135164/dieterichschoo-high-school/team/784613/girls-junior-varsity-basketball/watch?b=QnJvYWRjYXN0NDYyMjIwNA%3D%3D",
+        "label": "Dieterich vs. Neoga",
+        "team": "Dieterich",
+        "title": "Dieterich Jr. High School vs Neoga Womens Basketball",
+        "start": "2026-10-13T21:55:00Z"
+      },
+      {
+        "key": "RmFuQnJvYWRjYXN0NDY3MTkxNg==",
+        "url": "https://fan.hudl.com/usa/il/dieterich/organization/135164/dieterichschoo-high-school/team/784613/girls-junior-varsity-basketball/watch?b=QnJvYWRjYXN0NDY3MTkxNg%3D%3D",
+        "label": "Dieterich vs. Stew Stras Womens 7th Grade",
+        "team": "Dieterich",
+        "title": "Dieterich Jr. High School vs Stew Stras Womens 7th Grade Basketball",
+        "start": "2026-10-22T00:30:00Z"
+      },
+      {
+        "key": "RmFuQnJvYWRjYXN0NDcwMDM3OA==",
+        "url": "https://fan.hudl.com/usa/il/dieterich/organization/135164/dieterichschoo-high-school/team/784613/girls-junior-varsity-basketball/watch?b=QnJvYWRjYXN0NDcwMDM3OA%3D%3D",
+        "label": "Dieterich vs. CHBC",
+        "team": "Dieterich",
+        "title": "Dieterich Jr. High School vs CHBC Womens Basketball",
+        "start": "2026-10-26T22:55:00Z"
+      },
+      {
+        "key": "RmFuQnJvYWRjYXN0NDcwMjIxNw==",
+        "url": "https://fan.hudl.com/usa/il/dieterich/organization/135164/dieterichschoo-high-school/team/784613/girls-junior-varsity-basketball/watch?b=QnJvYWRjYXN0NDcwMjIxNw%3D%3D",
+        "label": "Dieterich vs. Sigel",
+        "team": "Dieterich",
+        "title": "Dieterich Jr. High School vs Sigel Womens Basketball",
+        "start": "2026-11-03T23:55:00Z"
+      },
+      {
+        "key": "RmFuQnJvYWRjYXN0NDcwMjI1OA==",
+        "url": "https://fan.hudl.com/usa/il/dieterich/organization/135164/dieterichschoo-high-school/team/784613/girls-junior-varsity-basketball/watch?b=QnJvYWRjYXN0NDcwMjI1OA%3D%3D",
+        "label": "Dieterich vs. Robinson Nuttall",
+        "team": "Dieterich",
+        "title": "Dieterich Jr. High School vs Robinson Nuttall Womens Basketball",
+        "start": "2026-11-12T23:00:00Z"
+      },
+      {
+        "key": "RmFuQnJvYWRjYXN0NDcwMjI4Nw==",
+        "url": "https://fan.hudl.com/usa/il/dieterich/organization/135164/dieterichschoo-high-school/team/784613/girls-junior-varsity-basketball/watch?b=QnJvYWRjYXN0NDcwMjI4Nw%3D%3D",
+        "label": "Dieterich vs. Sacred Heart",
+        "team": "Dieterich",
+        "title": "Dieterich Jr. High School vs Sacred Heart Womens Basketball",
+        "start": "2026-11-19T23:15:00Z"
+      },
+      {
+        "key": "RmFuQnJvYWRjYXN0NDcwMjI5NA==",
+        "url": "https://fan.hudl.com/usa/il/dieterich/organization/135164/dieterichschoo-high-school/team/784613/girls-junior-varsity-basketball/watch?b=QnJvYWRjYXN0NDcwMjI5NA%3D%3D",
+        "label": "Dieterich vs. Teutopolis Junior High School",
+        "team": "Dieterich",
+        "title": "Dieterich Jr. High School vs Teutopolis Junior High School Womens Basketball",
+        "start": "2026-11-21T00:00:00Z"
+      }
+    ],
+    "Effingham St. Anthony": [],
+    "El Paso-Gridley": [
+      {
+        "key": "RmFuQnJvYWRjYXN0NDg3NTEyNA==",
+        "url": "https://fan.hudl.com/usa/il/el-paso/organization/2677/el-paso-gridley-high-school/team/977721/girls-junior-varsity-basketball/watch?b=QnJvYWRjYXN0NDg3NTEyNA%3D%3D",
+        "label": "El Paso-Gridley vs. Ridgeview JV",
+        "team": "El Paso-Gridley",
+        "title": "El Paso-Gridley High School vs Ridgeview JV Womens JV Basketball",
+        "start": "2026-12-07T23:30:00Z"
+      },
+      {
+        "key": "RmFuQnJvYWRjYXN0NDg3NTMyMw==",
+        "url": "https://fan.hudl.com/usa/il/el-paso/organization/2677/el-paso-gridley-high-school/team/977721/girls-junior-varsity-basketball/watch?b=QnJvYWRjYXN0NDg3NTMyMw%3D%3D",
+        "label": "El Paso-Gridley vs. Clinton High School",
+        "team": "El Paso-Gridley",
+        "title": "El Paso-Gridley High School vs Clinton High School Womens JV Basketball",
+        "start": "2027-01-04T23:30:00Z"
+      },
+      {
+        "key": "RmFuQnJvYWRjYXN0NDg3NTM0OQ==",
+        "url": "https://fan.hudl.com/usa/il/el-paso/organization/2677/el-paso-gridley-high-school/team/977721/girls-junior-varsity-basketball/watch?b=QnJvYWRjYXN0NDg3NTM0OQ%3D%3D",
+        "label": "El Paso-Gridley vs. Tri-Valley High School",
+        "team": "El Paso-Gridley",
+        "title": "El Paso-Gridley High School vs Tri-Valley High School Womens JV Basketball",
+        "start": "2027-01-07T23:30:00Z"
+      },
+      {
+        "key": "RmFuQnJvYWRjYXN0NDg3NTM4OQ==",
+        "url": "https://fan.hudl.com/usa/il/el-paso/organization/2677/el-paso-gridley-high-school/team/977721/girls-junior-varsity-basketball/watch?b=QnJvYWRjYXN0NDg3NTM4OQ%3D%3D",
+        "label": "El Paso-Gridley vs. Heyworth JV",
+        "team": "El Paso-Gridley",
+        "title": "El Paso-Gridley High School vs Heyworth JV Womens JV Basketball",
+        "start": "2027-01-11T23:30:00Z"
+      },
+      {
+        "key": "RmFuQnJvYWRjYXN0NDg3NTQzOQ==",
+        "url": "https://fan.hudl.com/usa/il/el-paso/organization/2677/el-paso-gridley-high-school/team/977721/girls-junior-varsity-basketball/watch?b=QnJvYWRjYXN0NDg3NTQzOQ%3D%3D",
+        "label": "El Paso-Gridley vs. Tri-Valley High School",
+        "team": "El Paso-Gridley",
+        "title": "El Paso-Gridley High School vs Tri-Valley High School Womens JV Basketball",
+        "start": "2027-01-14T00:00:00Z"
+      },
+      {
+        "key": "RmFuQnJvYWRjYXN0NDg3NTUyOA==",
+        "url": "https://fan.hudl.com/usa/il/el-paso/organization/2677/el-paso-gridley-high-school/team/977721/girls-junior-varsity-basketball/watch?b=QnJvYWRjYXN0NDg3NTUyOA%3D%3D",
+        "label": "El Paso-Gridley vs. Fieldcrest JV",
+        "team": "El Paso-Gridley",
+        "title": "El Paso-Gridley High School vs Fieldcrest JV Womens JV Basketball",
+        "start": "2027-01-28T23:30:00Z"
+      }
+    ],
+    "Eureka": [
+      {
+        "key": "RmFuQnJvYWRjYXN0NDUwNjQxOA==",
+        "url": "https://fan.hudl.com/usa/il/eureka/organization/2103/eureka-high-school/team/930617/girls-freshman-basketball/watch?b=QnJvYWRjYXN0NDUwNjQxOA%3D%3D",
+        "label": "Eureka vs. Green & White Scrimmage",
+        "team": "Eureka",
+        "title": "Eureka High School vs Green & White Scrimmage",
+        "start": "2026-09-24T22:30:00Z"
+      },
+      {
+        "key": "RmFuQnJvYWRjYXN0NDU1NTQ2Ng==",
+        "url": "https://fan.hudl.com/usa/il/eureka/organization/2103/eureka-high-school/team/930617/girls-freshman-basketball/watch?b=QnJvYWRjYXN0NDU1NTQ2Ng%3D%3D",
+        "label": "Eureka vs. Illini Bluffs",
+        "team": "Eureka",
+        "title": "Eureka Middle School vs Illini Bluffs Girls Basketball",
+        "start": "2026-10-01T22:30:00Z"
+      },
+      {
+        "key": "RmFuQnJvYWRjYXN0NDU4NTY3Nw==",
+        "url": "https://fan.hudl.com/usa/il/eureka/organization/2103/eureka-high-school/team/930617/girls-freshman-basketball/watch?b=QnJvYWRjYXN0NDU4NTY3Nw%3D%3D",
+        "label": "Eureka vs. Heyworth",
+        "team": "Eureka",
+        "title": "Eureka Middle School vs Heyworth Girls Basketball",
+        "start": "2026-10-06T22:30:00Z"
+      },
+      {
+        "key": "RmFuQnJvYWRjYXN0NDU2MTcwMg==",
+        "url": "https://fan.hudl.com/usa/il/eureka/organization/2103/eureka-high-school/team/930617/girls-freshman-basketball/watch?b=QnJvYWRjYXN0NDU2MTcwMg%3D%3D",
+        "label": "Eureka vs. Olympia",
+        "team": "Eureka",
+        "title": "Eureka Middle School vs Olympia Girls Basketball",
+        "start": "2026-10-15T22:30:00Z"
+      },
+      {
+        "key": "RmFuQnJvYWRjYXN0NDU2MTg1OQ==",
+        "url": "https://fan.hudl.com/usa/il/eureka/organization/2103/eureka-high-school/team/930617/girls-freshman-basketball/watch?b=QnJvYWRjYXN0NDU2MTg1OQ%3D%3D",
+        "label": "Eureka vs. Washington Central",
+        "team": "Eureka",
+        "title": "Eureka Middle School vs Washington Central Girls Basketball",
+        "start": "2026-10-19T22:30:00Z"
+      },
+      {
+        "key": "RmFuQnJvYWRjYXN0NDU2MTg2Mg==",
+        "url": "https://fan.hudl.com/usa/il/eureka/organization/2103/eureka-high-school/team/930617/girls-freshman-basketball/watch?b=QnJvYWRjYXN0NDU2MTg2Mg%3D%3D",
+        "label": "Eureka vs. Dunlap Valley",
+        "team": "Eureka",
+        "title": "Eureka Middle School vs Dunlap Valley Girls Basketball",
+        "start": "2026-10-31T15:00:00Z"
+      },
+      {
+        "key": "RmFuQnJvYWRjYXN0NDU2MTg3MQ==",
+        "url": "https://fan.hudl.com/usa/il/eureka/organization/2103/eureka-high-school/team/930617/girls-freshman-basketball/watch?b=QnJvYWRjYXN0NDU2MTg3MQ%3D%3D",
+        "label": "Eureka vs. Tremont Middle School",
+        "team": "Eureka",
+        "title": "Eureka Middle School vs Tremont Middle School Girls Basketball",
+        "start": "2026-11-02T23:30:00Z"
+      },
+      {
+        "key": "RmFuQnJvYWRjYXN0NDU2MTkwNg==",
+        "url": "https://fan.hudl.com/usa/il/eureka/organization/2103/eureka-high-school/team/930617/girls-freshman-basketball/watch?b=QnJvYWRjYXN0NDU2MTkwNg%3D%3D",
+        "label": "Eureka vs. Pontiac Junior High",
+        "team": "Eureka",
+        "title": "Eureka Middle School vs Pontiac Junior High Girls Basketball",
+        "start": "2026-11-06T00:00:00Z"
+      },
+      {
+        "key": "RmFuQnJvYWRjYXN0NDU2MjIyOQ==",
+        "url": "https://fan.hudl.com/usa/il/eureka/organization/2103/eureka-high-school/team/930617/girls-freshman-basketball/watch?b=QnJvYWRjYXN0NDU2MjIyOQ%3D%3D",
+        "label": "Eureka vs. Dee-Mack Intermediate",
+        "team": "Eureka",
+        "title": "Eureka Middle School vs Dee-Mack Intermediate Girls Basketball",
+        "start": "2026-11-09T23:30:00Z"
+      },
+      {
+        "key": "RmFuQnJvYWRjYXN0NDU2MjI0MQ==",
+        "url": "https://fan.hudl.com/usa/il/eureka/organization/2103/eureka-high-school/team/930617/girls-freshman-basketball/watch?b=QnJvYWRjYXN0NDU2MjI0MQ%3D%3D",
+        "label": "Eureka vs. Roanoke-Benson Junior High",
+        "team": "Eureka",
+        "title": "Eureka Middle School vs Roanoke-Benson Junior High Girls Basketball",
+        "start": "2026-11-14T16:00:00Z"
+      },
+      {
+        "key": "RmFuQnJvYWRjYXN0NDk1NTU1Mw==",
+        "url": "https://fan.hudl.com/usa/il/eureka/organization/2103/eureka-high-school/team/930617/girls-freshman-basketball/watch?b=QnJvYWRjYXN0NDk1NTU1Mw%3D%3D",
+        "label": "Eureka vs. Pekin Edison",
+        "team": "Eureka",
+        "title": "IESA Regional - EMS vs Pekin Edison",
+        "start": "2026-11-30T22:30:00Z"
+      },
+      {
+        "key": "RmFuQnJvYWRjYXN0NDk1NTkzMw==",
+        "url": "https://fan.hudl.com/usa/il/eureka/organization/2103/eureka-high-school/team/930617/girls-freshman-basketball/watch?b=QnJvYWRjYXN0NDk1NTkzMw%3D%3D",
+        "label": "Eureka vs. Tremont",
+        "team": "Eureka",
+        "title": "IESA Regional - Washington MS vs Tremont",
+        "start": "2026-11-30T23:45:00Z"
+      },
+      {
+        "key": "RmFuQnJvYWRjYXN0NDk1NTk3MQ==",
+        "url": "https://fan.hudl.com/usa/il/eureka/organization/2103/eureka-high-school/team/930617/girls-freshman-basketball/watch?b=QnJvYWRjYXN0NDk1NTk3MQ%3D%3D",
+        "label": "Eureka vs. Dee-Mack",
+        "team": "Eureka",
+        "title": "IESA Regional - Germantown Hills vs Dee-Mack",
+        "start": "2026-12-01T01:00:00Z"
+      },
+      {
+        "key": "RmFuQnJvYWRjYXN0NDk3Mjg2MA==",
+        "url": "https://fan.hudl.com/usa/il/eureka/organization/2103/eureka-high-school/team/930617/girls-freshman-basketball/watch?b=QnJvYWRjYXN0NDk3Mjg2MA%3D%3D",
+        "label": "Eureka vs. Eureka MS",
+        "team": "Eureka",
+        "title": "IESA Regional - Metamora GS vs Eureka MS",
+        "start": "2026-12-01T23:30:00Z"
+      },
+      {
+        "key": "RmFuQnJvYWRjYXN0NDk3Mjk1MQ==",
+        "url": "https://fan.hudl.com/usa/il/eureka/organization/2103/eureka-high-school/team/930617/girls-freshman-basketball/watch?b=QnJvYWRjYXN0NDk3Mjk1MQ%3D%3D",
+        "label": "Eureka vs. Germantown Hills",
+        "team": "Eureka",
+        "title": "IESA Regional - Washington MS vs Germantown Hills",
+        "start": "2026-12-02T00:45:00Z"
+      }
+    ],
+    "Greenfield (Co-op)": [],
+    "Hillsboro": [
+      {
+        "key": "RmFuQnJvYWRjYXN0NDQ2OTEwMg==",
+        "url": "https://fan.hudl.com/usa/il/hillsboro/organization/5839/hillsboro-high-school/team/571693/8th-grade-girls-basketball/watch?b=QnJvYWRjYXN0NDQ2OTEwMg%3D%3D",
+        "label": "Hillsboro vs. Carlinville",
+        "team": "Hillsboro",
+        "title": "Hillsboro High School vs Carlinville Jr. High Womens Other Basketball",
+        "start": "2026-09-29T22:30:00Z"
+      },
+      {
+        "key": "RmFuQnJvYWRjYXN0NDQ2OTEwOQ==",
+        "url": "https://fan.hudl.com/usa/il/hillsboro/organization/5839/hillsboro-high-school/team/571693/8th-grade-girls-basketball/watch?b=QnJvYWRjYXN0NDQ2OTEwOQ%3D%3D",
+        "label": "Hillsboro vs. Nokomis High School",
+        "team": "Hillsboro",
+        "title": "Hillsboro High School vs Nokomis High School Womens Other Basketball",
+        "start": "2026-10-01T22:30:00Z"
+      },
+      {
+        "key": "RmFuQnJvYWRjYXN0NDQ2OTEyNw==",
+        "url": "https://fan.hudl.com/usa/il/hillsboro/organization/5839/hillsboro-high-school/team/571693/8th-grade-girls-basketball/watch?b=QnJvYWRjYXN0NDQ2OTEyNw%3D%3D",
+        "label": "Hillsboro vs. Highland",
+        "team": "Hillsboro",
+        "title": "Hillsboro High School vs Highland Jr. High Womens Other Basketball",
+        "start": "2026-10-05T22:30:00Z"
+      },
+      {
+        "key": "RmFuQnJvYWRjYXN0NDQ2OTEzMw==",
+        "url": "https://fan.hudl.com/usa/il/hillsboro/organization/5839/hillsboro-high-school/team/571693/8th-grade-girls-basketball/watch?b=QnJvYWRjYXN0NDQ2OTEzMw%3D%3D",
+        "label": "Hillsboro vs. Greenville",
+        "team": "Hillsboro",
+        "title": "Hillsboro High School vs Greenville Jr. High Womens Other Basketball",
+        "start": "2026-10-08T22:30:00Z"
+      },
+      {
+        "key": "RmFuQnJvYWRjYXN0NDQ2OTE0MQ==",
+        "url": "https://fan.hudl.com/usa/il/hillsboro/organization/5839/hillsboro-high-school/team/571693/8th-grade-girls-basketball/watch?b=QnJvYWRjYXN0NDQ2OTE0MQ%3D%3D",
+        "label": "Hillsboro vs. Litchfield",
+        "team": "Hillsboro",
+        "title": "Hillsboro High School vs Litchfield Jr. High Womens Other Basketball",
+        "start": "2026-10-13T22:30:00Z"
+      },
+      {
+        "key": "RmFuQnJvYWRjYXN0NDQ2OTE1MQ==",
+        "url": "https://fan.hudl.com/usa/il/hillsboro/organization/5839/hillsboro-high-school/team/571693/8th-grade-girls-basketball/watch?b=QnJvYWRjYXN0NDQ2OTE1MQ%3D%3D",
+        "label": "Hillsboro vs. Morrisonville",
+        "team": "Hillsboro",
+        "title": "Hillsboro High School vs Morrisonville Jr. High Womens Other Basketball",
+        "start": "2026-10-15T22:30:00Z"
+      },
+      {
+        "key": "RmFuQnJvYWRjYXN0NDQ2OTE1Nw==",
+        "url": "https://fan.hudl.com/usa/il/hillsboro/organization/5839/hillsboro-high-school/team/571693/8th-grade-girls-basketball/watch?b=QnJvYWRjYXN0NDQ2OTE1Nw%3D%3D",
+        "label": "Hillsboro vs. Taylorville",
+        "team": "Hillsboro",
+        "title": "Hillsboro High School vs Taylorville Jr. High Womens Other Basketball",
+        "start": "2026-10-26T22:30:00Z"
+      },
+      {
+        "key": "RmFuQnJvYWRjYXN0NDQ2OTE2OA==",
+        "url": "https://fan.hudl.com/usa/il/hillsboro/organization/5839/hillsboro-high-school/team/571693/8th-grade-girls-basketball/watch?b=QnJvYWRjYXN0NDQ2OTE2OA%3D%3D",
+        "label": "Hillsboro vs. Vandalia",
+        "team": "Hillsboro",
+        "title": "Hillsboro High School vs Vandalia Jr. High Womens Other Basketball",
+        "start": "2026-11-10T23:30:00Z"
+      }
+    ],
+    "Hoopeston Area": [
+      {
+        "key": "RmFuQnJvYWRjYXN0NDE5ODA1Mg==",
+        "url": "https://fan.hudl.com/usa/il/hoopeston/organization/15065/hasaap-high-school/team/866975/middle-school-girls-basketball/watch?b=QnJvYWRjYXN0NDE5ODA1Mg%3D%3D",
+        "label": "Hoopeston Area vs. A-P/G",
+        "team": "Hoopeston Area",
+        "title": "Hoopeston Area vs A-P/G Womens Other Basketball",
+        "start": "2026-09-29T22:30:00Z"
+      },
+      {
+        "key": "RmFuQnJvYWRjYXN0NDE5ODA1Nw==",
+        "url": "https://fan.hudl.com/usa/il/hoopeston/organization/15065/hasaap-high-school/team/866975/middle-school-girls-basketball/watch?b=QnJvYWRjYXN0NDE5ODA1Nw%3D%3D",
+        "label": "Hoopeston Area vs. Oakwood IL",
+        "team": "Hoopeston Area",
+        "title": "Hoopeston Area vs Oakwood IL Womens Other Basketball",
+        "start": "2026-10-05T23:00:00Z"
+      },
+      {
+        "key": "RmFuQnJvYWRjYXN0NDE5ODA2MQ==",
+        "url": "https://fan.hudl.com/usa/il/hoopeston/organization/15065/hasaap-high-school/team/866975/middle-school-girls-basketball/watch?b=QnJvYWRjYXN0NDE5ODA2MQ%3D%3D",
+        "label": "Hoopeston Area vs. GRF",
+        "team": "Hoopeston Area",
+        "title": "Hoopeston Area vs GRF Womens Other Basketball",
+        "start": "2026-10-15T23:00:00Z"
+      },
+      {
+        "key": "RmFuQnJvYWRjYXN0NDY1ODc5MQ==",
+        "url": "https://fan.hudl.com/usa/il/hoopeston/organization/15065/hasaap-high-school/team/866975/middle-school-girls-basketball/watch?b=QnJvYWRjYXN0NDY1ODc5MQ%3D%3D",
+        "label": "Hoopeston Area vs. TBA",
+        "team": "Hoopeston Area",
+        "title": "Hoopeston Area vs TBA Womens Other Basketball",
+        "start": "2026-10-20T00:30:00Z"
+      },
+      {
+        "key": "RmFuQnJvYWRjYXN0NDE5ODA3OA==",
+        "url": "https://fan.hudl.com/usa/il/hoopeston/organization/15065/hasaap-high-school/team/866975/middle-school-girls-basketball/watch?b=QnJvYWRjYXN0NDE5ODA3OA%3D%3D",
+        "label": "Hoopeston Area vs. Chrisman IL",
+        "team": "Hoopeston Area",
+        "title": "Hoopeston Area vs Chrisman IL Womens Other Basketball",
+        "start": "2026-10-29T23:00:00Z"
+      },
+      {
+        "key": "RmFuQnJvYWRjYXN0NDE5ODA5NQ==",
+        "url": "https://fan.hudl.com/usa/il/hoopeston/organization/15065/hasaap-high-school/team/866975/middle-school-girls-basketball/watch?b=QnJvYWRjYXN0NDE5ODA5NQ%3D%3D",
+        "label": "Hoopeston Area vs. IW",
+        "team": "Hoopeston Area",
+        "title": "Hoopeston Area vs IW Womens Other Basketball",
+        "start": "2026-11-07T15:00:00Z"
+      },
+      {
+        "key": "RmFuQnJvYWRjYXN0NDE5ODEwMQ==",
+        "url": "https://fan.hudl.com/usa/il/hoopeston/organization/15065/hasaap-high-school/team/866975/middle-school-girls-basketball/watch?b=QnJvYWRjYXN0NDE5ODEwMQ%3D%3D",
+        "label": "Hoopeston Area vs. Salt Fork",
+        "team": "Hoopeston Area",
+        "title": "Hoopeston Area vs Salt Fork Womens Other Basketball",
+        "start": "2026-11-10T00:00:00Z"
+      },
+      {
+        "key": "RmFuQnJvYWRjYXN0NDE5ODExMw==",
+        "url": "https://fan.hudl.com/usa/il/hoopeston/organization/15065/hasaap-high-school/team/866975/middle-school-girls-basketball/watch?b=QnJvYWRjYXN0NDE5ODExMw%3D%3D",
+        "label": "Hoopeston Area vs. St. Joe",
+        "team": "Hoopeston Area",
+        "title": "Hoopeston Area vs St. Joe Womens Other Basketball",
+        "start": "2026-11-12T00:00:00Z"
+      },
+      {
+        "key": "RmFuQnJvYWRjYXN0NDE5ODEyMA==",
+        "url": "https://fan.hudl.com/usa/il/hoopeston/organization/15065/hasaap-high-school/team/866975/middle-school-girls-basketball/watch?b=QnJvYWRjYXN0NDE5ODEyMA%3D%3D",
+        "label": "Hoopeston Area vs. PBL",
+        "team": "Hoopeston Area",
+        "title": "Hoopeston Area vs PBL Womens Other Basketball",
+        "start": "2026-11-13T00:00:00Z"
+      },
+      {
+        "key": "RmFuQnJvYWRjYXN0NDE5ODEyOA==",
+        "url": "https://fan.hudl.com/usa/il/hoopeston/organization/15065/hasaap-high-school/team/866975/middle-school-girls-basketball/watch?b=QnJvYWRjYXN0NDE5ODEyOA%3D%3D",
+        "label": "Hoopeston Area vs. Milford",
+        "team": "Hoopeston Area",
+        "title": "Hoopeston Area vs Milford Womens Other Basketball",
+        "start": "2026-11-18T00:00:00Z"
+      }
+    ],
+    "Hume Shiloh": [
+      {
+        "key": "RmFuQnJvYWRjYXN0NDUwMzEzOQ==",
+        "url": "https://fan.hudl.com/usa/il/hume/organization/48101/shilohheritage-high-school/team/870998/jr-high-girls-basketball/watch?b=QnJvYWRjYXN0NDUwMzEzOQ%3D%3D",
+        "label": "Hume Shiloh vs. Mary Miller",
+        "team": "Hume Shiloh",
+        "title": "Shiloh High School vs Mary Miller Womens Other Basketball",
+        "start": "2026-10-01T22:50:00Z"
+      },
+      {
+        "key": "RmFuQnJvYWRjYXN0NDUwMzE1Mw==",
+        "url": "https://fan.hudl.com/usa/il/hume/organization/48101/shilohheritage-high-school/team/870998/jr-high-girls-basketball/watch?b=QnJvYWRjYXN0NDUwMzE1Mw%3D%3D",
+        "label": "Hume Shiloh vs. Crestwood School",
+        "team": "Hume Shiloh",
+        "title": "Shiloh High School vs Crestwood Jr. High School Womens Other Basketball",
+        "start": "2026-10-05T22:50:00Z"
+      },
+      {
+        "key": "RmFuQnJvYWRjYXN0NDUwMzE2Ng==",
+        "url": "https://fan.hudl.com/usa/il/hume/organization/48101/shilohheritage-high-school/team/870998/jr-high-girls-basketball/watch?b=QnJvYWRjYXN0NDUwMzE2Ng%3D%3D",
+        "label": "Hume Shiloh vs. St. John's Mattoon",
+        "team": "Hume Shiloh",
+        "title": "Shiloh High School vs St. John's Mattoon Womens Other Basketball",
+        "start": "2026-10-10T14:50:00Z"
+      },
+      {
+        "key": "RmFuQnJvYWRjYXN0NDUwMzIyNg==",
+        "url": "https://fan.hudl.com/usa/il/hume/organization/48101/shilohheritage-high-school/team/870998/jr-high-girls-basketball/watch?b=QnJvYWRjYXN0NDUwMzIyNg%3D%3D",
+        "label": "Hume Shiloh vs. Heritage Il",
+        "team": "Hume Shiloh",
+        "title": "Shiloh High School vs Heritage Il Womens Other Basketball",
+        "start": "2026-10-19T22:50:00Z"
+      },
+      {
+        "key": "RmFuQnJvYWRjYXN0NDUwMzI0Mg==",
+        "url": "https://fan.hudl.com/usa/il/hume/organization/48101/shilohheritage-high-school/team/870998/jr-high-girls-basketball/watch?b=QnJvYWRjYXN0NDUwMzI0Mg%3D%3D",
+        "label": "Hume Shiloh vs. Marshall High School",
+        "team": "Hume Shiloh",
+        "title": "Shiloh High School vs Marshall High School Womens Other Basketball",
+        "start": "2026-10-22T22:50:00Z"
+      },
+      {
+        "key": "RmFuQnJvYWRjYXN0NDUwMzI2MQ==",
+        "url": "https://fan.hudl.com/usa/il/hume/organization/48101/shilohheritage-high-school/team/870998/jr-high-girls-basketball/watch?b=QnJvYWRjYXN0NDUwMzI2MQ%3D%3D",
+        "label": "Hume Shiloh vs. St. Thomas",
+        "team": "Hume Shiloh",
+        "title": "Jr. High Girl's Basketball vs St. Thomas",
+        "start": "2026-10-26T22:50:00Z"
+      },
+      {
+        "key": "RmFuQnJvYWRjYXN0NDUwMzI4Mg==",
+        "url": "https://fan.hudl.com/usa/il/hume/organization/48101/shilohheritage-high-school/team/870998/jr-high-girls-basketball/watch?b=QnJvYWRjYXN0NDUwMzI4Mg%3D%3D",
+        "label": "Hume Shiloh vs. Chrisman",
+        "team": "Hume Shiloh",
+        "title": "Shiloh High School vs Chrisman Womens Other Basketball",
+        "start": "2026-11-04T23:50:00Z"
+      },
+      {
+        "key": "RmFuQnJvYWRjYXN0NDUwMzI5Nw==",
+        "url": "https://fan.hudl.com/usa/il/hume/organization/48101/shilohheritage-high-school/team/870998/jr-high-girls-basketball/watch?b=QnJvYWRjYXN0NDUwMzI5Nw%3D%3D",
+        "label": "Hume Shiloh vs. Tuscola East Prairie",
+        "team": "Hume Shiloh",
+        "title": "Shiloh High School vs Tuscola East Prairie Womens Other Basketball",
+        "start": "2026-11-05T23:50:00Z"
+      },
+      {
+        "key": "RmFuQnJvYWRjYXN0NDUwMzMwNg==",
+        "url": "https://fan.hudl.com/usa/il/hume/organization/48101/shilohheritage-high-school/team/870998/jr-high-girls-basketball/watch?b=QnJvYWRjYXN0NDUwMzMwNg%3D%3D",
+        "label": "Hume Shiloh vs. Tri County",
+        "team": "Hume Shiloh",
+        "title": "Shiloh High School vs Tri County JH Womens Other Basketball",
+        "start": "2026-11-10T23:50:00Z"
+      },
+      {
+        "key": "RmFuQnJvYWRjYXN0NDUwMzMxMQ==",
+        "url": "https://fan.hudl.com/usa/il/hume/organization/48101/shilohheritage-high-school/team/870998/jr-high-girls-basketball/watch?b=QnJvYWRjYXN0NDUwMzMxMQ%3D%3D",
+        "label": "Hume Shiloh vs. Casey",
+        "team": "Hume Shiloh",
+        "title": "Shiloh High School vs Casey JH Womens Other Basketball",
+        "start": "2026-11-16T23:50:00Z"
+      }
+    ],
+    "Liberty": [
+      {
+        "key": "RmFuQnJvYWRjYXN0NDUzMjAzNg==",
+        "url": "https://fan.hudl.com/usa/il/liberty/organization/132676/liberty-high-school/team/917020/jh-girls-basketball-7th--8th/watch?b=QnJvYWRjYXN0NDUzMjAzNg%3D%3D",
+        "label": "Liberty vs. LaHarpe",
+        "team": "Liberty",
+        "title": "Liberty JH vs LaHarpe JH Girls Basketball",
+        "start": "2026-09-28T22:25:00Z"
+      },
+      {
+        "key": "RmFuQnJvYWRjYXN0NDY0MjY4OA==",
+        "url": "https://fan.hudl.com/usa/il/liberty/organization/132676/liberty-high-school/team/917020/jh-girls-basketball-7th--8th/watch?b=QnJvYWRjYXN0NDY0MjY4OA%3D%3D",
+        "label": "Liberty vs. Carthage",
+        "team": "Liberty",
+        "title": "Liberty Junior High School Girls Basketball vs Carthage JH Girls Basketball",
+        "start": "2026-10-16T22:50:00Z"
+      },
+      {
+        "key": "RmFuQnJvYWRjYXN0NDY2NDc2MQ==",
+        "url": "https://fan.hudl.com/usa/il/liberty/organization/132676/liberty-high-school/team/917020/jh-girls-basketball-7th--8th/watch?b=QnJvYWRjYXN0NDY2NDc2MQ%3D%3D",
+        "label": "East Gym Recording",
+        "team": "Liberty",
+        "title": "East Gym Recording",
+        "start": "2026-10-20T22:55:00Z"
+      },
+      {
+        "key": "RmFuQnJvYWRjYXN0NDc0MDk5Ng==",
+        "url": "https://fan.hudl.com/usa/il/liberty/organization/132676/liberty-high-school/team/917020/jh-girls-basketball-7th--8th/watch?b=QnJvYWRjYXN0NDc0MDk5Ng%3D%3D",
+        "label": "Liberty vs. Quincy Notre Dame",
+        "team": "Liberty",
+        "title": "Liberty JH vs Quincy Notre Dame JH Basketball",
+        "start": "2026-11-02T23:25:00Z"
+      },
+      {
+        "key": "RmFuQnJvYWRjYXN0NDc2NTMxOA==",
+        "url": "https://fan.hudl.com/usa/il/liberty/organization/132676/liberty-high-school/team/917020/jh-girls-basketball-7th--8th/watch?b=QnJvYWRjYXN0NDc2NTMxOA%3D%3D",
+        "label": "Liberty vs. Beardstown",
+        "team": "Liberty",
+        "title": "Liberty JH vs Beardstown JH  GIrls Basketball",
+        "start": "2026-11-05T23:55:00Z"
+      },
+      {
+        "key": "RmFuQnJvYWRjYXN0NDc2NTQxOQ==",
+        "url": "https://fan.hudl.com/usa/il/liberty/organization/132676/liberty-high-school/team/917020/jh-girls-basketball-7th--8th/watch?b=QnJvYWRjYXN0NDc2NTQxOQ%3D%3D",
+        "label": "East Gym Recording",
+        "team": "Liberty",
+        "title": "East Gym Recording",
+        "start": "2026-11-05T23:55:00Z"
+      },
+      {
+        "key": "RmFuQnJvYWRjYXN0NDc4ODQ2MA==",
+        "url": "https://fan.hudl.com/usa/il/liberty/organization/132676/liberty-high-school/team/917020/jh-girls-basketball-7th--8th/watch?b=QnJvYWRjYXN0NDc4ODQ2MA%3D%3D",
+        "label": "Liberty vs. Palmyra Junior High",
+        "team": "Liberty",
+        "title": "Liberty Junior High School vs Palmyra Junior High Girls Basketball",
+        "start": "2026-11-09T23:52:00Z"
+      },
+      {
+        "key": "RmFuQnJvYWRjYXN0NDc5ODc1Nw==",
+        "url": "https://fan.hudl.com/usa/il/liberty/organization/132676/liberty-high-school/team/917020/jh-girls-basketball-7th--8th/watch?b=QnJvYWRjYXN0NDc5ODc1Nw%3D%3D",
+        "label": "Liberty vs. Unity",
+        "team": "Liberty",
+        "title": "Liberty JH vs Unity JH Girls Basketball",
+        "start": "2026-11-10T23:55:00Z"
+      },
+      {
+        "key": "RmFuQnJvYWRjYXN0NDgwNDIzMQ==",
+        "url": "https://fan.hudl.com/usa/il/liberty/organization/132676/liberty-high-school/team/917020/jh-girls-basketball-7th--8th/watch?b=QnJvYWRjYXN0NDgwNDIzMQ%3D%3D",
+        "label": "Liberty vs. Jacksonville Junior High School",
+        "team": "Liberty",
+        "title": "Liberty Junior High School vs Jacksonville Junior High School Girls Basketball",
+        "start": "2026-11-11T23:53:00Z"
+      },
+      {
+        "key": "RmFuQnJvYWRjYXN0NDgwNDI0MQ==",
+        "url": "https://fan.hudl.com/usa/il/liberty/organization/132676/liberty-high-school/team/917020/jh-girls-basketball-7th--8th/watch?b=QnJvYWRjYXN0NDgwNDI0MQ%3D%3D",
+        "label": "Liberty vs. Quincy Junior High",
+        "team": "Liberty",
+        "title": "Liberty JH School vs Quincy Junior High Girls Basketball",
+        "start": "2026-11-12T23:53:00Z"
+      },
+      {
+        "key": "RmFuQnJvYWRjYXN0NDgxMjE3Nw==",
+        "url": "https://fan.hudl.com/usa/il/liberty/organization/132676/liberty-high-school/team/917020/jh-girls-basketball-7th--8th/watch?b=QnJvYWRjYXN0NDgxMjE3Nw%3D%3D",
+        "label": "Liberty vs. Nauvoo",
+        "team": "Liberty",
+        "title": "Liberty JH vs Nauvoo JH Girls Basketball",
+        "start": "2026-11-17T23:55:00Z"
+      },
+      {
+        "key": "RmFuQnJvYWRjYXN0NDg5MjA2Ng==",
+        "url": "https://fan.hudl.com/usa/il/liberty/organization/132676/liberty-high-school/team/917020/jh-girls-basketball-7th--8th/watch?b=QnJvYWRjYXN0NDg5MjA2Ng%3D%3D",
+        "label": "Liberty vs. Unity Junior High School",
+        "team": "Liberty",
+        "title": "Liberty Junior High School vs Unity Junior High School Womens Other Basketball",
+        "start": "2026-11-21T15:55:00Z"
+      },
+      {
+        "key": "RmFuQnJvYWRjYXN0NDkwODQ4NQ==",
+        "url": "https://fan.hudl.com/usa/il/liberty/organization/132676/liberty-high-school/team/917020/jh-girls-basketball-7th--8th/watch?b=QnJvYWRjYXN0NDkwODQ4NQ%3D%3D",
+        "label": "Liberty vs. Brown County Junior High School",
+        "team": "Liberty",
+        "title": "Liberty Junior High School vs Brown County Junior High School Girls Basketball",
+        "start": "2026-11-23T23:53:00Z"
+      }
+    ],
+    "Mahomet-Seymour": [
+      {
+        "key": "RmFuQnJvYWRjYXN0NDU0NTYwMw==",
+        "url": "https://fan.hudl.com/usa/il/mahomet/organization/6146/mahomet-seymour-high-school/team/572900/girls-jr-high-basketball/watch?b=QnJvYWRjYXN0NDU0NTYwMw%3D%3D",
+        "label": "Mahomet-Seymour vs. Effingham",
+        "team": "Mahomet-Seymour",
+        "title": "MSJH GBKB vs Effingham",
+        "start": "2026-10-01T21:59:00Z"
+      },
+      {
+        "key": "RmFuQnJvYWRjYXN0NDU0NTYwNQ==",
+        "url": "https://fan.hudl.com/usa/il/mahomet/organization/6146/mahomet-seymour-high-school/team/572900/girls-jr-high-basketball/watch?b=QnJvYWRjYXN0NDU0NTYwNQ%3D%3D",
+        "label": "Mahomet-Seymour vs. St Joseph",
+        "team": "Mahomet-Seymour",
+        "title": "MSJH GBKB vs St Joseph",
+        "start": "2026-10-05T21:29:00Z"
+      },
+      {
+        "key": "RmFuQnJvYWRjYXN0NDU0NTYxMw==",
+        "url": "https://fan.hudl.com/usa/il/mahomet/organization/6146/mahomet-seymour-high-school/team/572900/girls-jr-high-basketball/watch?b=QnJvYWRjYXN0NDU0NTYxMw%3D%3D",
+        "label": "Mahomet-Seymour vs. Mt. Zion",
+        "team": "Mahomet-Seymour",
+        "title": "MSJH GBKB vs Mt. Zion",
+        "start": "2026-10-06T21:29:00Z"
+      },
+      {
+        "key": "RmFuQnJvYWRjYXN0NDU0NTYxNQ==",
+        "url": "https://fan.hudl.com/usa/il/mahomet/organization/6146/mahomet-seymour-high-school/team/572900/girls-jr-high-basketball/watch?b=QnJvYWRjYXN0NDU0NTYxNQ%3D%3D",
+        "label": "Mahomet-Seymour vs. Unity",
+        "team": "Mahomet-Seymour",
+        "title": "MSJH GBKB vs Unity",
+        "start": "2026-10-08T21:29:00Z"
+      },
+      {
+        "key": "RmFuQnJvYWRjYXN0NDYyMzgxMA==",
+        "url": "https://fan.hudl.com/usa/il/mahomet/organization/6146/mahomet-seymour-high-school/team/572900/girls-jr-high-basketball/watch?b=QnJvYWRjYXN0NDYyMzgxMA%3D%3D",
+        "label": "Mahomet-Seymour vs. Rantoul Eater",
+        "team": "Mahomet-Seymour",
+        "title": "MSJH GBKB vs Rantoul Eater Womens Other Basketball",
+        "start": "2026-10-26T21:30:00Z"
+      },
+      {
+        "key": "RmFuQnJvYWRjYXN0NDYyMzgyNA==",
+        "url": "https://fan.hudl.com/usa/il/mahomet/organization/6146/mahomet-seymour-high-school/team/572900/girls-jr-high-basketball/watch?b=QnJvYWRjYXN0NDYyMzgyNA%3D%3D",
+        "label": "Mahomet-Seymour vs. Normal Parkside",
+        "team": "Mahomet-Seymour",
+        "title": "MSJH GBKB vs Normal Parkside ",
+        "start": "2026-11-02T22:29:00Z"
+      },
+      {
+        "key": "RmFuQnJvYWRjYXN0NDYyMzgzNw==",
+        "url": "https://fan.hudl.com/usa/il/mahomet/organization/6146/mahomet-seymour-high-school/team/572900/girls-jr-high-basketball/watch?b=QnJvYWRjYXN0NDYyMzgzNw%3D%3D",
+        "label": "Mahomet-Seymour vs. Champaign Edison",
+        "team": "Mahomet-Seymour",
+        "title": "MSJH GBKB vs Champaign Edison",
+        "start": "2026-11-07T14:59:00Z"
+      },
+      {
+        "key": "RmFuQnJvYWRjYXN0NDYyMzg0Nw==",
+        "url": "https://fan.hudl.com/usa/il/mahomet/organization/6146/mahomet-seymour-high-school/team/572900/girls-jr-high-basketball/watch?b=QnJvYWRjYXN0NDYyMzg0Nw%3D%3D",
+        "label": "Mahomet-Seymour vs. Kankakee",
+        "team": "Mahomet-Seymour",
+        "title": "MSJH GBKB vs Kankakee",
+        "start": "2026-11-10T22:29:00Z"
+      },
+      {
+        "key": "RmFuQnJvYWRjYXN0NDYyMzg2MA==",
+        "url": "https://fan.hudl.com/usa/il/mahomet/organization/6146/mahomet-seymour-high-school/team/572900/girls-jr-high-basketball/watch?b=QnJvYWRjYXN0NDYyMzg2MA%3D%3D",
+        "label": "Mahomet-Seymour vs. Normal Kingsley",
+        "team": "Mahomet-Seymour",
+        "title": "MSJH GBKB vs Normal Kingsley",
+        "start": "2026-11-12T22:29:00Z"
+      },
+      {
+        "key": "RmFuQnJvYWRjYXN0NDYyMzg2OA==",
+        "url": "https://fan.hudl.com/usa/il/mahomet/organization/6146/mahomet-seymour-high-school/team/572900/girls-jr-high-basketball/watch?b=QnJvYWRjYXN0NDYyMzg2OA%3D%3D",
+        "label": "Mahomet-Seymour vs. George Evans",
+        "team": "Mahomet-Seymour",
+        "title": "MSJH GBKB vs George Evans",
+        "start": "2026-11-17T22:29:00Z"
+      },
+      {
+        "key": "RmFuQnJvYWRjYXN0NDYyMzg3Ng==",
+        "url": "https://fan.hudl.com/usa/il/mahomet/organization/6146/mahomet-seymour-high-school/team/572900/girls-jr-high-basketball/watch?b=QnJvYWRjYXN0NDYyMzg3Ng%3D%3D",
+        "label": "Mahomet-Seymour vs. Charleston",
+        "team": "Mahomet-Seymour",
+        "title": "MSJH GBKB vs Charleston",
+        "start": "2026-11-18T22:29:00Z"
+      },
+      {
+        "key": "RmFuQnJvYWRjYXN0NDg5MTk2NQ==",
+        "url": "https://fan.hudl.com/usa/il/mahomet/organization/6146/mahomet-seymour-high-school/team/572900/girls-jr-high-basketball/watch?b=QnJvYWRjYXN0NDg5MTk2NQ%3D%3D",
+        "label": "MSJH 7th GBKB Regional",
+        "team": "Mahomet-Seymour",
+        "title": "MSJH 7th GBKB Regional",
+        "start": "2026-11-21T19:20:00Z"
+      },
+      {
+        "key": "RmFuQnJvYWRjYXN0NDk0MzQ4Nw==",
+        "url": "https://fan.hudl.com/usa/il/mahomet/organization/6146/mahomet-seymour-high-school/team/572900/girls-jr-high-basketball/watch?b=QnJvYWRjYXN0NDk0MzQ4Nw%3D%3D",
+        "label": "Mahomet-Seymour vs. 8th GBKB Regionals",
+        "team": "Mahomet-Seymour",
+        "title": "MSJH vs 8th GBKB Regionals ",
+        "start": "2026-11-30T22:29:00Z"
+      },
+      {
+        "key": "RmFuQnJvYWRjYXN0NDk0MzQ4OA==",
+        "url": "https://fan.hudl.com/usa/il/mahomet/organization/6146/mahomet-seymour-high-school/team/572900/girls-jr-high-basketball/watch?b=QnJvYWRjYXN0NDk0MzQ4OA%3D%3D",
+        "label": "Mahomet-Seymour vs. 8th GBKB Regionals",
+        "team": "Mahomet-Seymour",
+        "title": "MSJH  vs 8th GBKB Regionals ",
+        "start": "2026-12-01T22:28:00Z"
+      },
+      {
+        "key": "RmFuQnJvYWRjYXN0NDk0MzQ5MA==",
+        "url": "https://fan.hudl.com/usa/il/mahomet/organization/6146/mahomet-seymour-high-school/team/572900/girls-jr-high-basketball/watch?b=QnJvYWRjYXN0NDk0MzQ5MA%3D%3D",
+        "label": "Mahomet-Seymour vs. 8th GBKB Regional Championship",
+        "team": "Mahomet-Seymour",
+        "title": "MSJH vs 8th GBKB Regional Championship",
+        "start": "2026-12-04T22:29:00Z"
+      }
+    ],
+    "Manlius Bureau Valley JHS": [
+      {
+        "key": "RmFuQnJvYWRjYXN0NDc5NzEyOQ==",
+        "url": "https://fan.hudl.com/usa/il/manlius/organization/20307/bureau-valley-high-school/team/842633/girls-freshman-basketball/watch?b=QnJvYWRjYXN0NDc5NzEyOQ%3D%3D",
+        "label": "Manlius Bureau Valley JHS vs. Sherrard High School Womens Freshman",
+        "team": "Manlius Bureau Valley JHS",
+        "title": "Bureau Valley High School vs Sherrard High School Womens Freshman Basketball",
+        "start": "2026-11-12T23:30:00Z"
+      },
+      {
+        "key": "RmFuQnJvYWRjYXN0NDc5MjA3NQ==",
+        "url": "https://fan.hudl.com/usa/il/manlius/organization/20307/bureau-valley-high-school/team/842633/girls-freshman-basketball/watch?b=QnJvYWRjYXN0NDc5MjA3NQ%3D%3D",
+        "label": "Manlius Bureau Valley JHS vs. Oglesby Washington Womens Freshman",
+        "team": "Manlius Bureau Valley JHS",
+        "title": "Bureau Valley High School vs Oglesby Washington Womens Freshman Basketball",
+        "start": "2026-11-17T22:15:00Z"
+      },
+      {
+        "key": "RmFuQnJvYWRjYXN0NDk1NjcyMw==",
+        "url": "https://fan.hudl.com/usa/il/manlius/organization/20307/bureau-valley-high-school/team/842633/girls-freshman-basketball/watch?b=QnJvYWRjYXN0NDk1NjcyMw%3D%3D",
+        "label": "Bureau Valley Junior High Regional Tournament Womens  Basketball",
+        "team": "Manlius Bureau Valley JHS",
+        "title": "Bureau Valley Junior High Regional Tournament Womens  Basketball",
+        "start": "2026-11-30T22:25:00Z"
+      },
+      {
+        "key": "RmFuQnJvYWRjYXN0NDk2Mjg4MA==",
+        "url": "https://fan.hudl.com/usa/il/manlius/organization/20307/bureau-valley-high-school/team/842633/girls-freshman-basketball/watch?b=QnJvYWRjYXN0NDk2Mjg4MA%3D%3D",
+        "label": "Manlius Bureau Valley JHS vs. Regional Tournament Womens Freshman",
+        "team": "Manlius Bureau Valley JHS",
+        "title": "Bureau Valley High School vs Regional Tournament Womens Freshman Basketball",
+        "start": "2026-12-01T22:15:00Z"
+      }
+    ],
+    "Marshall JHS": [
+      {
+        "key": "RmFuQnJvYWRjYXN0NDc0MjM5OA==",
+        "url": "https://fan.hudl.com/usa/il/marshall/organization/14708/marshall-high-school/team/855145/junior-high-girls-basketball/watch?b=QnJvYWRjYXN0NDc0MjM5OA%3D%3D",
+        "label": "Marshall JHS vs. Robinson Girls' High School",
+        "team": "Marshall JHS",
+        "title": "Marshall vs Robinson Girls' High School Basketball",
+        "start": "2026-11-03T00:15:00Z"
+      },
+      {
+        "key": "RmFuQnJvYWRjYXN0NDU3MTIzNQ==",
+        "url": "https://fan.hudl.com/usa/il/marshall/organization/14708/marshall-high-school/team/855145/junior-high-girls-basketball/watch?b=QnJvYWRjYXN0NDU3MTIzNQ%3D%3D",
+        "label": "Marshall JHS vs. Casey-Westfield Girls' School",
+        "team": "Marshall JHS",
+        "title": "Marshall vs Casey-Westfield Girls' Jr High School Basketball",
+        "start": "2026-11-05T23:55:00Z"
+      }
+    ],
+    "Pawnee": [
+      {
+        "key": "RmFuQnJvYWRjYXN0NDUzMTg3NA==",
+        "url": "https://fan.hudl.com/usa/il/pawnee/organization/1154/pawnee-high-school/team/566466/girls-junior-varsity-basketball/watch?b=QnJvYWRjYXN0NDUzMTg3NA%3D%3D",
+        "label": "Pawnee vs. calvary",
+        "team": "Pawnee",
+        "title": "Pawnee Jr. High School vs calvary Girls' JuniorVarsity Basketball",
+        "start": "2026-09-28T23:00:00Z"
+      },
+      {
+        "key": "RmFuQnJvYWRjYXN0NDU0Nzk2Ng==",
+        "url": "https://fan.hudl.com/usa/il/pawnee/organization/1154/pawnee-high-school/team/566466/girls-junior-varsity-basketball/watch?b=QnJvYWRjYXN0NDU0Nzk2Ng%3D%3D",
+        "label": "Pawnee vs. Nokomis High School",
+        "team": "Pawnee",
+        "title": "Pawnee High School vs Nokomis High School Girls' JuniorVarsity Basketball",
+        "start": "2026-09-30T23:00:00Z"
+      },
+      {
+        "key": "RmFuQnJvYWRjYXN0NDU2Njk3Mg==",
+        "url": "https://fan.hudl.com/usa/il/pawnee/organization/1154/pawnee-high-school/team/566466/girls-junior-varsity-basketball/watch?b=QnJvYWRjYXN0NDU2Njk3Mg%3D%3D",
+        "label": "Pawnee vs. pana",
+        "team": "Pawnee",
+        "title": "Pawnee High School vs pana Girls' JuniorVarsity Basketball",
+        "start": "2026-10-03T14:54:20Z"
+      },
+      {
+        "key": "RmFuQnJvYWRjYXN0NDU3ODMwMw==",
+        "url": "https://fan.hudl.com/usa/il/pawnee/organization/1154/pawnee-high-school/team/566466/girls-junior-varsity-basketball/watch?b=QnJvYWRjYXN0NDU3ODMwMw%3D%3D",
+        "label": "Pawnee vs. Blessed Sacrament",
+        "team": "Pawnee",
+        "title": "Pawnee High School vs Blessed Sacrament Girls' JuniorVarsity Basketball",
+        "start": "2026-10-05T23:00:00Z"
+      },
+      {
+        "key": "RmFuQnJvYWRjYXN0NDU5ODY1MQ==",
+        "url": "https://fan.hudl.com/usa/il/pawnee/organization/1154/pawnee-high-school/team/566466/girls-junior-varsity-basketball/watch?b=QnJvYWRjYXN0NDU5ODY1MQ%3D%3D",
+        "label": "Pawnee vs. Lincoln Magnet",
+        "team": "Pawnee",
+        "title": "Pawnee High School vs Lincoln Magnet Girls' JuniorVarsity Basketball",
+        "start": "2026-10-08T23:00:00Z"
+      },
+      {
+        "key": "RmFuQnJvYWRjYXN0NDY0Njg0MQ==",
+        "url": "https://fan.hudl.com/usa/il/pawnee/organization/1154/pawnee-high-school/team/566466/girls-junior-varsity-basketball/watch?b=QnJvYWRjYXN0NDY0Njg0MQ%3D%3D",
+        "label": "Pawnee vs. Auburn",
+        "team": "Pawnee",
+        "title": "Pawnee High School vs Auburn Girls' JuniorVarsity Basketball",
+        "start": "2026-10-17T14:55:00Z"
+      },
+      {
+        "key": "RmFuQnJvYWRjYXN0NDc2NTUxNQ==",
+        "url": "https://fan.hudl.com/usa/il/pawnee/organization/1154/pawnee-high-school/team/566466/girls-junior-varsity-basketball/watch?b=QnJvYWRjYXN0NDc2NTUxNQ%3D%3D",
+        "label": "Pawnee vs. porta",
+        "team": "Pawnee",
+        "title": "Pawnee High School vs porta Girls' JuniorVarsity Basketball",
+        "start": "2026-11-06T00:22:43Z"
+      },
+      {
+        "key": "RmFuQnJvYWRjYXN0NDg2OTA4MQ==",
+        "url": "https://fan.hudl.com/usa/il/pawnee/organization/1154/pawnee-high-school/team/566466/girls-junior-varsity-basketball/watch?b=QnJvYWRjYXN0NDg2OTA4MQ%3D%3D",
+        "label": "Pawnee vs. Athens High School",
+        "team": "Pawnee",
+        "title": "Pawnee High School vs Athens High School Girls' JuniorVarsity Basketball",
+        "start": "2026-11-18T23:58:00Z"
+      }
+    ],
+    "Peotone": [
+      {
+        "key": "RmFuQnJvYWRjYXN0NDUzMzgzMg==",
+        "url": "https://fan.hudl.com/usa/il/peotone/organization/8012/peotone-high-school/team/907365/girls-sophomore-basketball/watch?b=QnJvYWRjYXN0NDUzMzgzMg%3D%3D",
+        "label": "Peotone vs. 7/8",
+        "team": "Peotone",
+        "title": "Peotone Jr High School vs 7/8 Girls' Basketball",
+        "start": "2026-09-28T21:25:00Z"
+      },
+      {
+        "key": "RmFuQnJvYWRjYXN0NDU1NjI0MQ==",
+        "url": "https://fan.hudl.com/usa/il/peotone/organization/8012/peotone-high-school/team/907365/girls-sophomore-basketball/watch?b=QnJvYWRjYXN0NDU1NjI0MQ%3D%3D",
+        "label": "Peotone vs. B Girls' Sophomore",
+        "team": "Peotone",
+        "title": "Peotone High School vs B Girls' Sophomore Basketball",
+        "start": "2026-10-01T21:58:23Z"
+      },
+      {
+        "key": "RmFuQnJvYWRjYXN0NDU3ODEwOQ==",
+        "url": "https://fan.hudl.com/usa/il/peotone/organization/8012/peotone-high-school/team/907365/girls-sophomore-basketball/watch?b=QnJvYWRjYXN0NDU3ODEwOQ%3D%3D",
+        "label": "Peotone vs. girls bkb",
+        "team": "Peotone",
+        "title": "Peotone Jr High School vs jr high girls bkb Girls' Basketball",
+        "start": "2026-10-05T22:21:51Z"
+      }
+    ],
+    "Riverton": [
+      {
+        "key": "RmFuQnJvYWRjYXN0NDUxOTkwNw==",
+        "url": "https://fan.hudl.com/usa/il/riverton/organization/17915/riverton-high-school/team/565037/girls-7th-grade-basketball/watch?b=QnJvYWRjYXN0NDUxOTkwNw%3D%3D",
+        "label": "Riverton vs. New Berlin middle school",
+        "team": "Riverton",
+        "title": "7th grade Riverton vs New Berlin middle school Girls' Basketball",
+        "start": "2026-09-28T22:50:00Z"
+      },
+      {
+        "key": "RmFuQnJvYWRjYXN0NDUxOTkxMw==",
+        "url": "https://fan.hudl.com/usa/il/riverton/organization/17915/riverton-high-school/team/565036/girls-varsity-basketball/watch?b=QnJvYWRjYXN0NDUxOTkxMw%3D%3D",
+        "label": "Riverton vs. New Berlin middle School",
+        "team": "Riverton",
+        "title": "8th grade Riverton vs New Berlin middle School Basketball",
+        "start": "2026-09-28T23:55:00Z"
+      },
+      {
+        "key": "RmFuQnJvYWRjYXN0NDY1NzM4NQ==",
+        "url": "https://fan.hudl.com/usa/il/riverton/organization/17915/riverton-high-school/team/565037/girls-7th-grade-basketball/watch?b=QnJvYWRjYXN0NDY1NzM4NQ%3D%3D",
+        "label": "Riverton vs. Mt. Pulaski Girls' High School",
+        "team": "Riverton",
+        "title": "Riverton vs Mt. Pulaski Girls' High School Basketball",
+        "start": "2026-10-19T23:00:00Z"
+      },
+      {
+        "key": "RmFuQnJvYWRjYXN0NDY1NzM4OA==",
+        "url": "https://fan.hudl.com/usa/il/riverton/organization/17915/riverton-high-school/team/565036/girls-varsity-basketball/watch?b=QnJvYWRjYXN0NDY1NzM4OA%3D%3D",
+        "label": "Riverton vs. Mt. Pulaski",
+        "team": "Riverton",
+        "title": "Riverton vs Mt. Pulaski Girls' Varsity Basketball",
+        "start": "2026-10-20T00:00:00Z"
+      },
+      {
+        "key": "RmFuQnJvYWRjYXN0NDY5OTk1MQ==",
+        "url": "https://fan.hudl.com/usa/il/riverton/organization/17915/riverton-high-school/team/565037/girls-7th-grade-basketball/watch?b=QnJvYWRjYXN0NDY5OTk1MQ%3D%3D",
+        "label": "Riverton vs. Sangamon Valley 7th grade Girls' High School",
+        "team": "Riverton",
+        "title": "Riverton vs Sangamon Valley 7th grade Girls' High School Basketball",
+        "start": "2026-10-26T23:00:00Z"
+      },
+      {
+        "key": "RmFuQnJvYWRjYXN0NDY5OTk1OA==",
+        "url": "https://fan.hudl.com/usa/il/riverton/organization/17915/riverton-high-school/team/565036/girls-varsity-basketball/watch?b=QnJvYWRjYXN0NDY5OTk1OA%3D%3D",
+        "label": "Riverton vs. Sangamon Valley 8th grade",
+        "team": "Riverton",
+        "title": "Riverton vs Sangamon Valley 8th grade Girls' Varsity Basketball",
+        "start": "2026-10-27T00:00:00Z"
+      },
+      {
+        "key": "RmFuQnJvYWRjYXN0NDc1NDExNw==",
+        "url": "https://fan.hudl.com/usa/il/riverton/organization/17915/riverton-high-school/team/565037/girls-7th-grade-basketball/watch?b=QnJvYWRjYXN0NDc1NDExNw%3D%3D",
+        "label": "Riverton vs. Riverton High School",
+        "team": "Riverton",
+        "title": "Riverton High School vs Riverton High School Womens Other Basketball",
+        "start": "2026-11-04T18:46:00Z"
+      },
+      {
+        "key": "RmFuQnJvYWRjYXN0NDc1NDEyMw==",
+        "url": "https://fan.hudl.com/usa/il/riverton/organization/17915/riverton-high-school/team/565037/girls-7th-grade-basketball/watch?b=QnJvYWRjYXN0NDc1NDEyMw%3D%3D",
+        "label": "Riverton vs. Riverton High School",
+        "team": "Riverton",
+        "title": "Riverton High School vs Riverton High School Womens Other Basketball",
+        "start": "2026-11-04T18:47:00Z"
+      },
+      {
+        "key": "RmFuQnJvYWRjYXN0NDc1NDEyOQ==",
+        "url": "https://fan.hudl.com/usa/il/riverton/organization/17915/riverton-high-school/team/565037/girls-7th-grade-basketball/watch?b=QnJvYWRjYXN0NDc1NDEyOQ%3D%3D",
+        "label": "Riverton vs. Riverton High School",
+        "team": "Riverton",
+        "title": "Riverton High School vs Riverton High School Womens Other Basketball",
+        "start": "2026-11-04T18:50:00Z"
+      },
+      {
+        "key": "RmFuQnJvYWRjYXN0NDc4OTAwNA==",
+        "url": "https://fan.hudl.com/usa/il/riverton/organization/17915/riverton-high-school/team/565037/girls-7th-grade-basketball/watch?b=QnJvYWRjYXN0NDc4OTAwNA%3D%3D",
+        "label": "Riverton vs. Pleasant Plains 7th grade",
+        "team": "Riverton",
+        "title": "Riverton vs Pleasant Plains 7th grade girls Basketball",
+        "start": "2026-11-10T00:00:00Z"
+      },
+      {
+        "key": "RmFuQnJvYWRjYXN0NDc4OTAwNw==",
+        "url": "https://fan.hudl.com/usa/il/riverton/organization/17915/riverton-high-school/team/565036/girls-varsity-basketball/watch?b=QnJvYWRjYXN0NDc4OTAwNw%3D%3D",
+        "label": "Riverton vs. Pleasant Plains 8th grade",
+        "team": "Riverton",
+        "title": "Riverton vs Pleasant Plains 8th grade Girls' Basketball",
+        "start": "2026-11-10T01:00:00Z"
+      },
+      {
+        "key": "RmFuQnJvYWRjYXN0NDgyNTMyOA==",
+        "url": "https://fan.hudl.com/usa/il/riverton/organization/17915/riverton-high-school/team/565036/girls-varsity-basketball/watch?b=QnJvYWRjYXN0NDgyNTMyOA%3D%3D",
+        "label": "Riverton vs. Springfield Calvary",
+        "team": "Riverton",
+        "title": "Riverton vs Springfield Calvary  Girls' Varsity Basketball",
+        "start": "2026-11-14T15:00:00Z"
+      },
+      {
+        "key": "RmFuQnJvYWRjYXN0NDgyNTMyNQ==",
+        "url": "https://fan.hudl.com/usa/il/riverton/organization/17915/riverton-high-school/team/565037/girls-7th-grade-basketball/watch?b=QnJvYWRjYXN0NDgyNTMyNQ%3D%3D",
+        "label": "Riverton vs. Warrensburg-Latham High School Girls' High School",
+        "team": "Riverton",
+        "title": "Riverton vs Warrensburg-Latham High School Girls' High School Basketball",
+        "start": "2026-11-14T16:00:00Z"
+      },
+      {
+        "key": "RmFuQnJvYWRjYXN0NDgyNTMyOQ==",
+        "url": "https://fan.hudl.com/usa/il/riverton/organization/17915/riverton-high-school/team/565036/girls-varsity-basketball/watch?b=QnJvYWRjYXN0NDgyNTMyOQ%3D%3D",
+        "label": "Riverton vs. Warrensburg-Latham High School",
+        "team": "Riverton",
+        "title": "Riverton vs Warrensburg-Latham High School Girls' Varsity Basketball",
+        "start": "2026-11-14T17:00:00Z"
+      },
+      {
+        "key": "RmFuQnJvYWRjYXN0NDgyNTMzMg==",
+        "url": "https://fan.hudl.com/usa/il/riverton/organization/17915/riverton-high-school/team/565037/girls-7th-grade-basketball/watch?b=QnJvYWRjYXN0NDgyNTMzMg%3D%3D",
+        "label": "Riverton vs. Warrensburg-Latham High School Girls' High School",
+        "team": "Riverton",
+        "title": "Springfield Calvary vs Warrensburg-Latham High School Girls' High School Basketball",
+        "start": "2026-11-14T18:00:00Z"
+      }
+    ],
+    "Toulon Stark County": [
+      {
+        "key": "RmFuQnJvYWRjYXN0NDU4NTgxOA==",
+        "url": "https://fan.hudl.com/usa/il/toulon/organization/13304/stark-county-high-school/team/683607/girls-freshman-basketball/watch?b=QnJvYWRjYXN0NDU4NTgxOA%3D%3D",
+        "label": "Toulon Stark County vs. Bureau Valley Girls Womens Freshman",
+        "team": "Toulon Stark County",
+        "title": "Stark County High School vs Bureau Valley JH Girls Womens Freshman Basketball",
+        "start": "2026-10-06T22:45:00Z"
+      }
+    ],
+    "University Park Crete Monee": [
+      {
+        "key": "RmFuQnJvYWRjYXN0NDY3MDQzOA==",
+        "url": "https://fan.hudl.com/usa/il/university-park/organization/179752/crete-monee-middle-s/team/784800/7th-grade-girls-basketball/watch?b=QnJvYWRjYXN0NDY3MDQzOA%3D%3D",
+        "label": "University Park Crete Monee vs. Steger Columbia Central",
+        "team": "University Park Crete Monee",
+        "title": "Crete-Monee Middle School vs Steger Columbia Central Womens Other Basketball",
+        "start": "2026-10-21T21:15:00Z"
+      },
+      {
+        "key": "RmFuQnJvYWRjYXN0NDY3MDQ1MA==",
+        "url": "https://fan.hudl.com/usa/il/university-park/organization/179752/crete-monee-middle-s/team/784678/girls-varsity-basketball/watch?b=QnJvYWRjYXN0NDY3MDQ1MA%3D%3D",
+        "label": "University Park Crete Monee vs. Steger Columbia Central",
+        "team": "University Park Crete Monee",
+        "title": "Crete-Monee Middle School vs Steger Columbia Central Womens Varsity Basketball",
+        "start": "2026-10-21T22:15:00Z"
+      },
+      {
+        "key": "RmFuQnJvYWRjYXN0NDY5OTEwNw==",
+        "url": "https://fan.hudl.com/usa/il/university-park/organization/179752/crete-monee-middle-s/team/784800/7th-grade-girls-basketball/watch?b=QnJvYWRjYXN0NDY5OTEwNw%3D%3D",
+        "label": "University Park Crete Monee vs. Brookwood Junior High",
+        "team": "University Park Crete Monee",
+        "title": "Crete-Monee Middle School vs Brookwood Junior High Womens Other Basketball",
+        "start": "2026-10-26T21:15:00Z"
+      },
+      {
+        "key": "RmFuQnJvYWRjYXN0NDY5OTExNQ==",
+        "url": "https://fan.hudl.com/usa/il/university-park/organization/179752/crete-monee-middle-s/team/784678/girls-varsity-basketball/watch?b=QnJvYWRjYXN0NDY5OTExNQ%3D%3D",
+        "label": "University Park Crete Monee vs. Brookwood Junior High",
+        "team": "University Park Crete Monee",
+        "title": "Crete-Monee Middle School vs Brookwood Junior High Womens Varsity Basketball",
+        "start": "2026-10-26T22:15:00Z"
+      }
+    ],
+    "Vandalia": [
+      {
+        "key": "RmFuQnJvYWRjYXN0NDU2MzAyNg==",
+        "url": "https://fan.hudl.com/usa/il/vandalia/organization/6033/vandalia-high-school/team/967717/girls-sophomore-basketball/watch?b=QnJvYWRjYXN0NDU2MzAyNg%3D%3D",
+        "label": "Vandalia vs. Altamont",
+        "team": "Vandalia",
+        "title": "VJHS vs Altamont JH Girls Basketball",
+        "start": "2026-10-02T21:17:50Z"
+      },
+      {
+        "key": "RmFuQnJvYWRjYXN0NDU2MzAwMw==",
+        "url": "https://fan.hudl.com/usa/il/vandalia/organization/6033/vandalia-high-school/team/967717/girls-sophomore-basketball/watch?b=QnJvYWRjYXN0NDU2MzAwMw%3D%3D",
+        "label": "Vandalia vs. Effingham JHS",
+        "team": "Vandalia",
+        "title": "VJHS vs EJHS ",
+        "start": "2026-10-05T22:00:00Z"
+      },
+      {
+        "key": "RmFuQnJvYWRjYXN0NDU2MzA1Mw==",
+        "url": "https://fan.hudl.com/usa/il/vandalia/organization/6033/vandalia-high-school/team/967717/girls-sophomore-basketball/watch?b=QnJvYWRjYXN0NDU2MzA1Mw%3D%3D",
+        "label": "Vandalia vs. Altamont",
+        "team": "Vandalia",
+        "title": "VJHS vs Altamont JH Girls Basketball",
+        "start": "2026-10-06T22:00:00Z"
+      },
+      {
+        "key": "RmFuQnJvYWRjYXN0NDU3NDE0MQ==",
+        "url": "https://fan.hudl.com/usa/il/vandalia/organization/6033/vandalia-high-school/team/967717/girls-sophomore-basketball/watch?b=QnJvYWRjYXN0NDU3NDE0MQ%3D%3D",
+        "label": "Vandalia vs. Litchfield",
+        "team": "Vandalia",
+        "title": "VJHS GBB vs Litchfield JH GBB",
+        "start": "2026-10-15T22:00:00Z"
+      },
+      {
+        "key": "RmFuQnJvYWRjYXN0NDU3NDE2Mw==",
+        "url": "https://fan.hudl.com/usa/il/vandalia/organization/6033/vandalia-high-school/team/967717/girls-sophomore-basketball/watch?b=QnJvYWRjYXN0NDU3NDE2Mw%3D%3D",
+        "label": "Vandalia vs. Mulberry Grove",
+        "team": "Vandalia",
+        "title": "VJHS GBB vs Mulberry Grove ",
+        "start": "2026-10-16T23:00:00Z"
+      },
+      {
+        "key": "RmFuQnJvYWRjYXN0NDU3NDE4Mg==",
+        "url": "https://fan.hudl.com/usa/il/vandalia/organization/6033/vandalia-high-school/team/967717/girls-sophomore-basketball/watch?b=QnJvYWRjYXN0NDU3NDE4Mg%3D%3D",
+        "label": "Vandalia vs. Salem",
+        "team": "Vandalia",
+        "title": "VJHS GBB vs Salem ",
+        "start": "2026-10-19T22:00:00Z"
+      },
+      {
+        "key": "RmFuQnJvYWRjYXN0NDU3NDE5Mw==",
+        "url": "https://fan.hudl.com/usa/il/vandalia/organization/6033/vandalia-high-school/team/967717/girls-sophomore-basketball/watch?b=QnJvYWRjYXN0NDU3NDE5Mw%3D%3D",
+        "label": "Vandalia vs. Hillsboro",
+        "team": "Vandalia",
+        "title": "VJHS GBB vs Hillsboro ",
+        "start": "2026-10-22T22:00:00Z"
+      },
+      {
+        "key": "RmFuQnJvYWRjYXN0NDU3NDIwOQ==",
+        "url": "https://fan.hudl.com/usa/il/vandalia/organization/6033/vandalia-high-school/team/967717/girls-sophomore-basketball/watch?b=QnJvYWRjYXN0NDU3NDIwOQ%3D%3D",
+        "label": "Vandalia vs. Pana",
+        "team": "Vandalia",
+        "title": "VJHS GBB vs Pana",
+        "start": "2026-10-26T22:00:00Z"
+      },
+      {
+        "key": "RmFuQnJvYWRjYXN0NDU3NDIxOQ==",
+        "url": "https://fan.hudl.com/usa/il/vandalia/organization/6033/vandalia-high-school/team/967717/girls-sophomore-basketball/watch?b=QnJvYWRjYXN0NDU3NDIxOQ%3D%3D",
+        "label": "Vandalia vs. Greenville",
+        "team": "Vandalia",
+        "title": "VJHS GBB vs Greenville ",
+        "start": "2026-11-06T00:00:00Z"
+      },
+      {
+        "key": "RmFuQnJvYWRjYXN0NDU3NDIzMQ==",
+        "url": "https://fan.hudl.com/usa/il/vandalia/organization/6033/vandalia-high-school/team/967717/girls-sophomore-basketball/watch?b=QnJvYWRjYXN0NDU3NDIzMQ%3D%3D",
+        "label": "Vandalia vs. Ramsey",
+        "team": "Vandalia",
+        "title": "VJHS GBB vs Ramsey ",
+        "start": "2026-11-07T00:00:00Z"
+      },
+      {
+        "key": "RmFuQnJvYWRjYXN0NDU3NDI1MQ==",
+        "url": "https://fan.hudl.com/usa/il/vandalia/organization/6033/vandalia-high-school/team/967717/girls-sophomore-basketball/watch?b=QnJvYWRjYXN0NDU3NDI1MQ%3D%3D",
+        "label": "Vandalia vs. Nokomis",
+        "team": "Vandalia",
+        "title": "VJHS GBB vs Nokomis ",
+        "start": "2026-11-08T00:00:00Z"
+      },
+      {
+        "key": "RmFuQnJvYWRjYXN0NDU3NDc2Nw==",
+        "url": "https://fan.hudl.com/usa/il/vandalia/organization/6033/vandalia-high-school/team/967717/girls-sophomore-basketball/watch?b=QnJvYWRjYXN0NDU3NDc2Nw%3D%3D",
+        "label": "Vandalia vs. Nokomis",
+        "team": "Vandalia",
+        "title": "VJHS GBB vs Nokomis ",
+        "start": "2026-11-13T00:00:00Z"
+      },
+      {
+        "key": "RmFuQnJvYWRjYXN0NDU3NDc1OA==",
+        "url": "https://fan.hudl.com/usa/il/vandalia/organization/6033/vandalia-high-school/team/967717/girls-sophomore-basketball/watch?b=QnJvYWRjYXN0NDU3NDc1OA%3D%3D",
+        "label": "Old Capital Classic - 7th Grade GBB",
+        "team": "Vandalia",
+        "title": "Old Capital Classic - 7th Grade GBB",
+        "start": "2026-11-18T22:45:00Z"
+      },
+      {
+        "key": "RmFuQnJvYWRjYXN0NDU3NDc4MQ==",
+        "url": "https://fan.hudl.com/usa/il/vandalia/organization/6033/vandalia-high-school/team/967717/girls-varsity-basketball/watch?b=QnJvYWRjYXN0NDU3NDc4MQ%3D%3D",
+        "label": "Old Capital Classic - 8th Grade GBB",
+        "team": "Vandalia",
+        "title": "Old Capital Classic - 8th Grade GBB",
+        "start": "2026-11-24T22:45:00Z"
+      }
+    ],
+    "Warrensburg-Latham": [
+      {
+        "key": "RmFuQnJvYWRjYXN0NDQ4NTIxMQ==",
+        "url": "https://fan.hudl.com/usa/il/warrensburg/organization/5253/warrensburg-latham-high-school/team/945186/girls-varsity-basketball/watch?b=QnJvYWRjYXN0NDQ4NTIxMQ%3D%3D",
+        "label": "Warrensburg-Latham vs. MFMS GBKB",
+        "team": "Warrensburg-Latham",
+        "title": "WLMS GBKB vs MFMS GBKB",
+        "start": "2026-09-28T22:55:00Z"
+      },
+      {
+        "key": "RmFuQnJvYWRjYXN0NDUzMDUxNQ==",
+        "url": "https://fan.hudl.com/usa/il/warrensburg/organization/5253/warrensburg-latham-high-school/team/945186/girls-varsity-basketball/watch?b=QnJvYWRjYXN0NDUzMDUxNQ%3D%3D",
+        "label": "Warrensburg-Latham vs. Central A&M MS",
+        "team": "Warrensburg-Latham",
+        "title": "WLMS GBKB vs Central  A&M MS ",
+        "start": "2026-10-05T22:55:00Z"
+      },
+      {
+        "key": "RmFuQnJvYWRjYXN0NDUzMDUyNA==",
+        "url": "https://fan.hudl.com/usa/il/warrensburg/organization/5253/warrensburg-latham-high-school/team/945186/girls-varsity-basketball/watch?b=QnJvYWRjYXN0NDUzMDUyNA%3D%3D",
+        "label": "Warrensburg-Latham vs. Lincoln",
+        "team": "Warrensburg-Latham",
+        "title": "WLMS GBKB vs Lincoln JH ",
+        "start": "2026-10-06T22:55:00Z"
+      },
+      {
+        "key": "RmFuQnJvYWRjYXN0NDU5ODkyMQ==",
+        "url": "https://fan.hudl.com/usa/il/warrensburg/organization/5253/warrensburg-latham-high-school/team/945186/girls-varsity-basketball/watch?b=QnJvYWRjYXN0NDU5ODkyMQ%3D%3D",
+        "label": "Warrensburg-Latham vs. Warrensburg-Latham High School Girls' Freshman",
+        "team": "Warrensburg-Latham",
+        "title": "Argenta-Oreana High vs Warrensburg-Latham High School Girls' Freshman Basketball",
+        "start": "2026-10-08T22:30:35Z"
+      },
+      {
+        "key": "RmFuQnJvYWRjYXN0NDUzNjQwMg==",
+        "url": "https://fan.hudl.com/usa/il/warrensburg/organization/5253/warrensburg-latham-high-school/team/945186/girls-varsity-basketball/watch?b=QnJvYWRjYXN0NDUzNjQwMg%3D%3D",
+        "label": "Warrensburg-Latham vs. Decatur Catholic",
+        "team": "Warrensburg-Latham",
+        "title": "WLMS GBKB vs Decatur Catholic JH ",
+        "start": "2026-10-12T22:55:00Z"
+      },
+      {
+        "key": "RmFuQnJvYWRjYXN0NDUzNjQwNw==",
+        "url": "https://fan.hudl.com/usa/il/warrensburg/organization/5253/warrensburg-latham-high-school/team/945186/girls-varsity-basketball/watch?b=QnJvYWRjYXN0NDUzNjQwNw%3D%3D",
+        "label": "Warrensburg-Latham vs. Meridian MS",
+        "team": "Warrensburg-Latham",
+        "title": "WLMS GBKB vs Meridian MS ",
+        "start": "2026-10-13T22:55:00Z"
+      },
+      {
+        "key": "RmFuQnJvYWRjYXN0NDUzNjQxMQ==",
+        "url": "https://fan.hudl.com/usa/il/warrensburg/organization/5253/warrensburg-latham-high-school/team/945186/girls-varsity-basketball/watch?b=QnJvYWRjYXN0NDUzNjQxMQ%3D%3D",
+        "label": "Warrensburg-Latham vs. Monticello MS",
+        "team": "Warrensburg-Latham",
+        "title": "WLMS GBKB vs Monticello MS ",
+        "start": "2026-10-15T22:55:00Z"
+      },
+      {
+        "key": "RmFuQnJvYWRjYXN0NDUzNjQxNA==",
+        "url": "https://fan.hudl.com/usa/il/warrensburg/organization/5253/warrensburg-latham-high-school/team/945186/girls-varsity-basketball/watch?b=QnJvYWRjYXN0NDUzNjQxNA%3D%3D",
+        "label": "Warrensburg-Latham vs. Sangamon Valley MS",
+        "team": "Warrensburg-Latham",
+        "title": "WLMS GBKB vs Sangamon Valley MS Womens Varsity Basketball",
+        "start": "2026-10-20T22:55:00Z"
+      },
+      {
+        "key": "RmFuQnJvYWRjYXN0NDUzNjQxNg==",
+        "url": "https://fan.hudl.com/usa/il/warrensburg/organization/5253/warrensburg-latham-high-school/team/945186/girls-varsity-basketball/watch?b=QnJvYWRjYXN0NDUzNjQxNg%3D%3D",
+        "label": "Warrensburg-Latham vs. Coop ALAH MS",
+        "team": "Warrensburg-Latham",
+        "title": "WLMS GBKB vs Coop ALAH MS",
+        "start": "2026-11-02T23:55:00Z"
+      },
+      {
+        "key": "RmFuQnJvYWRjYXN0NDUzNjQxOQ==",
+        "url": "https://fan.hudl.com/usa/il/warrensburg/organization/5253/warrensburg-latham-high-school/team/945186/girls-varsity-basketball/watch?b=QnJvYWRjYXN0NDUzNjQxOQ%3D%3D",
+        "label": "Warrensburg-Latham vs. Williamsville",
+        "team": "Warrensburg-Latham",
+        "title": "WLMS GBKB vs Williamsville JH ",
+        "start": "2026-11-03T23:55:00Z"
+      },
+      {
+        "key": "RmFuQnJvYWRjYXN0NDUzNzg4NQ==",
+        "url": "https://fan.hudl.com/usa/il/warrensburg/organization/5253/warrensburg-latham-high-school/team/945186/girls-varsity-basketball/watch?b=QnJvYWRjYXN0NDUzNzg4NQ%3D%3D",
+        "label": "Warrensburg-Latham vs. Sullivan MS",
+        "team": "Warrensburg-Latham",
+        "title": "MS GBKB vs Sullivan MS",
+        "start": "2026-11-09T23:55:00Z"
+      },
+      {
+        "key": "RmFuQnJvYWRjYXN0NDkzMjU1Mw==",
+        "url": "https://fan.hudl.com/usa/il/warrensburg/organization/5253/warrensburg-latham-high-school/team/945186/girls-varsity-basketball/watch?b=QnJvYWRjYXN0NDkzMjU1Mw%3D%3D",
+        "label": "Warrensburg-Latham vs. Macon Meridian MS",
+        "team": "Warrensburg-Latham",
+        "title": "7th GBKB- IESA Sectional: Chester East Lincoln MS vs Macon Meridian MS ",
+        "start": "2026-12-02T23:50:00Z"
+      }
+    ]
+  }
 }

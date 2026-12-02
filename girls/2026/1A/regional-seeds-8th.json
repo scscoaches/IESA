@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-01 20:37",
+  "updatedAt": "2026-12-02 08:56",
   "year": 2026,
   "grade": "8th",
   "regionalBrackets": {
@@ -88,10 +88,10 @@
               "Grant Park"
             ],
             "scores": [
-              null,
-              null
+              43,
+              11
             ],
-            "winner": null,
+            "winner": "Lockport Taft",
             "bye": false
           },
           {
@@ -100,18 +100,18 @@
               "Kankakee Grace Christian"
             ],
             "scores": [
-              null,
-              null
+              20,
+              27
             ],
-            "winner": null,
+            "winner": "Kankakee Grace Christian",
             "bye": false
           }
         ],
         [
           {
             "teams": [
-              null,
-              null
+              "Lockport Taft",
+              "Kankakee Grace Christian"
             ],
             "scores": [
               null,
@@ -215,10 +215,10 @@
               "Buckley St. John's"
             ],
             "scores": [
-              null,
-              null
+              37,
+              19
             ],
-            "winner": null,
+            "winner": "Milford",
             "bye": false
           },
           {
@@ -227,18 +227,18 @@
               "Cissna Park (Co-op)"
             ],
             "scores": [
-              null,
-              null
+              14,
+              29
             ],
-            "winner": null,
+            "winner": "Cissna Park (Co-op)",
             "bye": false
           }
         ],
         [
           {
             "teams": [
-              null,
-              null
+              "Milford",
+              "Cissna Park (Co-op)"
             ],
             "scores": [
               null,
@@ -338,10 +338,10 @@
               "Rockdale"
             ],
             "scores": [
-              null,
-              null
+              41,
+              9
             ],
-            "winner": null,
+            "winner": "Newark Lisbon",
             "bye": false
           },
           {
@@ -350,18 +350,18 @@
               "Gardner (Co-op)"
             ],
             "scores": [
-              null,
-              null
+              30,
+              17
             ],
-            "winner": null,
+            "winner": "Mazon-Verona-Kinsman",
             "bye": false
           }
         ],
         [
           {
             "teams": [
-              null,
-              null
+              "Newark Lisbon",
+              "Mazon-Verona-Kinsman"
             ],
             "scores": [
               null,
@@ -469,10 +469,10 @@
               "Marseilles Milton Pope (Co-op)"
             ],
             "scores": [
-              null,
-              null
+              33,
+              29
             ],
-            "winner": null,
+            "winner": "Ottawa Marquette",
             "bye": false
           },
           {
@@ -481,18 +481,18 @@
               "Millbrook"
             ],
             "scores": [
-              null,
-              null
+              33,
+              30
             ],
-            "winner": null,
+            "winner": "Ransom (Co-op)",
             "bye": false
           }
         ],
         [
           {
             "teams": [
-              null,
-              null
+              "Ottawa Marquette",
+              "Ransom (Co-op)"
             ],
             "scores": [
               null,
@@ -596,10 +596,10 @@
               "Ladd (Co-op)"
             ],
             "scores": [
-              null,
-              null
+              46,
+              9
             ],
-            "winner": null,
+            "winner": "LaSalle St. Acutis",
             "bye": false
           },
           {
@@ -608,18 +608,18 @@
               "Lostant (Co-op)"
             ],
             "scores": [
-              null,
-              null
+              32,
+              6
             ],
-            "winner": null,
+            "winner": "Henry-Senachwine",
             "bye": false
           }
         ],
         [
           {
             "teams": [
-              null,
-              null
+              "LaSalle St. Acutis",
+              "Henry-Senachwine"
             ],
             "scores": [
               null,
@@ -723,10 +723,10 @@
               "Kewanee Visitation"
             ],
             "scores": [
-              null,
-              null
+              35,
+              16
             ],
-            "winner": null,
+            "winner": "Kewanee Wethersfield",
             "bye": false
           },
           {
@@ -735,18 +735,19 @@
               "Monmouth ICS"
             ],
             "scores": [
-              null,
-              null
+              26,
+              22
             ],
-            "winner": null,
-            "bye": false
+            "winner": "Annawan",
+            "bye": false,
+            "annotation": "OT"
           }
         ],
         [
           {
             "teams": [
-              null,
-              null
+              "Kewanee Wethersfield",
+              "Annawan"
             ],
             "scores": [
               null,
@@ -850,10 +851,10 @@
               "Colfax Ridgeview"
             ],
             "scores": [
-              null,
-              null
+              45,
+              17
             ],
-            "winner": null,
+            "winner": "Flanagan (Co-op)",
             "bye": false
           },
           {
@@ -862,18 +863,18 @@
               "Lexington"
             ],
             "scores": [
-              null,
-              null
+              17,
+              27
             ],
-            "winner": null,
+            "winner": "Lexington",
             "bye": false
           }
         ],
         [
           {
             "teams": [
-              null,
-              null
+              "Flanagan (Co-op)",
+              "Lexington"
             ],
             "scores": [
               null,
@@ -977,10 +978,10 @@
               "Roanoke-Benson"
             ],
             "scores": [
-              null,
-              null
+              44,
+              20
             ],
-            "winner": null,
+            "winner": "Lincoln West Lincoln-Broadwell",
             "bye": false
           },
           {
@@ -989,18 +990,18 @@
               "Pekin Rankin"
             ],
             "scores": [
-              null,
-              null
+              47,
+              26
             ],
-            "winner": null,
+            "winner": "Bloomington Trinity Lutheran",
             "bye": false
           }
         ],
         [
           {
             "teams": [
-              null,
-              null
+              "Lincoln West Lincoln-Broadwell",
+              "Bloomington Trinity Lutheran"
             ],
             "scores": [
               null,
@@ -1473,10 +1474,10 @@
               "Champaign Holy Cross"
             ],
             "scores": [
-              null,
-              null
+              36,
+              11
             ],
-            "winner": null,
+            "winner": "Decatur Unity",
             "bye": false
           },
           {
@@ -1485,18 +1486,18 @@
               "Champaign Next Generation"
             ],
             "scores": [
-              null,
-              null
+              35,
+              19
             ],
-            "winner": null,
+            "winner": "Philo St. Thomas",
             "bye": false
           }
         ],
         [
           {
             "teams": [
-              null,
-              null
+              "Decatur Unity",
+              "Philo St. Thomas"
             ],
             "scores": [
               null,
@@ -1600,10 +1601,10 @@
               "Kincaid South Fork (Co-op)"
             ],
             "scores": [
-              null,
-              null
+              32,
+              5
             ],
-            "winner": null,
+            "winner": "Carrollton St. John",
             "bye": false
           },
           {
@@ -1612,18 +1613,18 @@
               "Ashland A-C Central"
             ],
             "scores": [
-              null,
-              null
+              41,
+              8
             ],
-            "winner": null,
+            "winner": "Jerseyville St. Francis HG",
             "bye": false
           }
         ],
         [
           {
             "teams": [
-              null,
-              null
+              "Carrollton St. John",
+              "Jerseyville St. Francis HG"
             ],
             "scores": [
               null,
@@ -1689,6 +1690,44 @@
               "Augusta Southeastern"
             ],
             "scores": [
+              42,
+              14
+            ],
+            "winner": "Hamilton ES",
+            "bye": false
+          },
+          {
+            "teams": [
+              "Griggsville-Perry",
+              "Jacksonville ISD (Co-op)"
+            ],
+            "scores": [
+              39,
+              4
+            ],
+            "winner": "Griggsville-Perry",
+            "bye": false
+          },
+          {
+            "teams": [
+              "Kinderhook Western",
+              "Payson Seymour"
+            ],
+            "scores": [
+              29,
+              8
+            ],
+            "winner": "Kinderhook Western",
+            "bye": false
+          }
+        ],
+        [
+          {
+            "teams": [
+              "La Harpe (Co-op)",
+              "Hamilton ES"
+            ],
+            "scores": [
               null,
               null
             ],
@@ -1698,45 +1737,7 @@
           {
             "teams": [
               "Griggsville-Perry",
-              "Jacksonville ISD (Co-op)"
-            ],
-            "scores": [
-              null,
-              null
-            ],
-            "winner": null,
-            "bye": false
-          },
-          {
-            "teams": [
-              "Kinderhook Western",
-              "Payson Seymour"
-            ],
-            "scores": [
-              null,
-              null
-            ],
-            "winner": null,
-            "bye": false
-          }
-        ],
-        [
-          {
-            "teams": [
-              "La Harpe (Co-op)",
-              null
-            ],
-            "scores": [
-              null,
-              null
-            ],
-            "winner": null,
-            "bye": false
-          },
-          {
-            "teams": [
-              null,
-              null
+              "Kinderhook Western"
             ],
             "scores": [
               null,
@@ -1854,10 +1855,10 @@
               "Palestine (Co-op)"
             ],
             "scores": [
-              null,
-              null
+              25,
+              17
             ],
-            "winner": null,
+            "winner": "Sigel St. Michael's",
             "bye": false
           },
           {
@@ -1866,18 +1867,18 @@
               "Findlay Okaw Valley"
             ],
             "scores": [
-              null,
-              null
+              27,
+              25
             ],
-            "winner": null,
+            "winner": "Neoga",
             "bye": false
           }
         ],
         [
           {
             "teams": [
-              null,
-              null
+              "Sigel St. Michael's",
+              "Neoga"
             ],
             "scores": [
               null,
@@ -1977,10 +1978,10 @@
               "Pocahontas"
             ],
             "scores": [
-              null,
-              null
+              47,
+              11
             ],
-            "winner": null,
+            "winner": "Pana Sacred Heart",
             "bye": false
           },
           {
@@ -1989,18 +1990,18 @@
               "Ramsey (Co-op)"
             ],
             "scores": [
-              null,
-              null
+              29,
+              5
             ],
-            "winner": null,
+            "winner": "Mt. Olive",
             "bye": false
           }
         ],
         [
           {
             "teams": [
-              null,
-              null
+              "Pana Sacred Heart",
+              "Mt. Olive"
             ],
             "scores": [
               null,
