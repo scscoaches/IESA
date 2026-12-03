@@ -85,6 +85,9 @@
     color: #f0f3fa;
 }
 
+.dark-theme .match .entry[data-team]:hover {
+    background: #364563;
+}
 .dark-theme .regional .entry:hover {
     background: #364563;
 }

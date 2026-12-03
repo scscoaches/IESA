@@ -342,6 +342,10 @@ re-reads only the schools still playing, in every class, plus the seeds and
 brackets, with no strength of schedule, watch links or roster check
 (`Update-IesaScores.ps1 -Evening`). GitHub can start scheduled runs hours late.
 
+Each run writes a **job summary** (open the run in the Actions tab): the run type,
+Central time, whether it refreshed or was skipped and why, and the files and
+grades/classes that changed.
+
 **Official brackets only.** When IESA releases seeds or brackets and the school
 scores are not needed, start *Girls: Update scores* by hand with *Only the
 official seeds and bracket results* ticked (`gh workflow run update-scores.yml

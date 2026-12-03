@@ -63,6 +63,9 @@ jobs:
           $enabled = $season.refreshEnabled -ne $false
           $active = $enabled -and (!$scheduled -or (!$ended -and $central.Date -ge $gamesFrom -and (!$evening -or $central.Date -ge $bracketFrom)))
           Write-Host "Season $($season.year); Central time $($central.ToString('yyyy-MM-dd HH:mm')); evening run: $evening; refreshes enabled: $enabled; refresh active: $active; season ended: $ended"
+          $kind = if ($scheduled) { if ($evening) { "Scheduled (9 PM postseason)" } else { "Scheduled" } } elseif ("${{ inputs.brackets_only }}" -eq "true") { "Manual (seeds and brackets only)" } else { "Manual" }
+          $status = if ($active) { "Refreshed" } elseif (!$enabled) { "Skipped: refreshes are switched off in live-season.json" } elseif ($ended) { "Skipped: the season has ended" } else { "Skipped: outside the season window" }
+          "### Girls score refresh`n`n- Run: $kind`n- Central time: $($central.ToString('yyyy-MM-dd h:mm tt'))`n- Result: $status" >> $env:GITHUB_STEP_SUMMARY
           "active=$($active.ToString().ToLowerInvariant())" >> $env:GITHUB_OUTPUT
           "evening=$($evening.ToString().ToLowerInvariant())" >> $env:GITHUB_OUTPUT
           "ended=$($ended.ToString().ToLowerInvariant())" >> $env:GITHUB_OUTPUT
@@ -104,7 +107,13 @@ jobs:
           git add -- $files
           if (git diff --cached --quiet) {
             Write-Host "No data changes to commit."
+            "- Data: no changes" >> $env:GITHUB_STEP_SUMMARY
           } else {
+            $changed = @(git diff --cached --name-only)
+            $classes = $changed | ForEach-Object { if ($_ -match "^\d{4}/(?:(\w+)/)?(\w+)-(7th|8th)\.") { "$($Matches[1]) $($Matches[3])".Trim() } } | Sort-Object -Unique
+            "- Data: $($changed.Count) files changed" >> $env:GITHUB_STEP_SUMMARY
+            if ($classes) { "- Grades/classes updated: $($classes -join ', ')" >> $env:GITHUB_STEP_SUMMARY }
+            "`n<details><summary>Changed files</summary>`n`n" + (($changed | ForEach-Object { "- ``$_``" }) -join "`n") + "`n`n</details>" >> $env:GITHUB_STEP_SUMMARY
             git commit -m "IESA score refresh"
             # Someone may have pushed while the refresh ran.
             git pull --rebase --autostash

@@ -194,8 +194,10 @@
     });
     function entrants(names, game, label) {
         return names.map(function(name) {
+            var placeholder = /^(Winner|Loser) |unreported$/.test(name);
             return {
                 text: name,
+                team: placeholder ? undefined : name,
                 score: game && game.scores[game.teams.indexOf(name)],
                 winner: game && game.winner === name,
                 label: label,
@@ -251,9 +253,9 @@
             if (window.iesaMyTeam && window.iesaMyTeam.matches(entry.team || entry.text)) {
                 row.classList.add("my-team");
             }
+            if (entry.team) { row.dataset.team = entry.team; }
             if (o.kind === "sectional") {
                 row.appendChild(el("span", "sectional-team", entry.text));
-                if (entry.team) row.dataset.team = entry.team;
             }
             if (entry.seed) {
                 row.dataset.team = entry.text;
@@ -699,9 +701,14 @@
             z: c.z
         };
         v.classList.add("dragging");
-        v.setPointerCapture(e.pointerId)
+        // Capturing now would retarget the click away from a selectable team name,
+        // so names capture only once the pointer actually drags.
+        if (!e.target.closest(".entry[data-team]")) { v.setPointerCapture(e.pointerId); }
     };
     v.onpointermove = function(e) {
+        if (drag && !v.hasPointerCapture(e.pointerId) && Math.hypot(e.clientX - drag.a, e.clientY - drag.b) > 5) {
+            v.setPointerCapture(e.pointerId);
+        }
         if (drag) {
             setTransform({
                 x: drag.x + e.clientX - drag.a,

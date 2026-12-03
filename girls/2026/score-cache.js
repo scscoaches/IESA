@@ -560,7 +560,7 @@
     });
 
     document.addEventListener("click", function (event) {
-        var entry = event.target.closest(".regional > .entry");
+        var entry = event.target.closest(".regional > .entry, .match .entry[data-team]");
         if (!entry) { return; }
         event.stopImmediatePropagation();
         selected = entry.dataset.team || entry.childNodes[0].nodeValue.trim();

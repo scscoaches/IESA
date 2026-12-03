@@ -60,7 +60,8 @@
         // the zoomed page stuck on its left side.
         if (window.visualViewport && window.visualViewport.scale > 1.01) { return; }
         pointers.set(event.pointerId, point(event));
-        viewport.setPointerCapture(event.pointerId);
+        // Capturing now would retarget the tap away from a selectable team name.
+        if (!event.target.closest(".entry[data-team]")) { viewport.setPointerCapture(event.pointerId); }
         startGesture();
         event.preventDefault();
         event.stopImmediatePropagation();
@@ -71,6 +72,9 @@
         pointers.set(event.pointerId, point(event));
         var active = localPoints();
         if (!gesture || !active.length) { return; }
+        if (!viewport.hasPointerCapture(event.pointerId) && Math.hypot(event.clientX - gesture.point.x, event.clientY - gesture.point.y) > 8) {
+            viewport.setPointerCapture(event.pointerId);
+        }
 
         if (gesture.type === "pan" && active.length === 1) {
             var sensitivity = panSensitivity(gesture.transform.scale);
