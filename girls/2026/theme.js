@@ -5,6 +5,8 @@
     // Dark unless the visitor has chosen light with the toggle.
     var dark = localStorage.getItem(key) !== "light";
     var iconBase = document.currentScript.src;
+    var sport = /\/boys\/2026\/theme\.js$/i.test(new URL(iconBase).pathname) ? "boys" : "girls";
+    document.documentElement.classList.add("sport-" + sport);
 
     function applyTheme() {
         document.documentElement.classList.toggle("dark-theme", dark);

@@ -10,6 +10,9 @@ The code here is shared with the boys' site (`..\boys\`): edit it here, then run
 `gbk` pages, the calendar wording, the class eras below) live in `sport.json`.
 The header's `2026\iesa-logo.png` is also sport-specific: its Illinois
 silhouette uses the same color as the corresponding default-page setting.
+Selected score, all-time and ranking controls use that sport color in both
+themes; the default-page setting retains each choice's own color.
+The header grade links stay white, including after they have been visited.
 
 This folder's `index.html` is the home page for the **newest season**
 in `seasons.json` (so each new season appears there with no edits): its title

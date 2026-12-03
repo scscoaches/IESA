@@ -373,7 +373,6 @@
         gradePicker = picker("Grade");
         controls.appendChild(classPicker);
         var gradeControls = element("div", "rankings-grade-controls");
-        gradeControls.appendChild(gradePicker);
         remainingControl = element("div", "updates-window rankings-remaining");
         remainingButton = element("button", "", "Active");
         remainingButton.type = "button";
@@ -384,6 +383,7 @@
         });
         remainingControl.appendChild(remainingButton);
         gradeControls.appendChild(remainingControl);
+        gradeControls.appendChild(gradePicker);
         controls.appendChild(gradeControls);
         dialog.appendChild(controls);
         remainingNote = element("p", "rankings-remaining-note");

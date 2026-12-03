@@ -177,6 +177,39 @@
     border-color: #5560ff;
 }
 
+.sport-girls { --selection-color: #a82061; }
+.sport-boys { --selection-color: #464feb; }
+
+.switcher .grade-switch a:link,
+.switcher .grade-switch a:visited {
+    color: #fff;
+}
+
+.switcher .grade-switch a.active + a {
+    border-left: 0;
+}
+
+.sport-girls .switcher .active,
+.sport-boys .switcher .active,
+.sport-girls .updates-window button.active,
+.sport-boys .updates-window button.active,
+.dark-theme.sport-girls .updates-window button.active,
+.dark-theme.sport-boys .updates-window button.active,
+.sport-girls #all-time-dialog .updates-window button.active,
+.sport-boys #all-time-dialog .updates-window button.active,
+.dark-theme.sport-girls #all-time-dialog .updates-window button.active,
+.dark-theme.sport-boys #all-time-dialog .updates-window button.active,
+.sport-girls #updates-button.has-new,
+.sport-boys #updates-button.has-new,
+.dark-theme.sport-girls #updates-button.has-new,
+.dark-theme.sport-boys #updates-button.has-new,
+.sport-girls .header-menu > #updates-button.in-header-menu.has-new,
+.sport-boys .header-menu > #updates-button.in-header-menu.has-new {
+    color: #fff;
+    background: var(--selection-color);
+    border-color: var(--selection-color);
+}
+
 .dark-theme #updates-button.has-new {
     color: #fff;
     background: #5560ff;
