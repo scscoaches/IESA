@@ -76,6 +76,7 @@ window.iesaTeamLinks = {
     "Hume Shiloh": { nfhs: "https://www.nfhsnetwork.com/schools/shiloh-high-school-hume-il/basketball/girls/middle-school", hudl: "https://fan.hudl.com/usa/il/hume/organization/48101/shilohheritage-high-school" },
     "Illiopolis Sangamon Valley (Co-op)": { nfhs: "https://www.nfhsnetwork.com/schools/sangamon-valley-middle-school-illiopolis-il/basketball/girls/middle-school" },
     "Jacksonville MS": { nfhs: "https://www.nfhsnetwork.com/schools/jacksonville-middle-school-jacksonville-il/basketball/girls/middle-school" },
+    "Kankakee Bishop McNamara": { youtube: "https://www.youtube.com/@bmcsjrhighirish" },
     "Kankakee Grace Christian": { nfhs: "https://www.nfhsnetwork.com/schools/grace-baptist-academy-kankakee-il/basketball/girls/middle-school" },
     "Kewanee Central": { nfhs: "https://www.nfhsnetwork.com/schools/central-junior-high-school-kewanee-il/basketball/girls/middle-school" },
     "Kewanee Wethersfield": { nfhs: "https://www.nfhsnetwork.com/schools/wethersfield-high-school-kewanee-il/basketball/girls/middle-school" },
