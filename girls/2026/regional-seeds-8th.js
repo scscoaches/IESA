@@ -1,5 +1,5 @@
 window.iesaRegionalSeedCache = {
-  "updatedAt": "2026-12-03 01:31",
+  "updatedAt": "2026-12-03 13:23",
   "year": 2026,
   "grade": "8th",
   "regionalBrackets": {

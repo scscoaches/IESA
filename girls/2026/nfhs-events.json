@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-02 08:56",
+  "updatedAt": "2026-12-03 13:23",
   "schools": {
     "abingdonavon-middle-school-avon-il": [
       {
@@ -73,12 +73,6 @@
     ],
     "altamont-high-school-altamont-il": [],
     "alwood-high-school-woodhull-il": [
-      {
-        "key": "game903e5ddac",
-        "url": "https://www.nfhsnetwork.com/events/alwood-high-school-woodhull-il/game903e5ddac",
-        "label": "AlWood",
-        "start": "2026-10-08T21:55:00.000Z"
-      },
       {
         "key": "gam146c23f07e",
         "url": "https://www.nfhsnetwork.com/events/rockridge-high-school-taylor-ridge-il/gam146c23f07e",
@@ -1336,12 +1330,6 @@
     ],
     "illini-bluffs-high-school-glasford-il": [
       {
-        "key": "gam0f458e92b1",
-        "url": "https://www.nfhsnetwork.com/events/illini-bluffs-high-school-glasford-il/gam0f458e92b1",
-        "label": "Away vs. Illini Bluffs",
-        "start": "2026-10-24T15:00:00.000Z"
-      },
-      {
         "key": "gam9fc17b72d1",
         "url": "https://www.nfhsnetwork.com/events/illini-bluffs-high-school-glasford-il/gam9fc17b72d1",
         "label": "Away vs. Illini Bluffs",
@@ -1394,6 +1382,12 @@
         "url": "https://www.nfhsnetwork.com/events/illini-bluffs-high-school-glasford-il/gamf3f5b2b302",
         "label": "2026 IHSA Girls Basketball Regional — Away vs. Illini Bluffs",
         "start": "2026-11-25T23:00:00.000Z"
+      },
+      {
+        "key": "gam307ea60a6c",
+        "url": "https://www.nfhsnetwork.com/events/illini-bluffs-high-school-glasford-il/gam307ea60a6c",
+        "label": "2026 IHSA Girls Basketball Postseason Tournament — Away vs. Illini Bluffs",
+        "start": "2026-12-03T00:00:00.000Z"
       }
     ],
     "illini-central-middle-school-mason-city-il": [
@@ -1417,12 +1411,6 @@
       }
     ],
     "indian-creek-high-school-shabbona-il": [
-      {
-        "key": "gam5ab2e7932e",
-        "url": "https://www.nfhsnetwork.com/events/indian-creek-high-school-shabbona-il/gam5ab2e7932e",
-        "label": "Serena MS vs. Indian Creek",
-        "start": "2026-10-13T21:30:00.000Z"
-      },
       {
         "key": "gam024cd428fd",
         "url": "https://www.nfhsnetwork.com/events/indian-creek-high-school-shabbona-il/gam024cd428fd",
@@ -2164,6 +2152,18 @@
         "url": "https://www.nfhsnetwork.com/events/morrisonville-high-school-morrisonville-il/gam46e423b511",
         "label": "2026 IHSA Girls Basketball Playoffs — Morrisonville",
         "start": "2026-12-01T23:55:00.000Z"
+      },
+      {
+        "key": "gam7e6a7bdd65",
+        "url": "https://www.nfhsnetwork.com/events/morrisonville-high-school-morrisonville-il/gam7e6a7bdd65",
+        "label": "2026 IHSA Girls Basketball Playoffs — Morrisonville",
+        "start": "2026-12-03T23:55:00.000Z"
+      },
+      {
+        "key": "game1e1c2b453",
+        "url": "https://www.nfhsnetwork.com/events/morrisonville-high-school-morrisonville-il/game1e1c2b453",
+        "label": "2026 IHSA Girls Basketball Championship — Morrisonville",
+        "start": "2026-12-04T23:55:00.000Z"
       }
     ],
     "morton-grove-academy-morton-grove-il": [],
