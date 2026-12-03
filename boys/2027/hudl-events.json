@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-02 09:42",
+  "updatedAt": "2026-12-03 14:17",
   "schools": {
     "Arcola": [
       {
@@ -753,28 +753,12 @@
     ],
     "Hume Shiloh": [
       {
-        "key": "RmFuQnJvYWRjYXN0NDYyMjkxNQ==",
-        "url": "https://fan.hudl.com/usa/il/hume/organization/48101/shilohheritage-high-school/team/870997/jr-high-boys-basketball/watch?b=QnJvYWRjYXN0NDYyMjkxNQ%3D%3D",
-        "label": "Hume Shiloh vs. ALAH",
-        "team": "Hume Shiloh",
-        "title": "Jr. High Boy's Basketball vs ALAH",
-        "start": "2026-11-03T23:50:00Z"
-      },
-      {
         "key": "RmFuQnJvYWRjYXN0NDYyMjk0MQ==",
         "url": "https://fan.hudl.com/usa/il/hume/organization/48101/shilohheritage-high-school/team/870997/jr-high-boys-basketball/watch?b=QnJvYWRjYXN0NDYyMjk0MQ%3D%3D",
         "label": "Hume Shiloh vs. St. John's Mattoon",
         "team": "Hume Shiloh",
         "title": "Shiloh High School vs St. John's Mattoon Mens Other Basketball",
         "start": "2026-11-06T23:50:00Z"
-      },
-      {
-        "key": "RmFuQnJvYWRjYXN0NDYyMjk1OA==",
-        "url": "https://fan.hudl.com/usa/il/hume/organization/48101/shilohheritage-high-school/team/870997/jr-high-boys-basketball/watch?b=QnJvYWRjYXN0NDYyMjk1OA%3D%3D",
-        "label": "Hume Shiloh vs. Neoga Junior High",
-        "team": "Hume Shiloh",
-        "title": "Shiloh High School vs Neoga Junior High Mens Other Basketball",
-        "start": "2026-11-09T23:50:00Z"
       },
       {
         "key": "RmFuQnJvYWRjYXN0NDYyMjk3Mg==",
@@ -793,52 +777,12 @@
         "start": "2026-11-19T23:50:00Z"
       },
       {
-        "key": "RmFuQnJvYWRjYXN0NDYyMjk5Ng==",
-        "url": "https://fan.hudl.com/usa/il/hume/organization/48101/shilohheritage-high-school/team/870997/jr-high-boys-basketball/watch?b=QnJvYWRjYXN0NDYyMjk5Ng%3D%3D",
-        "label": "Hume Shiloh vs. Salt Fork Junior High",
-        "team": "Hume Shiloh",
-        "title": "Shiloh High School vs Salt Fork Junior High Mens Other Basketball",
-        "start": "2026-11-20T23:50:00Z"
-      },
-      {
-        "key": "RmFuQnJvYWRjYXN0NDYyMzAxOA==",
-        "url": "https://fan.hudl.com/usa/il/hume/organization/48101/shilohheritage-high-school/team/870997/jr-high-boys-basketball/watch?b=QnJvYWRjYXN0NDYyMzAxOA%3D%3D",
-        "label": "Hume Shiloh vs. Judah Christian Junior High",
-        "team": "Hume Shiloh",
-        "title": "Shiloh High School vs Judah Christian Junior High Mens Other Basketball",
-        "start": "2026-12-04T23:50:00Z"
-      },
-      {
         "key": "RmFuQnJvYWRjYXN0NDYyMzAwMA==",
         "url": "https://fan.hudl.com/usa/il/hume/organization/48101/shilohheritage-high-school/team/870997/jr-high-boys-basketball/watch?b=QnJvYWRjYXN0NDYyMzAwMA%3D%3D",
         "label": "Hume Shiloh vs. Shiloh High School",
         "team": "Hume Shiloh",
         "title": "Arcola High School vs Shiloh High School Mens Other Basketball",
         "start": "2026-12-10T23:55:00Z"
-      },
-      {
-        "key": "RmFuQnJvYWRjYXN0NDYyMzAzNw==",
-        "url": "https://fan.hudl.com/usa/il/hume/organization/48101/shilohheritage-high-school/team/870997/jr-high-boys-basketball/watch?b=QnJvYWRjYXN0NDYyMzAzNw%3D%3D",
-        "label": "Hume Shiloh vs. Tri County Boys",
-        "team": "Hume Shiloh",
-        "title": "Shiloh High School vs Tri County JH Boys  Mens Other Basketball",
-        "start": "2026-12-15T23:50:00Z"
-      },
-      {
-        "key": "RmFuQnJvYWRjYXN0NDYyMzA1NA==",
-        "url": "https://fan.hudl.com/usa/il/hume/organization/48101/shilohheritage-high-school/team/870997/jr-high-boys-basketball/watch?b=QnJvYWRjYXN0NDYyMzA1NA%3D%3D",
-        "label": "Hume Shiloh vs. Villa Grove Boys",
-        "team": "Hume Shiloh",
-        "title": "Shiloh High School vs Villa Grove JH Boys Mens Other Basketball",
-        "start": "2026-12-17T23:50:00Z"
-      },
-      {
-        "key": "RmFuQnJvYWRjYXN0NDYyMzA4Mg==",
-        "url": "https://fan.hudl.com/usa/il/hume/organization/48101/shilohheritage-high-school/team/870997/jr-high-boys-basketball/watch?b=QnJvYWRjYXN0NDYyMzA4Mg%3D%3D",
-        "label": "Hume Shiloh vs. Holy Cross Boys",
-        "team": "Hume Shiloh",
-        "title": "Shiloh High School vs Holy Cross JH Boys Mens Other Basketball",
-        "start": "2027-01-06T23:50:00Z"
       }
     ],
     "Kansas (Co-op)": [
@@ -1465,6 +1409,22 @@
         "team": "Riverton",
         "title": "Riverton vs Athens 8th Grade Boys Basketball",
         "start": "2026-11-20T01:00:00Z"
+      },
+      {
+        "key": "RmFuQnJvYWRjYXN0NDk4NjQ1Mg==",
+        "url": "https://fan.hudl.com/usa/il/riverton/organization/17915/riverton-high-school/team/565034/boys-7th-grade-basketball/watch?b=QnJvYWRjYXN0NDk4NjQ1Mg%3D%3D",
+        "label": "Riverton vs. Christ the King 7th Grade",
+        "team": "Riverton",
+        "title": "Riverton vs Christ the King 7th Grade Boys Basketball",
+        "start": "2026-12-02T23:55:00Z"
+      },
+      {
+        "key": "RmFuQnJvYWRjYXN0NDk4NjUwMw==",
+        "url": "https://fan.hudl.com/usa/il/riverton/organization/17915/riverton-high-school/team/565033/boys-varsity-basketball/watch?b=QnJvYWRjYXN0NDk4NjUwMw%3D%3D",
+        "label": "Riverton vs. Christ the King 8th Grade",
+        "team": "Riverton",
+        "title": "Riverton vs Christ the King 8th Grade Boys Basketball",
+        "start": "2026-12-03T00:50:00Z"
       }
     ],
     "Sherrard JHS": [

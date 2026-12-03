@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-02 09:41",
+  "updatedAt": "2026-12-03 14:17",
   "schools": {
     "abingdon-high-school-abingdon-il": [
       {
@@ -7,6 +7,12 @@
         "url": "https://www.nfhsnetwork.com/events/alwood-high-school-woodhull-il/gamcc8dce115a",
         "label": "Abingdon-Avon vs. AlWood",
         "start": "2026-11-19T22:55:00.000Z"
+      },
+      {
+        "key": "game554c6820a",
+        "url": "https://www.nfhsnetwork.com/events/spoon-river-valley-high-school-coop-w-cuba-london-mills-il/game554c6820a",
+        "label": "Abingdon-Avon vs. SRV",
+        "start": "2026-12-17T00:00:00.000Z"
       }
     ],
     "ac-central-high-school-ashland-il": [
@@ -598,12 +604,6 @@
         "url": "https://www.nfhsnetwork.com/events/franklin-high-school-franklin-il/gamdc0aeba696",
         "label": "Carlinville Middle School vs. Franklin",
         "start": "2027-01-15T00:00:00.000Z"
-      },
-      {
-        "key": "gam4983368bdc",
-        "url": "https://www.nfhsnetwork.com/events/auburn-high-school-auburn-auburn-il/gam4983368bdc",
-        "label": "Carlinville Middle School vs. Auburn Junior High School",
-        "start": "2027-01-19T23:55:00.000Z"
       }
     ],
     "carroll-catholic-school-lincoln-il": [
@@ -868,7 +868,7 @@
         "key": "gamc9b967a59f",
         "url": "https://www.nfhsnetwork.com/events/cissna-park-high-school-cissna-park-il/gamc9b967a59f",
         "label": "Cissna Park",
-        "start": "2026-12-02T23:00:00.000Z"
+        "start": "2026-12-02T22:55:00.000Z"
       },
       {
         "key": "gam0465720079",
@@ -2134,6 +2134,12 @@
         "start": "2026-11-24T23:15:00.000Z"
       },
       {
+        "key": "gam1b231979a0",
+        "url": "https://www.nfhsnetwork.com/events/midwest-central-middle-school-green-valley-il/gam1b231979a0",
+        "label": "MCMS",
+        "start": "2026-12-05T14:00:00.000Z"
+      },
+      {
         "key": "gam321a3ea176",
         "url": "https://www.nfhsnetwork.com/events/midwest-central-middle-school-green-valley-il/gam321a3ea176",
         "label": "MCMS",
@@ -2577,14 +2583,7 @@
         "start": "2026-11-23T23:55:00.000Z"
       }
     ],
-    "new-berlin-junior-high-school-new-berlin-il": [
-      {
-        "key": "gamc41f9b9004",
-        "url": "https://www.nfhsnetwork.com/events/auburn-high-school-auburn-auburn-il/gamc41f9b9004",
-        "label": "New Berlin Junior High School vs. Auburn Junior High School",
-        "start": "2027-01-14T23:55:00.000Z"
-      }
-    ],
+    "new-berlin-junior-high-school-new-berlin-il": [],
     "next-generation-school-champaign-il": [
       {
         "key": "gam53047e46fa",
@@ -2623,12 +2622,6 @@
         "start": "2026-11-03T23:55:00.000Z"
       },
       {
-        "key": "gam018c44a0ab",
-        "url": "https://www.nfhsnetwork.com/events/north-greene-high-school-white-hall-il/gam018c44a0ab",
-        "label": "Away vs. North Greene",
-        "start": "2026-11-06T00:00:00.000Z"
-      },
-      {
         "key": "gam5d8c6b8c3c",
         "url": "https://www.nfhsnetwork.com/events/north-greene-high-school-white-hall-il/gam5d8c6b8c3c",
         "label": "Away vs. North Greene",
@@ -2639,18 +2632,6 @@
         "url": "https://www.nfhsnetwork.com/events/triopia-high-school-coop-w-meredosiachamb-concord-il/gambdc5c7af57",
         "label": "North Greene vs. Triopia",
         "start": "2026-11-20T00:00:00.000Z"
-      },
-      {
-        "key": "gam4d14adffce",
-        "url": "https://www.nfhsnetwork.com/events/north-greene-high-school-white-hall-il/gam4d14adffce",
-        "label": "Away vs. North Greene",
-        "start": "2026-12-02T23:30:00.000Z"
-      },
-      {
-        "key": "game681a221ed",
-        "url": "https://www.nfhsnetwork.com/events/north-greene-high-school-white-hall-il/game681a221ed",
-        "label": "Away vs. North Greene",
-        "start": "2026-12-05T00:00:00.000Z"
       },
       {
         "key": "gam3158237e58",
@@ -2699,6 +2680,18 @@
         "url": "https://www.nfhsnetwork.com/events/north-greene-high-school-white-hall-il/gam5507fd8029",
         "label": "Away vs. North Greene",
         "start": "2027-02-27T00:00:00.000Z"
+      },
+      {
+        "key": "game5990bdf4c",
+        "url": "https://www.nfhsnetwork.com/events/north-greene-high-school-white-hall-il/game5990bdf4c",
+        "label": "Away vs. North Greene",
+        "start": "2027-03-02T00:00:00.000Z"
+      },
+      {
+        "key": "gam6f1d8bc4b7",
+        "url": "https://www.nfhsnetwork.com/events/north-greene-high-school-white-hall-il/gam6f1d8bc4b7",
+        "label": "Away vs. North Greene",
+        "start": "2027-03-03T00:00:00.000Z"
       }
     ],
     "north-mac-middle-school-girard-il": [
@@ -2737,12 +2730,6 @@
         "url": "https://www.nfhsnetwork.com/events/auburn-high-school-auburn-auburn-il/gam43aa40d777",
         "label": "North Mac Middle School vs. Auburn",
         "start": "2026-11-19T23:55:00.000Z"
-      },
-      {
-        "key": "gamf21f5bbc92",
-        "url": "https://www.nfhsnetwork.com/events/auburn-high-school-auburn-auburn-il/gamf21f5bbc92",
-        "label": "North Mac Middle School vs. Auburn",
-        "start": "2027-02-04T23:55:00.000Z"
       }
     ],
     "notre-dame-de-la-salette-georgetown-il": [
@@ -2943,14 +2930,7 @@
         "start": "2027-01-11T23:55:00.000Z"
       }
     ],
-    "pleasant-plains-middle-school-pleasant-plains-il": [
-      {
-        "key": "gamfad940894a",
-        "url": "https://www.nfhsnetwork.com/events/auburn-high-school-auburn-auburn-il/gamfad940894a",
-        "label": "Pleasant Plains Middle School vs. Auburn Junior High School",
-        "start": "2027-02-23T23:55:00.000Z"
-      }
-    ],
+    "pleasant-plains-middle-school-pleasant-plains-il": [],
     "porta-high-school-petersburg-il": [
       {
         "key": "gam0070db28b9",
@@ -3343,7 +3323,32 @@
       }
     ],
     "sparland-midland-middle-school-sparland-il": [],
-    "spoon-river-valley-high-school-coop-w-cuba-london-mills-il": [],
+    "spoon-river-valley-high-school-coop-w-cuba-london-mills-il": [
+      {
+        "key": "game554c6820a",
+        "url": "https://www.nfhsnetwork.com/events/spoon-river-valley-high-school-coop-w-cuba-london-mills-il/game554c6820a",
+        "label": "Abingdon-Avon vs. SRV",
+        "start": "2026-12-17T00:00:00.000Z"
+      },
+      {
+        "key": "gam750e1fe3e7",
+        "url": "https://www.nfhsnetwork.com/events/spoon-river-valley-high-school-coop-w-cuba-london-mills-il/gam750e1fe3e7",
+        "label": "Farmington Central Junior High School vs. SRV",
+        "start": "2027-01-12T00:00:00.000Z"
+      },
+      {
+        "key": "gam6d4efea9e9",
+        "url": "https://www.nfhsnetwork.com/events/spoon-river-valley-high-school-coop-w-cuba-london-mills-il/gam6d4efea9e9",
+        "label": "Away vs. SRV",
+        "start": "2027-01-15T00:00:00.000Z"
+      },
+      {
+        "key": "gamd4038c166d",
+        "url": "https://www.nfhsnetwork.com/events/spoon-river-valley-high-school-coop-w-cuba-london-mills-il/gamd4038c166d",
+        "label": "Ingersoll Middle School vs. SRV",
+        "start": "2027-02-26T00:00:00.000Z"
+      }
+    ],
     "springfield-franklin-middle-school-springfield-il": [
       {
         "key": "gam71ede5a72d",
@@ -3590,14 +3595,7 @@
         "start": "2026-11-23T23:55:00.000Z"
       }
     ],
-    "taylorville-junior-high-school-taylorville-il": [
-      {
-        "key": "gam9c4e85d582",
-        "url": "https://www.nfhsnetwork.com/events/auburn-high-school-auburn-auburn-il/gam9c4e85d582",
-        "label": "Taylorville Junior High School vs. Auburn",
-        "start": "2027-01-21T23:55:00.000Z"
-      }
-    ],
+    "taylorville-junior-high-school-taylorville-il": [],
     "teutopolis-junior-high-teutopolis-il": [
       {
         "key": "gam309e226007",
@@ -4152,6 +4150,18 @@
         "url": "https://www.nfhsnetwork.com/events/williamsville-high-school-williamsville-il/gamdf84f7bee0",
         "label": "8th Grade Boys Basketball — Maroa-Forsyth MS vs. Williamsville Junior High",
         "start": "2026-12-17T01:15:00.000Z"
+      },
+      {
+        "key": "gam3bda095d6b",
+        "url": "https://www.nfhsnetwork.com/events/williamsville-high-school-williamsville-il/gam3bda095d6b",
+        "label": "7th Grade Boys Basketball — Rochester Junior High vs Williamsville Junior High",
+        "start": "2026-12-17T23:45:00.000Z"
+      },
+      {
+        "key": "gam71c5ef19dd",
+        "url": "https://www.nfhsnetwork.com/events/williamsville-high-school-williamsville-il/gam71c5ef19dd",
+        "label": "8th Grade Boys Basketball — Rochester Junior High vs Williamsville Junior High",
+        "start": "2026-12-18T01:15:00.000Z"
       }
     ],
     "williamsville-junior-high-school-williamsville-il": [],
