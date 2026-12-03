@@ -1,6 +1,9 @@
 param(
     [string]$SitePath = $PSScriptRoot,
-    [datetime]$SeasonStart = [datetime]::new(2026, 8, 1)
+    [datetime]$SeasonStart = [datetime]::new(2026, 8, 1),
+    # Lower-case team names (no "(Co-op)") whose postseason is over: their pages are not
+    # requested again and their last capture is kept.
+    [string[]]$FinishedTeams = @()
 )
 
 # Collects each linked school's NFHS Network middle-school basketball game pages (for
@@ -17,6 +20,16 @@ $links = Get-Content -Raw -LiteralPath (Join-Path $PSScriptRoot "team-links.js")
 $slugs = @([regex]::Matches($links, '"https://www\.nfhsnetwork\.com/schools/([^/"]+)') |
     ForEach-Object { $_.Groups[1].Value } | Sort-Object -Unique)
 
+# A slug is finished only when every team linked to it is.
+$teamsBySlug = @{}
+foreach ($entry in [regex]::Matches($links, '"([^"]+)":\s*\{([^}]*)\}')) {
+    $teamKey = (($entry.Groups[1].Value -replace '(?i)\s+\(Co-?op\)$', '') -replace '\s+', ' ').Trim().ToLowerInvariant()
+    foreach ($found in [regex]::Matches($entry.Groups[2].Value, 'nfhsnetwork\.com/schools/([^/"]+)')) {
+        if (!$teamsBySlug.ContainsKey($found.Groups[1].Value)) { $teamsBySlug[$found.Groups[1].Value] = @() }
+        $teamsBySlug[$found.Groups[1].Value] += $teamKey
+    }
+}
+
 $previous = @{}
 if (Test-Path -LiteralPath $outputPath) {
     try {
@@ -29,6 +42,11 @@ if (Test-Path -LiteralPath $outputPath) {
 
 $schools = [ordered]@{}
 foreach ($slug in $slugs) {
+    if ($previous.ContainsKey($slug) -and $teamsBySlug.ContainsKey($slug) -and
+        !@($teamsBySlug[$slug] | Where-Object { $_ -notin $FinishedTeams }).Count) {
+        $schools[$slug] = $previous[$slug]
+        continue
+    }
     $url = "https://www.nfhsnetwork.com/schools/$slug/basketball/$gender/middle-school"
     try {
         $html = (Invoke-WebRequest -UseBasicParsing $url -TimeoutSec 30).Content

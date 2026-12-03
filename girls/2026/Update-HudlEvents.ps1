@@ -1,6 +1,9 @@
 param(
     [string]$SitePath = $PSScriptRoot,
-    [datetime]$SeasonStart = [datetime]::new(2026, 8, 1)
+    [datetime]$SeasonStart = [datetime]::new(2026, 8, 1),
+    # Lower-case team names (no "(Co-op)") whose postseason is over: their broadcasts are
+    # not requested again and their last capture is kept.
+    [string[]]$FinishedTeams = @()
 )
 
 # Collects each linked school's Hudl junior-high basketball broadcasts (for this
@@ -55,6 +58,11 @@ function Get-Opponent([string]$title) {
 
 $schools = [ordered]@{}
 foreach ($team in $teams) {
+    $teamKey = (($team.name -replace '(?i)\s+\(Co-?op\)$', '') -replace '\s+', ' ').Trim().ToLowerInvariant()
+    if ($previous.ContainsKey($team.name) -and $teamKey -in $FinishedTeams) {
+        $schools[$team.name] = $previous[$team.name]
+        continue
+    }
     $graphId = [Convert]::ToBase64String([Text.Encoding]::UTF8.GetBytes("School$($team.schoolId)"))
     $ownName = $team.name -replace '\s*\(Co-?op\)$', ''
     try {

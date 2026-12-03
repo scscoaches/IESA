@@ -58,15 +58,20 @@ if ($liveSeason.PSObject.Properties["gamesFrom"] -and $liveSeason.gamesFrom -and
 
 # NFHS and Hudl watch links are a convenience beside the scores and must never fail a refresh.
 function Update-StreamLinks {
+    # Schools whose postseason is over keep their last captured broadcasts.
+    $finished = @()
+    if (Get-Command Get-FinishedTeamKeys -ErrorAction SilentlyContinue) {
+        try { $finished = @(Get-FinishedTeamKeys) } catch { Write-Warning "Could not work out finished schools: $($_.Exception.Message)" }
+    }
     # The season starts in the calendar year before the boys' tournament year (yearOffset).
     $seasonStart = [datetime]::new($SeasonYear - [int]$IesaSport.yearOffset, 8, 1)
     try {
-        & (Join-Path $PSScriptRoot "Update-NfhsEvents.ps1") -SitePath $SitePath -SeasonStart $seasonStart
+        & (Join-Path $PSScriptRoot "Update-NfhsEvents.ps1") -SitePath $SitePath -SeasonStart $seasonStart -FinishedTeams $finished
     } catch {
         Write-Warning "NFHS game refresh failed: $($_.Exception.Message)"
     }
     try {
-        & (Join-Path $PSScriptRoot "Update-HudlEvents.ps1") -SitePath $SitePath -SeasonStart $seasonStart
+        & (Join-Path $PSScriptRoot "Update-HudlEvents.ps1") -SitePath $SitePath -SeasonStart $seasonStart -FinishedTeams $finished
     } catch {
         Write-Warning "Hudl game refresh failed: $($_.Exception.Message)"
     }
@@ -328,6 +333,28 @@ function Write-TournamentsComplete {
 if (!@($liveClasses | Where-Object { $_.OpenGrades.Count }).Count) {
     Write-TournamentsComplete
     return
+}
+
+# Schools eliminated in every grade roster they appear in (see Get-EliminatedTeams).
+# A school missing from every roster is not listed, so it is still refreshed.
+function Get-FinishedTeamKeys {
+    $saved = $ClassPath
+    $seen = @{}
+    $active = @{}
+    try {
+        foreach ($liveClass in $liveClasses) {
+            $script:ClassPath = $liveClass.Path
+            foreach ($grade in "7th", "8th") {
+                $out = Get-EliminatedTeams $grade
+                foreach ($team in Get-Teams $grade) {
+                    $key = Get-TeamKey $team
+                    $seen[$key] = $true
+                    if (!$out.ContainsKey($key)) { $active[$key] = $true }
+                }
+            }
+        }
+    } finally { $script:ClassPath = $saved }
+    @($seen.Keys | Where-Object { !$active.ContainsKey($_) })
 }
 $refreshedClasses = @()
 # Seeds and postseason results are checked for every class on every run (about
