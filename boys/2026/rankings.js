@@ -32,7 +32,7 @@
         { id: "quality", label: "QW", title: "Quality wins: wins over teams above .500", sort: [["qualityWins", true], ["pct", true]] },
         { id: "regional", label: "Reg.", title: "Regional", sort: [["regional", false], ["pct", true], ["wins", true]] }
     ];
-    var state = { className: null, grade: data.grade, sort: "power", reversed: false };
+    var state = { className: null, grade: data.grade, sort: "power", reversed: false, remaining: true };
 
     function element(tag, className, text) {
         var node = document.createElement(tag);
@@ -170,7 +170,66 @@
     function average(value) { return value === null ? "\u2014" : value.toFixed(1); }
     function margin(value) { return value === null ? "\u2014" : (value > 0 ? "+" : "") + value.toFixed(1); }
 
-    var dialog, classPicker, gradePicker, table, scroll, body, headers = {};
+    var dialog, classPicker, gradePicker, remainingControl, remainingButton, remainingNote, table, scroll, body, headers = {};
+
+    // Exclude only teams with published tournament losses. A semifinal loser
+    // still plays for third place, so it remains until that game is decided.
+    function tournamentStatus(seedCache, bracketCache) {
+        var eliminated = new Set();
+        var conflictingRegionals = new Set();
+        function same(a, b) { return a && b && team.key(a) === team.key(b); }
+        function decided(game) {
+            if (!game || !Array.isArray(game.teams) || game.teams.length !== 2 ||
+                !game.teams[0] || !game.teams[1] || same(game.teams[0], game.teams[1]) ||
+                !Array.isArray(game.scores) || game.scores.length !== 2 ||
+                !game.scores.every(function (score) { return Number.isInteger(score) && score >= 0; }) ||
+                game.scores[0] === game.scores[1]) { return false; }
+            var winnerIndex = game.scores[0] > game.scores[1] ? 0 : 1;
+            return same(game.winner, game.teams[winnerIndex]);
+        }
+        function addLoser(winner, loser) {
+            if (winner && loser && !same(winner, loser)) { eliminated.add(team.key(loser)); }
+        }
+        var regionals = bracketCache.regionals || {};
+        Object.keys(seedCache.regionalBrackets || {}).forEach(function (id) {
+            var bracket = seedCache.regionalBrackets[id], qualifier = regionals[id];
+            var final = bracket.rounds && bracket.rounds[2] && bracket.rounds[2][0];
+            var finalWinner = decided(final) ? final.winner : null;
+            var qualified = qualifier && qualifier.winner && (qualifier.loser || qualifier.qualifierOnly) ? qualifier.winner : null;
+            if (finalWinner && qualified && !same(finalWinner, qualified)) {
+                console.error("Conflicting regional winners in rankings for Regional " + id);
+                conflictingRegionals.add(id);
+                return;
+            }
+            (bracket.rounds || []).forEach(function (round) {
+                (round || []).forEach(function (game) {
+                    if (decided(game)) {
+                        addLoser(game.winner, game.teams[same(game.winner, game.teams[0]) ? 1 : 0]);
+                    }
+                });
+            });
+            var winner = finalWinner || qualified;
+            var seeds = bracket.seeds || [];
+            if (winner && seeds.filter(function (seed) { return same(seed.team, winner); }).length === 1) {
+                seeds.forEach(function (seed) { if (!same(seed.team, winner)) { addLoser(winner, seed.team); } });
+            }
+        });
+        [regionals, bracketCache.sectionals || {}].forEach(function (games) {
+            Object.keys(games).forEach(function (id) {
+                if (games === regionals && conflictingRegionals.has(id)) { return; }
+                addLoser(games[id].winner, games[id].loser);
+            });
+        });
+        var games = bracketCache.games || {};
+        ["1", "2", "3", "4"].forEach(function (id) {
+            var game = games[id];
+            if (decided(game)) { addLoser(game.winner, game.teams[same(game.winner, game.teams[0]) ? 1 : 0]); }
+        });
+        if (decided(games["7"])) {
+            games["7"].teams.forEach(function (name) { eliminated.add(team.key(name)); });
+        }
+        return { eliminated: eliminated, complete: decided(games["8"]) };
+    }
 
     function picker(label) {
         var group = element("div", "updates-window");
@@ -231,16 +290,37 @@
         message("Loading rankings\u2026");
         Promise.all([
             json(root + "scores-" + state.grade + ".json"),
-            json(root + "strength-" + state.grade + ".json").catch(function () { return null; })
+            json(root + "strength-" + state.grade + ".json").catch(function () { return null; }),
+            Promise.all([
+                json(root + "regional-seeds-" + state.grade + ".json"),
+                json(root + "bracket-" + state.grade + ".json")
+            ]).catch(function (error) {
+                console.error("Unable to load tournament results for rankings:", error);
+                return null;
+            })
         ]).then(function (results) {
             if (current !== request) { return; }
             var list = sorted(rows(results[0], results[1]));
+            var tournament = results[2];
+            var valid = tournament && tournament.every(function (cache) {
+                return cache.year === year && cache.grade === state.grade;
+            });
+            var status = valid ? tournamentStatus(tournament[0], tournament[1]) : null;
+            remainingControl.hidden = !!(status && status.complete);
+            remainingButton.classList.toggle("active", state.remaining);
+            remainingButton.setAttribute("aria-pressed", String(state.remaining));
+            var filtering = state.remaining && !(status && status.complete);
+            remainingNote.textContent = filtering && !status ? "Tournament results are unavailable; all teams are shown." :
+                filtering ? "Only confirmed tournament eliminations are excluded." : "";
             if (!list.length) { message("No records are available yet."); return; }
             var rank = 0, previous = null, mine = null;
+            var shown = 0;
             body.replaceChildren();
             list.forEach(function (entry, index) {
                 var key = rankKey(entry);
                 if (key !== previous) { rank = index + 1; previous = key; }
+                if (filtering && status && status.eliminated.has(team.key(entry.team))) { return; }
+                shown++;
                 var row = element("tr");
                 if (team.matches(entry.team)) { row.className = "my-team-row"; mine = mine || row; }
                 [String(rank), entry.team, average(entry.power), entry.wins + "-" + entry.losses, decimal(entry.pct),
@@ -252,6 +332,7 @@
                     .forEach(function (text) { row.appendChild(element("td", "", text)); });
                 body.appendChild(row);
             });
+            if (!shown) { message("No remaining teams are available."); }
             // The team's row is sticky: pinned to the bottom while it is below the
             // visible rows and under the header once scrolled past. The header can
             // grow after this (web fonts, wrapping), so keep its exact height in step;
@@ -291,8 +372,23 @@
         classPicker = picker("Class");
         gradePicker = picker("Grade");
         controls.appendChild(classPicker);
-        controls.appendChild(gradePicker);
+        var gradeControls = element("div", "rankings-grade-controls");
+        gradeControls.appendChild(gradePicker);
+        remainingControl = element("div", "updates-window rankings-remaining");
+        remainingButton = element("button", "", "Active");
+        remainingButton.type = "button";
+        remainingButton.setAttribute("aria-label", "Show active tournament teams");
+        remainingButton.addEventListener("click", function () {
+            state.remaining = !state.remaining;
+            render();
+        });
+        remainingControl.appendChild(remainingButton);
+        gradeControls.appendChild(remainingControl);
+        controls.appendChild(gradeControls);
         dialog.appendChild(controls);
+        remainingNote = element("p", "rankings-remaining-note");
+        remainingNote.setAttribute("role", "status");
+        dialog.appendChild(remainingNote);
         scroll = element("div", "rankings-scroll");
         table = element("table");
         table.id = "rankings-table";

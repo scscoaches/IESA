@@ -8,6 +8,8 @@ pick a sport, and the old root addresses redirect here (see `..\README.md`).
 The code here is shared with the boys' site (`..\boys\`): edit it here, then run
 `..\Sync-IesaSharedCode.ps1` to copy it there. Girls-specific settings (IESA's
 `gbk` pages, the calendar wording, the class eras below) live in `sport.json`.
+The header's `2026\iesa-logo.png` is also sport-specific: its Illinois
+silhouette uses the same color as the corresponding default-page setting.
 
 This folder's `index.html` is the home page for the **newest season**
 in `seasons.json` (so each new season appears there with no edits): its title
@@ -590,7 +592,12 @@ unbeaten one. Every column header sorts (best first, click
 again to reverse), tied rows share a rank, and the visitor's team is
 highlighted and kept in sight: its row is pinned to the bottom of the table
 while it is below the visible rows and under the header once scrolled past.
-Only the table scrolls.
+Only the table scrolls. The **Active** button is on by default and excludes
+confirmed tournament eliminations using the class and grade's published
+regional seeds and bracket caches, without changing their overall rankings.
+Unconfirmed results remain visible; semifinal losers stay until their third
+place game is decided. The button disappears when the championship is
+decided, and a missing tournament cache leaves all teams visible with a notice.
 
 Regional rosters are fixed in each grade's `data.js` and are **not** updated
 automatically when a school withdraws. Every run of `Update-IesaScores.ps1`

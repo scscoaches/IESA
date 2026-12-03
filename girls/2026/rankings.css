@@ -50,9 +50,30 @@
     margin: 0;
 }
 
-/* Class on the left, grade (7th / 8th) on the right. */
-.rankings-controls .updates-window:last-child {
+/* Class on the left, grade and tournament filter on the right. */
+.rankings-grade-controls {
+    display: flex;
+    align-items: center;
+    gap: 6px;
     margin-left: auto;
+}
+
+.rankings-controls .rankings-remaining[hidden] {
+    display: none;
+}
+
+.rankings-remaining-note {
+    margin: 0 0 8px;
+    color: #68718a;
+    font-size: 11px;
+}
+
+.rankings-remaining-note:empty {
+    display: none;
+}
+
+.dark-theme .rankings-remaining-note {
+    color: #c3cde1;
 }
 
 #rankings-table {

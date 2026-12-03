@@ -13,7 +13,8 @@
     scripts, styles and icons in <sport>\2026\. Not shared (each sport's own):
     sport.json, seasons.json, live-season.json, placements.json, teams.json,
     site-version.json, index.html, 2026\index.html, 2026\manifest.json,
-    2026\team-links.js, every season folder's data and caches, and README.md.
+    2026\team-links.js, 2026\iesa-logo.png, every season folder's data and
+    caches, and README.md.
 
 .PARAMETER Check
     Only report differences; exit 1 if any shared file differs or is missing.
@@ -33,7 +34,7 @@ function Get-IesaSharedFiles([string]$root) {
         'archive-grade-template.html', 'archive-season-template.html', 'archive-state-template.html',
         'live-grade-template.html')
     # Season data in 2026\ (the girls' live Class 2A caches) and per-sport files stay put.
-    $dataPattern = '^(bracket|regional-seeds|scores|strength)-(7th|8th)\.(js|json)$|^(team-links\.js|index\.html|manifest\.json|data\.json|nfhs-events\.json|hudl-events\.json|iesa-pause\.json)$'
+    $dataPattern = '^(bracket|regional-seeds|scores|strength)-(7th|8th)\.(js|json)$|^(team-links\.js|iesa-logo\.png|index\.html|manifest\.json|data\.json|nfhs-events\.json|hudl-events\.json|iesa-pause\.json)$'
     $assets = @(Get-ChildItem -File -LiteralPath (Join-Path $root '2026') |
         Where-Object { $_.Extension -in '.js', '.css', '.svg', '.png', '.ps1', '.ashx' -and $_.Name -notmatch $dataPattern } |
         ForEach-Object { "2026\$($_.Name)" })
