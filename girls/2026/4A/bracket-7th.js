@@ -1,24 +1,24 @@
 window.iesaBracketCache = {
-  "updatedAt": "2026-12-03 13:24",
+  "updatedAt": "2026-12-03 17:37",
   "year": 2026,
   "grade": "7th",
   "regionals": {
-    "4": {
-      "winner": "Downers Grove O'Neill",
-      "loser": "Downers Grove Herrick",
-      "score": "31-22",
+    "10": {
+      "winner": "Mahomet-Seymour",
+      "loser": "Danville North Ridge",
+      "score": "50-25",
       "sourceUrl": "https://www.iesa.org/activities/gbk/qualifiers_Sectional.asp?Year=2026&Class=7-4A"
     },
-    "9": {
-      "winner": "Minooka",
-      "loser": "Coal City",
-      "score": "28-14",
+    "8": {
+      "winner": "New Lenox Martino",
+      "loser": "New Lenox Liberty",
+      "score": "25-19",
       "sourceUrl": "https://www.iesa.org/activities/gbk/qualifiers_Sectional.asp?Year=2026&Class=7-4A"
     },
-    "7": {
-      "winner": "Bolingbrook Jane Addams",
-      "loser": "Shorewood Troy",
-      "score": "35-9",
+    "13": {
+      "winner": "Chatham Glenwood",
+      "loser": "Mattoon",
+      "score": "29-24",
       "sourceUrl": "https://www.iesa.org/activities/gbk/qualifiers_Sectional.asp?Year=2026&Class=7-4A"
     },
     "1": {
@@ -27,22 +27,28 @@ window.iesaBracketCache = {
       "score": "22-20",
       "sourceUrl": "https://www.iesa.org/activities/gbk/qualifiers_Sectional.asp?Year=2026&Class=7-4A"
     },
+    "2": {
+      "winner": "Rockford Eisenhower",
+      "loser": "Ottawa Shepherd",
+      "score": "14-13",
+      "sourceUrl": "https://www.iesa.org/activities/gbk/qualifiers_Sectional.asp?Year=2026&Class=7-4A"
+    },
     "3": {
       "winner": "Evanston Chute",
       "loser": "Bellwood Roosevelt",
       "score": "37-12",
       "sourceUrl": "https://www.iesa.org/activities/gbk/qualifiers_Sectional.asp?Year=2026&Class=7-4A"
     },
-    "12": {
-      "winner": "East Peoria Central",
-      "loser": "Galesburg JHS",
-      "score": "33-32",
+    "11": {
+      "winner": "Normal Kingsley",
+      "loser": "Washington Central",
+      "score": "26-21",
       "sourceUrl": "https://www.iesa.org/activities/gbk/qualifiers_Sectional.asp?Year=2026&Class=7-4A"
     },
-    "16": {
-      "winner": "Mascoutah",
-      "loser": "East St. Louis Clark (Co-op)",
-      "score": "48-11",
+    "4": {
+      "winner": "Downers Grove O'Neill",
+      "loser": "Downers Grove Herrick",
+      "score": "31-22",
       "sourceUrl": "https://www.iesa.org/activities/gbk/qualifiers_Sectional.asp?Year=2026&Class=7-4A"
     },
     "5": {
@@ -51,16 +57,22 @@ window.iesaBracketCache = {
       "score": "33-29",
       "sourceUrl": "https://www.iesa.org/activities/gbk/qualifiers_Sectional.asp?Year=2026&Class=7-4A"
     },
+    "16": {
+      "winner": "Mascoutah",
+      "loser": "East St. Louis Clark (Co-op)",
+      "score": "48-11",
+      "sourceUrl": "https://www.iesa.org/activities/gbk/qualifiers_Sectional.asp?Year=2026&Class=7-4A"
+    },
+    "9": {
+      "winner": "Minooka",
+      "loser": "Coal City",
+      "score": "28-14",
+      "sourceUrl": "https://www.iesa.org/activities/gbk/qualifiers_Sectional.asp?Year=2026&Class=7-4A"
+    },
     "15": {
       "winner": "Edwardsville Liberty",
       "loser": "Edwardsville Lincoln",
       "score": "39-36",
-      "sourceUrl": "https://www.iesa.org/activities/gbk/qualifiers_Sectional.asp?Year=2026&Class=7-4A"
-    },
-    "8": {
-      "winner": "New Lenox Martino",
-      "loser": "New Lenox Liberty",
-      "score": "25-19",
       "sourceUrl": "https://www.iesa.org/activities/gbk/qualifiers_Sectional.asp?Year=2026&Class=7-4A"
     },
     "6": {
@@ -75,45 +87,33 @@ window.iesaBracketCache = {
       "score": "32-24",
       "sourceUrl": "https://www.iesa.org/activities/gbk/qualifiers_Sectional.asp?Year=2026&Class=7-4A"
     },
-    "13": {
-      "winner": "Chatham Glenwood",
-      "loser": "Mattoon",
-      "score": "29-24",
+    "12": {
+      "winner": "East Peoria Central",
+      "loser": "Galesburg JHS",
+      "score": "33-32",
       "sourceUrl": "https://www.iesa.org/activities/gbk/qualifiers_Sectional.asp?Year=2026&Class=7-4A"
     },
-    "10": {
-      "winner": "Mahomet-Seymour",
-      "loser": "Danville North Ridge",
-      "score": "50-25",
-      "sourceUrl": "https://www.iesa.org/activities/gbk/qualifiers_Sectional.asp?Year=2026&Class=7-4A"
-    },
-    "2": {
-      "winner": "Rockford Eisenhower",
-      "loser": "Ottawa Shepherd",
-      "score": "14-13",
-      "sourceUrl": "https://www.iesa.org/activities/gbk/qualifiers_Sectional.asp?Year=2026&Class=7-4A"
-    },
-    "11": {
-      "winner": "Normal Kingsley",
-      "loser": "Washington Central",
-      "score": "26-21",
+    "7": {
+      "winner": "Bolingbrook Jane Addams",
+      "loser": "Shorewood Troy",
+      "score": "35-9",
       "sourceUrl": "https://www.iesa.org/activities/gbk/qualifiers_Sectional.asp?Year=2026&Class=7-4A"
     }
   },
   "sectionalPairingRecords": {
-    "4": {
-      "team": "Downers Grove O'Neill",
-      "record": "12-0",
+    "10": {
+      "team": "Mahomet-Seymour",
+      "record": "21-3",
       "sourceUrl": "https://www.iesa.org/activities/gbk/qualifiers_Sectional.asp?Year=2026&Class=7-4A"
     },
-    "9": {
-      "team": "Minooka",
-      "record": "17-3",
+    "8": {
+      "team": "New Lenox Martino",
+      "record": "9-8",
       "sourceUrl": "https://www.iesa.org/activities/gbk/qualifiers_Sectional.asp?Year=2026&Class=7-4A"
     },
-    "7": {
-      "team": "Bolingbrook Jane Addams",
-      "record": "15-0",
+    "13": {
+      "team": "Chatham Glenwood",
+      "record": "14-7",
       "sourceUrl": "https://www.iesa.org/activities/gbk/qualifiers_Sectional.asp?Year=2026&Class=7-4A"
     },
     "1": {
@@ -121,19 +121,24 @@ window.iesaBracketCache = {
       "record": "10-3",
       "sourceUrl": "https://www.iesa.org/activities/gbk/qualifiers_Sectional.asp?Year=2026&Class=7-4A"
     },
+    "2": {
+      "team": "Rockford Eisenhower",
+      "record": "13-1",
+      "sourceUrl": "https://www.iesa.org/activities/gbk/qualifiers_Sectional.asp?Year=2026&Class=7-4A"
+    },
     "3": {
       "team": "Evanston Chute",
       "record": "9-0",
       "sourceUrl": "https://www.iesa.org/activities/gbk/qualifiers_Sectional.asp?Year=2026&Class=7-4A"
     },
-    "12": {
-      "team": "East Peoria Central",
-      "record": "17-3",
+    "11": {
+      "team": "Normal Kingsley",
+      "record": "24-1",
       "sourceUrl": "https://www.iesa.org/activities/gbk/qualifiers_Sectional.asp?Year=2026&Class=7-4A"
     },
-    "16": {
-      "team": "Mascoutah",
-      "record": "14-0",
+    "4": {
+      "team": "Downers Grove O'Neill",
+      "record": "12-0",
       "sourceUrl": "https://www.iesa.org/activities/gbk/qualifiers_Sectional.asp?Year=2026&Class=7-4A"
     },
     "5": {
@@ -141,14 +146,19 @@ window.iesaBracketCache = {
       "record": "16-1",
       "sourceUrl": "https://www.iesa.org/activities/gbk/qualifiers_Sectional.asp?Year=2026&Class=7-4A"
     },
+    "16": {
+      "team": "Mascoutah",
+      "record": "14-0",
+      "sourceUrl": "https://www.iesa.org/activities/gbk/qualifiers_Sectional.asp?Year=2026&Class=7-4A"
+    },
+    "9": {
+      "team": "Minooka",
+      "record": "18-3",
+      "sourceUrl": "https://www.iesa.org/activities/gbk/qualifiers_Sectional.asp?Year=2026&Class=7-4A"
+    },
     "15": {
       "team": "Edwardsville Liberty",
       "record": "19-2",
-      "sourceUrl": "https://www.iesa.org/activities/gbk/qualifiers_Sectional.asp?Year=2026&Class=7-4A"
-    },
-    "8": {
-      "team": "New Lenox Martino",
-      "record": "9-8",
       "sourceUrl": "https://www.iesa.org/activities/gbk/qualifiers_Sectional.asp?Year=2026&Class=7-4A"
     },
     "6": {
@@ -161,50 +171,34 @@ window.iesaBracketCache = {
       "record": "18-6",
       "sourceUrl": "https://www.iesa.org/activities/gbk/qualifiers_Sectional.asp?Year=2026&Class=7-4A"
     },
-    "13": {
-      "team": "Chatham Glenwood",
-      "record": "14-7",
+    "12": {
+      "team": "East Peoria Central",
+      "record": "17-3",
       "sourceUrl": "https://www.iesa.org/activities/gbk/qualifiers_Sectional.asp?Year=2026&Class=7-4A"
     },
-    "10": {
-      "team": "Mahomet-Seymour",
-      "record": "21-3",
-      "sourceUrl": "https://www.iesa.org/activities/gbk/qualifiers_Sectional.asp?Year=2026&Class=7-4A"
-    },
-    "2": {
-      "team": "Rockford Eisenhower",
-      "record": "13-1",
-      "sourceUrl": "https://www.iesa.org/activities/gbk/qualifiers_Sectional.asp?Year=2026&Class=7-4A"
-    },
-    "11": {
-      "team": "Normal Kingsley",
-      "record": "24-1",
+    "7": {
+      "team": "Bolingbrook Jane Addams",
+      "record": "15-0",
       "sourceUrl": "https://www.iesa.org/activities/gbk/qualifiers_Sectional.asp?Year=2026&Class=7-4A"
     }
   },
   "sectionals": {
+    "3": {
+      "winner": "Matteson Colin Powell",
+      "loser": "Lansing Memorial",
+      "score": "45-20",
+      "sourceUrl": "https://www.iesa.org/activities/gbk/qualifiers_State.asp?Year=2026&Class=7-4A"
+    },
     "7": {
       "winner": "Chatham Glenwood",
       "loser": "Quincy",
       "score": "26-18",
       "sourceUrl": "https://www.iesa.org/activities/gbk/qualifiers_State.asp?Year=2026&Class=7-4A"
     },
-    "2": {
-      "winner": "Downers Grove O'Neill",
-      "loser": "Evanston Chute",
-      "score": "26-21",
-      "sourceUrl": "https://www.iesa.org/activities/gbk/qualifiers_State.asp?Year=2026&Class=7-4A"
-    },
-    "8": {
-      "winner": "Mascoutah",
-      "loser": "Edwardsville Liberty",
-      "score": "29-19",
-      "sourceUrl": "https://www.iesa.org/activities/gbk/qualifiers_State.asp?Year=2026&Class=7-4A"
-    },
-    "4": {
-      "winner": "Bolingbrook Jane Addams",
-      "loser": "New Lenox Martino",
-      "score": "29-27",
+    "6": {
+      "winner": "Normal Kingsley",
+      "loser": "East Peoria Central",
+      "score": "27-23",
       "sourceUrl": "https://www.iesa.org/activities/gbk/qualifiers_State.asp?Year=2026&Class=7-4A"
     },
     "1": {
@@ -219,22 +213,26 @@ window.iesaBracketCache = {
       "score": "38-31",
       "sourceUrl": "https://www.iesa.org/activities/gbk/qualifiers_State.asp?Year=2026&Class=7-4A"
     },
-    "3": {
-      "winner": "Matteson Colin Powell",
-      "loser": "Lansing Memorial",
-      "score": "45-20",
+    "4": {
+      "winner": "Bolingbrook Jane Addams",
+      "loser": "New Lenox Martino",
+      "score": "29-27",
+      "sourceUrl": "https://www.iesa.org/activities/gbk/qualifiers_State.asp?Year=2026&Class=7-4A"
+    },
+    "8": {
+      "winner": "Mascoutah",
+      "loser": "Edwardsville Liberty",
+      "score": "29-19",
+      "sourceUrl": "https://www.iesa.org/activities/gbk/qualifiers_State.asp?Year=2026&Class=7-4A"
+    },
+    "2": {
+      "winner": "Downers Grove O'Neill",
+      "loser": "Evanston Chute",
+      "score": "26-21",
       "sourceUrl": "https://www.iesa.org/activities/gbk/qualifiers_State.asp?Year=2026&Class=7-4A"
     }
   },
   "quarterfinalMatchups": {
-    "2": [
-      7,
-      1
-    ],
-    "3": [
-      8,
-      4
-    ],
     "1": [
       6,
       2
@@ -242,35 +240,17 @@ window.iesaBracketCache = {
     "4": [
       3,
       5
+    ],
+    "2": [
+      7,
+      1
+    ],
+    "3": [
+      8,
+      4
     ]
   },
   "games": {
-    "1": {
-      "teams": [
-        null,
-        "Downers Grove O'Neill"
-      ],
-      "scores": [
-        null,
-        null
-      ],
-      "winner": null,
-      "loser": null,
-      "sourceUrl": "https://www.iesa.org/activities/gbk/scoreboards/index.asp?Year=2026&Class=7-4A"
-    },
-    "2": {
-      "teams": [
-        "Chatham Glenwood",
-        "Rockford Eisenhower"
-      ],
-      "scores": [
-        null,
-        null
-      ],
-      "winner": null,
-      "loser": null,
-      "sourceUrl": "https://www.iesa.org/activities/gbk/scoreboards/index.asp?Year=2026&Class=7-4A"
-    },
     "6": {
       "teams": [
         null,
@@ -284,7 +264,46 @@ window.iesaBracketCache = {
       "loser": null,
       "sourceUrl": "https://www.iesa.org/activities/gbk/scoreboards/index.asp?Year=2026&Class=7-4A"
     },
-    "8": {
+    "7": {
+      "teams": [
+        null,
+        null
+      ],
+      "scores": [
+        null,
+        null
+      ],
+      "winner": null,
+      "loser": null,
+      "sourceUrl": "https://www.iesa.org/activities/gbk/scoreboards/index.asp?Year=2026&Class=7-4A"
+    },
+    "1": {
+      "teams": [
+        "Normal Kingsley",
+        "Downers Grove O'Neill"
+      ],
+      "scores": [
+        null,
+        null
+      ],
+      "winner": null,
+      "loser": null,
+      "sourceUrl": "https://www.iesa.org/activities/gbk/scoreboards/index.asp?Year=2026&Class=7-4A"
+    },
+    "3": {
+      "teams": [
+        "Mascoutah",
+        "Bolingbrook Jane Addams"
+      ],
+      "scores": [
+        null,
+        null
+      ],
+      "winner": null,
+      "loser": null,
+      "sourceUrl": "https://www.iesa.org/activities/gbk/scoreboards/index.asp?Year=2026&Class=7-4A"
+    },
+    "5": {
       "teams": [
         null,
         null
@@ -310,7 +329,7 @@ window.iesaBracketCache = {
       "loser": null,
       "sourceUrl": "https://www.iesa.org/activities/gbk/scoreboards/index.asp?Year=2026&Class=7-4A"
     },
-    "7": {
+    "8": {
       "teams": [
         null,
         null
@@ -323,23 +342,10 @@ window.iesaBracketCache = {
       "loser": null,
       "sourceUrl": "https://www.iesa.org/activities/gbk/scoreboards/index.asp?Year=2026&Class=7-4A"
     },
-    "5": {
+    "2": {
       "teams": [
-        null,
-        null
-      ],
-      "scores": [
-        null,
-        null
-      ],
-      "winner": null,
-      "loser": null,
-      "sourceUrl": "https://www.iesa.org/activities/gbk/scoreboards/index.asp?Year=2026&Class=7-4A"
-    },
-    "3": {
-      "teams": [
-        "Mascoutah",
-        "Bolingbrook Jane Addams"
+        "Chatham Glenwood",
+        "Rockford Eisenhower"
       ],
       "scores": [
         null,
