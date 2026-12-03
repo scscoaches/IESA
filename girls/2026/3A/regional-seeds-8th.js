@@ -1,5 +1,5 @@
 window.iesaRegionalSeedCache = {
-  "updatedAt": "2026-12-02 08:56",
+  "updatedAt": "2026-12-03 01:31",
   "year": 2026,
   "grade": "8th",
   "regionalBrackets": {
@@ -1712,7 +1712,7 @@ window.iesaRegionalSeedCache = {
               "Lawrenceville Parkview"
             ],
             "scores": [
-              49,
+              41,
               2
             ],
             "winner": "Teutopolis",

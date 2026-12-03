@@ -1,5 +1,5 @@
 window.iesaRegionalSeedCache = {
-  "updatedAt": "2026-12-02 08:56",
+  "updatedAt": "2026-12-03 01:31",
   "year": 2026,
   "grade": "8th",
   "regionalBrackets": {
@@ -1459,10 +1459,10 @@ window.iesaRegionalSeedCache = {
               "Macomb"
             ],
             "scores": [
-              null,
-              null
+              44,
+              15
             ],
-            "winner": null,
+            "winner": "East Peoria Central",
             "bye": false
           },
           {
@@ -1471,10 +1471,10 @@ window.iesaRegionalSeedCache = {
               "Pekin Broadmoor"
             ],
             "scores": [
-              null,
-              null
+              23,
+              24
             ],
-            "winner": null,
+            "winner": "Pekin Broadmoor",
             "bye": false
           }
         ],
@@ -1493,8 +1493,8 @@ window.iesaRegionalSeedCache = {
           },
           {
             "teams": [
-              null,
-              null
+              "East Peoria Central",
+              "Pekin Broadmoor"
             ],
             "scores": [
               null,

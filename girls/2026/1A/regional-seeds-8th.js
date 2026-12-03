@@ -1,5 +1,5 @@
 window.iesaRegionalSeedCache = {
-  "updatedAt": "2026-12-02 08:56",
+  "updatedAt": "2026-12-03 01:31",
   "year": 2026,
   "grade": "8th",
   "regionalBrackets": {
@@ -1220,10 +1220,10 @@ window.iesaRegionalSeedCache = {
               "Peoria Hollis"
             ],
             "scores": [
-              null,
-              null
+              31,
+              4
             ],
-            "winner": null,
+            "winner": "Bartonville Monroe",
             "bye": false
           },
           {
@@ -1232,18 +1232,18 @@ window.iesaRegionalSeedCache = {
               "Bartonville Oak Grove"
             ],
             "scores": [
-              null,
-              null
+              35,
+              6
             ],
-            "winner": null,
+            "winner": "Peoria Limestone Walters",
             "bye": false
           }
         ],
         [
           {
             "teams": [
-              null,
-              null
+              "Bartonville Monroe",
+              "Peoria Limestone Walters"
             ],
             "scores": [
               null,
