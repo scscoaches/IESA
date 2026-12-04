@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-03 14:17",
+  "updatedAt": "2026-12-04 10:07",
   "schools": {
     "Arcola": [
       {
@@ -308,14 +308,6 @@
       }
     ],
     "El Paso-Gridley": [
-      {
-        "key": "RmFuQnJvYWRjYXN0NDg4MjE0Mw==",
-        "url": "https://fan.hudl.com/usa/il/el-paso/organization/2677/el-paso-gridley-high-school/team/975910/boys-junior-varsity-basketball/watch?b=QnJvYWRjYXN0NDg4MjE0Mw%3D%3D",
-        "label": "El Paso-Gridley vs. Cornerstone Freshman",
-        "team": "El Paso-Gridley",
-        "title": "El Paso-Gridley High School vs Cornerstone Freshman Mens JV Basketball",
-        "start": "2026-12-03T23:55:00Z"
-      },
       {
         "key": "RmFuQnJvYWRjYXN0NDg4MjI0Ng==",
         "url": "https://fan.hudl.com/usa/il/el-paso/organization/2677/el-paso-gridley-high-school/team/975910/boys-junior-varsity-basketball/watch?b=QnJvYWRjYXN0NDg4MjI0Ng%3D%3D",
@@ -735,14 +727,6 @@
         "start": "2026-11-24T00:00:00Z"
       },
       {
-        "key": "RmFuQnJvYWRjYXN0NDQyMTg4NA==",
-        "url": "https://fan.hudl.com/usa/il/hoopeston/organization/15065/hasaap-high-school/team/866974/middle-school-boys-basketball/watch?b=QnJvYWRjYXN0NDQyMTg4NA%3D%3D",
-        "label": "Hoopeston Area vs. Heritage",
-        "team": "Hoopeston Area",
-        "title": "Hoopeston Area vs Heritage Mens Other Basketball",
-        "start": "2026-12-04T00:00:00Z"
-      },
-      {
         "key": "RmFuQnJvYWRjYXN0NDQyMTg5Ng==",
         "url": "https://fan.hudl.com/usa/il/hoopeston/organization/15065/hasaap-high-school/team/866974/middle-school-boys-basketball/watch?b=QnJvYWRjYXN0NDQyMTg5Ng%3D%3D",
         "label": "Hoopeston Area vs. Bismarck-Henning High School",
@@ -1017,14 +1001,6 @@
         "start": "2026-11-04T23:55:00Z"
       },
       {
-        "key": "RmFuQnJvYWRjYXN0NDU3MTI1Nw==",
-        "url": "https://fan.hudl.com/usa/il/marshall/organization/14708/marshall-high-school/team/855146/junior-high-boys-basketball/watch?b=QnJvYWRjYXN0NDU3MTI1Nw%3D%3D",
-        "label": "Marshall JHS vs. Red Hill Boys' School",
-        "team": "Marshall JHS",
-        "title": "Marshall vs Red Hill Boys' Jr High School Basketball",
-        "start": "2026-12-03T23:55:00Z"
-      },
-      {
         "key": "RmFuQnJvYWRjYXN0NDU3MTI2Mw==",
         "url": "https://fan.hudl.com/usa/il/marshall/organization/14708/marshall-high-school/team/855146/junior-high-boys-basketball/watch?b=QnJvYWRjYXN0NDU3MTI2Mw%3D%3D",
         "label": "Marshall JHS vs. Effingham Boys' High School",
@@ -1203,22 +1179,6 @@
     ],
     "Monticello": [
       {
-        "key": "RmFuQnJvYWRjYXN0NDY1NjY3Nw==",
-        "url": "https://fan.hudl.com/usa/il/monticello/organization/11398/monticello-high-school/team/570734/boys-ms-7th-grade-basketball/watch?b=QnJvYWRjYXN0NDY1NjY3Nw%3D%3D",
-        "label": "Monticello vs. Meridian MS",
-        "team": "Monticello",
-        "title": "7th Boys Bkb vs Meridian MS",
-        "start": "2026-12-03T23:50:00Z"
-      },
-      {
-        "key": "RmFuQnJvYWRjYXN0NDY1NjgwNA==",
-        "url": "https://fan.hudl.com/usa/il/monticello/organization/11398/monticello-high-school/team/570733/boys-ms-8th-grade-basketball/watch?b=QnJvYWRjYXN0NDY1NjgwNA%3D%3D",
-        "label": "Monticello vs. Meridian MS",
-        "team": "Monticello",
-        "title": "8th Boys Bkb vs Meridian MS",
-        "start": "2026-12-04T00:50:00Z"
-      },
-      {
         "key": "RmFuQnJvYWRjYXN0NDY1NjY4Ng==",
         "url": "https://fan.hudl.com/usa/il/monticello/organization/11398/monticello-high-school/team/570734/boys-ms-7th-grade-basketball/watch?b=QnJvYWRjYXN0NDY1NjY4Ng%3D%3D",
         "label": "Monticello vs. St. Matthew",
@@ -1359,6 +1319,14 @@
         "team": "Peotone",
         "title": "Peotone Jr. High School Basketball",
         "start": "2026-12-01T22:04:35Z"
+      },
+      {
+        "key": "RmFuQnJvYWRjYXN0NTAwNDA1Mw==",
+        "url": "https://fan.hudl.com/usa/il/peotone/organization/8012/peotone-high-school/team/907366/boys-sophomore-basketball/watch?b=QnJvYWRjYXN0NTAwNDA1Mw%3D%3D",
+        "label": "Peotone vs. M Boys' Sophomore",
+        "team": "Peotone",
+        "title": "Peotone High School vs M Boys' Sophomore Basketball",
+        "start": "2026-12-03T21:59:49Z"
       }
     ],
     "Riverton": [
