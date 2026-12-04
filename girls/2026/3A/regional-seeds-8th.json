@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-04 09:14",
+  "updatedAt": "2026-12-04 16:52",
   "year": 2026,
   "grade": "8th",
   "regionalBrackets": {
@@ -115,10 +115,10 @@
               "Calumet Park Calumet"
             ],
             "scores": [
-              null,
-              null
+              35,
+              23
             ],
-            "winner": null,
+            "winner": "Country Club Hills Southwood",
             "bye": false
           }
         ]
@@ -1988,10 +1988,10 @@
               "Roxana"
             ],
             "scores": [
-              null,
-              null
+              40,
+              30
             ],
-            "winner": null,
+            "winner": "Staunton",
             "bye": false
           },
           {
@@ -2000,18 +2000,18 @@
               "Greenville"
             ],
             "scores": [
-              null,
-              null
+              33,
+              23
             ],
-            "winner": null,
+            "winner": "Gillespie",
             "bye": false
           }
         ],
         [
           {
             "teams": [
-              null,
-              null
+              "Staunton",
+              "Gillespie"
             ],
             "scores": [
               null,
