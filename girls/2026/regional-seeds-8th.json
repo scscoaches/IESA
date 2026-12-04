@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-04 09:13",
+  "updatedAt": "2026-12-04 16:51",
   "year": 2026,
   "grade": "8th",
   "regionalBrackets": {
@@ -1377,10 +1377,10 @@
               "Cerro Gordo (Co-op)"
             ],
             "scores": [
-              null,
-              null
+              34,
+              22
             ],
-            "winner": null,
+            "winner": "Lincoln Chester-East Lincoln (Co-op)",
             "bye": false
           }
         ]
@@ -2002,10 +2002,10 @@
               "Greenfield (Co-op)"
             ],
             "scores": [
-              null,
-              null
+              42,
+              21
             ],
-            "winner": null,
+            "winner": "Hardin Calhoun (Co-op)",
             "bye": false
           }
         ]
