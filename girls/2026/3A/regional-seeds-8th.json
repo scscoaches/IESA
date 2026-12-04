@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-03 17:52",
+  "updatedAt": "2026-12-04 03:52",
   "year": 2026,
   "grade": "8th",
   "regionalBrackets": {
@@ -243,10 +243,10 @@
               "Peotone"
             ],
             "scores": [
-              null,
-              null
+              27,
+              21
             ],
-            "winner": null,
+            "winner": "Manteno",
             "bye": false
           }
         ]
@@ -374,10 +374,10 @@
               "Burr Ridge Gower"
             ],
             "scores": [
-              null,
-              null
+              34,
+              48
             ],
-            "winner": null,
+            "winner": "Burr Ridge Gower",
             "bye": false
           }
         ]
@@ -502,10 +502,10 @@
               "Sandwich"
             ],
             "scores": [
-              null,
-              null
+              28,
+              11
             ],
-            "winner": null,
+            "winner": "Channahon",
             "bye": false
           }
         ]
@@ -629,10 +629,10 @@
               "Peru Parkside"
             ],
             "scores": [
-              null,
-              null
+              30,
+              4
             ],
-            "winner": null,
+            "winner": "Princeton Logan",
             "bye": false
           }
         ]
@@ -1006,10 +1006,10 @@
               "Washington MS"
             ],
             "scores": [
-              null,
-              null
+              39,
+              41
             ],
-            "winner": null,
+            "winner": "Washington MS",
             "bye": false
           }
         ]
@@ -1260,10 +1260,10 @@
               "Maroa-Forsyth"
             ],
             "scores": [
-              null,
-              null
+              28,
+              16
             ],
-            "winner": null,
+            "winner": "Downs Tri-Valley",
             "bye": false
           }
         ]
@@ -1387,10 +1387,10 @@
               "Illiopolis Sangamon Valley (Co-op)"
             ],
             "scores": [
-              null,
-              null
+              45,
+              15
             ],
-            "winner": null,
+            "winner": "Williamsville",
             "bye": false
           }
         ]
@@ -1488,10 +1488,10 @@
               "Quincy St. Peter (Co-op)"
             ],
             "scores": [
-              null,
-              null
+              44,
+              27
             ],
-            "winner": null,
+            "winner": "Virginia (Co-op)",
             "bye": false
           },
           {
@@ -1500,18 +1500,18 @@
               "Pittsfield Pikeland (Co-op)"
             ],
             "scores": [
-              null,
-              null
+              33,
+              26
             ],
-            "winner": null,
+            "winner": "Pleasant Plains",
             "bye": false
           }
         ],
         [
           {
             "teams": [
-              null,
-              null
+              "Virginia (Co-op)",
+              "Pleasant Plains"
             ],
             "scores": [
               null,
@@ -1738,10 +1738,10 @@
               "Bridgeport Red Hill"
             ],
             "scores": [
-              null,
-              null
+              37,
+              22
             ],
-            "winner": null,
+            "winner": "Robinson Nuttall",
             "bye": false
           },
           {
@@ -1750,18 +1750,18 @@
               "Newton Jasper County (Co-op)"
             ],
             "scores": [
-              null,
-              null
+              21,
+              17
             ],
-            "winner": null,
+            "winner": "Teutopolis",
             "bye": false
           }
         ],
         [
           {
             "teams": [
-              null,
-              null
+              "Robinson Nuttall",
+              "Teutopolis"
             ],
             "scores": [
               null,

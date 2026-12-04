@@ -1,5 +1,5 @@
 window.iesaRegionalSeedCache = {
-  "updatedAt": "2026-12-03 17:51",
+  "updatedAt": "2026-12-04 03:52",
   "year": 2026,
   "grade": "8th",
   "regionalBrackets": {
@@ -89,10 +89,10 @@ window.iesaRegionalSeedCache = {
               "Riverdale Washington"
             ],
             "scores": [
-              null,
-              null
+              8,
+              38
             ],
-            "winner": null,
+            "winner": "Riverdale Washington",
             "bye": false
           },
           {
@@ -101,18 +101,18 @@ window.iesaRegionalSeedCache = {
               "Burr Ridge MS"
             ],
             "scores": [
-              null,
-              null
+              43,
+              10
             ],
-            "winner": null,
+            "winner": "Lockport Kelvin Grove",
             "bye": false
           }
         ],
         [
           {
             "teams": [
-              null,
-              null
+              "Riverdale Washington",
+              "Lockport Kelvin Grove"
             ],
             "scores": [
               null,
@@ -369,10 +369,10 @@ window.iesaRegionalSeedCache = {
               "Oglesby Washington"
             ],
             "scores": [
-              null,
-              null
+              35,
+              13
             ],
-            "winner": null,
+            "winner": "Ottawa Wallace",
             "bye": false
           }
         ]
@@ -496,10 +496,10 @@ window.iesaRegionalSeedCache = {
               "Princeville"
             ],
             "scores": [
-              null,
-              null
+              27,
+              34
             ],
-            "winner": null,
+            "winner": "Princeville",
             "bye": false
           }
         ]
@@ -720,10 +720,10 @@ window.iesaRegionalSeedCache = {
               "Normal Metcalf"
             ],
             "scores": [
-              null,
-              null
+              35,
+              14
             ],
-            "winner": null,
+            "winner": "Normal Epiphany",
             "bye": false
           },
           {
@@ -732,18 +732,18 @@ window.iesaRegionalSeedCache = {
               "Gibson City GCMS"
             ],
             "scores": [
-              null,
-              null
+              38,
+              27
             ],
-            "winner": null,
+            "winner": "Bloomington Corpus Christi",
             "bye": false
           }
         ],
         [
           {
             "teams": [
-              null,
-              null
+              "Normal Epiphany",
+              "Bloomington Corpus Christi"
             ],
             "scores": [
               null,
@@ -847,10 +847,10 @@ window.iesaRegionalSeedCache = {
               "Peoria St. Vincent de Paul (Co-op)"
             ],
             "scores": [
-              null,
-              null
+              52,
+              12
             ],
-            "winner": null,
+            "winner": "Green Valley Midwest Central",
             "bye": false
           },
           {
@@ -869,7 +869,7 @@ window.iesaRegionalSeedCache = {
         [
           {
             "teams": [
-              null,
+              "Green Valley Midwest Central",
               null
             ],
             "scores": [
@@ -974,10 +974,10 @@ window.iesaRegionalSeedCache = {
               "Brimfield"
             ],
             "scores": [
-              null,
-              null
+              36,
+              16
             ],
-            "winner": null,
+            "winner": "Knoxville JHS",
             "bye": false
           },
           {
@@ -986,18 +986,18 @@ window.iesaRegionalSeedCache = {
               "Williamsfield (Co-op)"
             ],
             "scores": [
-              null,
-              null
+              34,
+              22
             ],
-            "winner": null,
+            "winner": "Glasford Illini Bluffs",
             "bye": false
           }
         ],
         [
           {
             "teams": [
-              null,
-              null
+              "Knoxville JHS",
+              "Glasford Illini Bluffs"
             ],
             "scores": [
               null,
@@ -1755,11 +1755,12 @@ window.iesaRegionalSeedCache = {
               "Stewardson-Strasburg (Co-op)"
             ],
             "scores": [
-              null,
-              null
+              21,
+              19
             ],
-            "winner": null,
-            "bye": false
+            "winner": "Kinmundy South Central (Co-op)",
+            "bye": false,
+            "annotation": "OT"
           }
         ]
       ],
@@ -1848,10 +1849,10 @@ window.iesaRegionalSeedCache = {
               "Springfield Blessed Sacrament"
             ],
             "scores": [
-              null,
-              null
+              31,
+              19
             ],
-            "winner": null,
+            "winner": "Morrisonville JHS (Co-op)",
             "bye": false
           },
           {
@@ -1860,18 +1861,18 @@ window.iesaRegionalSeedCache = {
               "Petersburg PORTA JHS"
             ],
             "scores": [
-              null,
-              null
+              32,
+              30
             ],
-            "winner": null,
+            "winner": "Springfield Christian",
             "bye": false
           }
         ],
         [
           {
             "teams": [
-              null,
-              null
+              "Morrisonville JHS (Co-op)",
+              "Springfield Christian"
             ],
             "scores": [
               null,

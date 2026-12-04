@@ -1,8 +1,27 @@
 {
-  "updatedAt": "2026-12-03 17:52",
+  "updatedAt": "2026-12-04 03:53",
   "year": 2026,
   "grade": "8th",
-  "regionals": {},
+  "regionals": {
+    "14": {
+      "winner": "Kinmundy South Central (Co-op)",
+      "loser": "Stewardson-Strasburg (Co-op)",
+      "score": "21-19",
+      "sourceUrl": "https://www.iesa.org/activities/gbk/qualifiers_Sectional.asp?Year=2026&Class=8-2A"
+    },
+    "3": {
+      "winner": "Ottawa Wallace",
+      "loser": "Oglesby Washington",
+      "score": "35-13",
+      "sourceUrl": "https://www.iesa.org/activities/gbk/qualifiers_Sectional.asp?Year=2026&Class=8-2A"
+    },
+    "4": {
+      "winner": "Princeville",
+      "loser": "Manlius Bureau Valley JHS",
+      "score": "34-27",
+      "sourceUrl": "https://www.iesa.org/activities/gbk/qualifiers_Sectional.asp?Year=2026&Class=8-2A"
+    }
+  },
   "sectionalPairingRecords": {},
   "sectionals": {},
   "quarterfinalMatchups": {
@@ -24,46 +43,20 @@
     ]
   },
   "games": {
+    "5": {
+      "teams": [
+        null,
+        null
+      ],
+      "scores": [
+        null,
+        null
+      ],
+      "winner": null,
+      "loser": null,
+      "sourceUrl": "https://www.iesa.org/activities/gbk/scoreboards/index.asp?Year=2026&Class=8-2A"
+    },
     "7": {
-      "teams": [
-        null,
-        null
-      ],
-      "scores": [
-        null,
-        null
-      ],
-      "winner": null,
-      "loser": null,
-      "sourceUrl": "https://www.iesa.org/activities/gbk/scoreboards/index.asp?Year=2026&Class=8-2A"
-    },
-    "1": {
-      "teams": [
-        null,
-        null
-      ],
-      "scores": [
-        null,
-        null
-      ],
-      "winner": null,
-      "loser": null,
-      "sourceUrl": "https://www.iesa.org/activities/gbk/scoreboards/index.asp?Year=2026&Class=8-2A"
-    },
-    "3": {
-      "teams": [
-        null,
-        null
-      ],
-      "scores": [
-        null,
-        null
-      ],
-      "winner": null,
-      "loser": null,
-      "sourceUrl": "https://www.iesa.org/activities/gbk/scoreboards/index.asp?Year=2026&Class=8-2A"
-    },
-    "4": {
       "teams": [
         null,
         null
@@ -89,6 +82,19 @@
       "loser": null,
       "sourceUrl": "https://www.iesa.org/activities/gbk/scoreboards/index.asp?Year=2026&Class=8-2A"
     },
+    "4": {
+      "teams": [
+        null,
+        null
+      ],
+      "scores": [
+        null,
+        null
+      ],
+      "winner": null,
+      "loser": null,
+      "sourceUrl": "https://www.iesa.org/activities/gbk/scoreboards/index.asp?Year=2026&Class=8-2A"
+    },
     "2": {
       "teams": [
         null,
@@ -102,7 +108,7 @@
       "loser": null,
       "sourceUrl": "https://www.iesa.org/activities/gbk/scoreboards/index.asp?Year=2026&Class=8-2A"
     },
-    "5": {
+    "8": {
       "teams": [
         null,
         null
@@ -115,7 +121,20 @@
       "loser": null,
       "sourceUrl": "https://www.iesa.org/activities/gbk/scoreboards/index.asp?Year=2026&Class=8-2A"
     },
-    "8": {
+    "3": {
+      "teams": [
+        null,
+        null
+      ],
+      "scores": [
+        null,
+        null
+      ],
+      "winner": null,
+      "loser": null,
+      "sourceUrl": "https://www.iesa.org/activities/gbk/scoreboards/index.asp?Year=2026&Class=8-2A"
+    },
+    "1": {
       "teams": [
         null,
         null

@@ -1,5 +1,5 @@
 window.iesaRegionalSeedCache = {
-  "updatedAt": "2026-12-03 17:52",
+  "updatedAt": "2026-12-04 03:52",
   "year": 2026,
   "grade": "8th",
   "regionalBrackets": {
@@ -114,10 +114,10 @@ window.iesaRegionalSeedCache = {
               "Kankakee Grace Christian"
             ],
             "scores": [
-              null,
-              null
+              40,
+              8
             ],
-            "winner": null,
+            "winner": "Lockport Taft",
             "bye": false
           }
         ]
@@ -241,10 +241,10 @@ window.iesaRegionalSeedCache = {
               "Cissna Park (Co-op)"
             ],
             "scores": [
-              null,
-              null
+              20,
+              22
             ],
-            "winner": null,
+            "winner": "Cissna Park (Co-op)",
             "bye": false
           }
         ]
@@ -364,10 +364,10 @@ window.iesaRegionalSeedCache = {
               "Mazon-Verona-Kinsman"
             ],
             "scores": [
-              null,
-              null
+              33,
+              19
             ],
-            "winner": null,
+            "winner": "Newark Lisbon",
             "bye": false
           }
         ]
@@ -495,10 +495,10 @@ window.iesaRegionalSeedCache = {
               "Ransom (Co-op)"
             ],
             "scores": [
-              null,
-              null
+              18,
+              26
             ],
-            "winner": null,
+            "winner": "Ransom (Co-op)",
             "bye": false
           }
         ]
@@ -877,10 +877,10 @@ window.iesaRegionalSeedCache = {
               "Lexington"
             ],
             "scores": [
-              null,
-              null
+              36,
+              12
             ],
-            "winner": null,
+            "winner": "Flanagan (Co-op)",
             "bye": false
           }
         ]
@@ -1004,10 +1004,10 @@ window.iesaRegionalSeedCache = {
               "Bloomington Trinity Lutheran"
             ],
             "scores": [
-              null,
-              null
+              34,
+              22
             ],
-            "winner": null,
+            "winner": "Lincoln West Lincoln-Broadwell",
             "bye": false
           }
         ]
@@ -1119,10 +1119,10 @@ window.iesaRegionalSeedCache = {
               "Washington St. Patrick"
             ],
             "scores": [
-              null,
-              null
+              47,
+              22
             ],
-            "winner": null,
+            "winner": "Peoria Christian",
             "bye": false
           }
         ]
@@ -1246,10 +1246,10 @@ window.iesaRegionalSeedCache = {
               "Peoria Limestone Walters"
             ],
             "scores": [
-              null,
-              null
+              35,
+              23
             ],
-            "winner": null,
+            "winner": "Bartonville Monroe",
             "bye": false
           }
         ]
@@ -1347,10 +1347,10 @@ window.iesaRegionalSeedCache = {
               "Hume Shiloh"
             ],
             "scores": [
-              null,
-              null
+              24,
+              25
             ],
-            "winner": null,
+            "winner": "Hume Shiloh",
             "bye": false
           },
           {
@@ -1359,18 +1359,18 @@ window.iesaRegionalSeedCache = {
               "Potomac (Co-op)"
             ],
             "scores": [
-              null,
-              null
+              44,
+              12
             ],
-            "winner": null,
+            "winner": "Oakland Lake Crest (Co-op)",
             "bye": false
           }
         ],
         [
           {
             "teams": [
-              null,
-              null
+              "Hume Shiloh",
+              "Oakland Lake Crest (Co-op)"
             ],
             "scores": [
               null,
@@ -1500,10 +1500,10 @@ window.iesaRegionalSeedCache = {
               "Philo St. Thomas"
             ],
             "scores": [
-              null,
-              null
+              34,
+              14
             ],
-            "winner": null,
+            "winner": "Decatur Unity",
             "bye": false
           }
         ]
@@ -1627,10 +1627,10 @@ window.iesaRegionalSeedCache = {
               "Jerseyville St. Francis HG"
             ],
             "scores": [
-              null,
-              null
+              34,
+              31
             ],
-            "winner": null,
+            "winner": "Carrollton St. John",
             "bye": false
           }
         ]
@@ -1728,10 +1728,10 @@ window.iesaRegionalSeedCache = {
               "Hamilton ES"
             ],
             "scores": [
-              null,
-              null
+              49,
+              22
             ],
-            "winner": null,
+            "winner": "La Harpe (Co-op)",
             "bye": false
           },
           {
@@ -1740,18 +1740,18 @@ window.iesaRegionalSeedCache = {
               "Kinderhook Western"
             ],
             "scores": [
-              null,
-              null
+              23,
+              20
             ],
-            "winner": null,
+            "winner": "Griggsville-Perry",
             "bye": false
           }
         ],
         [
           {
             "teams": [
-              null,
-              null
+              "La Harpe (Co-op)",
+              "Griggsville-Perry"
             ],
             "scores": [
               null,
@@ -1881,10 +1881,10 @@ window.iesaRegionalSeedCache = {
               "Neoga"
             ],
             "scores": [
-              null,
-              null
+              12,
+              23
             ],
-            "winner": null,
+            "winner": "Neoga",
             "bye": false
           }
         ]
@@ -2004,10 +2004,10 @@ window.iesaRegionalSeedCache = {
               "Mt. Olive"
             ],
             "scores": [
-              null,
-              null
+              30,
+              41
             ],
-            "winner": null,
+            "winner": "Mt. Olive",
             "bye": false
           }
         ]
