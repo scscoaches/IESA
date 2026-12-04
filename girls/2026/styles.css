@@ -102,6 +102,8 @@
 @media(max-width:340px){.topbar{gap:3px}.switcher select{width:56px}.switcher select#class-select{width:40px}.tools button{min-width:28px;padding-right:4px;padding-left:4px}.tools button#updates-button{max-width:48px}.tools button#my-team-button,.tools button#find-button{width:30px;min-width:30px}}
 #my-team-dialog .my-team-heading{margin:0;font-size:14px}#my-team-dialog .my-team-heading::after{content:":"}
 #my-team-dialog .settings-row{display:flex;align-items:center;justify-content:space-between;gap:10px;margin-top:14px;padding-top:12px;border-top:1px solid #e0e4ed;font-size:14px;font-weight:bold}
+#my-team-dialog a.workflow-girls{color:#a82061}
+.dark-theme #my-team-dialog a.workflow-girls{color:#ff9ac4}
 #my-team-dialog .default-page-row{position:relative}
 #my-team-dialog .default-page-row>span{flex:1}
 #my-team-dialog .default-page-options{display:flex;align-items:center;gap:6px}

@@ -21,7 +21,7 @@ function visit(query) {
         alert: message => { throw new Error(message); }
     };
     const document = {
-        currentScript: { src: "https://example.test/girls/2026/my-team.js?v=17" },
+        currentScript: { src: "https://example.test/girls/2026/my-team.js?v=18" },
         querySelector: () => null,
         readyState: "loading",
         addEventListener() {}

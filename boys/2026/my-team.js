@@ -500,7 +500,7 @@
                 ["Girls", "update-scores.yml"],
                 ["Boys", "update-scores-boys.yml"]
             ].forEach(function (item) {
-                var link = element("a", "", item[0]);
+                var link = element("a", item[0] === "Girls" ? "workflow-girls" : "", item[0]);
                 link.href = "https://github.com/scscoaches/IESA/actions/workflows/" + item[1];
                 link.target = "_blank";
                 link.rel = "noopener noreferrer";
