@@ -1,5 +1,5 @@
 window.iesaRegionalSeedCache = {
-  "updatedAt": "2026-12-04 16:51",
+  "updatedAt": "2026-12-04 19:38",
   "year": 2026,
   "grade": "8th",
   "regionalBrackets": {
@@ -1606,10 +1606,10 @@ window.iesaRegionalSeedCache = {
               "Casey-Westfield"
             ],
             "scores": [
-              null,
-              null
+              41,
+              18
             ],
-            "winner": null,
+            "winner": "Albion (Co-op)",
             "bye": false
           },
           {
@@ -1618,18 +1618,18 @@ window.iesaRegionalSeedCache = {
               "Mattoon St. John's"
             ],
             "scores": [
-              null,
-              null
+              42,
+              23
             ],
-            "winner": null,
+            "winner": "Paris Crestwood",
             "bye": false
           }
         ],
         [
           {
             "teams": [
-              null,
-              null
+              "Albion (Co-op)",
+              "Paris Crestwood"
             ],
             "scores": [
               null,

@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-04 09:13",
+  "updatedAt": "2026-12-04 19:38",
   "schools": {
     "abingdonavon-middle-school-avon-il": [
       {
@@ -608,31 +608,31 @@
         "key": "gam36e5753a72",
         "url": "https://www.nfhsnetwork.com/events/cerro-gordo-high-school-cerro-gordo-il/gam36e5753a72",
         "label": "Decatur Unity vs. Cerro Gordo",
-        "start": "2026-10-01T22:00:00.000Z"
+        "start": "2026-10-01T22:00:00Z"
       },
       {
         "key": "gam877288fc1e",
         "url": "https://www.nfhsnetwork.com/events/arthur-christian-arthur-il/gam877288fc1e",
         "label": "Cerro Gordo vs. Arthur Chr.",
-        "start": "2026-10-15T23:00:00.000Z"
+        "start": "2026-10-15T23:00:00Z"
       },
       {
         "key": "gam9205ecc1ab",
         "url": "https://www.nfhsnetwork.com/events/cerro-gordo-high-school-cerro-gordo-il/gam9205ecc1ab",
         "label": "Cerro Gordo",
-        "start": "2026-10-20T22:30:00.000Z"
+        "start": "2026-10-20T22:30:00Z"
       },
       {
         "key": "game541ba177e",
         "url": "https://www.nfhsnetwork.com/events/cerro-gordo-high-school-cerro-gordo-il/game541ba177e",
         "label": "2026 IHSA Girls Basketball Regional — Cerro Gordo",
-        "start": "2026-11-21T15:00:00.000Z"
+        "start": "2026-11-21T15:00:00Z"
       },
       {
         "key": "gam4b5c765908",
         "url": "https://www.nfhsnetwork.com/events/cerro-gordo-high-school-cerro-gordo-il/gam4b5c765908",
         "label": "2026 IHSA Girls Basketball Regional — Cerro Gordo",
-        "start": "2026-11-21T18:00:00.000Z"
+        "start": "2026-11-21T18:00:00Z"
       }
     ],
     "chestereast-lincoln-lincoln-il": [
@@ -669,6 +669,12 @@
         "url": "https://www.nfhsnetwork.com/events/brimfield-high-school-brimfield-il/gamd209a873ef",
         "label": "Chillicothe Junior High School vs. Brimfield",
         "start": "2026-11-09T23:00:00.000Z"
+      },
+      {
+        "key": "gam399fb26f7b",
+        "url": "https://www.nfhsnetwork.com/events/auburn-high-school-auburn-auburn-il/gam399fb26f7b",
+        "label": "2026 IHSA Girls Basketball Postseason Tournament — Chillicothe Junior High School vs. Lincoln",
+        "start": "2026-12-05T17:25:00.000Z"
       }
     ],
     "chrismanscottland-junior-high-school-chrisman-il": [
@@ -957,6 +963,12 @@
         "url": "https://www.nfhsnetwork.com/events/neoga-high-school-neoga-il/gam3e058169e7",
         "label": "East Prairie Middle School vs. Neoga",
         "start": "2026-09-28T22:55:00.000Z"
+      },
+      {
+        "key": "gam65e78e8763",
+        "url": "https://www.nfhsnetwork.com/events/auburn-high-school-auburn-auburn-il/gam65e78e8763",
+        "label": "2026 IHSA Girls Basketball Postseason Tournament — Manteno Middle School vs. East Prairie Middle School",
+        "start": "2026-12-05T20:25:00.000Z"
       }
     ],
     "east-st-louis-lincoln-east-st-louis-il": [
@@ -965,6 +977,12 @@
         "url": "https://www.nfhsnetwork.com/events/auburn-high-school-auburn-auburn-il/game2b77f7345",
         "label": "2026 IHSA Girls Basketball Postseason Tournament — Lincoln vs. Hillsboro Junior High School",
         "start": "2026-12-02T23:55:00.000Z"
+      },
+      {
+        "key": "gam399fb26f7b",
+        "url": "https://www.nfhsnetwork.com/events/auburn-high-school-auburn-auburn-il/gam399fb26f7b",
+        "label": "2026 IHSA Girls Basketball Postseason Tournament — Chillicothe Junior High School vs. Lincoln",
+        "start": "2026-12-05T17:25:00.000Z"
       }
     ],
     "edwards-county-high-school-albion-il": [],
@@ -1237,7 +1255,7 @@
         "key": "gam863abc92bf",
         "url": "https://www.nfhsnetwork.com/events/franklin-high-school-franklin-il/gam863abc92bf",
         "label": "Greenfield vs. Franklin",
-        "start": "2026-10-30T23:00:00.000Z"
+        "start": "2026-10-30T23:00:00Z"
       }
     ],
     "griggsvilleperry-high-school-griggsville-il": [
@@ -1522,6 +1540,12 @@
         "url": "https://www.nfhsnetwork.com/events/morton-jr-high-school-morton-il/gam2a60649ffd",
         "label": "Kingsley Jr vs. Morton Jr",
         "start": "2026-10-08T21:15:00.000Z"
+      },
+      {
+        "key": "gam85fcff03b5",
+        "url": "https://www.nfhsnetwork.com/events/morton-jr-high-school-morton-il/gam85fcff03b5",
+        "label": "2026 Girls Basketball Championship — Kingsley Jr vs. Washington Cent",
+        "start": "2026-12-04T22:15:00.000Z"
       }
     ],
     "knoxville-high-school-knoxville-il": [
@@ -1660,6 +1684,20 @@
         "url": "https://www.nfhsnetwork.com/events/williamsville-high-school-williamsville-il/gamde3971f84b",
         "label": "IESA 8th Grade 3A Girls Basketball Regional Quarterfinal — Sangamon Valley Junior High vs. Lincoln Junior High",
         "start": "2026-12-01T00:25:00Z"
+      }
+    ],
+    "lincolnwood-high-school-raymond-il": [
+      {
+        "key": "gam8eb9f7e9d7",
+        "url": "https://www.nfhsnetwork.com/events/lincolnwood-high-school-raymond-il/gam8eb9f7e9d7",
+        "label": "Middle School Girls Basketball",
+        "start": "2026-11-11T00:00:00.000Z"
+      },
+      {
+        "key": "gam7a9f5fd47d",
+        "url": "https://www.nfhsnetwork.com/events/lincolnwood-high-school-raymond-il/gam7a9f5fd47d",
+        "label": "Lincolnwood",
+        "start": "2026-11-18T00:30:00.000Z"
       }
     ],
     "lisbon-grade-school-newark-il": [
@@ -2363,7 +2401,7 @@
         "key": "gamb3aac0f4b0",
         "url": "https://www.nfhsnetwork.com/events/morrisonville-high-school-morrisonville-il/gamb3aac0f4b0",
         "label": "Nokomis vs. Morrisonville",
-        "start": "2026-11-18T23:50:00.000Z"
+        "start": "2026-11-18T23:50:00Z"
       }
     ],
     "north-greene-high-school-white-hall-il": [
@@ -2871,7 +2909,7 @@
         "key": "gamfdaaf7d7c2",
         "url": "https://www.nfhsnetwork.com/events/southwestern-high-school-piasa-il/gamfdaaf7d7c2",
         "label": "Roxana vs. Southwestern",
-        "start": "2026-11-05T00:00:00.000Z"
+        "start": "2026-11-05T00:00:00Z"
       }
     ],
     "sandwich-middle-school-sandwich-il": [
