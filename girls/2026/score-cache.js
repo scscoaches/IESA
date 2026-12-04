@@ -140,7 +140,7 @@
             }));
             collections.forEach(function (collection, collectionIndex) {
                 [].concat(collection).forEach(function (game) {
-                    if (!game || !game.key || !game.url || seen[game.key]) { return; }
+                    if (!game || !game.key || !game.url || (collectionIndex !== 0 && seen[game.key])) { return; }
                     if (collectionIndex === 0) { seen[game.key] = true; }
                     if (/\b6th\b/i.test(game.label) && !/\b(?:7th|8th)\b/i.test(game.label)) { return; }
                     var eventGrades = String(game.label).match(/\b(?:7th|8th)\b/gi) || [];

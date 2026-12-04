@@ -212,13 +212,18 @@ async function main() {
         { opponent: "Springfield Christian def. Petersburg PORTA JHS", score: "15-7" },
         { opponent: "Springfield Christian def. Petersburg PORTA JHS", score: "32-30" }
     ];
+    const christTheKingGames = [
+        { opponent: "Springfield Blessed Sacrament def. Springfield Christ the King", score: "29-15" },
+        { opponent: "Springfield Blessed Sacrament def. Springfield Christ the King", score: "29-25" }
+    ];
     const championship = { opponent: "Springfield Christian vs.Morrisonville JHS", score: "PENDING" };
     const calvary = { opponent: "Morrisonville JHS def. Springfield Calvary", score: "44-14" };
     const southFork = { opponent: "Morrisonville JHS def. Kincaid South Fork", score: "36-8" };
     const team = games => ({ record: { wins: 0, losses: 0 }, games });
     const localScores = { teams: {
         "Morrisonville JHS (Co-op)": team([calvary, ...blessedGames, southFork, championship]),
-        "Springfield Blessed Sacrament": team(blessedGames),
+        "Springfield Blessed Sacrament": team([...blessedGames, ...christTheKingGames]),
+        "Springfield Christ the King": team(christTheKingGames),
         "Springfield Christian": team([...portaGames, championship]),
         "Petersburg PORTA JHS": team(portaGames)
     } };
@@ -234,10 +239,10 @@ async function main() {
     assert.match(schools[1].attributes["aria-label"], /Lincolnwood High School/);
     assert.match(schools[1].href, /lincolnwood-high-school-raymond-il/);
     for (const [team, matchup, score, key] of [
-        ["Morrisonville JHS (Co-op)", "Springfield Blessed Sacrament", "31-19", "gam46e423b511"],
-        ["Springfield Blessed Sacrament", "Morrisonville JHS", "31-19", "gam46e423b511"],
-        ["Springfield Christian", "Petersburg PORTA JHS", "32-30", "gam7e6a7bdd65"],
-        ["Petersburg PORTA JHS", "Springfield Christian", "32-30", "gam7e6a7bdd65"],
+        ["Morrisonville JHS (Co-op)", "Springfield Blessed Sacrament", "31-19", "gam7e6a7bdd65"],
+        ["Springfield Blessed Sacrament", "Morrisonville JHS", "31-19", "gam7e6a7bdd65"],
+        ["Springfield Blessed Sacrament", "Springfield Christ the King", "29-25", "gam46e423b511"],
+        ["Springfield Christ the King", "Springfield Blessed Sacrament", "29-25", "gam46e423b511"],
         ["Morrisonville JHS (Co-op)", "Kincaid South Fork", "36-8", "gam7a9f5fd47d"],
         ["Springfield Christian", "Morrisonville JHS", "PENDING", "game1e1c2b453"],
         ["Morrisonville JHS (Co-op)", "Springfield Christian", "PENDING", "game1e1c2b453"]
@@ -247,25 +252,77 @@ async function main() {
         assert.ok(row, `${team}: missing ${matchup} ${score}`);
         assert.ok(descendants(row, "a").some(link => link.href.endsWith("/" + key)), `${team}: missing ${key}`);
         assert.ok(!descendants(result.section, "a").some(link => link.href.endsWith("/" + key)));
-        if (score === "31-19" || score === "32-30") {
+        if (score === "31-19" || score === "29-25") {
             const earlier = result.tbody.children.find(entry => entry.textContent.includes(matchup) && entry !== row);
             assert.ok(earlier && !descendants(earlier, "a").some(link => link.href.endsWith("/" + key)));
         }
     }
-    const seventh = await openTeam(localScores, localStreams, "Morrisonville JHS (Co-op)", "7th", {}, overrides);
+    for (const teamName of ["Springfield Christian", "Petersburg PORTA JHS"]) {
+        const porta = await openTeam(localScores, localStreams, teamName, "8th", {}, overrides);
+        assert.ok(!descendants(porta.tbody, "a").some(link => /gam46e423b511|gam7e6a7bdd65/.test(link.href)));
+        assert.ok(!descendants(porta.section, "a").some(link => /gam46e423b511|gam7e6a7bdd65/.test(link.href)));
+    }
+    const knoxvilleSemi = { opponent: "Knoxville JHS def. Brimfield", score: "36-16" };
+    const illiniSemi = { opponent: "Glasford Illini Bluffs def. Williamsfield", score: "34-22" };
+    const knoxvilleFinal = { opponent: "Glasford Illini Bluffs vs.Knoxville JHS", score: "PENDING" };
+    const bartonville = { opponent: "Glasford Illini Bluffs def. Bartonville GS", score: "41-3" };
+    const elmwoodEarlier = { opponent: "Williamsfield def. Elmwood", score: "21-16" };
+    const elmwoodRegional = { opponent: "Williamsfield def. Elmwood", score: "26-15" };
+    const valleyEarlier = { opponent: "Brimfield def. London Mills Valley", score: "15-13" };
+    const valleyRegional = { opponent: "Brimfield def. London Mills Valley", score: "29-27" };
+    const knoxvilleScores = { teams: {
+        "Knoxville JHS": team([knoxvilleSemi, knoxvilleFinal]),
+        Brimfield: team([valleyEarlier, valleyRegional, knoxvilleSemi]),
+        "Glasford Illini Bluffs": team([bartonville, illiniSemi, knoxvilleFinal]),
+        "Bartonville GS": team([bartonville]),
+        "Williamsfield (Co-op)": team([elmwoodEarlier, elmwoodRegional, illiniSemi]),
+        Elmwood: team([elmwoodEarlier, elmwoodRegional]),
+        "London Mills Valley (Co-op)": team([valleyEarlier, valleyRegional])
+    } };
+    for (const [teamName, matchup, score, key] of [
+        ["Knoxville JHS", "Brimfield", "36-16", "gamc2e5a168f6"],
+        ["Brimfield", "Knoxville JHS", "36-16", "gamc2e5a168f6"],
+        ["Glasford Illini Bluffs", "Williamsfield", "34-22", "gamc2e5a168f6"],
+        ["Williamsfield (Co-op)", "Glasford Illini Bluffs", "34-22", "gamc2e5a168f6"],
+        ["Glasford Illini Bluffs", "Knoxville JHS", "PENDING", "gam338e33c3a8"],
+        ["Knoxville JHS", "Glasford Illini Bluffs", "PENDING", "gam338e33c3a8"],
+        ["Glasford Illini Bluffs", "Bartonville GS", "41-3", "gamf3afd8fbee"],
+        ["Bartonville GS", "Glasford Illini Bluffs", "41-3", "gamf3afd8fbee"],
+        ["Williamsfield (Co-op)", "Elmwood", "26-15", "gamf3afd8fbee"],
+        ["Elmwood", "Williamsfield", "26-15", "gamf3afd8fbee"],
+        ["Brimfield", "London Mills Valley", "29-27", "gamf3afd8fbee"],
+        ["London Mills Valley (Co-op)", "Brimfield", "29-27", "gamf3afd8fbee"]
+    ]) {
+        const result = await openTeam(knoxvilleScores, localStreams, teamName, "8th", {}, overrides);
+        const row = result.tbody.children.find(entry => entry.textContent.includes(matchup) && entry.textContent.includes(score));
+        assert.ok(row && descendants(row, "a").some(link => link.href.endsWith("/" + key)), `${teamName}: missing ${key}`);
+        assert.ok(!descendants(result.section, "a").some(link => link.href.endsWith("/" + key)));
+        if (score === "26-15" || score === "29-27") {
+            const earlier = result.tbody.children.find(entry => entry.textContent.includes(matchup) && entry !== row);
+            assert.ok(earlier && !descendants(earlier, "a").some(link => link.href.endsWith("/" + key)));
+        }
+        const seventhResult = await openTeam(knoxvilleScores, localStreams, teamName, "7th", {}, overrides);
+        assert.ok(!descendants(seventhResult.tbody, "a").some(link => link.href.endsWith("/" + key)));
+        assert.ok(!descendants(seventhResult.section, "a").some(link => link.href.endsWith("/" + key)));
+    }
+    const pendingValley = await openTeam({ teams: { "London Mills Valley (Co-op)": team([
+        valleyEarlier, { opponent: "London Mills Valley vs.Brimfield", score: "PENDING" }
+    ]) } }, localStreams, "London Mills Valley (Co-op)", "8th", {}, overrides);
+    assert.ok(!descendants(pendingValley.tbody, "a").some(link => link.href.endsWith("/gamf3afd8fbee")));
+    const seventh = await openTeam(localScores, localStreams, "Springfield Blessed Sacrament", "7th", {}, overrides);
     assert.ok(!descendants(seventh.tbody, "a").some(link => link.href.includes("gam46e423b511")));
     assert.ok(!descendants(seventh.section, "a").some(link => link.href.includes("gam46e423b511")));
     const genericCard = { "nfhs-events.json": { schools: { morrisonville: [{
-        key: "gam46e423b511", url: "https://example.test/gam46e423b511",
+        key: "gam7e6a7bdd65", url: "https://example.test/gam7e6a7bdd65",
         label: "Morrisonville vs. Springfield Blessed Sacrament", start: "2026-12-01T23:55:00Z"
     }] } }, "hudl-events.json": { schools: {} } };
     const seventhGeneric = await openTeam(localScores, genericCard, "Morrisonville JHS (Co-op)", "7th", {}, overrides);
-    assert.ok(!descendants(seventhGeneric.tbody, "a").some(link => link.href.includes("gam46e423b511")));
-    assert.ok(!descendants(seventhGeneric.section, "a").some(link => link.href.includes("gam46e423b511")));
+    assert.ok(!descendants(seventhGeneric.tbody, "a").some(link => link.href.includes("gam7e6a7bdd65")));
+    assert.ok(!descendants(seventhGeneric.section, "a").some(link => link.href.includes("gam7e6a7bdd65")));
     const anotherSeason = await openTeam(localScores, { "nfhs-events.json": { schools: {} }, "hudl-events.json": { schools: {} } },
         "Morrisonville JHS (Co-op)", "8th", {}, overrides, 2027);
-    assert.ok(!descendants(anotherSeason.tbody, "a").some(link => link.href.includes("gam46e423b511")));
-    assert.ok(!descendants(anotherSeason.section, "a").some(link => link.href.includes("gam46e423b511")));
+    assert.ok(!descendants(anotherSeason.tbody, "a").some(link => link.href.includes("gam7e6a7bdd65")));
+    assert.ok(!descendants(anotherSeason.section, "a").some(link => link.href.includes("gam7e6a7bdd65")));
     genericCard["nfhs-events.json"].schools.morrisonville.push({
         key: "another", url: "https://example.test/another",
         label: "Morrisonville vs. Springfield Blessed Sacrament", start: "2026-10-01T22:00:00Z"
@@ -273,7 +330,7 @@ async function main() {
     const competing = await openTeam(localScores, genericCard, "Morrisonville JHS (Co-op)", "8th", {}, overrides);
     const regional = competing.tbody.children.find(row => row.textContent.includes("Blessed Sacrament") && row.textContent.includes("31-19"));
     const earlier = competing.tbody.children.find(row => row.textContent.includes("Blessed Sacrament") && row.textContent.includes("31-18"));
-    assert.ok(descendants(regional, "a").some(link => link.href.endsWith("/gam46e423b511")));
+    assert.ok(descendants(regional, "a").some(link => link.href.endsWith("/gam7e6a7bdd65")));
     assert.equal(descendants(earlier, "a").length, 0);
     assert.ok(descendants(competing.section, "a").some(link => link.href.endsWith("/another")));
     for (const grade of ["7th", "8th"]) {

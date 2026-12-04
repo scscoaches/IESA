@@ -546,6 +546,8 @@ When NFHS omits a known matchup, `iesaNfhsGameOverrides` in
 `2026\team-links.js` supplies the confirmed event, season and grade without
 changing the generated cache. For repeat opponents, an optional `matchScore`
 selects the exact score row; if it no longer matches, the link is not guessed.
+A recording covering multiple games can have an override for each matchup
+with the same event key and URL.
 
 Run `node tests\Test-StreamLinks.js` to check stream matching against the
 Somonauk game example and additional offline cases.
