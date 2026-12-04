@@ -112,7 +112,7 @@ window.iesaTeamLinks = {
     "Monmouth United": { nfhs: "https://www.nfhsnetwork.com/schools/united-junior-high-school-monmouth-il/basketball/girls/middle-school" },
     "Monmouth-Roseville JHS": { nfhs: "https://www.nfhsnetwork.com/schools/monmouthroseville-junior-high-school-roseville-il/basketball/girls/middle-school" },
     "Monticello": { nfhs: "https://www.nfhsnetwork.com/schools/monticello-high-school-monticello-il/basketball/girls/middle-school" },
-    "Morrisonville JHS (Co-op)": { nfhs: "https://www.nfhsnetwork.com/schools/morrisonville-high-school-morrisonville-il/basketball/girls/middle-school" },
+    "Morrisonville JHS (Co-op)": { nfhs: ["https://www.nfhsnetwork.com/schools/morrisonville-high-school-morrisonville-il/basketball/girls/middle-school", "https://www.nfhsnetwork.com/schools/lincolnwood-high-school-raymond-il/basketball/girls/middle-school"] },
     "Morton Blessed Sacrament": { youtube: "https://www.youtube.com/@blessedsacramentathletics" },
     "Morton Grove MCC": { nfhs: "https://www.nfhsnetwork.com/schools/morton-grove-academy-morton-grove-il/basketball/girls/middle-school" },
     "Morton JHS": { nfhs: "https://www.nfhsnetwork.com/schools/morton-jr-high-school-morton-il/basketball/girls/middle-school", youtube: "https://www.youtube.com/@MortonPotterTV" },
@@ -198,4 +198,20 @@ window.iesaTeamLinks = {
     "Williamsville": { nfhs: ["https://www.nfhsnetwork.com/schools/williamsville-high-school-williamsville-il/basketball", "https://www.nfhsnetwork.com/schools/williamsville-junior-high-school-williamsville-il"] },
     "Wood River Lewis & Clark": { nfhs: "https://www.nfhsnetwork.com/schools/east-altonwood-river-high-school-wood-river-il" },
     "Woodhull AlWood": { nfhs: "https://www.nfhsnetwork.com/schools/alwood-high-school-woodhull-il/basketball/girls/middle-school" },
+};
+
+// Matchups confirmed when NFHS lists only the host or a generic playoff title.
+window.iesaNfhsGameOverrides = {
+    2026: [
+        { key: "gam8eb9f7e9d7", url: "https://www.nfhsnetwork.com/events/lincolnwood-high-school-raymond-il/gam8eb9f7e9d7",
+            label: "Morrisonville JHS vs. Springfield Calvary", start: "2026-11-11T00:00:00Z" },
+        { key: "gam7a9f5fd47d", url: "https://www.nfhsnetwork.com/events/lincolnwood-high-school-raymond-il/gam7a9f5fd47d",
+            label: "Morrisonville JHS vs. Kincaid South Fork", start: "2026-11-18T00:30:00Z" },
+        { key: "gam46e423b511", url: "https://www.nfhsnetwork.com/events/morrisonville-high-school-morrisonville-il/gam46e423b511",
+            label: "8th Grade Girls Basketball \u2014 Morrisonville JHS vs. Springfield Blessed Sacrament", matchScore: "31-19", start: "2026-12-01T23:55:00Z" },
+        { key: "gam7e6a7bdd65", url: "https://www.nfhsnetwork.com/events/morrisonville-high-school-morrisonville-il/gam7e6a7bdd65",
+            label: "8th Grade Girls Basketball \u2014 Springfield Christian vs. Petersburg PORTA JHS", matchScore: "32-30", start: "2026-12-03T23:55:00Z" },
+        { key: "game1e1c2b453", url: "https://www.nfhsnetwork.com/events/morrisonville-high-school-morrisonville-il/game1e1c2b453",
+            label: "8th Grade Girls Basketball \u2014 Springfield Christian vs. Morrisonville JHS", start: "2026-12-04T23:55:00Z" }
+    ]
 };

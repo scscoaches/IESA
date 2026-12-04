@@ -539,7 +539,13 @@ Other broadcasts for the selected team, including games not in the score
 cache and ambiguous matches, appear separately as opponent and date. Because
 every school's cards are pooled, a team with no NFHS page still gets links for
 games against linked schools. The page does not distinguish seventh from
-eighth grade, so both grades link the same broadcast.
+eighth grade when the broadcast does not identify a grade; grade-labeled
+broadcasts appear only for that grade.
+
+When NFHS omits a known matchup, `iesaNfhsGameOverrides` in
+`2026\team-links.js` supplies the confirmed event, season and grade without
+changing the generated cache. For repeat opponents, an optional `matchScore`
+selects the exact score row; if it no longer matches, the link is not guessed.
 
 Run `node tests\Test-StreamLinks.js` to check stream matching against the
 Somonauk game example and additional offline cases.

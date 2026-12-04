@@ -27,7 +27,7 @@ class Element {
     showModal() { this.open = true; }
 }
 
-async function openTeam(cache, streams, selected, grade = "7th", teamLinks = {}) {
+async function openTeam(cache, streams, selected, grade = "7th", teamLinks = {}, overrides = {}, year = 2026) {
     const elements = {};
     for (const id of ["record-dialog", "team-name", "team-record", "score-history", "record-note", "official-scores", "refresh-scores"]) {
         elements[id] = new Element(id);
@@ -35,7 +35,7 @@ async function openTeam(cache, streams, selected, grade = "7th", teamLinks = {})
     const tbody = new Element("tbody");
     const created = [];
     let click;
-    const location = new URL("http://localhost/girls/2026/7th/");
+    const location = new URL(`http://localhost/girls/${year}/7th/`);
     const document = {
         currentScript: { src: "http://localhost/girls/2026/score-cache.js" },
         getElementById: id => elements[id],
@@ -44,7 +44,8 @@ async function openTeam(cache, streams, selected, grade = "7th", teamLinks = {})
         addEventListener(type, handler) { if (type === "click") { click = handler; } },
         dispatchEvent() {}
     };
-    const window = { tournamentData: { grade }, location, iesaScoreCache: cache, iesaTeamLinks: teamLinks };
+    const window = { tournamentData: { grade }, location, iesaScoreCache: cache, iesaTeamLinks: teamLinks,
+        iesaNfhsGameOverrides: overrides };
     const fetch = async url => {
         const name = String(url).split("?")[0].split("/").pop();
         return streams[name] ? { ok: true, json: async () => streams[name] } : { ok: false, status: 404 };
@@ -199,6 +200,100 @@ async function main() {
         { key: "altamont", url: "https://example.test/altamont", label: "vs Altamont", team: "Vandalia", start: "2026-10-02T22:00:00Z" }
     ] } } }, "Vandalia");
     assert.equal(descendants(standalone.section, "a")[0].textContent, "Altamont (Oct 2, 2026)");
+
+    const config = { window: {} };
+    vm.runInNewContext(fs.readFileSync(path.join(season, "team-links.js"), "utf8"), config);
+    const overrides = config.window.iesaNfhsGameOverrides;
+    const blessedGames = [
+        { opponent: "Morrisonville JHS def. Springfield Blessed Sacrament", score: "31-18" },
+        { opponent: "Morrisonville JHS def. Springfield Blessed Sacrament", score: "31-19" }
+    ];
+    const portaGames = [
+        { opponent: "Springfield Christian def. Petersburg PORTA JHS", score: "15-7" },
+        { opponent: "Springfield Christian def. Petersburg PORTA JHS", score: "32-30" }
+    ];
+    const championship = { opponent: "Springfield Christian vs.Morrisonville JHS", score: "PENDING" };
+    const calvary = { opponent: "Morrisonville JHS def. Springfield Calvary", score: "44-14" };
+    const southFork = { opponent: "Morrisonville JHS def. Kincaid South Fork", score: "36-8" };
+    const team = games => ({ record: { wins: 0, losses: 0 }, games });
+    const localScores = { teams: {
+        "Morrisonville JHS (Co-op)": team([calvary, ...blessedGames, southFork, championship]),
+        "Springfield Blessed Sacrament": team(blessedGames),
+        "Springfield Christian": team([...portaGames, championship]),
+        "Petersburg PORTA JHS": team(portaGames)
+    } };
+    const localNfhs = { schools: { morrisonville: overrides[2026].map(game => ({
+        key: game.key, url: game.url, label: "Middle School Girls Basketball", start: game.start
+    })) } };
+    const localStreams = { "nfhs-events.json": localNfhs, "hudl-events.json": { schools: {} } };
+    const morrisonvilleLinks = await openTeam(localScores, localStreams, "Morrisonville JHS (Co-op)", "8th",
+        config.window.iesaTeamLinks, overrides);
+    const schools = morrisonvilleLinks.streamLinks.filter(link => !link.hidden);
+    assert.equal(schools.length, 2);
+    assert.match(schools[0].attributes["aria-label"], /Morrisonville High School/);
+    assert.match(schools[1].attributes["aria-label"], /Lincolnwood High School/);
+    assert.match(schools[1].href, /lincolnwood-high-school-raymond-il/);
+    for (const [team, matchup, score, key] of [
+        ["Morrisonville JHS (Co-op)", "Springfield Blessed Sacrament", "31-19", "gam46e423b511"],
+        ["Springfield Blessed Sacrament", "Morrisonville JHS", "31-19", "gam46e423b511"],
+        ["Springfield Christian", "Petersburg PORTA JHS", "32-30", "gam7e6a7bdd65"],
+        ["Petersburg PORTA JHS", "Springfield Christian", "32-30", "gam7e6a7bdd65"],
+        ["Morrisonville JHS (Co-op)", "Kincaid South Fork", "36-8", "gam7a9f5fd47d"],
+        ["Springfield Christian", "Morrisonville JHS", "PENDING", "game1e1c2b453"],
+        ["Morrisonville JHS (Co-op)", "Springfield Christian", "PENDING", "game1e1c2b453"]
+    ]) {
+        const result = await openTeam(localScores, localStreams, team, "8th", {}, overrides);
+        const row = result.tbody.children.find(entry => entry.textContent.includes(matchup) && entry.textContent.includes(score));
+        assert.ok(row, `${team}: missing ${matchup} ${score}`);
+        assert.ok(descendants(row, "a").some(link => link.href.endsWith("/" + key)), `${team}: missing ${key}`);
+        assert.ok(!descendants(result.section, "a").some(link => link.href.endsWith("/" + key)));
+        if (score === "31-19" || score === "32-30") {
+            const earlier = result.tbody.children.find(entry => entry.textContent.includes(matchup) && entry !== row);
+            assert.ok(earlier && !descendants(earlier, "a").some(link => link.href.endsWith("/" + key)));
+        }
+    }
+    const seventh = await openTeam(localScores, localStreams, "Morrisonville JHS (Co-op)", "7th", {}, overrides);
+    assert.ok(!descendants(seventh.tbody, "a").some(link => link.href.includes("gam46e423b511")));
+    assert.ok(!descendants(seventh.section, "a").some(link => link.href.includes("gam46e423b511")));
+    const genericCard = { "nfhs-events.json": { schools: { morrisonville: [{
+        key: "gam46e423b511", url: "https://example.test/gam46e423b511",
+        label: "Morrisonville vs. Springfield Blessed Sacrament", start: "2026-12-01T23:55:00Z"
+    }] } }, "hudl-events.json": { schools: {} } };
+    const seventhGeneric = await openTeam(localScores, genericCard, "Morrisonville JHS (Co-op)", "7th", {}, overrides);
+    assert.ok(!descendants(seventhGeneric.tbody, "a").some(link => link.href.includes("gam46e423b511")));
+    assert.ok(!descendants(seventhGeneric.section, "a").some(link => link.href.includes("gam46e423b511")));
+    const anotherSeason = await openTeam(localScores, { "nfhs-events.json": { schools: {} }, "hudl-events.json": { schools: {} } },
+        "Morrisonville JHS (Co-op)", "8th", {}, overrides, 2027);
+    assert.ok(!descendants(anotherSeason.tbody, "a").some(link => link.href.includes("gam46e423b511")));
+    assert.ok(!descendants(anotherSeason.section, "a").some(link => link.href.includes("gam46e423b511")));
+    genericCard["nfhs-events.json"].schools.morrisonville.push({
+        key: "another", url: "https://example.test/another",
+        label: "Morrisonville vs. Springfield Blessed Sacrament", start: "2026-10-01T22:00:00Z"
+    });
+    const competing = await openTeam(localScores, genericCard, "Morrisonville JHS (Co-op)", "8th", {}, overrides);
+    const regional = competing.tbody.children.find(row => row.textContent.includes("Blessed Sacrament") && row.textContent.includes("31-19"));
+    const earlier = competing.tbody.children.find(row => row.textContent.includes("Blessed Sacrament") && row.textContent.includes("31-18"));
+    assert.ok(descendants(regional, "a").some(link => link.href.endsWith("/gam46e423b511")));
+    assert.equal(descendants(earlier, "a").length, 0);
+    assert.ok(descendants(competing.section, "a").some(link => link.href.endsWith("/another")));
+    for (const grade of ["7th", "8th"]) {
+        const scores = grade === "8th" ? localScores : { teams: {
+            "Morrisonville JHS (Co-op)": team([{ opponent: calvary.opponent, score: "18-15" }])
+        } };
+        const result = await openTeam(scores, localStreams, "Morrisonville JHS (Co-op)", grade, {}, overrides);
+        const row = result.tbody.children.find(entry => entry.textContent.includes("Springfield Calvary"));
+        assert.ok(descendants(row, "a").some(link => link.href.endsWith("/gam8eb9f7e9d7")));
+        assert.ok(!descendants(result.section, "a").some(link => link.href.endsWith("/gam8eb9f7e9d7")));
+    }
+    const updatedScores = JSON.parse(JSON.stringify(localScores));
+    const final = updatedScores.teams["Springfield Christian"].games.find(game =>
+        game.opponent === "Springfield Christian vs.Morrisonville JHS");
+    final.opponent = "Springfield Christian def. Morrisonville JHS";
+    final.score = "33-22";
+    const afterFinal = await openTeam(updatedScores, { "nfhs-events.json": { schools: {} }, "hudl-events.json": { schools: {} } },
+        "Springfield Christian", "8th", {}, overrides);
+    const finalRow = afterFinal.tbody.children.find(row => row.textContent.includes("Morrisonville") && row.textContent.includes("33-22"));
+    assert.ok(descendants(finalRow, "a").some(link => link.href.endsWith("/game1e1c2b453")));
     console.log("Stream link tests passed.");
 }
 

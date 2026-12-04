@@ -62,10 +62,24 @@
         return { kind: kind, label: streamLabels[kind], links: [link] };
     });
 
+    function schoolLinkInfo(url) {
+        var slug = String(url).match(/\/schools\/([^/?#]+)/);
+        if (!slug) { return null; }
+        var parts = slug[1].match(/^(.*?)-(junior-high|jr-high|middle-school|high-school)(?:-|$)/);
+        if (!parts) { return null; }
+        var type = /^(junior-high|jr-high)$/.test(parts[2]) ? "Junior High" :
+            parts[2] === "middle-school" ? "Middle School" : "High School";
+        var school = parts[1].split("-").map(function (word) {
+            return word.charAt(0).toUpperCase() + word.slice(1);
+        }).join(" ");
+        return { type: type, name: school + " " + type };
+    }
+
     function showStreamLinks() {
         var links = (window.iesaTeamLinks || {})[selected] || {};
         streamLinks.forEach(function (entry) {
             var urls = [].concat(links[entry.kind] || []).filter(Boolean);
+            var schools = urls.map(schoolLinkInfo);
             while (entry.links.length < urls.length) {
                 var link = createStreamLink(entry.kind);
                 entry.links[entry.links.length - 1].insertAdjacentElement("afterend", link);
@@ -76,11 +90,11 @@
                 link.href = urls[index] || "#";
                 var label = entry.label;
                 if (urls.length > 1) {
-                    var slug = (urls[index] || "").match(/\/schools\/([^/?#]+)/);
-                    var schoolType = slug && (/junior-high|jr-high/.test(slug[1]) ? "Junior High" :
-                        /middle-school/.test(slug[1]) ? "Middle School" :
-                        /high-school/.test(slug[1]) ? "High School" : "");
-                    label += " (" + (schoolType || ((index + 1) + " of " + urls.length)) + ")";
+                    var school = schools[index];
+                    var description = school && (schools.filter(function (other) {
+                        return other && other.type === school.type;
+                    }).length > 1 ? school.name : school.type);
+                    label += " (" + (description || ((index + 1) + " of " + urls.length)) + ")";
                 }
                 link.title = label;
                 link.setAttribute("aria-label", selected + " on " + label);
@@ -118,9 +132,16 @@
             var loaded = await response.json();
             var seen = {};
             var games = [];
-            Object.keys(loaded.schools || {}).forEach(function (school) {
-                [].concat(loaded.schools[school] || []).forEach(function (game) {
+            var season = seasonBase.pathname.match(/\/(\d{4})\/$/);
+            var overrides = source.kind === "nfhs" && season && window.iesaNfhsGameOverrides
+                ? (window.iesaNfhsGameOverrides[season[1]] || []) : [];
+            var collections = [overrides].concat(Object.keys(loaded.schools || {}).map(function (school) {
+                return loaded.schools[school] || [];
+            }));
+            collections.forEach(function (collection, collectionIndex) {
+                [].concat(collection).forEach(function (game) {
                     if (!game || !game.key || !game.url || seen[game.key]) { return; }
+                    if (collectionIndex === 0) { seen[game.key] = true; }
                     if (/\b6th\b/i.test(game.label) && !/\b(?:7th|8th)\b/i.test(game.label)) { return; }
                     var eventGrades = String(game.label).match(/\b(?:7th|8th)\b/gi) || [];
                     if (eventGrades.length && !eventGrades.some(function (eventGrade) {
@@ -130,7 +151,7 @@
                     var sides = String(game.label).split(/\s+(?:[\u2014\u2013]|\u00e2\u20ac[\u201c\u201d]|\u00e2\u0080[\u0093\u0094])\s+/).pop().split(/\s+vs\.?\s+/i);
                     if (sides.length !== 2 && !game.team) { return; }
                     seen[game.key] = true;
-                    games.push({ url: game.url, label: game.label, start: game.start, team: game.team, names: sides,
+                    games.push({ url: game.url, label: game.label, start: game.start, team: game.team, matchScore: game.matchScore, names: sides,
                         sides: sides.length === 2 ? sides.map(nameWords) : [] });
                 });
             });
@@ -149,7 +170,7 @@
 
     function matchupSides(matchup, ownWords) {
         var text = String(matchup);
-        var parts = text.split(/\s+(?:def\.|vs\.)\s+/i);
+        var parts = text.split(/\s+(?:def\.|vs\.)\s*/i);
         if (parts.length !== 2) { return null; }
         var own = selected.replace(/\s+\(Co-?op\)$/i, "").trim().toLowerCase();
         var index = parts.findIndex(function (part) { return part.trim().toLowerCase() === own; });
@@ -271,13 +292,24 @@
         streamKinds.forEach(function (source) {
             var cards = streamGames[source.kind];
             if (!cards || !cards.length) { return; }
-            var candidates = opponents.map(function (opponent) {
+            var candidates = opponents.map(function (opponent, index) {
                 if (!opponent || !opponent.length) { return []; }
                 return cards.filter(function (card) {
+                    if (card.matchScore && card.matchScore !== String(games[index].score || "").trim()) { return false; }
                     if (card.sides.length !== 2) { return false; }
                     return (sideMatches(card.sides[0], ownWords) && sideMatches(card.sides[1], opponent)) ||
                         (sideMatches(card.sides[1], ownWords) && sideMatches(card.sides[0], opponent));
                 });
+            });
+            candidates.forEach(function (list, index) {
+                list.filter(function (card) { return card.matchScore; }).forEach(function (card) {
+                    if (candidates.filter(function (other) { return other.indexOf(card) >= 0; }).length !== 1) { return; }
+                    if (!links.has(games[index])) { links.set(games[index], []); }
+                    links.get(games[index]).push({ url: card.url, source: source });
+                });
+            });
+            candidates = candidates.map(function (list) {
+                return list.filter(function (card) { return !card.matchScore; });
             });
             function exactName(name) {
                 return String(name).toLowerCase().replace(/[^a-z0-9]+/g, " ").trim();
