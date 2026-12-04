@@ -13,6 +13,12 @@ silhouette uses the same color as the corresponding default-page setting.
 Selected score, all-time and ranking controls use that sport color in both
 themes; the default-page setting retains each choice's own color.
 The header grade links stay white, including after they have been visited.
+The header menu appears when needed. After year, class and grade, controls stay
+visible in priority order: Scores, Find, Rankings, gender, All-time, Settings,
+and Fit to screen. Fit is hidden on phones. The heading text gives way first,
+and controls remain available in the menu when they do not fit.
+The compact header extends beyond the phone breakpoint to avoid losing
+controls when the screen becomes slightly wider.
 
 This folder's `index.html` is the home page for the **newest season**
 in `seasons.json` (so each new season appears there with no edits): its title

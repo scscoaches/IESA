@@ -1,12 +1,7 @@
 (function () {
     "use strict";
-    // On phones (up to 680px, the site's mobile breakpoint) the header's Settings,
-    // Find a team and Rankings buttons, and any other header button marked
-    // data-menu-label="Label", go into a ☰ menu, leaving room for the season menus
-    // and Scores (which shows its count). If the header still runs out of room,
-    // Scores moves into the menu too. On wider screens buttons only move when the
-    // header overflows. The buttons themselves move, so their handlers and badges
-    // keep working.
+    // Move lower-priority controls into the menu as the header fills up.
+    // Moving the buttons preserves their handlers and badges.
     var topbar = document.querySelector(".topbar");
     var tools = topbar && topbar.querySelector(".tools");
     if (!tools) { return; }
@@ -30,6 +25,9 @@
 
     var LABELS = { "my-team-button": "Settings", "find-button": "Find a team", "rankings-button": "Rankings" };
     var moved = [];
+    var title = topbar.querySelector(".title");
+    var titleContainer = title && title.parentElement;
+    var titleHiddenForSpace = false;
 
     function labelFor(button) {
         return button.getAttribute("data-menu-label") || LABELS[button.id] || "";
@@ -49,7 +47,12 @@
         if (topbar.scrollWidth > topbar.clientWidth + 1) { return true; }
         var last = tools.lastElementChild;
         while (last && !last.offsetWidth) { last = last.previousElementSibling; }
-        return !!last && last.getBoundingClientRect().right > document.documentElement.clientWidth + 1;
+        if (!last) { return false; }
+        var limit = document.documentElement.clientWidth + 1;
+        if (phone.matches) {
+            limit = topbar.getBoundingClientRect().right - parseFloat(getComputedStyle(topbar).paddingRight) + 1;
+        }
+        return last.getBoundingClientRect().right > limit;
     }
 
     function close() {
@@ -59,6 +62,10 @@
 
     function restore() {
         close();
+        if (titleHiddenForSpace) {
+            titleContainer.hidden = false;
+            titleHiddenForSpace = false;
+        }
         while (moved.length) {
             var item = moved.pop();
             item.button.classList.remove("in-header-menu");
@@ -88,16 +95,27 @@
         moved.push({ button: button, marker: marker, label: label });
     }
 
+    function hideTitleIfNeeded() {
+        if (overflowing() && titleContainer && !titleContainer.hidden &&
+            getComputedStyle(titleContainer).display !== "none") {
+            titleContainer.hidden = true;
+            titleHiddenForSpace = true;
+        }
+    }
+
     function fit() {
         restore();
-        if (phone.matches) {
+        hideTitleIfNeeded();
+        if (overflowing()) {
             more.hidden = false;
-            ["my-team-button", "find-button", "rankings-button"].forEach(function (id) { move(inTools(id)); });
-            marked().forEach(move);
-            if (overflowing()) { move(inTools("updates-button")); }
-        } else if (overflowing()) {
-            more.hidden = false;
-            var queue = [inTools("updates-button"), inTools("rankings-button")].concat(marked().reverse());
+            var otherMarked = marked().filter(function (button) {
+                return button.id !== "all-time-button" && button.id !== "sport-button";
+            });
+            var queue = otherMarked.reverse().concat([
+                phone.matches ? null : inTools("fit"), inTools("my-team-button"), inTools("all-time-button"),
+                inTools("sport-button"), inTools("rankings-button"), inTools("find-button"),
+                inTools("updates-button")
+            ]);
             while (overflowing() && queue.length) { move(queue.shift()); }
         }
         if (!moved.length) { more.hidden = true; }
