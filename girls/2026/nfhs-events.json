@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-03 13:23",
+  "updatedAt": "2026-12-04 09:13",
   "schools": {
     "abingdonavon-middle-school-avon-il": [
       {
@@ -14,61 +14,61 @@
         "key": "gamfeaf863c49",
         "url": "https://www.nfhsnetwork.com/events/ac-central-high-school-ashland-il/gamfeaf863c49",
         "label": "Away vs. A-C Central",
-        "start": "2026-09-29T22:55:00.000Z"
+        "start": "2026-09-29T22:55:00Z"
       },
       {
         "key": "gamdc170b9231",
         "url": "https://www.nfhsnetwork.com/events/ac-central-high-school-ashland-il/gamdc170b9231",
         "label": "Beardstown vs. A-C Central",
-        "start": "2026-10-01T22:55:00.000Z"
+        "start": "2026-10-01T22:55:00Z"
       },
       {
         "key": "gam537066003d",
         "url": "https://www.nfhsnetwork.com/events/ac-central-high-school-ashland-il/gam537066003d",
         "label": "Away vs. A-C Central",
-        "start": "2026-10-10T14:00:00.000Z"
+        "start": "2026-10-10T14:00:00Z"
       },
       {
         "key": "game5436c3eef",
         "url": "https://www.nfhsnetwork.com/events/ac-central-high-school-ashland-il/game5436c3eef",
         "label": "A-C Central",
-        "start": "2026-10-10T17:00:00.000Z"
+        "start": "2026-10-10T17:00:00Z"
       },
       {
         "key": "game52eb0492b",
         "url": "https://www.nfhsnetwork.com/events/ac-central-high-school-ashland-il/game52eb0492b",
         "label": "Away vs. A-C Central",
-        "start": "2026-10-12T22:50:00.000Z"
+        "start": "2026-10-12T22:50:00Z"
       },
       {
         "key": "gam22644b61e1",
         "url": "https://www.nfhsnetwork.com/events/ac-central-high-school-ashland-il/gam22644b61e1",
         "label": "Away vs. A-C Central",
-        "start": "2026-10-15T23:00:00.000Z"
+        "start": "2026-10-15T23:00:00Z"
       },
       {
         "key": "gam2358eb3e31",
         "url": "https://www.nfhsnetwork.com/events/ac-central-high-school-ashland-il/gam2358eb3e31",
         "label": "Away vs. A-C Central",
-        "start": "2026-10-20T22:55:00.000Z"
+        "start": "2026-10-20T22:55:00Z"
       },
       {
         "key": "gam7cf852f2d5",
         "url": "https://www.nfhsnetwork.com/events/ac-central-high-school-ashland-il/gam7cf852f2d5",
         "label": "Away vs. A-C Central",
-        "start": "2026-11-10T23:55:00.000Z"
+        "start": "2026-11-10T23:55:00Z"
       },
       {
         "key": "gamc27265f0dc",
         "url": "https://www.nfhsnetwork.com/events/ac-central-high-school-ashland-il/gamc27265f0dc",
         "label": "Athens vs. A-C Central",
-        "start": "2026-11-11T23:55:00.000Z"
+        "start": "2026-11-11T23:55:00Z"
       },
       {
         "key": "gam35c4df8ffa",
         "url": "https://www.nfhsnetwork.com/events/ac-central-high-school-ashland-il/gam35c4df8ffa",
         "label": "Away vs. A-C Central",
-        "start": "2026-11-17T23:55:00.000Z"
+        "start": "2026-11-17T23:55:00Z"
       }
     ],
     "altamont-high-school-altamont-il": [],
@@ -201,19 +201,19 @@
         "key": "gam5603888e6a",
         "url": "https://www.nfhsnetwork.com/events/unity-high-school-tolono-tolono-il/gam5603888e6a",
         "label": "Arcola vs. Unity",
-        "start": "2026-09-29T23:50:00.000Z"
+        "start": "2026-09-29T23:50:00Z"
       },
       {
         "key": "gamb28d6ceea5",
         "url": "https://www.nfhsnetwork.com/events/neoga-high-school-neoga-il/gamb28d6ceea5",
         "label": "Arcola vs. Neoga",
-        "start": "2026-10-12T22:55:00.000Z"
+        "start": "2026-10-12T22:55:00Z"
       },
       {
         "key": "gamded86e8acf",
         "url": "https://www.nfhsnetwork.com/events/arthur-christian-arthur-il/gamded86e8acf",
         "label": "Arcola vs. Arthur Chr.",
-        "start": "2026-10-13T23:00:00.000Z"
+        "start": "2026-10-13T23:00:00Z"
       }
     ],
     "argentaoreana-high-school-argenta-il": [
@@ -221,7 +221,7 @@
         "key": "gam200fcf162b",
         "url": "https://www.nfhsnetwork.com/events/sangamon-valley-high-school-niantic-il/gam200fcf162b",
         "label": "Argenta-Oreana vs. Sangamon Valley",
-        "start": "2026-11-02T23:55:00.000Z"
+        "start": "2026-11-02T23:55:00Z"
       }
     ],
     "athens-junior-high-school-athens-il": [
@@ -229,7 +229,7 @@
         "key": "gamb900cb5ed5",
         "url": "https://www.nfhsnetwork.com/events/hartsburgemden-high-school-hartsburg-il/gamb900cb5ed5",
         "label": "Athens Junior High School vs. Hartsburg-Emden",
-        "start": "2026-11-03T00:00:00.000Z"
+        "start": "2026-11-03T00:00:00Z"
       }
     ],
     "beardstown-high-school-beardstown-il": [
@@ -237,13 +237,13 @@
         "key": "gam36f1126e43",
         "url": "https://www.nfhsnetwork.com/events/triopia-high-school-coop-w-meredosiachamb-concord-il/gam36f1126e43",
         "label": "Beardstown vs. Triopia",
-        "start": "2026-09-28T23:40:00.000Z"
+        "start": "2026-09-28T23:40:00Z"
       },
       {
         "key": "gamdc170b9231",
         "url": "https://www.nfhsnetwork.com/events/ac-central-high-school-ashland-il/gamdc170b9231",
         "label": "Beardstown vs. A-C Central",
-        "start": "2026-10-01T22:55:00.000Z"
+        "start": "2026-10-01T22:55:00Z"
       }
     ],
     "beecher-city-high-school-beecher-city-il": [
@@ -251,7 +251,7 @@
         "key": "gam40def8b1fe",
         "url": "https://www.nfhsnetwork.com/events/neoga-high-school-neoga-il/gam40def8b1fe",
         "label": "Beecher City vs. Neoga",
-        "start": "2026-11-19T23:10:00.000Z"
+        "start": "2026-11-19T23:10:00Z"
       }
     ],
     "beecher-junior-high-school-beecher-il": [
@@ -259,13 +259,13 @@
         "key": "gam811e2d69b7",
         "url": "https://www.nfhsnetwork.com/events/grace-baptist-academy-kankakee-il/gam811e2d69b7",
         "label": "Beecher Junior High School vs. Grace Christian",
-        "start": "2026-11-09T22:30:00.000Z"
+        "start": "2026-11-09T22:30:00Z"
       },
       {
         "key": "gam7dc377ea96",
         "url": "https://www.nfhsnetwork.com/events/grace-baptist-academy-kankakee-il/gam7dc377ea96",
         "label": "Beecher Junior High School vs. Grace Christian",
-        "start": "2026-11-09T23:30:00.000Z"
+        "start": "2026-11-09T23:30:00Z"
       }
     ],
     "bismarckhenning-junior-high-school-bismarck-il": [
@@ -282,61 +282,61 @@
         "key": "gam629f14bbb9",
         "url": "https://www.nfhsnetwork.com/events/rw-cougars-coop-williamsfield-il/gam629f14bbb9",
         "label": "Brimfield vs. RW Cougars",
-        "start": "2026-10-06T22:55:00.000Z"
+        "start": "2026-10-06T22:55:00Z"
       },
       {
         "key": "gamfa6475766a",
         "url": "https://www.nfhsnetwork.com/events/brimfield-high-school-brimfield-il/gamfa6475766a",
         "label": "SRV vs. Brimfield",
-        "start": "2026-10-14T22:00:00.000Z"
+        "start": "2026-10-14T22:00:00Z"
       },
       {
         "key": "gam2b9a94037b",
         "url": "https://www.nfhsnetwork.com/events/brimfield-high-school-brimfield-il/gam2b9a94037b",
         "label": "Monroe Middle School vs. Brimfield",
-        "start": "2026-10-26T22:00:00.000Z"
+        "start": "2026-10-26T22:00:00Z"
       },
       {
         "key": "gam2c59f625cd",
         "url": "https://www.nfhsnetwork.com/events/brimfield-high-school-brimfield-il/gam2c59f625cd",
         "label": "Dunlap Valley vs. Brimfield",
-        "start": "2026-10-28T22:00:00.000Z"
+        "start": "2026-10-28T22:00:00Z"
       },
       {
         "key": "gam9d9314c513",
         "url": "https://www.nfhsnetwork.com/events/brimfield-high-school-brimfield-il/gam9d9314c513",
         "label": "Metamora vs. Brimfield",
-        "start": "2026-11-04T23:00:00.000Z"
+        "start": "2026-11-04T23:00:00Z"
       },
       {
         "key": "gam66315a0073",
         "url": "https://www.nfhsnetwork.com/events/brimfield-high-school-brimfield-il/gam66315a0073",
         "label": "MCMS vs. Brimfield",
-        "start": "2026-11-06T23:00:00.000Z"
+        "start": "2026-11-06T23:00:00Z"
       },
       {
         "key": "gamd209a873ef",
         "url": "https://www.nfhsnetwork.com/events/brimfield-high-school-brimfield-il/gamd209a873ef",
         "label": "Chillicothe Junior High School vs. Brimfield",
-        "start": "2026-11-09T23:00:00.000Z"
+        "start": "2026-11-09T23:00:00Z"
       },
       {
         "key": "gam2be601e32d",
         "url": "https://www.nfhsnetwork.com/events/orion-high-school-orion-il/gam2be601e32d",
         "label": "Brimfield vs. Orion",
-        "start": "2026-11-14T16:00:00.000Z"
+        "start": "2026-11-14T16:00:00Z"
       },
       {
         "key": "gama38786baee",
         "url": "https://www.nfhsnetwork.com/events/brimfield-high-school-brimfield-il/gama38786baee",
         "label": "Lewistown vs. Brimfield",
-        "start": "2026-11-16T23:00:00.000Z"
+        "start": "2026-11-16T23:00:00Z"
       },
       {
         "key": "gamadc2e8e348",
         "url": "https://www.nfhsnetwork.com/events/brimfield-high-school-brimfield-il/gamadc2e8e348",
         "label": "Brimfield",
-        "start": "2026-11-19T23:00:00.000Z"
+        "start": "2026-11-19T23:00:00Z"
       }
     ],
     "broadmoor-junior-high-school-pekin-il": [
@@ -344,13 +344,13 @@
         "key": "gamcc3887840a",
         "url": "https://www.nfhsnetwork.com/events/tremont-high-school-tremont-il/gamcc3887840a",
         "label": "Broadmoor Junior High School vs. Tremont",
-        "start": "2026-10-13T22:25:00.000Z"
+        "start": "2026-10-13T22:25:00Z"
       },
       {
         "key": "gam61db7e357f",
         "url": "https://www.nfhsnetwork.com/events/morton-jr-high-school-morton-il/gam61db7e357f",
         "label": "Broadmoor Junior High School vs. Morton Jr",
-        "start": "2026-10-20T21:15:00.000Z"
+        "start": "2026-10-20T21:15:00Z"
       }
     ],
     "brown-county-high-school-mt-sterling-il": [
@@ -366,13 +366,13 @@
         "key": "gamc2487204e6",
         "url": "https://www.nfhsnetwork.com/events/stark-county-high-school-toulon-il/gamc2487204e6",
         "label": "Bureau Valley Junior High School vs. Stark County",
-        "start": "2026-10-06T22:30:00.000Z"
+        "start": "2026-10-06T22:30:00Z"
       },
       {
         "key": "gam24f16c0144",
         "url": "https://www.nfhsnetwork.com/events/indian-creek-high-school-shabbona-il/gam24f16c0144",
         "label": "2026 IHSA Girls Basketball Postseason Tournament — Bureau Valley Junior High School vs. Wallace School",
-        "start": "2026-12-02T23:55:00.000Z"
+        "start": "2026-12-02T23:55:00Z"
       }
     ],
     "burr-ridge-middle-school-burr-ridge-il": [],
@@ -383,31 +383,31 @@
         "key": "gam7ad689902e",
         "url": "https://www.nfhsnetwork.com/events/calvary-academy-springfield-il/gam7ad689902e",
         "label": "Calvary",
-        "start": "2026-09-29T22:55:00.000Z"
+        "start": "2026-09-29T22:55:00Z"
       },
       {
         "key": "gamb686902476",
         "url": "https://www.nfhsnetwork.com/events/north-mac-high-school-virden-il/gamb686902476",
         "label": "Calvary vs. North Mac",
-        "start": "2026-10-29T23:00:00.000Z"
+        "start": "2026-10-29T23:00:00Z"
       },
       {
         "key": "gambf06a914c5",
         "url": "https://www.nfhsnetwork.com/events/calvary-academy-springfield-il/gambf06a914c5",
         "label": "Calvary",
-        "start": "2026-11-03T23:55:00.000Z"
+        "start": "2026-11-03T23:55:00Z"
       },
       {
         "key": "gam8eb9f7e9d7",
         "url": "https://www.nfhsnetwork.com/events/lincolnwood-high-school-raymond-il/gam8eb9f7e9d7",
         "label": "Middle School Girls Basketball",
-        "start": "2026-11-11T00:00:00.000Z"
+        "start": "2026-11-11T00:00:00Z"
       },
       {
         "key": "gameaaafea7e5",
         "url": "https://www.nfhsnetwork.com/events/williamsville-high-school-williamsville-il/gameaaafea7e5",
         "label": "IESA 8th Grade 3A Girls Basketball Regional Quarterfinal — Rochester Junior High vs Springfield Calvary",
-        "start": "2026-11-30T22:55:00.000Z"
+        "start": "2026-11-30T22:55:00Z"
       }
     ],
     "calvary-christian-academy-normal-il": [
@@ -415,61 +415,61 @@
         "key": "gamcc7baafd34",
         "url": "https://www.nfhsnetwork.com/events/calvary-christian-academy-normal-il/gamcc7baafd34",
         "label": "Ridgeview vs. Calvary",
-        "start": "2026-09-26T14:55:00.000Z"
+        "start": "2026-09-26T14:55:00Z"
       },
       {
         "key": "gama6add2215a",
         "url": "https://www.nfhsnetwork.com/events/calvary-christian-academy-normal-il/gama6add2215a",
         "label": "Holy Cross vs. Calvary",
-        "start": "2026-10-08T22:55:00.000Z"
+        "start": "2026-10-08T22:55:00Z"
       },
       {
         "key": "gamc61d3850cd",
         "url": "https://www.nfhsnetwork.com/events/calvary-christian-academy-normal-il/gamc61d3850cd",
         "label": "Corpus Christi vs. Calvary",
-        "start": "2026-10-15T22:25:00.000Z"
+        "start": "2026-10-15T22:25:00Z"
       },
       {
         "key": "gam268eedf728",
         "url": "https://www.nfhsnetwork.com/events/calvary-christian-academy-normal-il/gam268eedf728",
         "label": "Epiphany School vs. Calvary",
-        "start": "2026-10-19T22:55:00.000Z"
+        "start": "2026-10-19T22:55:00Z"
       },
       {
         "key": "gam511f7cc0cb",
         "url": "https://www.nfhsnetwork.com/events/calvary-christian-academy-normal-il/gam511f7cc0cb",
         "label": "Lexington vs. Calvary",
-        "start": "2026-10-27T22:55:00.000Z"
+        "start": "2026-10-27T22:55:00Z"
       },
       {
         "key": "gam84e28add66",
         "url": "https://www.nfhsnetwork.com/events/calvary-christian-academy-normal-il/gam84e28add66",
         "label": "Cornerstone vs. Calvary",
-        "start": "2026-11-03T23:55:00.000Z"
+        "start": "2026-11-03T23:55:00Z"
       },
       {
         "key": "gam0fdbda37a8",
         "url": "https://www.nfhsnetwork.com/events/calvary-christian-academy-normal-il/gam0fdbda37a8",
         "label": "Calvary",
-        "start": "2026-11-05T23:55:00.000Z"
+        "start": "2026-11-05T23:55:00Z"
       },
       {
         "key": "gam4192616232",
         "url": "https://www.nfhsnetwork.com/events/calvary-christian-academy-normal-il/gam4192616232",
         "label": "Middle School Girls Basketball",
-        "start": "2026-11-07T17:55:00.000Z"
+        "start": "2026-11-07T17:55:00Z"
       },
       {
         "key": "gam1b53ff6117",
         "url": "https://www.nfhsnetwork.com/events/calvary-christian-academy-normal-il/gam1b53ff6117",
         "label": "LWHS vs. Calvary",
-        "start": "2026-11-12T23:55:00.000Z"
+        "start": "2026-11-12T23:55:00Z"
       },
       {
         "key": "gamaaa6459846",
         "url": "https://www.nfhsnetwork.com/events/calvary-christian-academy-normal-il/gamaaa6459846",
         "label": "Trinity Lutheran Jr. High School vs. Calvary",
-        "start": "2026-11-19T23:55:00.000Z"
+        "start": "2026-11-19T23:55:00Z"
       }
     ],
     "cambridge-high-school-cambridge-il": [
@@ -477,61 +477,61 @@
         "key": "gam863f92b72d",
         "url": "https://www.nfhsnetwork.com/events/orion-high-school-orion-il/gam863f92b72d",
         "label": "Cambridge vs. Orion",
-        "start": "2026-10-06T22:30:00.000Z"
+        "start": "2026-10-06T22:30:00Z"
       },
       {
         "key": "gam2e68034766",
         "url": "https://www.nfhsnetwork.com/events/rockridge-high-school-taylor-ridge-il/gam2e68034766",
         "label": "Cambridge vs. Rockridge",
-        "start": "2026-10-15T22:30:00.000Z"
+        "start": "2026-10-15T22:30:00Z"
       },
       {
         "key": "gam79012be7c2",
         "url": "https://www.nfhsnetwork.com/events/annawan-high-school-annawan-il/gam79012be7c2",
         "label": "Cambridge vs. Annawan",
-        "start": "2026-10-28T22:30:00.000Z"
+        "start": "2026-10-28T22:30:00Z"
       },
       {
         "key": "gam3295418246",
         "url": "https://www.nfhsnetwork.com/events/galva-high-school-galva-il/gam3295418246",
         "label": "Cambridge vs. Galva",
-        "start": "2026-11-04T23:50:00.000Z"
+        "start": "2026-11-04T23:50:00Z"
       },
       {
         "key": "gam30e6032593",
         "url": "https://www.nfhsnetwork.com/events/cambridge-high-school-cambridge-il/gam30e6032593",
         "label": "RW Cougars vs. Cambridge",
-        "start": "2026-11-05T23:30:00.000Z"
+        "start": "2026-11-05T23:30:00Z"
       },
       {
         "key": "gam0809b2ea82",
         "url": "https://www.nfhsnetwork.com/events/cambridge-high-school-cambridge-il/gam0809b2ea82",
         "label": "AlWood vs. Cambridge",
-        "start": "2026-11-09T23:30:00.000Z"
+        "start": "2026-11-09T23:30:00Z"
       },
       {
         "key": "gama9ba31dae4",
         "url": "https://www.nfhsnetwork.com/events/galva-high-school-galva-il/gama9ba31dae4",
         "label": "Middle School Girls Basketball",
-        "start": "2026-11-14T15:20:00.000Z"
+        "start": "2026-11-14T15:20:00Z"
       },
       {
         "key": "gamb78867056e",
         "url": "https://www.nfhsnetwork.com/events/galva-high-school-galva-il/gamb78867056e",
         "label": "Middle School Girls Basketball",
-        "start": "2026-11-14T20:20:00.000Z"
+        "start": "2026-11-14T20:20:00Z"
       },
       {
         "key": "gam699f56a08b",
         "url": "https://www.nfhsnetwork.com/events/galva-high-school-galva-il/gam699f56a08b",
         "label": "Middle School Girls Basketball",
-        "start": "2026-11-18T22:55:00.000Z"
+        "start": "2026-11-18T22:55:00Z"
       },
       {
         "key": "gam7bbd954f45",
         "url": "https://www.nfhsnetwork.com/events/galva-high-school-galva-il/gam7bbd954f45",
         "label": "Middle School Girls Basketball",
-        "start": "2026-11-19T01:55:00.000Z"
+        "start": "2026-11-19T01:55:00Z"
       }
     ],
     "carlinville-middle-school-carlinville-il": [
@@ -600,7 +600,7 @@
         "key": "gamb169f23318",
         "url": "https://www.nfhsnetwork.com/events/orion-high-school-orion-il/gamb169f23318",
         "label": "Central Junior High School vs. Orion",
-        "start": "2026-11-09T23:30:00.000Z"
+        "start": "2026-11-09T23:30:00Z"
       }
     ],
     "cerro-gordo-high-school-cerro-gordo-il": [
@@ -660,7 +660,7 @@
         "key": "gamec817a1880",
         "url": "https://www.nfhsnetwork.com/events/morton-jr-high-school-morton-il/gamec817a1880",
         "label": "Chiddix Jr High vs. Morton Jr",
-        "start": "2026-10-15T21:15:00.000Z"
+        "start": "2026-10-15T21:15:00Z"
       }
     ],
     "chillicothe-junior-high-school-chillicothe-il": [
@@ -676,7 +676,7 @@
         "key": "gam1df7c782e7",
         "url": "https://www.nfhsnetwork.com/events/st-thomas-catholic-school-philo-il/gam1df7c782e7",
         "label": "Chrisman-Scottland Junior High School vs. St Thomas",
-        "start": "2026-10-22T22:30:00.000Z"
+        "start": "2026-10-22T22:30:00Z"
       }
     ],
     "cissna-park-junior-high-school-cissna-park-il": [
@@ -710,61 +710,61 @@
         "key": "gamd639bab22d",
         "url": "https://www.nfhsnetwork.com/events/clinton-high-school-clinton-il/gamd639bab22d",
         "label": "Mt. Pulaski vs. Clinton",
-        "start": "2026-09-29T22:30:00.000Z"
+        "start": "2026-09-29T22:30:00Z"
       },
       {
         "key": "gam9856a51ea0",
         "url": "https://www.nfhsnetwork.com/events/clinton-high-school-clinton-il/gam9856a51ea0",
         "label": "W'burg-Latham vs. Clinton",
-        "start": "2026-10-01T22:30:00.000Z"
+        "start": "2026-10-01T22:30:00Z"
       },
       {
         "key": "gam84679a9a9a",
         "url": "https://www.nfhsnetwork.com/events/clinton-high-school-clinton-il/gam84679a9a9a",
         "label": "Monticello vs. Clinton",
-        "start": "2026-10-08T22:25:00.000Z"
+        "start": "2026-10-08T22:25:00Z"
       },
       {
         "key": "gamba5c6d4b4f",
         "url": "https://www.nfhsnetwork.com/events/clinton-high-school-clinton-il/gamba5c6d4b4f",
         "label": "Tri-Valley vs. Clinton",
-        "start": "2026-10-12T22:30:00.000Z"
+        "start": "2026-10-12T22:30:00Z"
       },
       {
         "key": "gam548ffba245",
         "url": "https://www.nfhsnetwork.com/events/clinton-high-school-clinton-il/gam548ffba245",
         "label": "Maroa-Forsyth vs. Clinton",
-        "start": "2026-10-13T22:30:00.000Z"
+        "start": "2026-10-13T22:30:00Z"
       },
       {
         "key": "gamaed383ecbd",
         "url": "https://www.nfhsnetwork.com/events/clinton-high-school-clinton-il/gamaed383ecbd",
         "label": "Mahomet-Seymour vs. Clinton",
-        "start": "2026-10-20T22:25:00.000Z"
+        "start": "2026-10-20T22:25:00Z"
       },
       {
         "key": "gamb9866e6f6e",
         "url": "https://www.nfhsnetwork.com/events/clinton-high-school-clinton-il/gamb9866e6f6e",
         "label": "Blue Ridge vs. Clinton",
-        "start": "2026-11-03T23:25:00.000Z"
+        "start": "2026-11-03T23:25:00Z"
       },
       {
         "key": "gam7bec3f6b8c",
         "url": "https://www.nfhsnetwork.com/events/clinton-high-school-clinton-il/gam7bec3f6b8c",
         "label": "Clinton",
-        "start": "2026-11-05T23:25:00.000Z"
+        "start": "2026-11-05T23:25:00Z"
       },
       {
         "key": "gam064bde920f",
         "url": "https://www.nfhsnetwork.com/events/leroy-high-school-leroy-il/gam064bde920f",
         "label": "Clinton vs. LeRoy",
-        "start": "2026-11-12T23:25:00.000Z"
+        "start": "2026-11-12T23:25:00Z"
       },
       {
         "key": "gamcffba8bc2b",
         "url": "https://www.nfhsnetwork.com/events/clinton-high-school-clinton-il/gamcffba8bc2b",
         "label": "Clinton",
-        "start": "2026-11-14T15:55:00.000Z"
+        "start": "2026-11-14T15:55:00Z"
       }
     ],
     "cornerstone-christian-academy-bloomington-il": [
@@ -772,61 +772,61 @@
         "key": "gam25f442737e",
         "url": "https://www.nfhsnetwork.com/events/cornerstone-christian-academy-bloomington-il/gam25f442737e",
         "label": "Chester East vs. Cornerstone",
-        "start": "2026-09-29T23:00:00.000Z"
+        "start": "2026-09-29T23:00:00Z"
       },
       {
         "key": "gam18a71c75c0",
         "url": "https://www.nfhsnetwork.com/events/cornerstone-christian-academy-bloomington-il/gam18a71c75c0",
         "label": "Away vs. Cornerstone",
-        "start": "2026-10-08T23:00:00.000Z"
+        "start": "2026-10-08T23:00:00Z"
       },
       {
         "key": "gamb77402ea77",
         "url": "https://www.nfhsnetwork.com/events/cornerstone-christian-academy-bloomington-il/gamb77402ea77",
         "label": "Trinity Lutheran Jr. High School vs. Cornerstone",
-        "start": "2026-10-12T23:00:00.000Z"
+        "start": "2026-10-12T23:00:00Z"
       },
       {
         "key": "gama6b5245b8e",
         "url": "https://www.nfhsnetwork.com/events/cornerstone-christian-academy-bloomington-il/gama6b5245b8e",
         "label": "Ridgeview vs. Cornerstone",
-        "start": "2026-10-17T15:00:00.000Z"
+        "start": "2026-10-17T15:00:00Z"
       },
       {
         "key": "gam15c2d56c58",
         "url": "https://www.nfhsnetwork.com/events/cornerstone-christian-academy-bloomington-il/gam15c2d56c58",
         "label": "Corpus Christi vs. Cornerstone",
-        "start": "2026-10-22T23:00:00.000Z"
+        "start": "2026-10-22T23:00:00Z"
       },
       {
         "key": "gam9d7fda26bf",
         "url": "https://www.nfhsnetwork.com/events/cornerstone-christian-academy-bloomington-il/gam9d7fda26bf",
         "label": "St. Mary's vs. Cornerstone",
-        "start": "2026-10-26T23:00:00.000Z"
+        "start": "2026-10-26T23:00:00Z"
       },
       {
         "key": "gam84e28add66",
         "url": "https://www.nfhsnetwork.com/events/calvary-christian-academy-normal-il/gam84e28add66",
         "label": "Cornerstone vs. Calvary",
-        "start": "2026-11-03T23:55:00.000Z"
+        "start": "2026-11-03T23:55:00Z"
       },
       {
         "key": "gam4192616232",
         "url": "https://www.nfhsnetwork.com/events/calvary-christian-academy-normal-il/gam4192616232",
         "label": "Middle School Girls Basketball",
-        "start": "2026-11-07T17:55:00.000Z"
+        "start": "2026-11-07T17:55:00Z"
       },
       {
         "key": "gam5bc096ee1e",
         "url": "https://www.nfhsnetwork.com/events/cornerstone-christian-academy-bloomington-il/gam5bc096ee1e",
         "label": "Holy Cross vs. Cornerstone",
-        "start": "2026-11-17T00:00:00.000Z"
+        "start": "2026-11-17T00:00:00Z"
       },
       {
         "key": "gam3a560abb4a",
         "url": "https://www.nfhsnetwork.com/events/cornerstone-christian-academy-bloomington-il/gam3a560abb4a",
         "label": "International vs. Cornerstone",
-        "start": "2026-11-18T00:00:00.000Z"
+        "start": "2026-11-18T00:00:00Z"
       }
     ],
     "corpus-christi-catholic-school-bloomington-il": [
@@ -854,7 +854,7 @@
         "key": "gam82c01d2615",
         "url": "https://www.nfhsnetwork.com/events/windsor-high-school-windsor-il/gam82c01d2615",
         "label": "Cumberland Middle School vs. Windsor",
-        "start": "2026-11-17T23:55:00.000Z"
+        "start": "2026-11-17T23:55:00Z"
       }
     ],
     "decatur-unity-christian-decatur-il": [
@@ -876,7 +876,7 @@
         "key": "gamde97905d20",
         "url": "https://www.nfhsnetwork.com/events/morton-jr-high-school-morton-il/gamde97905d20",
         "label": "Dee-Mack Junior High School vs. Morton Jr",
-        "start": "2026-11-12T22:15:00.000Z"
+        "start": "2026-11-12T22:15:00Z"
       }
     ],
     "dieterich-high-school-dieterich-il": [
@@ -884,7 +884,7 @@
         "key": "gamcae96eb9a5",
         "url": "https://www.nfhsnetwork.com/events/martinsville-high-school-martinsville-il/gamcae96eb9a5",
         "label": "Dieterich vs. Martinsville",
-        "start": "2026-10-06T23:00:00.000Z"
+        "start": "2026-10-06T23:00:00Z"
       }
     ],
     "donovan-junior-high-school-donovan-il": [
@@ -892,19 +892,19 @@
         "key": "gam181e9d2272",
         "url": "https://www.nfhsnetwork.com/events/grace-baptist-academy-kankakee-il/gam181e9d2272",
         "label": "Donovan Junior High School vs. Grace Christian",
-        "start": "2026-10-26T22:30:00.000Z"
+        "start": "2026-10-26T22:30:00Z"
       },
       {
         "key": "gam13d7ec8fc2",
         "url": "https://www.nfhsnetwork.com/events/milford-high-school-milford-il/gam13d7ec8fc2",
         "label": "Donovan Junior High School vs. Milford",
-        "start": "2026-10-27T22:30:00.000Z"
+        "start": "2026-10-27T22:30:00Z"
       },
       {
         "key": "gam3a49755424",
         "url": "https://www.nfhsnetwork.com/events/milford-high-school-milford-il/gam3a49755424",
         "label": "Middle School Girls Basketball",
-        "start": "2026-11-30T23:00:00.000Z"
+        "start": "2026-11-30T23:00:00Z"
       }
     ],
     "dunlap-middle-school-dunlap-il": [
@@ -912,7 +912,7 @@
         "key": "gamb5c31dfb73",
         "url": "https://www.nfhsnetwork.com/events/elmwood-high-school-elmwood-il/gamb5c31dfb73",
         "label": "Dunlap Middle School vs. Elmwood",
-        "start": "2026-10-27T22:00:00.000Z"
+        "start": "2026-10-27T22:00:00Z"
       }
     ],
     "dunlap-valley-middle-school-dunlap-il": [
@@ -920,7 +920,7 @@
         "key": "gam2c59f625cd",
         "url": "https://www.nfhsnetwork.com/events/brimfield-high-school-brimfield-il/gam2c59f625cd",
         "label": "Dunlap Valley vs. Brimfield",
-        "start": "2026-10-28T22:00:00.000Z"
+        "start": "2026-10-28T22:00:00Z"
       }
     ],
     "dwight-township-high-school-dwight-il": [],
@@ -929,25 +929,25 @@
         "key": "gam553e823479",
         "url": "https://www.nfhsnetwork.com/events/earlville-high-school-earlville-il/gam553e823479",
         "label": "Millbrook Jr vs. Earlville JHS",
-        "start": "2026-10-08T21:30:00.000Z"
+        "start": "2026-10-08T21:30:00Z"
       },
       {
         "key": "gameb30228748",
         "url": "https://www.nfhsnetwork.com/events/earlville-high-school-earlville-il/gameb30228748",
         "label": "Lisbon JR vs. Earlville JHS",
-        "start": "2026-10-13T21:30:00.000Z"
+        "start": "2026-10-13T21:30:00Z"
       },
       {
         "key": "gam4c0b9c030d",
         "url": "https://www.nfhsnetwork.com/events/earlville-high-school-earlville-il/gam4c0b9c030d",
         "label": "Leland JR vs. Earlville JHS",
-        "start": "2026-10-26T21:30:00.000Z"
+        "start": "2026-10-26T21:30:00Z"
       },
       {
         "key": "gam389977782e",
         "url": "https://www.nfhsnetwork.com/events/leland-high-school-leland-il/gam389977782e",
         "label": "Earlville JHS vs. Leland",
-        "start": "2026-11-03T22:30:00.000Z"
+        "start": "2026-11-03T22:30:00Z"
       }
     ],
     "east-altonwood-river-high-school-wood-river-il": [],
@@ -987,61 +987,61 @@
         "key": "gamebd65d3bfe",
         "url": "https://www.nfhsnetwork.com/events/elmwood-high-school-elmwood-il/gamebd65d3bfe",
         "label": "Abingdon-Avon Middle School vs. Elmwood",
-        "start": "2026-09-29T22:00:00.000Z"
+        "start": "2026-09-29T22:00:00Z"
       },
       {
         "key": "gamc4ac44c2f1",
         "url": "https://www.nfhsnetwork.com/events/elmwood-high-school-elmwood-il/gamc4ac44c2f1",
         "label": "Elmwood",
-        "start": "2026-09-30T22:00:00.000Z"
+        "start": "2026-09-30T22:00:00Z"
       },
       {
         "key": "gam9881bbacb3",
         "url": "https://www.nfhsnetwork.com/events/elmwood-high-school-elmwood-il/gam9881bbacb3",
         "label": "Brimfield vs. Elmwood",
-        "start": "2026-10-05T22:37:00.000Z"
+        "start": "2026-10-05T22:37:00Z"
       },
       {
         "key": "gama60afe0410",
         "url": "https://www.nfhsnetwork.com/events/elmwood-high-school-elmwood-il/gama60afe0410",
         "label": "Havana Junior High School vs. Elmwood",
-        "start": "2026-10-06T22:00:00.000Z"
+        "start": "2026-10-06T22:00:00Z"
       },
       {
         "key": "gamaf8433d638",
         "url": "https://www.nfhsnetwork.com/events/elmwood-high-school-elmwood-il/gamaf8433d638",
         "label": "Havana vs. Elmwood",
-        "start": "2026-10-06T23:00:00.000Z"
+        "start": "2026-10-06T23:00:00Z"
       },
       {
         "key": "gamcd9dc7d644",
         "url": "https://www.nfhsnetwork.com/events/elmwood-high-school-elmwood-il/gamcd9dc7d644",
         "label": "Elmwood",
-        "start": "2026-10-19T22:00:00.000Z"
+        "start": "2026-10-19T22:00:00Z"
       },
       {
         "key": "gamfda6fe52cb",
         "url": "https://www.nfhsnetwork.com/events/elmwood-high-school-elmwood-il/gamfda6fe52cb",
         "label": "Elmwood",
-        "start": "2026-10-26T22:00:00.000Z"
+        "start": "2026-10-26T22:00:00Z"
       },
       {
         "key": "gamb5c31dfb73",
         "url": "https://www.nfhsnetwork.com/events/elmwood-high-school-elmwood-il/gamb5c31dfb73",
         "label": "Dunlap Middle School vs. Elmwood",
-        "start": "2026-10-27T22:00:00.000Z"
+        "start": "2026-10-27T22:00:00Z"
       },
       {
         "key": "gam360103ed9b",
         "url": "https://www.nfhsnetwork.com/events/elmwood-high-school-elmwood-il/gam360103ed9b",
         "label": "Elmwood",
-        "start": "2026-11-09T23:00:00.000Z"
+        "start": "2026-11-09T23:00:00Z"
       },
       {
         "key": "game7fbfeadef",
         "url": "https://www.nfhsnetwork.com/events/elmwood-high-school-elmwood-il/game7fbfeadef",
         "label": "Elmwood",
-        "start": "2026-11-16T23:00:00.000Z"
+        "start": "2026-11-16T23:00:00Z"
       }
     ],
     "epiphany-school-normal-il": [
@@ -1063,7 +1063,7 @@
         "key": "gam2821686496",
         "url": "https://www.nfhsnetwork.com/events/morton-jr-high-school-morton-il/gam2821686496",
         "label": "Evans Jr High vs. Morton Jr",
-        "start": "2026-10-01T21:15:00.000Z"
+        "start": "2026-10-01T21:15:00Z"
       }
     ],
     "fieldcrest-middle-school-wenona-il": [],
@@ -1073,7 +1073,7 @@
         "key": "gamf16d40eac8",
         "url": "https://www.nfhsnetwork.com/events/st-thomas-catholic-school-philo-il/gamf16d40eac8",
         "label": "Franklin STEAM Academy vs. St Thomas",
-        "start": "2026-09-28T22:30:00.000Z"
+        "start": "2026-09-28T22:30:00Z"
       }
     ],
     "galesburg-high-school-galesburg-il": [
@@ -1089,55 +1089,55 @@
         "key": "gam3295418246",
         "url": "https://www.nfhsnetwork.com/events/galva-high-school-galva-il/gam3295418246",
         "label": "Cambridge vs. Galva",
-        "start": "2026-11-04T23:50:00.000Z"
+        "start": "2026-11-04T23:50:00Z"
       },
       {
         "key": "gam07879aeaea",
         "url": "https://www.nfhsnetwork.com/events/stark-county-high-school-toulon-il/gam07879aeaea",
         "label": "Galva vs. Stark County",
-        "start": "2026-11-09T23:30:00.000Z"
+        "start": "2026-11-09T23:30:00Z"
       },
       {
         "key": "gama9ba31dae4",
         "url": "https://www.nfhsnetwork.com/events/galva-high-school-galva-il/gama9ba31dae4",
         "label": "Middle School Girls Basketball",
-        "start": "2026-11-14T15:20:00.000Z"
+        "start": "2026-11-14T15:20:00Z"
       },
       {
         "key": "gamb78867056e",
         "url": "https://www.nfhsnetwork.com/events/galva-high-school-galva-il/gamb78867056e",
         "label": "Middle School Girls Basketball",
-        "start": "2026-11-14T20:20:00.000Z"
+        "start": "2026-11-14T20:20:00Z"
       },
       {
         "key": "gamde97b1979f",
         "url": "https://www.nfhsnetwork.com/events/galva-high-school-galva-il/gamde97b1979f",
         "label": "Middle School Girls Basketball",
-        "start": "2026-11-16T22:12:00.000Z"
+        "start": "2026-11-16T22:12:00Z"
       },
       {
         "key": "gam100ab6f86b",
         "url": "https://www.nfhsnetwork.com/events/galva-high-school-galva-il/gam100ab6f86b",
         "label": "Middle School Girls Basketball",
-        "start": "2026-11-17T01:12:00.000Z"
+        "start": "2026-11-17T01:12:00Z"
       },
       {
         "key": "gam699f56a08b",
         "url": "https://www.nfhsnetwork.com/events/galva-high-school-galva-il/gam699f56a08b",
         "label": "Middle School Girls Basketball",
-        "start": "2026-11-18T22:55:00.000Z"
+        "start": "2026-11-18T22:55:00Z"
       },
       {
         "key": "gam7bbd954f45",
         "url": "https://www.nfhsnetwork.com/events/galva-high-school-galva-il/gam7bbd954f45",
         "label": "Middle School Girls Basketball",
-        "start": "2026-11-19T01:55:00.000Z"
+        "start": "2026-11-19T01:55:00Z"
       },
       {
         "key": "gamb9203e696a",
         "url": "https://www.nfhsnetwork.com/events/galva-high-school-galva-il/gamb9203e696a",
         "label": "Middle School Girls Basketball",
-        "start": "2026-11-19T23:44:00.000Z"
+        "start": "2026-11-19T23:44:00Z"
       }
     ],
     "gillespie-middle-school-gillespie-il": [
@@ -1161,67 +1161,67 @@
         "key": "gam5c8ec3d039",
         "url": "https://www.nfhsnetwork.com/events/grace-baptist-academy-kankakee-il/gam5c8ec3d039",
         "label": "Grace Christian",
-        "start": "2026-10-05T21:30:00.000Z"
+        "start": "2026-10-05T21:30:00Z"
       },
       {
         "key": "gam21d4797b79",
         "url": "https://www.nfhsnetwork.com/events/grace-baptist-academy-kankakee-il/gam21d4797b79",
         "label": "Grace Christian",
-        "start": "2026-10-05T22:30:00.000Z"
+        "start": "2026-10-05T22:30:00Z"
       },
       {
         "key": "gam181e9d2272",
         "url": "https://www.nfhsnetwork.com/events/grace-baptist-academy-kankakee-il/gam181e9d2272",
         "label": "Donovan Junior High School vs. Grace Christian",
-        "start": "2026-10-26T22:30:00.000Z"
+        "start": "2026-10-26T22:30:00Z"
       },
       {
         "key": "gam2981328ae8",
         "url": "https://www.nfhsnetwork.com/events/grace-baptist-academy-kankakee-il/gam2981328ae8",
         "label": "Grant Park vs. Grace Christian",
-        "start": "2026-10-29T21:30:00.000Z"
+        "start": "2026-10-29T21:30:00Z"
       },
       {
         "key": "gam420502106c",
         "url": "https://www.nfhsnetwork.com/events/grace-baptist-academy-kankakee-il/gam420502106c",
         "label": "Grace Christian",
-        "start": "2026-11-05T22:30:00.000Z"
+        "start": "2026-11-05T22:30:00Z"
       },
       {
         "key": "gam16585765bd",
         "url": "https://www.nfhsnetwork.com/events/grace-baptist-academy-kankakee-il/gam16585765bd",
         "label": "Grace Christian",
-        "start": "2026-11-05T23:30:00.000Z"
+        "start": "2026-11-05T23:30:00Z"
       },
       {
         "key": "gam811e2d69b7",
         "url": "https://www.nfhsnetwork.com/events/grace-baptist-academy-kankakee-il/gam811e2d69b7",
         "label": "Beecher Junior High School vs. Grace Christian",
-        "start": "2026-11-09T22:30:00.000Z"
+        "start": "2026-11-09T22:30:00Z"
       },
       {
         "key": "gam7dc377ea96",
         "url": "https://www.nfhsnetwork.com/events/grace-baptist-academy-kankakee-il/gam7dc377ea96",
         "label": "Beecher Junior High School vs. Grace Christian",
-        "start": "2026-11-09T23:30:00.000Z"
+        "start": "2026-11-09T23:30:00Z"
       },
       {
         "key": "gam63c498fc18",
         "url": "https://www.nfhsnetwork.com/events/grace-baptist-academy-kankakee-il/gam63c498fc18",
         "label": "Tri-Point Junior High School vs. Grace Christian",
-        "start": "2026-11-16T23:30:00.000Z"
+        "start": "2026-11-16T23:30:00Z"
       },
       {
         "key": "gam78e278e519",
         "url": "https://www.nfhsnetwork.com/events/grace-baptist-academy-kankakee-il/gam78e278e519",
         "label": "Tri-Point Junior High School vs. Grace Christian",
-        "start": "2026-11-17T00:30:00.000Z"
+        "start": "2026-11-17T00:30:00Z"
       },
       {
         "key": "gam402d37a98a",
         "url": "https://www.nfhsnetwork.com/events/richard-winn-academy-winnsboro-sc/gam402d37a98a",
         "label": "Grace Christian vs. Richard Winn",
-        "start": "2026-12-08T21:00:00.000Z"
+        "start": "2026-12-08T21:00:00Z"
       }
     ],
     "grant-park-high-school-grant-park-il": [
@@ -1229,7 +1229,7 @@
         "key": "gam2981328ae8",
         "url": "https://www.nfhsnetwork.com/events/grace-baptist-academy-kankakee-il/gam2981328ae8",
         "label": "Grant Park vs. Grace Christian",
-        "start": "2026-10-29T21:30:00.000Z"
+        "start": "2026-10-29T21:30:00Z"
       }
     ],
     "greenfield-high-school-greenfield-il": [
@@ -1253,7 +1253,7 @@
         "key": "gam5ebd83c171",
         "url": "https://www.nfhsnetwork.com/events/central-high-school-camp-point-camp-point-il/gam5ebd83c171",
         "label": "Hamilton vs. Camp Point",
-        "start": "2026-11-17T00:00:00.000Z"
+        "start": "2026-11-17T00:00:00Z"
       }
     ],
     "havana-high-school-havana-il": [
@@ -1261,19 +1261,19 @@
         "key": "gamaf8433d638",
         "url": "https://www.nfhsnetwork.com/events/elmwood-high-school-elmwood-il/gamaf8433d638",
         "label": "Havana vs. Elmwood",
-        "start": "2026-10-06T23:00:00.000Z"
+        "start": "2026-10-06T23:00:00Z"
       },
       {
         "key": "gamc7209aaf47",
         "url": "https://www.nfhsnetwork.com/events/vit-high-school-astoriatable-grove-coop-table-grove-il/gamc7209aaf47",
         "label": "Havana vs. VIT",
-        "start": "2026-10-22T22:30:00.000Z"
+        "start": "2026-10-22T22:30:00Z"
       },
       {
         "key": "gam4c849c5e6a",
         "url": "https://www.nfhsnetwork.com/events/illini-bluffs-high-school-glasford-il/gam4c849c5e6a",
         "label": "Havana vs. Illini Bluffs",
-        "start": "2026-11-04T23:00:00.000Z"
+        "start": "2026-11-04T23:00:00Z"
       }
     ],
     "henrysenachwine-high-school-henry-il": [
@@ -1289,7 +1289,7 @@
         "key": "gam1354803381",
         "url": "https://www.nfhsnetwork.com/events/leroy-high-school-leroy-il/gam1354803381",
         "label": "Heyworth vs. LeRoy",
-        "start": "2026-10-28T22:20:00.000Z"
+        "start": "2026-10-28T22:20:00Z"
       }
     ],
     "hillsboro-junior-high-school-hillsboro-il": [
@@ -1305,19 +1305,19 @@
         "key": "gama6add2215a",
         "url": "https://www.nfhsnetwork.com/events/calvary-christian-academy-normal-il/gama6add2215a",
         "label": "Holy Cross vs. Calvary",
-        "start": "2026-10-08T22:55:00.000Z"
+        "start": "2026-10-08T22:55:00Z"
       },
       {
         "key": "gam4447ad6a4c",
         "url": "https://www.nfhsnetwork.com/events/st-thomas-catholic-school-philo-il/gam4447ad6a4c",
         "label": "Holy Cross vs. St Thomas",
-        "start": "2026-11-05T22:25:00.000Z"
+        "start": "2026-11-05T22:25:00Z"
       },
       {
         "key": "gam5bc096ee1e",
         "url": "https://www.nfhsnetwork.com/events/cornerstone-christian-academy-bloomington-il/gam5bc096ee1e",
         "label": "Holy Cross vs. Cornerstone",
-        "start": "2026-11-17T00:00:00.000Z"
+        "start": "2026-11-17T00:00:00Z"
       }
     ],
     "hoopeston-area-middle-school-hoopeston-il": [
@@ -1325,7 +1325,7 @@
         "key": "gam9ddc957dde",
         "url": "https://www.nfhsnetwork.com/events/bismarck-henning-rossville-alvin/gam9ddc957dde",
         "label": "Hoopeston Area Middle School vs. BHRA",
-        "start": "2026-11-06T00:00:00.000Z"
+        "start": "2026-11-06T00:00:00Z"
       }
     ],
     "illini-bluffs-high-school-glasford-il": [
@@ -1395,19 +1395,19 @@
         "key": "gam4b02619329",
         "url": "https://www.nfhsnetwork.com/events/tremont-high-school-tremont-il/gam4b02619329",
         "label": "Illini Central Middle School vs. Tremont",
-        "start": "2026-10-08T22:25:00.000Z"
+        "start": "2026-10-08T22:25:00Z"
       },
       {
         "key": "gam0086975183",
         "url": "https://www.nfhsnetwork.com/events/midwest-central-middle-school-green-valley-il/gam0086975183",
         "label": "Illini Central Middle School vs. MCMS",
-        "start": "2026-10-15T22:15:00.000Z"
+        "start": "2026-10-15T22:15:00Z"
       },
       {
         "key": "gamf84fc22682",
         "url": "https://www.nfhsnetwork.com/events/williamsville-high-school-williamsville-il/gamf84fc22682",
         "label": "IESA 8th Grade 3A Girls Basketball Regional Quarterfinal — Riverton Middle School vs. Illini Central Middle School",
-        "start": "2026-12-01T01:55:00.000Z"
+        "start": "2026-12-01T01:55:00Z"
       }
     ],
     "indian-creek-high-school-shabbona-il": [
@@ -1415,67 +1415,67 @@
         "key": "gam024cd428fd",
         "url": "https://www.nfhsnetwork.com/events/indian-creek-high-school-shabbona-il/gam024cd428fd",
         "label": "Indian Creek",
-        "start": "2026-10-14T21:30:00.000Z"
+        "start": "2026-10-14T21:30:00Z"
       },
       {
         "key": "gam03d4ec5024",
         "url": "https://www.nfhsnetwork.com/events/indian-creek-high-school-shabbona-il/gam03d4ec5024",
         "label": "Paw Paw Jr vs. Indian Creek",
-        "start": "2026-10-15T21:30:00.000Z"
+        "start": "2026-10-15T21:30:00Z"
       },
       {
         "key": "gamb53a70a768",
         "url": "https://www.nfhsnetwork.com/events/indian-creek-high-school-shabbona-il/gamb53a70a768",
         "label": "Newark vs. Indian Creek",
-        "start": "2026-10-27T21:30:00.000Z"
+        "start": "2026-10-27T21:30:00Z"
       },
       {
         "key": "gam50f23a30a6",
         "url": "https://www.nfhsnetwork.com/events/indian-creek-high-school-shabbona-il/gam50f23a30a6",
         "label": "Indian Creek",
-        "start": "2026-10-28T21:30:00.000Z"
+        "start": "2026-10-28T21:30:00Z"
       },
       {
         "key": "game118a14663",
         "url": "https://www.nfhsnetwork.com/events/indian-creek-high-school-shabbona-il/game118a14663",
         "label": "Teams TBD",
-        "start": "2026-11-10T22:30:00.000Z"
+        "start": "2026-11-10T22:30:00Z"
       },
       {
         "key": "game4c627284b",
         "url": "https://www.nfhsnetwork.com/events/indian-creek-high-school-shabbona-il/game4c627284b",
         "label": "Teams TBD",
-        "start": "2026-11-11T22:30:00.000Z"
+        "start": "2026-11-11T22:30:00Z"
       },
       {
         "key": "gama65bc73b2e",
         "url": "https://www.nfhsnetwork.com/events/indian-creek-high-school-shabbona-il/gama65bc73b2e",
         "label": "Teams TBD",
-        "start": "2026-11-12T22:30:00.000Z"
+        "start": "2026-11-12T22:30:00Z"
       },
       {
         "key": "gam24aa356e28",
         "url": "https://www.nfhsnetwork.com/events/indian-creek-high-school-shabbona-il/gam24aa356e28",
         "label": "Teams TBD",
-        "start": "2026-11-13T22:30:00.000Z"
+        "start": "2026-11-13T22:30:00Z"
       },
       {
         "key": "gamd83f770377",
         "url": "https://www.nfhsnetwork.com/events/indian-creek-high-school-shabbona-il/gamd83f770377",
         "label": "Indian Creek",
-        "start": "2026-11-16T22:30:00.000Z"
+        "start": "2026-11-16T22:30:00Z"
       },
       {
         "key": "gam24f16c0144",
         "url": "https://www.nfhsnetwork.com/events/indian-creek-high-school-shabbona-il/gam24f16c0144",
         "label": "2026 IHSA Girls Basketball Postseason Tournament — Bureau Valley Junior High School vs. Wallace School",
-        "start": "2026-12-02T23:55:00.000Z"
+        "start": "2026-12-02T23:55:00Z"
       },
       {
         "key": "gam7625d5385c",
         "url": "https://www.nfhsnetwork.com/events/indian-creek-high-school-shabbona-il/gam7625d5385c",
         "label": "2026 IHSA Girls Basketball Postseason Tournament",
-        "start": "2026-12-09T23:55:00.000Z"
+        "start": "2026-12-09T23:55:00Z"
       }
     ],
     "international-prep-academy-champaign-il": [
@@ -1483,13 +1483,13 @@
         "key": "gam096d43d149",
         "url": "https://www.nfhsnetwork.com/events/bement-high-school-bement-il/gam096d43d149",
         "label": "International vs. Bement Middle School",
-        "start": "2026-11-12T22:50:00.000Z"
+        "start": "2026-11-12T22:50:00Z"
       },
       {
         "key": "gam3a560abb4a",
         "url": "https://www.nfhsnetwork.com/events/cornerstone-christian-academy-bloomington-il/gam3a560abb4a",
         "label": "International vs. Cornerstone",
-        "start": "2026-11-18T00:00:00.000Z"
+        "start": "2026-11-18T00:00:00Z"
       }
     ],
     "j-w-eater-junior-high-school-rantoul-il": [
@@ -1497,7 +1497,7 @@
         "key": "gamd2c55827d4",
         "url": "https://www.nfhsnetwork.com/events/unity-high-school-tolono-tolono-il/gamd2c55827d4",
         "label": "J W Eater Junior High School vs. Unity",
-        "start": "2026-11-10T23:55:00.000Z"
+        "start": "2026-11-10T23:55:00Z"
       }
     ],
     "jacksonville-middle-school-jacksonville-il": [
@@ -1505,7 +1505,7 @@
         "key": "gam263ff6b6f1",
         "url": "https://www.nfhsnetwork.com/events/auburn-high-school-auburn-auburn-il/gam263ff6b6f1",
         "label": "Jacksonville Jr vs. Auburn",
-        "start": "2026-11-02T23:55:00.000Z"
+        "start": "2026-11-02T23:55:00Z"
       }
     ],
     "jasper-county-junior-high-school-newton-il": [
@@ -1513,7 +1513,7 @@
         "key": "gam7b5fb4843a",
         "url": "https://www.nfhsnetwork.com/events/martinsville-high-school-martinsville-il/gam7b5fb4843a",
         "label": "Jasper County Junior High School vs. Martinsville",
-        "start": "2026-10-19T23:00:00.000Z"
+        "start": "2026-10-19T23:00:00Z"
       }
     ],
     "kingsley-junior-high-school-normal-il": [
@@ -1542,6 +1542,18 @@
         "url": "https://www.nfhsnetwork.com/events/knoxville-high-school-knoxville-il/gamf3afd8fbee",
         "label": "2026 IHSA Girls Basketball Playoffs — Knoxville",
         "start": "2026-11-30T23:00:00.000Z"
+      },
+      {
+        "key": "gamc2e5a168f6",
+        "url": "https://www.nfhsnetwork.com/events/knoxville-high-school-knoxville-il/gamc2e5a168f6",
+        "label": "2026 IHSA Girls Basketball Playoffs — Knoxville",
+        "start": "2026-12-03T23:30:00.000Z"
+      },
+      {
+        "key": "gam338e33c3a8",
+        "url": "https://www.nfhsnetwork.com/events/knoxville-high-school-knoxville-il/gam338e33c3a8",
+        "label": "2026 IHSA Girls Basketball Playoffs — Knoxville",
+        "start": "2026-12-04T23:30:00.000Z"
       }
     ],
     "leroy-high-school-leroy-il": [
@@ -1549,55 +1561,55 @@
         "key": "gam604cd92673",
         "url": "https://www.nfhsnetwork.com/events/flanagancornell-high-school-flanagan-il/gam604cd92673",
         "label": "LeRoy vs. FCHS",
-        "start": "2026-10-03T15:00:00.000Z"
+        "start": "2026-10-03T15:00:00Z"
       },
       {
         "key": "gam3941ee62be",
         "url": "https://www.nfhsnetwork.com/events/leroy-high-school-leroy-il/gam3941ee62be",
         "label": "Epiphany School vs. LeRoy",
-        "start": "2026-10-13T22:25:00.000Z"
+        "start": "2026-10-13T22:25:00Z"
       },
       {
         "key": "gam224c20bf18",
         "url": "https://www.nfhsnetwork.com/events/leroy-high-school-leroy-il/gam224c20bf18",
         "label": "Blue Ridge vs. LeRoy",
-        "start": "2026-10-19T22:37:00.000Z"
+        "start": "2026-10-19T22:37:00Z"
       },
       {
         "key": "gam26a7b40316",
         "url": "https://www.nfhsnetwork.com/events/leroy-high-school-leroy-il/gam26a7b40316",
         "label": "EPG vs. LeRoy",
-        "start": "2026-10-24T14:50:00.000Z"
+        "start": "2026-10-24T14:50:00Z"
       },
       {
         "key": "gam1354803381",
         "url": "https://www.nfhsnetwork.com/events/leroy-high-school-leroy-il/gam1354803381",
         "label": "Heyworth vs. LeRoy",
-        "start": "2026-10-28T22:20:00.000Z"
+        "start": "2026-10-28T22:20:00Z"
       },
       {
         "key": "gam415d2eb185",
         "url": "https://www.nfhsnetwork.com/events/leroy-high-school-leroy-il/gam415d2eb185",
         "label": "St Matthew vs. LeRoy",
-        "start": "2026-11-02T23:20:00.000Z"
+        "start": "2026-11-02T23:20:00Z"
       },
       {
         "key": "gam72e39c5c36",
         "url": "https://www.nfhsnetwork.com/events/leroy-high-school-leroy-il/gam72e39c5c36",
         "label": "Unity vs. LeRoy",
-        "start": "2026-11-09T23:20:00.000Z"
+        "start": "2026-11-09T23:20:00Z"
       },
       {
         "key": "gam064bde920f",
         "url": "https://www.nfhsnetwork.com/events/leroy-high-school-leroy-il/gam064bde920f",
         "label": "Clinton vs. LeRoy",
-        "start": "2026-11-12T23:25:00.000Z"
+        "start": "2026-11-12T23:25:00Z"
       },
       {
         "key": "gamc3ff6b35c0",
         "url": "https://www.nfhsnetwork.com/events/leroy-high-school-leroy-il/gamc3ff6b35c0",
         "label": "LeRoy",
-        "start": "2026-11-17T23:20:00.000Z"
+        "start": "2026-11-17T23:20:00Z"
       }
     ],
     "lewistown-high-school-lewistown-il": [
@@ -1605,7 +1617,7 @@
         "key": "gama38786baee",
         "url": "https://www.nfhsnetwork.com/events/brimfield-high-school-brimfield-il/gama38786baee",
         "label": "Lewistown vs. Brimfield",
-        "start": "2026-11-16T23:00:00.000Z"
+        "start": "2026-11-16T23:00:00Z"
       }
     ],
     "lexington-high-school-lexington-il": [
@@ -1613,19 +1625,19 @@
         "key": "gam511f7cc0cb",
         "url": "https://www.nfhsnetwork.com/events/calvary-christian-academy-normal-il/gam511f7cc0cb",
         "label": "Lexington vs. Calvary",
-        "start": "2026-10-27T22:55:00.000Z"
+        "start": "2026-10-27T22:55:00Z"
       },
       {
         "key": "gam625d1bd43e",
         "url": "https://www.nfhsnetwork.com/events/ridgeview-high-school-colfax-il/gam625d1bd43e",
         "label": "Lexington vs. Ridgeview",
-        "start": "2026-10-29T22:20:00.000Z"
+        "start": "2026-10-29T22:20:00Z"
       },
       {
         "key": "gam62d2c81f63",
         "url": "https://www.nfhsnetwork.com/events/flanagancornell-high-school-flanagan-il/gam62d2c81f63",
         "label": "Lexington vs. FCHS",
-        "start": "2026-11-09T23:00:00.000Z"
+        "start": "2026-11-09T23:00:00Z"
       }
     ],
     "liberty-high-school-liberty-il": [
@@ -1633,7 +1645,7 @@
         "key": "gam85d61b36b5",
         "url": "https://www.nfhsnetwork.com/events/central-high-school-camp-point-camp-point-il/gam85d61b36b5",
         "label": "Liberty vs. Camp Point",
-        "start": "2026-10-01T23:00:00.000Z"
+        "start": "2026-10-01T23:00:00Z"
       }
     ],
     "lincoln-junior-high-school-lincoln-il": [
@@ -1641,13 +1653,13 @@
         "key": "gamf0762a94e3",
         "url": "https://www.nfhsnetwork.com/events/mt-pulaski-high-school-mt-pulaski-il/gamf0762a94e3",
         "label": "Lincoln Junior High School vs. Mt. Pulaski",
-        "start": "2026-10-29T22:55:00.000Z"
+        "start": "2026-10-29T22:55:00Z"
       },
       {
         "key": "gamde3971f84b",
         "url": "https://www.nfhsnetwork.com/events/williamsville-high-school-williamsville-il/gamde3971f84b",
         "label": "IESA 8th Grade 3A Girls Basketball Regional Quarterfinal — Sangamon Valley Junior High vs. Lincoln Junior High",
-        "start": "2026-12-01T00:25:00.000Z"
+        "start": "2026-12-01T00:25:00Z"
       }
     ],
     "lisbon-grade-school-newark-il": [
@@ -1663,7 +1675,7 @@
         "key": "gam197b0903fa",
         "url": "https://www.nfhsnetwork.com/events/north-mac-high-school-virden-il/gam197b0903fa",
         "label": "Middle School Girls Basketball",
-        "start": "2026-11-24T00:00:00.000Z"
+        "start": "2026-11-24T00:00:00Z"
       }
     ],
     "lowpointwashburn-high-school-washburn-il": [
@@ -1671,61 +1683,61 @@
         "key": "gamf95733563f",
         "url": "https://www.nfhsnetwork.com/events/lowpointwashburn-high-school-washburn-il/gamf95733563f",
         "label": "LWHS",
-        "start": "2026-10-19T22:25:00.000Z"
+        "start": "2026-10-19T22:25:00Z"
       },
       {
         "key": "gamc8e5ea82a9",
         "url": "https://www.nfhsnetwork.com/events/lowpointwashburn-high-school-washburn-il/gamc8e5ea82a9",
         "label": "LWHS",
-        "start": "2026-10-26T22:25:00.000Z"
+        "start": "2026-10-26T22:25:00Z"
       },
       {
         "key": "gam3078904639",
         "url": "https://www.nfhsnetwork.com/events/lowpointwashburn-high-school-washburn-il/gam3078904639",
         "label": "LWHS",
-        "start": "2026-11-02T22:50:00.000Z"
+        "start": "2026-11-02T22:50:00Z"
       },
       {
         "key": "gam9861bdc9b1",
         "url": "https://www.nfhsnetwork.com/events/lowpointwashburn-high-school-washburn-il/gam9861bdc9b1",
         "label": "LWHS",
-        "start": "2026-11-03T22:50:00.000Z"
+        "start": "2026-11-03T22:50:00Z"
       },
       {
         "key": "gamfa1d755c50",
         "url": "https://www.nfhsnetwork.com/events/lowpointwashburn-high-school-washburn-il/gamfa1d755c50",
         "label": "LWHS",
-        "start": "2026-11-04T22:50:00.000Z"
+        "start": "2026-11-04T22:50:00Z"
       },
       {
         "key": "gam0c8cf634e7",
         "url": "https://www.nfhsnetwork.com/events/lowpointwashburn-high-school-washburn-il/gam0c8cf634e7",
         "label": "LWHS",
-        "start": "2026-11-05T22:50:00.000Z"
+        "start": "2026-11-05T22:50:00Z"
       },
       {
         "key": "gam9bacc7c3dd",
         "url": "https://www.nfhsnetwork.com/events/lowpointwashburn-high-school-washburn-il/gam9bacc7c3dd",
         "label": "LWHS",
-        "start": "2026-11-07T15:50:00.000Z"
+        "start": "2026-11-07T15:50:00Z"
       },
       {
         "key": "gam69c2ee84f9",
         "url": "https://www.nfhsnetwork.com/events/lowpointwashburn-high-school-washburn-il/gam69c2ee84f9",
         "label": "LWHS",
-        "start": "2026-11-07T19:50:00.000Z"
+        "start": "2026-11-07T19:50:00Z"
       },
       {
         "key": "gam4e8cb6305f",
         "url": "https://www.nfhsnetwork.com/events/lowpointwashburn-high-school-washburn-il/gam4e8cb6305f",
         "label": "LWHS",
-        "start": "2026-11-10T23:25:00.000Z"
+        "start": "2026-11-10T23:25:00Z"
       },
       {
         "key": "gam1b53ff6117",
         "url": "https://www.nfhsnetwork.com/events/calvary-christian-academy-normal-il/gam1b53ff6117",
         "label": "LWHS vs. Calvary",
-        "start": "2026-11-12T23:55:00.000Z"
+        "start": "2026-11-12T23:55:00Z"
       }
     ],
     "macomb-high-school-macomb-il": [
@@ -1733,7 +1745,7 @@
         "key": "gam1b2f60c1e9",
         "url": "https://www.nfhsnetwork.com/events/vit-high-school-astoriatable-grove-coop-table-grove-il/gam1b2f60c1e9",
         "label": "Macomb vs. VIT",
-        "start": "2026-11-12T23:30:00.000Z"
+        "start": "2026-11-12T23:30:00Z"
       }
     ],
     "mahometseymour-junior-high-school-mahomet-il": [
@@ -1749,31 +1761,31 @@
         "key": "gam7721584fe7",
         "url": "https://www.nfhsnetwork.com/events/williamsville-high-school-williamsville-il/gam7721584fe7",
         "label": "7th Grade Girls Basketball — Maroa-Forsyth MS vs. Williamsville Junior High",
-        "start": "2026-10-06T22:55:00.000Z"
+        "start": "2026-10-06T22:55:00Z"
       },
       {
         "key": "gam63f10fce61",
         "url": "https://www.nfhsnetwork.com/events/williamsville-high-school-williamsville-il/gam63f10fce61",
         "label": "8th Grade Girls Basketball — Maroa-Forsyth MS vs. Williamsville Junior High",
-        "start": "2026-10-07T00:25:00.000Z"
+        "start": "2026-10-07T00:25:00Z"
       },
       {
         "key": "gam548ffba245",
         "url": "https://www.nfhsnetwork.com/events/clinton-high-school-clinton-il/gam548ffba245",
         "label": "Maroa-Forsyth vs. Clinton",
-        "start": "2026-10-13T22:30:00.000Z"
+        "start": "2026-10-13T22:30:00Z"
       },
       {
         "key": "gam8bd719a61b",
         "url": "https://www.nfhsnetwork.com/events/bement-high-school-bement-il/gam8bd719a61b",
         "label": "Maroa-Forsyth vs. Bement",
-        "start": "2026-11-07T15:30:00.000Z"
+        "start": "2026-11-07T15:30:00Z"
       },
       {
         "key": "gam4188930c6f",
         "url": "https://www.nfhsnetwork.com/events/mt-pulaski-high-school-mt-pulaski-il/gam4188930c6f",
         "label": "Maroa-Forsyth vs. Mt. Pulaski",
-        "start": "2026-11-16T23:00:00.000Z"
+        "start": "2026-11-16T23:00:00Z"
       }
     ],
     "martinsville-high-school-martinsville-il": [
@@ -1781,67 +1793,67 @@
         "key": "gamab51c406b3",
         "url": "https://www.nfhsnetwork.com/events/palestine-high-school-palestine-il/gamab51c406b3",
         "label": "Martinsville vs. Palestine",
-        "start": "2026-09-28T23:00:00.000Z"
+        "start": "2026-09-28T23:00:00Z"
       },
       {
         "key": "gam579c70e3b3",
         "url": "https://www.nfhsnetwork.com/events/martinsville-high-school-martinsville-il/gam579c70e3b3",
         "label": "High School Volleyball — Oblong High School vs. Martinsville High School",
-        "start": "2026-10-01T23:00:00.000Z"
+        "start": "2026-10-01T23:00:00Z"
       },
       {
         "key": "gamcae96eb9a5",
         "url": "https://www.nfhsnetwork.com/events/martinsville-high-school-martinsville-il/gamcae96eb9a5",
         "label": "Dieterich vs. Martinsville",
-        "start": "2026-10-06T23:00:00.000Z"
+        "start": "2026-10-06T23:00:00Z"
       },
       {
         "key": "gam9460fba4c4",
         "url": "https://www.nfhsnetwork.com/events/martinsville-high-school-martinsville-il/gam9460fba4c4",
         "label": "SHG vs. Martinsville",
-        "start": "2026-10-13T23:00:00.000Z"
+        "start": "2026-10-13T23:00:00Z"
       },
       {
         "key": "gam93eb89b676",
         "url": "https://www.nfhsnetwork.com/events/martinsville-high-school-martinsville-il/gam93eb89b676",
         "label": "Parkview Junior High School vs. Martinsville",
-        "start": "2026-10-17T15:00:00.000Z"
+        "start": "2026-10-17T15:00:00Z"
       },
       {
         "key": "gam7b5fb4843a",
         "url": "https://www.nfhsnetwork.com/events/martinsville-high-school-martinsville-il/gam7b5fb4843a",
         "label": "Jasper County Junior High School vs. Martinsville",
-        "start": "2026-10-19T23:00:00.000Z"
+        "start": "2026-10-19T23:00:00Z"
       },
       {
         "key": "gam97a719c5a9",
         "url": "https://www.nfhsnetwork.com/events/martinsville-high-school-martinsville-il/gam97a719c5a9",
         "label": "Paris vs. Martinsville",
-        "start": "2026-10-20T23:00:00.000Z"
+        "start": "2026-10-20T23:00:00Z"
       },
       {
         "key": "gama20bc46750",
         "url": "https://www.nfhsnetwork.com/events/martinsville-high-school-martinsville-il/gama20bc46750",
         "label": "Hutsonville vs. Martinsville",
-        "start": "2026-11-13T00:00:00.000Z"
+        "start": "2026-11-13T00:00:00Z"
       },
       {
         "key": "gamc3f8dd488d",
         "url": "https://www.nfhsnetwork.com/events/martinsville-high-school-martinsville-il/gamc3f8dd488d",
         "label": "Away vs. Martinsville",
-        "start": "2026-11-14T00:00:00.000Z"
+        "start": "2026-11-14T00:00:00Z"
       },
       {
         "key": "gama5c6f16988",
         "url": "https://www.nfhsnetwork.com/events/martinsville-high-school-martinsville-il/gama5c6f16988",
         "label": "Shiloh vs. Martinsville",
-        "start": "2026-11-18T00:00:00.000Z"
+        "start": "2026-11-18T00:00:00Z"
       },
       {
         "key": "gam5152d575c8",
         "url": "https://www.nfhsnetwork.com/events/martinsville-high-school-martinsville-il/gam5152d575c8",
         "label": "Cumberland vs. Martinsville",
-        "start": "2027-01-09T16:00:00.000Z"
+        "start": "2027-01-09T16:00:00Z"
       }
     ],
     "mattoon-high-school-mattoon-il": [
@@ -1849,7 +1861,7 @@
         "key": "gam579c70e3b3",
         "url": "https://www.nfhsnetwork.com/events/martinsville-high-school-martinsville-il/gam579c70e3b3",
         "label": "High School Volleyball — Oblong High School vs. Martinsville High School",
-        "start": "2026-10-01T23:00:00.000Z"
+        "start": "2026-10-01T23:00:00Z"
       }
     ],
     "mercer-county-high-school-aledo-il": [
@@ -1857,61 +1869,61 @@
         "key": "gamea8ee040ac",
         "url": "https://www.nfhsnetwork.com/events/mercer-county-high-school-aledo-il/gamea8ee040ac",
         "label": "Mercer County",
-        "start": "2026-10-01T22:25:00.000Z"
+        "start": "2026-10-01T22:25:00Z"
       },
       {
         "key": "gam1361dc0fb2",
         "url": "https://www.nfhsnetwork.com/events/mercer-county-high-school-aledo-il/gam1361dc0fb2",
         "label": "RW Cougars vs. Mercer County",
-        "start": "2026-10-08T22:25:00.000Z"
+        "start": "2026-10-08T22:25:00Z"
       },
       {
         "key": "gamf593f7ae6c",
         "url": "https://www.nfhsnetwork.com/events/mercer-county-high-school-aledo-il/gamf593f7ae6c",
         "label": "Rockridge vs. Mercer County",
-        "start": "2026-10-14T22:25:00.000Z"
+        "start": "2026-10-14T22:25:00Z"
       },
       {
         "key": "gam64c3b74d31",
         "url": "https://www.nfhsnetwork.com/events/mercer-county-high-school-aledo-il/gam64c3b74d31",
         "label": "Wethersfield vs. Mercer County",
-        "start": "2026-10-15T22:25:00.000Z"
+        "start": "2026-10-15T22:25:00Z"
       },
       {
         "key": "gam19c1ec1bab",
         "url": "https://www.nfhsnetwork.com/events/mercer-county-high-school-aledo-il/gam19c1ec1bab",
         "label": "M'mouth-R'ville vs. Mercer County",
-        "start": "2026-10-22T22:25:00.000Z"
+        "start": "2026-10-22T22:25:00Z"
       },
       {
         "key": "gam88b7abe2c7",
         "url": "https://www.nfhsnetwork.com/events/mercer-county-high-school-aledo-il/gam88b7abe2c7",
         "label": "Knoxville vs. Mercer County",
-        "start": "2026-10-28T22:25:00.000Z"
+        "start": "2026-10-28T22:25:00Z"
       },
       {
         "key": "gambb33cdefc0",
         "url": "https://www.nfhsnetwork.com/events/mercer-county-high-school-aledo-il/gambb33cdefc0",
         "label": "Orion vs. Mercer County",
-        "start": "2026-11-02T23:25:00.000Z"
+        "start": "2026-11-02T23:25:00Z"
       },
       {
         "key": "gamcb6a4c9f4a",
         "url": "https://www.nfhsnetwork.com/events/rockridge-high-school-taylor-ridge-il/gamcb6a4c9f4a",
         "label": "Mercer County vs. Rockridge",
-        "start": "2026-11-04T23:30:00.000Z"
+        "start": "2026-11-04T23:30:00Z"
       },
       {
         "key": "gam9cf8fdc200",
         "url": "https://www.nfhsnetwork.com/events/mercer-county-high-school-aledo-il/gam9cf8fdc200",
         "label": "Sherrard vs. Mercer County",
-        "start": "2026-11-09T23:25:00.000Z"
+        "start": "2026-11-09T23:25:00Z"
       },
       {
         "key": "gamc342b446f4",
         "url": "https://www.nfhsnetwork.com/events/mercer-county-high-school-aledo-il/gamc342b446f4",
         "label": "Kewanee vs. Mercer County",
-        "start": "2026-11-16T23:25:00.000Z"
+        "start": "2026-11-16T23:25:00Z"
       }
     ],
     "meridian-high-school-macon-macon-il": [
@@ -1929,12 +1941,6 @@
       }
     ],
     "midwest-central-middle-school-green-valley-il": [
-      {
-        "key": "gam0086975183",
-        "url": "https://www.nfhsnetwork.com/events/midwest-central-middle-school-green-valley-il/gam0086975183",
-        "label": "Illini Central Middle School vs. MCMS",
-        "start": "2026-10-15T22:15:00.000Z"
-      },
       {
         "key": "gam2a152e925c",
         "url": "https://www.nfhsnetwork.com/events/midwest-central-middle-school-green-valley-il/gam2a152e925c",
@@ -2007,67 +2013,67 @@
         "key": "gam0778738e7a",
         "url": "https://www.nfhsnetwork.com/events/milford-high-school-milford-il/gam0778738e7a",
         "label": "Iroquois West vs. Milford",
-        "start": "2026-10-05T21:30:00.000Z"
+        "start": "2026-10-05T21:30:00Z"
       },
       {
         "key": "gamd2e1a54bed",
         "url": "https://www.nfhsnetwork.com/events/bismarck-henning-rossville-alvin/gamd2e1a54bed",
         "label": "Milford vs. BHRA",
-        "start": "2026-10-08T23:00:00.000Z"
+        "start": "2026-10-08T23:00:00Z"
       },
       {
         "key": "gam13d7ec8fc2",
         "url": "https://www.nfhsnetwork.com/events/milford-high-school-milford-il/gam13d7ec8fc2",
         "label": "Donovan Junior High School vs. Milford",
-        "start": "2026-10-27T22:30:00.000Z"
+        "start": "2026-10-27T22:30:00Z"
       },
       {
         "key": "gamf71d2b7984",
         "url": "https://www.nfhsnetwork.com/events/milford-high-school-milford-il/gamf71d2b7984",
         "label": "Oakwood vs. Milford",
-        "start": "2026-10-29T22:30:00.000Z"
+        "start": "2026-10-29T22:30:00Z"
       },
       {
         "key": "gam4ef0d221fa",
         "url": "https://www.nfhsnetwork.com/events/milford-high-school-milford-il/gam4ef0d221fa",
         "label": "Watseka vs. Milford",
-        "start": "2026-11-16T22:30:00.000Z"
+        "start": "2026-11-16T22:30:00Z"
       },
       {
         "key": "gam319553011a",
         "url": "https://www.nfhsnetwork.com/events/milford-high-school-milford-il/gam319553011a",
         "label": "2026 IHSA Girls Basketball Regional — St. Anne vs. Rossville-Alvin High School",
-        "start": "2026-11-21T16:00:00.000Z"
+        "start": "2026-11-21T16:00:00Z"
       },
       {
         "key": "gamae33f96963",
         "url": "https://www.nfhsnetwork.com/events/milford-high-school-milford-il/gamae33f96963",
         "label": "Middle School Girls Basketball",
-        "start": "2026-11-23T23:30:00.000Z"
+        "start": "2026-11-23T23:30:00Z"
       },
       {
         "key": "gama6e36a9bcc",
         "url": "https://www.nfhsnetwork.com/events/milford-high-school-milford-il/gama6e36a9bcc",
         "label": "2026 IHSA Girls Basketball Regional — Milford vs. Cissna Park Junior High School",
-        "start": "2026-11-24T23:30:00.000Z"
+        "start": "2026-11-24T23:30:00Z"
       },
       {
         "key": "gam3a49755424",
         "url": "https://www.nfhsnetwork.com/events/milford-high-school-milford-il/gam3a49755424",
         "label": "Middle School Girls Basketball",
-        "start": "2026-11-30T23:00:00.000Z"
+        "start": "2026-11-30T23:00:00Z"
       },
       {
         "key": "gam89e5cd331d",
         "url": "https://www.nfhsnetwork.com/events/milford-high-school-milford-il/gam89e5cd331d",
         "label": "Middle School Girls Basketball",
-        "start": "2026-12-01T23:30:00.000Z"
+        "start": "2026-12-01T23:30:00Z"
       },
       {
         "key": "gam42df3c946f",
         "url": "https://www.nfhsnetwork.com/events/milford-high-school-milford-il/gam42df3c946f",
         "label": "2026 IHSA Girls Basketball Regional",
-        "start": "2026-12-03T23:30:00.000Z"
+        "start": "2026-12-03T23:30:00Z"
       }
     ],
     "monmouthroseville-junior-high-school-roseville-il": [
@@ -2075,13 +2081,13 @@
         "key": "gam3cd84f6782",
         "url": "https://www.nfhsnetwork.com/events/orion-high-school-orion-il/gam3cd84f6782",
         "label": "Monmouth-Roseville Junior High School vs. Orion",
-        "start": "2026-10-19T22:30:00.000Z"
+        "start": "2026-10-19T22:30:00Z"
       },
       {
         "key": "gam43d1b795b9",
         "url": "https://www.nfhsnetwork.com/events/west-central-high-school-coop-w-winchester-biggsville-il/gam43d1b795b9",
         "label": "Monmouth-Roseville Junior High School vs. WCHS",
-        "start": "2026-11-19T23:30:00.000Z"
+        "start": "2026-11-19T23:30:00Z"
       }
     ],
     "monticello-high-school-monticello-il": [
@@ -2089,16 +2095,10 @@
         "key": "gam84679a9a9a",
         "url": "https://www.nfhsnetwork.com/events/clinton-high-school-clinton-il/gam84679a9a9a",
         "label": "Monticello vs. Clinton",
-        "start": "2026-10-08T22:25:00.000Z"
+        "start": "2026-10-08T22:25:00Z"
       }
     ],
     "morrisonville-high-school-morrisonville-il": [
-      {
-        "key": "gam0ca502c33b",
-        "url": "https://www.nfhsnetwork.com/events/morrisonville-high-school-morrisonville-il/gam0ca502c33b",
-        "label": "Ramsey vs. Morrisonville",
-        "start": "2026-09-28T22:50:00.000Z"
-      },
       {
         "key": "gam298121e0ef",
         "url": "https://www.nfhsnetwork.com/events/morrisonville-high-school-morrisonville-il/gam298121e0ef",
@@ -2172,61 +2172,61 @@
         "key": "gam2a60649ffd",
         "url": "https://www.nfhsnetwork.com/events/morton-jr-high-school-morton-il/gam2a60649ffd",
         "label": "Kingsley Jr vs. Morton Jr",
-        "start": "2026-10-08T21:15:00.000Z"
+        "start": "2026-10-08T21:15:00Z"
       },
       {
         "key": "gamec817a1880",
         "url": "https://www.nfhsnetwork.com/events/morton-jr-high-school-morton-il/gamec817a1880",
         "label": "Chiddix Jr High vs. Morton Jr",
-        "start": "2026-10-15T21:15:00.000Z"
+        "start": "2026-10-15T21:15:00Z"
       },
       {
         "key": "gam61db7e357f",
         "url": "https://www.nfhsnetwork.com/events/morton-jr-high-school-morton-il/gam61db7e357f",
         "label": "Broadmoor Junior High School vs. Morton Jr",
-        "start": "2026-10-20T21:15:00.000Z"
+        "start": "2026-10-20T21:15:00Z"
       },
       {
         "key": "gamd178d98d17",
         "url": "https://www.nfhsnetwork.com/events/morton-jr-high-school-morton-il/gamd178d98d17",
         "label": "Morton Jr",
-        "start": "2026-10-27T21:15:00.000Z"
+        "start": "2026-10-27T21:15:00Z"
       },
       {
         "key": "gam0e1908ea87",
         "url": "https://www.nfhsnetwork.com/events/morton-jr-high-school-morton-il/gam0e1908ea87",
         "label": "Mahomet-Seymour Junior High School vs. Morton Jr",
-        "start": "2026-10-29T21:15:00.000Z"
+        "start": "2026-10-29T21:15:00Z"
       },
       {
         "key": "gam5a55b4e752",
         "url": "https://www.nfhsnetwork.com/events/morton-jr-high-school-morton-il/gam5a55b4e752",
         "label": "Morton Jr",
-        "start": "2026-11-02T22:15:00.000Z"
+        "start": "2026-11-02T22:15:00Z"
       },
       {
         "key": "gamde97905d20",
         "url": "https://www.nfhsnetwork.com/events/morton-jr-high-school-morton-il/gamde97905d20",
         "label": "Dee-Mack Junior High School vs. Morton Jr",
-        "start": "2026-11-12T22:15:00.000Z"
+        "start": "2026-11-12T22:15:00Z"
       },
       {
         "key": "game744d91bae",
         "url": "https://www.nfhsnetwork.com/events/morton-jr-high-school-morton-il/game744d91bae",
         "label": "Morton Jr",
-        "start": "2026-11-14T15:45:00.000Z"
+        "start": "2026-11-14T15:45:00Z"
       },
       {
         "key": "gamb01fa3f029",
         "url": "https://www.nfhsnetwork.com/events/morton-jr-high-school-morton-il/gamb01fa3f029",
         "label": "Morton Jr",
-        "start": "2026-11-18T22:15:00.000Z"
+        "start": "2026-11-18T22:15:00Z"
       },
       {
         "key": "gam19e7d719e3",
         "url": "https://www.nfhsnetwork.com/events/morton-jr-high-school-morton-il/gam19e7d719e3",
         "label": "2026 Girls Basketball Semifinal — Morton Jr",
-        "start": "2026-12-01T22:15:00.000Z"
+        "start": "2026-12-01T22:15:00Z"
       }
     ],
     "mt-olive-high-school-mt-olive-il": [
@@ -2248,61 +2248,61 @@
         "key": "gam9752bf9b1a",
         "url": "https://www.nfhsnetwork.com/events/williamsville-high-school-williamsville-il/gam9752bf9b1a",
         "label": "8th Grade Girls Basketball — Mt. Pulaski Elementary vs. Williamsville Junior High",
-        "start": "2026-10-21T00:25:00.000Z"
+        "start": "2026-10-21T00:25:00Z"
       },
       {
         "key": "gam4df162f0c8",
         "url": "https://www.nfhsnetwork.com/events/mt-pulaski-high-school-mt-pulaski-il/gam4df162f0c8",
         "label": "Chester East vs. Mt. Pulaski",
-        "start": "2026-10-22T21:55:00.000Z"
+        "start": "2026-10-22T21:55:00Z"
       },
       {
         "key": "gamd994c38887",
         "url": "https://www.nfhsnetwork.com/events/mt-pulaski-high-school-mt-pulaski-il/gamd994c38887",
         "label": "Decatur vs. Mt. Pulaski",
-        "start": "2026-10-26T21:55:00.000Z"
+        "start": "2026-10-26T21:55:00Z"
       },
       {
         "key": "gamf0762a94e3",
         "url": "https://www.nfhsnetwork.com/events/mt-pulaski-high-school-mt-pulaski-il/gamf0762a94e3",
         "label": "Lincoln Junior High School vs. Mt. Pulaski",
-        "start": "2026-10-29T22:55:00.000Z"
+        "start": "2026-10-29T22:55:00Z"
       },
       {
         "key": "gam7dee666830",
         "url": "https://www.nfhsnetwork.com/events/mt-pulaski-high-school-mt-pulaski-il/gam7dee666830",
         "label": "Mt. Pulaski",
-        "start": "2026-11-03T23:25:00.000Z"
+        "start": "2026-11-03T23:25:00Z"
       },
       {
         "key": "gam5f3c12a81b",
         "url": "https://www.nfhsnetwork.com/events/mt-pulaski-high-school-mt-pulaski-il/gam5f3c12a81b",
         "label": "Mt. Pulaski",
-        "start": "2026-11-08T19:00:00.000Z"
+        "start": "2026-11-08T19:00:00Z"
       },
       {
         "key": "gam5d03915e13",
         "url": "https://www.nfhsnetwork.com/events/mt-pulaski-high-school-mt-pulaski-il/gam5d03915e13",
         "label": "Tri-Valley vs. Mt. Pulaski",
-        "start": "2026-11-09T23:00:00.000Z"
+        "start": "2026-11-09T23:00:00Z"
       },
       {
         "key": "gam7da9728af4",
         "url": "https://www.nfhsnetwork.com/events/mt-pulaski-high-school-mt-pulaski-il/gam7da9728af4",
         "label": "Mt. Pulaski",
-        "start": "2026-11-12T22:55:00.000Z"
+        "start": "2026-11-12T22:55:00Z"
       },
       {
         "key": "gam5bea3b5e31",
         "url": "https://www.nfhsnetwork.com/events/mt-pulaski-high-school-mt-pulaski-il/gam5bea3b5e31",
         "label": "Mt. Pulaski",
-        "start": "2026-11-15T22:30:00.000Z"
+        "start": "2026-11-15T22:30:00Z"
       },
       {
         "key": "gam4188930c6f",
         "url": "https://www.nfhsnetwork.com/events/mt-pulaski-high-school-mt-pulaski-il/gam4188930c6f",
         "label": "Maroa-Forsyth vs. Mt. Pulaski",
-        "start": "2026-11-16T23:00:00.000Z"
+        "start": "2026-11-16T23:00:00Z"
       }
     ],
     "nauvoo-colusa-jr-high-school-nauvoo-il": [],
@@ -2355,7 +2355,7 @@
         "key": "gam7dbcd09336",
         "url": "https://www.nfhsnetwork.com/events/bement-high-school-bement-il/gam7dbcd09336",
         "label": "Next Generation vs. Bement Middle School",
-        "start": "2026-10-05T21:20:00.000Z"
+        "start": "2026-10-05T21:20:00Z"
       }
     ],
     "nokomis-high-school-nokomis-il": [
@@ -2371,7 +2371,7 @@
         "key": "gam4091ea2295",
         "url": "https://www.nfhsnetwork.com/events/morrisonville-high-school-morrisonville-il/gam4091ea2295",
         "label": "North Greene vs. Morrisonville",
-        "start": "2026-11-02T23:50:00.000Z"
+        "start": "2026-11-02T23:50:00Z"
       }
     ],
     "north-mac-middle-school-girard-il": [
@@ -2379,13 +2379,13 @@
         "key": "gam1368587a6e",
         "url": "https://www.nfhsnetwork.com/events/sangamon-valley-high-school-niantic-il/gam1368587a6e",
         "label": "North Mac Middle School vs. Sangamon Valley",
-        "start": "2026-10-15T22:55:00.000Z"
+        "start": "2026-10-15T22:55:00Z"
       },
       {
         "key": "gam4df5d446b8",
         "url": "https://www.nfhsnetwork.com/events/morrisonville-high-school-morrisonville-il/gam4df5d446b8",
         "label": "North Mac Middle School vs. Morrisonville",
-        "start": "2026-11-16T23:50:00.000Z"
+        "start": "2026-11-16T23:50:00Z"
       }
     ],
     "oakwood-high-school-fithian-il": [
@@ -2393,7 +2393,7 @@
         "key": "gamf71d2b7984",
         "url": "https://www.nfhsnetwork.com/events/milford-high-school-milford-il/gamf71d2b7984",
         "label": "Oakwood vs. Milford",
-        "start": "2026-10-29T22:30:00.000Z"
+        "start": "2026-10-29T22:30:00Z"
       }
     ],
     "oblong-high-school-oblong-il": [
@@ -2401,7 +2401,7 @@
         "key": "game3c41519e8",
         "url": "https://www.nfhsnetwork.com/events/palestine-high-school-palestine-il/game3c41519e8",
         "label": "Oblong vs. Palestine",
-        "start": "2026-11-10T00:00:00.000Z"
+        "start": "2026-11-10T00:00:00Z"
       }
     ],
     "olympia-high-school-stanford-il": [
@@ -2409,61 +2409,61 @@
         "key": "gamf49e39b6f5",
         "url": "https://www.nfhsnetwork.com/events/olympia-high-school-stanford-il/gamf49e39b6f5",
         "label": "Corpus Christi vs. Olympia",
-        "start": "2026-09-28T22:00:00.000Z"
+        "start": "2026-09-28T22:00:00Z"
       },
       {
         "key": "gam14db101449",
         "url": "https://www.nfhsnetwork.com/events/olympia-high-school-stanford-il/gam14db101449",
         "label": "Olympia",
-        "start": "2026-10-19T22:00:00.000Z"
+        "start": "2026-10-19T22:00:00Z"
       },
       {
         "key": "gambfbbf3a06f",
         "url": "https://www.nfhsnetwork.com/events/olympia-high-school-stanford-il/gambfbbf3a06f",
         "label": "Olympia",
-        "start": "2026-10-26T22:00:00.000Z"
+        "start": "2026-10-26T22:00:00Z"
       },
       {
         "key": "gam0adc6e55cf",
         "url": "https://www.nfhsnetwork.com/events/williamsville-high-school-williamsville-il/gam0adc6e55cf",
         "label": "7th Grade Girls Basketball — Olympia MS vs. Williamsville Junior High",
-        "start": "2026-10-26T22:55:00.000Z"
+        "start": "2026-10-26T22:55:00Z"
       },
       {
         "key": "gam83aff5e930",
         "url": "https://www.nfhsnetwork.com/events/williamsville-high-school-williamsville-il/gam83aff5e930",
         "label": "8th Grade Girls Basketball — Olympia MS vs. Williamsville Junior High",
-        "start": "2026-10-27T00:25:00.000Z"
+        "start": "2026-10-27T00:25:00Z"
       },
       {
         "key": "gamae07b03853",
         "url": "https://www.nfhsnetwork.com/events/olympia-high-school-stanford-il/gamae07b03853",
         "label": "Olympia",
-        "start": "2026-11-02T23:00:00.000Z"
+        "start": "2026-11-02T23:00:00Z"
       },
       {
         "key": "gam9ef00e6b38",
         "url": "https://www.nfhsnetwork.com/events/olympia-high-school-stanford-il/gam9ef00e6b38",
         "label": "Olympia",
-        "start": "2026-11-05T23:00:00.000Z"
+        "start": "2026-11-05T23:00:00Z"
       },
       {
         "key": "gamd8954f0e13",
         "url": "https://www.nfhsnetwork.com/events/olympia-high-school-stanford-il/gamd8954f0e13",
         "label": "Olympia",
-        "start": "2026-11-09T23:00:00.000Z"
+        "start": "2026-11-09T23:00:00Z"
       },
       {
         "key": "gam3b796e3902",
         "url": "https://www.nfhsnetwork.com/events/olympia-high-school-stanford-il/gam3b796e3902",
         "label": "Olympia",
-        "start": "2026-11-10T23:00:00.000Z"
+        "start": "2026-11-10T23:00:00Z"
       },
       {
         "key": "gam31e6d974c5",
         "url": "https://www.nfhsnetwork.com/events/olympia-high-school-stanford-il/gam31e6d974c5",
         "label": "Olympia",
-        "start": "2026-11-17T23:00:00.000Z"
+        "start": "2026-11-17T23:00:00Z"
       }
     ],
     "orion-high-school-orion-il": [
@@ -2471,61 +2471,61 @@
         "key": "gam3cd84f6782",
         "url": "https://www.nfhsnetwork.com/events/orion-high-school-orion-il/gam3cd84f6782",
         "label": "Monmouth-Roseville Junior High School vs. Orion",
-        "start": "2026-10-19T22:30:00.000Z"
+        "start": "2026-10-19T22:30:00Z"
       },
       {
         "key": "gam1fa4c6324a",
         "url": "https://www.nfhsnetwork.com/events/orion-high-school-orion-il/gam1fa4c6324a",
         "label": "Galesburg vs. Orion",
-        "start": "2026-10-26T22:30:00.000Z"
+        "start": "2026-10-26T22:30:00Z"
       },
       {
         "key": "gam98872d93c5",
         "url": "https://www.nfhsnetwork.com/events/rockridge-high-school-taylor-ridge-il/gam98872d93c5",
         "label": "Orion vs. Rockridge",
-        "start": "2026-10-28T22:30:00.000Z"
+        "start": "2026-10-28T22:30:00Z"
       },
       {
         "key": "gamdfecfa237d",
         "url": "https://www.nfhsnetwork.com/events/orion-high-school-orion-il/gamdfecfa237d",
         "label": "Annawan vs. Orion",
-        "start": "2026-10-29T22:30:00.000Z"
+        "start": "2026-10-29T22:30:00Z"
       },
       {
         "key": "gambb33cdefc0",
         "url": "https://www.nfhsnetwork.com/events/mercer-county-high-school-aledo-il/gambb33cdefc0",
         "label": "Orion vs. Mercer County",
-        "start": "2026-11-02T23:25:00.000Z"
+        "start": "2026-11-02T23:25:00Z"
       },
       {
         "key": "gamee02cfbffe",
         "url": "https://www.nfhsnetwork.com/events/orion-high-school-orion-il/gamee02cfbffe",
         "label": "Sherrard Junior High School vs. Orion",
-        "start": "2026-11-04T23:30:00.000Z"
+        "start": "2026-11-04T23:30:00Z"
       },
       {
         "key": "gamb169f23318",
         "url": "https://www.nfhsnetwork.com/events/orion-high-school-orion-il/gamb169f23318",
         "label": "Central Junior High School vs. Orion",
-        "start": "2026-11-09T23:30:00.000Z"
+        "start": "2026-11-09T23:30:00Z"
       },
       {
         "key": "gamf694195f42",
         "url": "https://www.nfhsnetwork.com/events/orion-high-school-orion-il/gamf694195f42",
         "label": "Knoxville Junior High School vs. Orion",
-        "start": "2026-11-12T23:30:00.000Z"
+        "start": "2026-11-12T23:30:00Z"
       },
       {
         "key": "gam2be601e32d",
         "url": "https://www.nfhsnetwork.com/events/orion-high-school-orion-il/gam2be601e32d",
         "label": "Brimfield vs. Orion",
-        "start": "2026-11-14T16:00:00.000Z"
+        "start": "2026-11-14T16:00:00Z"
       },
       {
         "key": "gam584be3b5a3",
         "url": "https://www.nfhsnetwork.com/events/orion-high-school-orion-il/gam584be3b5a3",
         "label": "Rockridge Junior High School vs. Orion",
-        "start": "2026-11-18T23:30:00.000Z"
+        "start": "2026-11-18T23:30:00Z"
       }
     ],
     "palestine-high-school-palestine-il": [
@@ -2533,103 +2533,103 @@
         "key": "gamc866d05ef3",
         "url": "https://www.nfhsnetwork.com/events/palestine-high-school-palestine-il/gamc866d05ef3",
         "label": "Palestine",
-        "start": "2026-10-01T23:00:00.000Z"
+        "start": "2026-10-01T23:00:00Z"
       },
       {
         "key": "gam2f2c7d7410",
         "url": "https://www.nfhsnetwork.com/events/palestine-high-school-palestine-il/gam2f2c7d7410",
         "label": "Red Hill vs. Palestine",
-        "start": "2026-10-05T23:00:00.000Z"
+        "start": "2026-10-05T23:00:00Z"
       },
       {
         "key": "gamcc45f62599",
         "url": "https://www.nfhsnetwork.com/events/palestine-high-school-palestine-il/gamcc45f62599",
         "label": "Robinson vs. Palestine",
-        "start": "2026-10-06T23:00:00.000Z"
+        "start": "2026-10-06T23:00:00Z"
       },
       {
         "key": "gam59d7da98bc",
         "url": "https://www.nfhsnetwork.com/events/palestine-high-school-palestine-il/gam59d7da98bc",
         "label": "Palestine",
-        "start": "2026-10-15T23:00:00.000Z"
+        "start": "2026-10-15T23:00:00Z"
       },
       {
         "key": "game3c41519e8",
         "url": "https://www.nfhsnetwork.com/events/palestine-high-school-palestine-il/game3c41519e8",
         "label": "Oblong vs. Palestine",
-        "start": "2026-11-10T00:00:00.000Z"
+        "start": "2026-11-10T00:00:00Z"
       },
       {
         "key": "gam063573f981",
         "url": "https://www.nfhsnetwork.com/events/palestine-high-school-palestine-il/gam063573f981",
         "label": "Middle School Girls Basketball — Palestine High School",
-        "start": "2026-11-19T23:00:00.000Z"
+        "start": "2026-11-19T23:00:00Z"
       },
       {
         "key": "gam6d5c6f1d71",
         "url": "https://www.nfhsnetwork.com/events/palestine-high-school-palestine-il/gam6d5c6f1d71",
         "label": "2026 IHSA Girls Basketball Playoffs — Palestine",
-        "start": "2026-11-24T00:45:00.000Z"
+        "start": "2026-11-24T00:45:00Z"
       },
       {
         "key": "gamb52c0fb4c0",
         "url": "https://www.nfhsnetwork.com/events/palestine-high-school-palestine-il/gamb52c0fb4c0",
         "label": "2026 IHSA Girls Basketball Playoffs",
-        "start": "2026-11-26T00:00:00.000Z"
+        "start": "2026-11-26T00:00:00Z"
       },
       {
         "key": "gam54ff089740",
         "url": "https://www.nfhsnetwork.com/events/palestine-high-school-palestine-il/gam54ff089740",
         "label": "2026 IHSA Girls Basketball Playoffs",
-        "start": "2026-11-30T23:00:00.000Z"
+        "start": "2026-11-30T23:00:00Z"
       },
       {
         "key": "gam36f75a2d76",
         "url": "https://www.nfhsnetwork.com/events/palestine-high-school-palestine-il/gam36f75a2d76",
         "label": "2026 IHSA Girls Basketball Playoffs",
-        "start": "2026-12-02T00:00:00.000Z"
+        "start": "2026-12-02T00:00:00Z"
       },
       {
         "key": "gamcf6cd4d5cb",
         "url": "https://www.nfhsnetwork.com/events/palestine-high-school-palestine-il/gamcf6cd4d5cb",
         "label": "2026 IHSA Girls Basketball Playoffs",
-        "start": "2026-12-04T00:00:00.000Z"
+        "start": "2026-12-04T00:00:00Z"
       },
       {
         "key": "gam30f49a3049",
         "url": "https://www.nfhsnetwork.com/events/palestine-high-school-palestine-il/gam30f49a3049",
         "label": "Palestine",
-        "start": "2027-02-18T23:00:00.000Z"
+        "start": "2027-02-18T23:00:00Z"
       },
       {
         "key": "gam0407571417",
         "url": "https://www.nfhsnetwork.com/events/palestine-high-school-palestine-il/gam0407571417",
         "label": "Palestine",
-        "start": "2027-02-20T15:00:00.000Z"
+        "start": "2027-02-20T15:00:00Z"
       },
       {
         "key": "gam7e0a11ce6f",
         "url": "https://www.nfhsnetwork.com/events/palestine-high-school-palestine-il/gam7e0a11ce6f",
         "label": "Palestine",
-        "start": "2027-02-20T19:00:00.000Z"
+        "start": "2027-02-20T19:00:00Z"
       },
       {
         "key": "gam6a92ce14ba",
         "url": "https://www.nfhsnetwork.com/events/palestine-high-school-palestine-il/gam6a92ce14ba",
         "label": "Palestine",
-        "start": "2027-02-22T23:00:00.000Z"
+        "start": "2027-02-22T23:00:00Z"
       },
       {
         "key": "gam89c349b5d9",
         "url": "https://www.nfhsnetwork.com/events/palestine-high-school-palestine-il/gam89c349b5d9",
         "label": "Palestine",
-        "start": "2027-02-23T23:00:00.000Z"
+        "start": "2027-02-23T23:00:00Z"
       },
       {
         "key": "gamb9eaf104df",
         "url": "https://www.nfhsnetwork.com/events/palestine-high-school-palestine-il/gamb9eaf104df",
         "label": "Palestine",
-        "start": "2027-02-25T23:00:00.000Z"
+        "start": "2027-02-25T23:00:00Z"
       }
     ],
     "pana-high-school-pana-il": [
@@ -2637,7 +2637,7 @@
         "key": "gam197b0903fa",
         "url": "https://www.nfhsnetwork.com/events/north-mac-high-school-virden-il/gam197b0903fa",
         "label": "Middle School Girls Basketball",
-        "start": "2026-11-24T00:00:00.000Z"
+        "start": "2026-11-24T00:00:00Z"
       }
     ],
     "paris-high-school-paris-il": [
@@ -2653,7 +2653,7 @@
         "key": "gam93eb89b676",
         "url": "https://www.nfhsnetwork.com/events/martinsville-high-school-martinsville-il/gam93eb89b676",
         "label": "Parkview Junior High School vs. Martinsville",
-        "start": "2026-10-17T15:00:00.000Z"
+        "start": "2026-10-17T15:00:00Z"
       }
     ],
     "paw-paw-junior-high-paw-paw-il": [
@@ -2661,7 +2661,7 @@
         "key": "gam03d4ec5024",
         "url": "https://www.nfhsnetwork.com/events/indian-creek-high-school-shabbona-il/gam03d4ec5024",
         "label": "Paw Paw Jr vs. Indian Creek",
-        "start": "2026-10-15T21:30:00.000Z"
+        "start": "2026-10-15T21:30:00Z"
       }
     ],
     "pawnee-high-school-pawnee-il": [
@@ -2669,19 +2669,19 @@
         "key": "gamfe789bf34b",
         "url": "https://www.nfhsnetwork.com/events/sangamon-valley-high-school-niantic-il/gamfe789bf34b",
         "label": "Pawnee vs. Sangamon Valley",
-        "start": "2026-10-12T22:55:00.000Z"
+        "start": "2026-10-12T22:55:00Z"
       },
       {
         "key": "gamacdbd9e3b2",
         "url": "https://www.nfhsnetwork.com/events/morrisonville-high-school-morrisonville-il/gamacdbd9e3b2",
         "label": "Pawnee vs. Morrisonville",
-        "start": "2026-10-19T22:50:00.000Z"
+        "start": "2026-10-19T22:50:00Z"
       },
       {
         "key": "gamf0e89a6543",
         "url": "https://www.nfhsnetwork.com/events/new-berlin-elementary-school-new-berlin-il/gamf0e89a6543",
         "label": "Pawnee vs. New Berlin Elem",
-        "start": "2026-11-02T23:00:00.000Z"
+        "start": "2026-11-02T23:00:00Z"
       }
     ],
     "paxtonbuckleyloda-high-school-paxton-il": [
@@ -2689,7 +2689,7 @@
         "key": "gam8252b4b098",
         "url": "https://www.nfhsnetwork.com/events/ridgeview-high-school-colfax-il/gam8252b4b098",
         "label": "PBL vs. Ridgeview",
-        "start": "2026-10-13T22:20:00.000Z"
+        "start": "2026-10-13T22:20:00Z"
       }
     ],
     "plano-high-school-plano-il": [
@@ -2697,7 +2697,7 @@
         "key": "gam48ccc946a1",
         "url": "https://www.nfhsnetwork.com/events/indian-creek-high-school-shabbona-il/gam48ccc946a1",
         "label": "Plano vs. Indian Creek",
-        "start": "2026-10-02T21:30:00.000Z"
+        "start": "2026-10-02T21:30:00Z"
       }
     ],
     "pleasant-plains-high-school-pleasant-plains-il": [
@@ -2721,19 +2721,19 @@
         "key": "gamfa17172edd",
         "url": "https://www.nfhsnetwork.com/events/vit-high-school-astoriatable-grove-coop-table-grove-il/gamfa17172edd",
         "label": "PORTA vs. VIT",
-        "start": "2026-10-27T22:30:00.000Z"
+        "start": "2026-10-27T22:30:00Z"
       },
       {
         "key": "gamd8b2743dc0",
         "url": "https://www.nfhsnetwork.com/events/williamsville-high-school-williamsville-il/gamd8b2743dc0",
         "label": "7th Grade Girls Basketball — PORTA Junior High vs. Williamsville Junior High",
-        "start": "2026-11-12T23:55:00.000Z"
+        "start": "2026-11-12T23:55:00Z"
       },
       {
         "key": "gam9b3ffe28a7",
         "url": "https://www.nfhsnetwork.com/events/williamsville-high-school-williamsville-il/gam9b3ffe28a7",
         "label": "8th Grade Girls Basketball — PORTA Junior High vs. Williamsville Junior High",
-        "start": "2026-11-13T01:25:00.000Z"
+        "start": "2026-11-13T01:25:00Z"
       }
     ],
     "princeville-high-school-princeville-il": [
@@ -2749,7 +2749,7 @@
         "key": "gam7ab111091a",
         "url": "https://www.nfhsnetwork.com/events/stark-county-high-school-toulon-il/gam7ab111091a",
         "label": "Putnam County Junior High School vs. Stark County",
-        "start": "2026-10-17T15:00:00.000Z"
+        "start": "2026-10-17T15:00:00Z"
       }
     ],
     "ramsey-high-school-ramsey-il": [
@@ -2757,7 +2757,7 @@
         "key": "gam0ca502c33b",
         "url": "https://www.nfhsnetwork.com/events/morrisonville-high-school-morrisonville-il/gam0ca502c33b",
         "label": "Ramsey vs. Morrisonville",
-        "start": "2026-09-28T22:50:00.000Z"
+        "start": "2026-09-28T22:50:00Z"
       }
     ],
     "red-hill-high-school-bridgeport-il": [
@@ -2765,7 +2765,7 @@
         "key": "gam2f2c7d7410",
         "url": "https://www.nfhsnetwork.com/events/palestine-high-school-palestine-il/gam2f2c7d7410",
         "label": "Red Hill vs. Palestine",
-        "start": "2026-10-05T23:00:00.000Z"
+        "start": "2026-10-05T23:00:00Z"
       }
     ],
     "ridgeview-high-school-colfax-il": [
@@ -2773,61 +2773,61 @@
         "key": "gam8252b4b098",
         "url": "https://www.nfhsnetwork.com/events/ridgeview-high-school-colfax-il/gam8252b4b098",
         "label": "PBL vs. Ridgeview",
-        "start": "2026-10-13T22:20:00.000Z"
+        "start": "2026-10-13T22:20:00Z"
       },
       {
         "key": "gama6b5245b8e",
         "url": "https://www.nfhsnetwork.com/events/cornerstone-christian-academy-bloomington-il/gama6b5245b8e",
         "label": "Ridgeview vs. Cornerstone",
-        "start": "2026-10-17T15:00:00.000Z"
+        "start": "2026-10-17T15:00:00Z"
       },
       {
         "key": "gam1c216a5564",
         "url": "https://www.nfhsnetwork.com/events/ridgeview-high-school-colfax-il/gam1c216a5564",
         "label": "Ridgeview",
-        "start": "2026-10-22T22:20:00.000Z"
+        "start": "2026-10-22T22:20:00Z"
       },
       {
         "key": "gam625d1bd43e",
         "url": "https://www.nfhsnetwork.com/events/ridgeview-high-school-colfax-il/gam625d1bd43e",
         "label": "Lexington vs. Ridgeview",
-        "start": "2026-10-29T22:20:00.000Z"
+        "start": "2026-10-29T22:20:00Z"
       },
       {
         "key": "gam07b11612c0",
         "url": "https://www.nfhsnetwork.com/events/ridgeview-high-school-colfax-il/gam07b11612c0",
         "label": "Ridgeview",
-        "start": "2026-11-03T23:20:00.000Z"
+        "start": "2026-11-03T23:20:00Z"
       },
       {
         "key": "gamadb08e1fe2",
         "url": "https://www.nfhsnetwork.com/events/ridgeview-high-school-colfax-il/gamadb08e1fe2",
         "label": "Ridgeview",
-        "start": "2026-11-05T23:25:00.000Z"
+        "start": "2026-11-05T23:25:00Z"
       },
       {
         "key": "gam4cf7cab9d7",
         "url": "https://www.nfhsnetwork.com/events/ridgeview-high-school-colfax-il/gam4cf7cab9d7",
         "label": "Ridgeview",
-        "start": "2026-11-06T23:20:00.000Z"
+        "start": "2026-11-06T23:20:00Z"
       },
       {
         "key": "gam9ea2f9fe5c",
         "url": "https://www.nfhsnetwork.com/events/ridgeview-high-school-colfax-il/gam9ea2f9fe5c",
         "label": "Ridgeview",
-        "start": "2026-11-16T23:25:00.000Z"
+        "start": "2026-11-16T23:25:00Z"
       },
       {
         "key": "gam0d66d98138",
         "url": "https://www.nfhsnetwork.com/events/ridgeview-high-school-colfax-il/gam0d66d98138",
         "label": "Ridgeview",
-        "start": "2026-11-19T23:25:00.000Z"
+        "start": "2026-11-19T23:25:00Z"
       },
       {
         "key": "gam20a8d6e44e",
         "url": "https://www.nfhsnetwork.com/events/ridgeview-high-school-colfax-il/gam20a8d6e44e",
         "label": "Ridgeview",
-        "start": "2026-11-19T23:25:00.000Z"
+        "start": "2026-11-19T23:25:00Z"
       }
     ],
     "roanokebenson-high-school-roanoke-il": [
@@ -2835,7 +2835,7 @@
         "key": "gama0a2fc5ef4",
         "url": "https://www.nfhsnetwork.com/events/flanagancornell-high-school-flanagan-il/gama0a2fc5ef4",
         "label": "Roanoke-Benson vs. FCHS",
-        "start": "2026-11-12T23:30:00.000Z"
+        "start": "2026-11-12T23:30:00Z"
       }
     ],
     "rochester-high-school-rochester-il": [
@@ -2843,19 +2843,19 @@
         "key": "gam547faa655e",
         "url": "https://www.nfhsnetwork.com/events/new-berlin-high-school-new-berlin-il/gam547faa655e",
         "label": "Rochester vs. New Berlin",
-        "start": "2026-11-20T00:00:00.000Z"
+        "start": "2026-11-20T00:00:00Z"
       },
       {
         "key": "gameaaafea7e5",
         "url": "https://www.nfhsnetwork.com/events/williamsville-high-school-williamsville-il/gameaaafea7e5",
         "label": "IESA 8th Grade 3A Girls Basketball Regional Quarterfinal — Rochester Junior High vs Springfield Calvary",
-        "start": "2026-11-30T22:55:00.000Z"
+        "start": "2026-11-30T22:55:00Z"
       },
       {
         "key": "gamac0b231764",
         "url": "https://www.nfhsnetwork.com/events/williamsville-high-school-williamsville-il/gamac0b231764",
         "label": "IESA 8th Grade 3A Girls Basketball Regional Semifinal — Rochester Junior High vs Williamsville Junior High",
-        "start": "2026-12-01T23:55:00.000Z"
+        "start": "2026-12-01T23:55:00Z"
       }
     ],
     "rockridge-junior-high-school-taylor-ridge-il": [
@@ -2863,7 +2863,7 @@
         "key": "gam584be3b5a3",
         "url": "https://www.nfhsnetwork.com/events/orion-high-school-orion-il/gam584be3b5a3",
         "label": "Rockridge Junior High School vs. Orion",
-        "start": "2026-11-18T23:30:00.000Z"
+        "start": "2026-11-18T23:30:00Z"
       }
     ],
     "roxana-high-school-roxana-il": [
@@ -2879,7 +2879,7 @@
         "key": "gam74a94ef1b9",
         "url": "https://www.nfhsnetwork.com/events/indian-creek-high-school-shabbona-il/gam74a94ef1b9",
         "label": "Sandwich Middle School vs. Indian Creek",
-        "start": "2026-10-07T21:30:00.000Z"
+        "start": "2026-10-07T21:30:00Z"
       }
     ],
     "sangamon-valley-middle-school-illiopolis-il": [
@@ -2887,13 +2887,13 @@
         "key": "gamde3971f84b",
         "url": "https://www.nfhsnetwork.com/events/williamsville-high-school-williamsville-il/gamde3971f84b",
         "label": "IESA 8th Grade 3A Girls Basketball Regional Quarterfinal — Sangamon Valley Junior High vs. Lincoln Junior High",
-        "start": "2026-12-01T00:25:00.000Z"
+        "start": "2026-12-01T00:25:00Z"
       },
       {
         "key": "gama536f6a727",
         "url": "https://www.nfhsnetwork.com/events/williamsville-high-school-williamsville-il/gama536f6a727",
         "label": "IESA 8th Grade 3A Girls Basketball Regional Championship — Williamsville Junior High vs Sangamon Valley Middle School",
-        "start": "2026-12-03T23:55:00.000Z"
+        "start": "2026-12-03T23:55:00Z"
       }
     ],
     "schlarman-academy-danville-il": [
@@ -2901,7 +2901,7 @@
         "key": "gam0a0913be46",
         "url": "https://www.nfhsnetwork.com/events/chrisman-high-school-chrisman-il/gam0a0913be46",
         "label": "Schlarman vs. Chrisman",
-        "start": "2026-11-10T00:00:00.000Z"
+        "start": "2026-11-10T00:00:00Z"
       }
     ],
     "schuyler-industry-middle-school-rushville-il": [],
@@ -2911,13 +2911,13 @@
         "key": "gam5ab2e7932e",
         "url": "https://www.nfhsnetwork.com/events/indian-creek-high-school-shabbona-il/gam5ab2e7932e",
         "label": "Serena MS vs. Indian Creek",
-        "start": "2026-10-13T21:30:00.000Z"
+        "start": "2026-10-13T21:30:00Z"
       },
       {
         "key": "gam70faf390ac",
         "url": "https://www.nfhsnetwork.com/events/leland-high-school-leland-il/gam70faf390ac",
         "label": "Serena MS vs. Leland",
-        "start": "2026-10-19T21:30:00.000Z"
+        "start": "2026-10-19T21:30:00Z"
       }
     ],
     "sherrard-junior-high-school-sherrard-il": [
@@ -2925,7 +2925,7 @@
         "key": "gamee02cfbffe",
         "url": "https://www.nfhsnetwork.com/events/orion-high-school-orion-il/gamee02cfbffe",
         "label": "Sherrard Junior High School vs. Orion",
-        "start": "2026-11-04T23:30:00.000Z"
+        "start": "2026-11-04T23:30:00Z"
       }
     ],
     "shiloh-high-school-hume-il": [
@@ -2941,13 +2941,13 @@
         "key": "gam9c7cf83120",
         "url": "https://www.nfhsnetwork.com/events/leland-high-school-leland-il/gam9c7cf83120",
         "label": "Somonauk MS vs. Leland",
-        "start": "2026-10-27T21:30:00.000Z"
+        "start": "2026-10-27T21:30:00Z"
       },
       {
         "key": "gam751d8f5ad8",
         "url": "https://www.nfhsnetwork.com/events/leland-high-school-leland-il/gam751d8f5ad8",
         "label": "Somonauk MS vs. Leland",
-        "start": "2026-10-30T21:30:00.000Z"
+        "start": "2026-10-30T21:30:00Z"
       }
     ],
     "south-central-high-school-farina-il": [],
@@ -2956,19 +2956,19 @@
         "key": "gamc053cfd780",
         "url": "https://www.nfhsnetwork.com/events/auburn-high-school-auburn-auburn-il/gamc053cfd780",
         "label": "South Fork vs. Auburn",
-        "start": "2026-09-29T22:55:00.000Z"
+        "start": "2026-09-29T22:55:00Z"
       },
       {
         "key": "gamec9133d8c1",
         "url": "https://www.nfhsnetwork.com/events/auburn-high-school-auburn-auburn-il/gamec9133d8c1",
         "label": "South Fork vs. Auburn",
-        "start": "2026-10-01T22:55:00.000Z"
+        "start": "2026-10-01T22:55:00Z"
       },
       {
         "key": "gamaea2219cf6",
         "url": "https://www.nfhsnetwork.com/events/sangamon-valley-high-school-niantic-il/gamaea2219cf6",
         "label": "South Fork vs. Sangamon Valley",
-        "start": "2026-10-19T22:55:00.000Z"
+        "start": "2026-10-19T22:55:00Z"
       }
     ],
     "southwestern-high-school-piasa-il": [
@@ -2976,49 +2976,49 @@
         "key": "gam19a1e66b32",
         "url": "https://www.nfhsnetwork.com/events/southwestern-high-school-piasa-il/gam19a1e66b32",
         "label": "Southwestern",
-        "start": "2026-09-29T23:00:00.000Z"
+        "start": "2026-09-29T23:00:00Z"
       },
       {
         "key": "gam569eeb04dd",
         "url": "https://www.nfhsnetwork.com/events/bunker-hill-high-school-bunker-hill-il/gam569eeb04dd",
         "label": "Southwestern vs. Bunker Hill",
-        "start": "2026-10-15T23:00:00.000Z"
+        "start": "2026-10-15T23:00:00Z"
       },
       {
         "key": "gam79f87b0ed1",
         "url": "https://www.nfhsnetwork.com/events/southwestern-high-school-piasa-il/gam79f87b0ed1",
         "label": "East Alton - Wood River School District 14 vs. Southwestern",
-        "start": "2026-10-20T21:00:00.000Z"
+        "start": "2026-10-20T21:00:00Z"
       },
       {
         "key": "gam14ef23eabc",
         "url": "https://www.nfhsnetwork.com/events/southwestern-high-school-piasa-il/gam14ef23eabc",
         "label": "Bunker Hill vs. Southwestern",
-        "start": "2026-10-22T23:00:00.000Z"
+        "start": "2026-10-22T23:00:00Z"
       },
       {
         "key": "gam4c2112501e",
         "url": "https://www.nfhsnetwork.com/events/southwestern-high-school-piasa-il/gam4c2112501e",
         "label": "Carlinville vs. Southwestern",
-        "start": "2026-10-26T23:00:00.000Z"
+        "start": "2026-10-26T23:00:00Z"
       },
       {
         "key": "gamfdaaf7d7c2",
         "url": "https://www.nfhsnetwork.com/events/southwestern-high-school-piasa-il/gamfdaaf7d7c2",
         "label": "Roxana vs. Southwestern",
-        "start": "2026-11-05T00:00:00.000Z"
+        "start": "2026-11-05T00:00:00Z"
       },
       {
         "key": "gam39749149f4",
         "url": "https://www.nfhsnetwork.com/events/southwestern-high-school-piasa-il/gam39749149f4",
         "label": "Mt. Olive vs. Southwestern",
-        "start": "2026-11-06T00:00:00.000Z"
+        "start": "2026-11-06T00:00:00Z"
       },
       {
         "key": "gam5add3dde41",
         "url": "https://www.nfhsnetwork.com/events/north-mac-high-school-virden-il/gam5add3dde41",
         "label": "Southwestern vs. North Mac",
-        "start": "2026-11-10T00:00:00.000Z"
+        "start": "2026-11-10T00:00:00Z"
       }
     ],
     "sparland-midland-middle-school-sparland-il": [],
@@ -3027,13 +3027,13 @@
         "key": "gam96a4791930",
         "url": "https://www.nfhsnetwork.com/events/spoon-river-valley-high-school-coop-w-cuba-london-mills-il/gam96a4791930",
         "label": "Princeville vs. SRV",
-        "start": "2026-09-29T23:00:00.000Z"
+        "start": "2026-09-29T23:00:00Z"
       },
       {
         "key": "gamfa6475766a",
         "url": "https://www.nfhsnetwork.com/events/brimfield-high-school-brimfield-il/gamfa6475766a",
         "label": "SRV vs. Brimfield",
-        "start": "2026-10-14T22:00:00.000Z"
+        "start": "2026-10-14T22:00:00Z"
       }
     ],
     "springfield-franklin-middle-school-springfield-il": [
@@ -3041,7 +3041,7 @@
         "key": "gam5efdde1838",
         "url": "https://www.nfhsnetwork.com/events/auburn-high-school-auburn-auburn-il/gam5efdde1838",
         "label": "Springfield Franklin Middle School vs. Auburn",
-        "start": "2026-10-29T22:55:00.000Z"
+        "start": "2026-10-29T22:55:00Z"
       }
     ],
     "st-anne-community-high-school-st-anne-il": [
@@ -3049,13 +3049,13 @@
         "key": "gam319553011a",
         "url": "https://www.nfhsnetwork.com/events/milford-high-school-milford-il/gam319553011a",
         "label": "2026 IHSA Girls Basketball Regional — St. Anne vs. Rossville-Alvin High School",
-        "start": "2026-11-21T16:00:00.000Z"
+        "start": "2026-11-21T16:00:00Z"
       },
       {
         "key": "gam3a49755424",
         "url": "https://www.nfhsnetwork.com/events/milford-high-school-milford-il/gam3a49755424",
         "label": "Middle School Girls Basketball",
-        "start": "2026-11-30T23:00:00.000Z"
+        "start": "2026-11-30T23:00:00Z"
       }
     ],
     "st-malachy-school-rantoul-il": [
@@ -3071,19 +3071,19 @@
         "key": "gam9d7fda26bf",
         "url": "https://www.nfhsnetwork.com/events/cornerstone-christian-academy-bloomington-il/gam9d7fda26bf",
         "label": "St. Mary's vs. Cornerstone",
-        "start": "2026-10-26T23:00:00.000Z"
+        "start": "2026-10-26T23:00:00Z"
       },
       {
         "key": "gam7a51ebabce",
         "url": "https://www.nfhsnetwork.com/events/flanagancornell-high-school-flanagan-il/gam7a51ebabce",
         "label": "St. Mary's vs. FCHS",
-        "start": "2026-11-05T23:30:00.000Z"
+        "start": "2026-11-05T23:30:00Z"
       },
       {
         "key": "gam4192616232",
         "url": "https://www.nfhsnetwork.com/events/calvary-christian-academy-normal-il/gam4192616232",
         "label": "Middle School Girls Basketball",
-        "start": "2026-11-07T17:55:00.000Z"
+        "start": "2026-11-07T17:55:00Z"
       }
     ],
     "st-matthew-catholic-school-champaign-il": [
@@ -3105,61 +3105,61 @@
         "key": "gam4a477a5b7d",
         "url": "https://www.nfhsnetwork.com/events/st-thomas-catholic-school-philo-il/gam4a477a5b7d",
         "label": "St Thomas",
-        "start": "2026-09-30T23:01:00.000Z"
+        "start": "2026-09-30T23:01:00Z"
       },
       {
         "key": "gamb6ef8c9334",
         "url": "https://www.nfhsnetwork.com/events/st-thomas-catholic-school-philo-il/gamb6ef8c9334",
         "label": "St Matthew vs. St Thomas",
-        "start": "2026-10-07T22:30:00.000Z"
+        "start": "2026-10-07T22:30:00Z"
       },
       {
         "key": "gam167e49da0b",
         "url": "https://www.nfhsnetwork.com/events/st-thomas-catholic-school-philo-il/gam167e49da0b",
         "label": "St Malachy vs. St Thomas",
-        "start": "2026-10-13T22:30:00.000Z"
+        "start": "2026-10-13T22:30:00Z"
       },
       {
         "key": "gam3ef82bcbcc",
         "url": "https://www.nfhsnetwork.com/events/arthur-christian-arthur-il/gam3ef82bcbcc",
         "label": "St Thomas vs. Arthur Chr.",
-        "start": "2026-10-19T22:30:00.000Z"
+        "start": "2026-10-19T22:30:00Z"
       },
       {
         "key": "gam1df7c782e7",
         "url": "https://www.nfhsnetwork.com/events/st-thomas-catholic-school-philo-il/gam1df7c782e7",
         "label": "Chrisman-Scottland Junior High School vs. St Thomas",
-        "start": "2026-10-22T22:30:00.000Z"
+        "start": "2026-10-22T22:30:00Z"
       },
       {
         "key": "gamf58e3a19a1",
         "url": "https://www.nfhsnetwork.com/events/st-thomas-catholic-school-philo-il/gamf58e3a19a1",
         "label": "St Thomas",
-        "start": "2026-11-02T23:30:00.000Z"
+        "start": "2026-11-02T23:30:00Z"
       },
       {
         "key": "gamce66ca19c3",
         "url": "https://www.nfhsnetwork.com/events/st-thomas-catholic-school-philo-il/gamce66ca19c3",
         "label": "St Thomas",
-        "start": "2026-11-03T23:30:00.000Z"
+        "start": "2026-11-03T23:30:00Z"
       },
       {
         "key": "gam4447ad6a4c",
         "url": "https://www.nfhsnetwork.com/events/st-thomas-catholic-school-philo-il/gam4447ad6a4c",
         "label": "Holy Cross vs. St Thomas",
-        "start": "2026-11-05T22:25:00.000Z"
+        "start": "2026-11-05T22:25:00Z"
       },
       {
         "key": "gamec9336e517",
         "url": "https://www.nfhsnetwork.com/events/st-thomas-catholic-school-philo-il/gamec9336e517",
         "label": "Arcola Community Unit School District 306 vs. St Thomas",
-        "start": "2026-11-17T23:30:00.000Z"
+        "start": "2026-11-17T23:30:00Z"
       },
       {
         "key": "gam557f72ebbd",
         "url": "https://www.nfhsnetwork.com/events/st-thomas-catholic-school-philo-il/gam557f72ebbd",
         "label": "St Thomas",
-        "start": "2026-11-19T23:30:00.000Z"
+        "start": "2026-11-19T23:30:00Z"
       }
     ],
     "st-vincent-de-paul-catholic-school-peoria-il": [
@@ -3167,7 +3167,7 @@
         "key": "gam9e1a422e0a",
         "url": "https://www.nfhsnetwork.com/events/concordia-lutheran-school-peoria-il/gam9e1a422e0a",
         "label": "St Vincent vs. Concordia",
-        "start": "2026-11-10T22:45:00.000Z"
+        "start": "2026-11-10T22:45:00Z"
       }
     ],
     "stark-county-high-school-toulon-il": [
@@ -3175,49 +3175,49 @@
         "key": "gam7ceef1df76",
         "url": "https://www.nfhsnetwork.com/events/stark-county-high-school-toulon-il/gam7ceef1df76",
         "label": "Away vs. Stark County",
-        "start": "2026-10-05T22:30:00.000Z"
+        "start": "2026-10-05T22:30:00Z"
       },
       {
         "key": "gamc2487204e6",
         "url": "https://www.nfhsnetwork.com/events/stark-county-high-school-toulon-il/gamc2487204e6",
         "label": "Bureau Valley Junior High School vs. Stark County",
-        "start": "2026-10-06T22:30:00.000Z"
+        "start": "2026-10-06T22:30:00Z"
       },
       {
         "key": "gamd510f8a265",
         "url": "https://www.nfhsnetwork.com/events/stark-county-high-school-toulon-il/gamd510f8a265",
         "label": "ROWVA vs. Stark County",
-        "start": "2026-10-14T22:30:00.000Z"
+        "start": "2026-10-14T22:30:00Z"
       },
       {
         "key": "gam7ab111091a",
         "url": "https://www.nfhsnetwork.com/events/stark-county-high-school-toulon-il/gam7ab111091a",
         "label": "Putnam County Junior High School vs. Stark County",
-        "start": "2026-10-17T15:00:00.000Z"
+        "start": "2026-10-17T15:00:00Z"
       },
       {
         "key": "gam1b216bf4ca",
         "url": "https://www.nfhsnetwork.com/events/annawan-high-school-annawan-il/gam1b216bf4ca",
         "label": "Stark County vs. Annawan",
-        "start": "2026-10-26T22:30:00.000Z"
+        "start": "2026-10-26T22:30:00Z"
       },
       {
         "key": "gamed7c88474b",
         "url": "https://www.nfhsnetwork.com/events/stark-county-high-school-toulon-il/gamed7c88474b",
         "label": "Away vs. Stark County",
-        "start": "2026-11-03T23:30:00.000Z"
+        "start": "2026-11-03T23:30:00Z"
       },
       {
         "key": "gam07879aeaea",
         "url": "https://www.nfhsnetwork.com/events/stark-county-high-school-toulon-il/gam07879aeaea",
         "label": "Galva vs. Stark County",
-        "start": "2026-11-09T23:30:00.000Z"
+        "start": "2026-11-09T23:30:00Z"
       },
       {
         "key": "gam77b37a9daf",
         "url": "https://www.nfhsnetwork.com/events/alwood-high-school-woodhull-il/gam77b37a9daf",
         "label": "Stark County vs. AlWood",
-        "start": "2026-11-10T22:55:00.000Z"
+        "start": "2026-11-10T22:55:00Z"
       }
     ],
     "staunton-high-school-staunton-il": [
@@ -3245,7 +3245,7 @@
         "key": "gam1804a54443",
         "url": "https://www.nfhsnetwork.com/events/neoga-high-school-neoga-il/gam1804a54443",
         "label": "S-S vs. Neoga",
-        "start": "2026-10-06T22:55:00.000Z"
+        "start": "2026-10-06T22:55:00Z"
       }
     ],
     "taylorville-junior-high-school-taylorville-il": [
@@ -3253,7 +3253,7 @@
         "key": "gam91b65c8934",
         "url": "https://www.nfhsnetwork.com/events/auburn-high-school-auburn-auburn-il/gam91b65c8934",
         "label": "Taylorville Junior High School vs. Auburn",
-        "start": "2026-10-08T22:55:00.000Z"
+        "start": "2026-10-08T22:55:00Z"
       }
     ],
     "tremont-high-school-tremont-il": [
@@ -3261,55 +3261,55 @@
         "key": "gam730d510678",
         "url": "https://www.nfhsnetwork.com/events/tremont-high-school-tremont-il/gam730d510678",
         "label": "Tremont",
-        "start": "2026-09-29T22:30:00.000Z"
+        "start": "2026-09-29T22:30:00Z"
       },
       {
         "key": "gam74c0e22233",
         "url": "https://www.nfhsnetwork.com/events/tremont-high-school-tremont-il/gam74c0e22233",
         "label": "Central Jr High vs. Tremont",
-        "start": "2026-10-03T15:00:00.000Z"
+        "start": "2026-10-03T15:00:00Z"
       },
       {
         "key": "gam2b61beca35",
         "url": "https://www.nfhsnetwork.com/events/tremont-high-school-tremont-il/gam2b61beca35",
         "label": "Washington Middle School vs. Tremont",
-        "start": "2026-10-06T22:25:00.000Z"
+        "start": "2026-10-06T22:25:00Z"
       },
       {
         "key": "gam4b02619329",
         "url": "https://www.nfhsnetwork.com/events/tremont-high-school-tremont-il/gam4b02619329",
         "label": "Illini Central Middle School vs. Tremont",
-        "start": "2026-10-08T22:25:00.000Z"
+        "start": "2026-10-08T22:25:00Z"
       },
       {
         "key": "gamcc3887840a",
         "url": "https://www.nfhsnetwork.com/events/tremont-high-school-tremont-il/gamcc3887840a",
         "label": "Broadmoor Junior High School vs. Tremont",
-        "start": "2026-10-13T22:25:00.000Z"
+        "start": "2026-10-13T22:25:00Z"
       },
       {
         "key": "gam36e8f7450b",
         "url": "https://www.nfhsnetwork.com/events/tremont-high-school-tremont-il/gam36e8f7450b",
         "label": "Illini Bluffs Middle School vs. Tremont",
-        "start": "2026-10-29T22:25:00.000Z"
+        "start": "2026-10-29T22:25:00Z"
       },
       {
         "key": "gam7343466328",
         "url": "https://www.nfhsnetwork.com/events/tremont-high-school-tremont-il/gam7343466328",
         "label": "Tri-Valley Middle School vs. Tremont",
-        "start": "2026-10-31T13:55:00.000Z"
+        "start": "2026-10-31T13:55:00Z"
       },
       {
         "key": "gam43918122f6",
         "url": "https://www.nfhsnetwork.com/events/tremont-high-school-tremont-il/gam43918122f6",
         "label": "Metamora vs. Tremont",
-        "start": "2026-11-05T23:25:00.000Z"
+        "start": "2026-11-05T23:25:00Z"
       },
       {
         "key": "gam8ffeed252a",
         "url": "https://www.nfhsnetwork.com/events/tremont-high-school-tremont-il/gam8ffeed252a",
         "label": "Tremont",
-        "start": "2026-11-11T23:30:00.000Z"
+        "start": "2026-11-11T23:30:00Z"
       }
     ],
     "tripoint-junior-high-school-piper-city-il": [
@@ -3317,37 +3317,37 @@
         "key": "gamf1763875da",
         "url": "https://www.nfhsnetwork.com/events/milford-high-school-milford-il/gamf1763875da",
         "label": "Tri-Point Junior High School vs. Milford",
-        "start": "2026-09-28T21:30:00.000Z"
+        "start": "2026-09-28T21:30:00Z"
       },
       {
         "key": "gam63c498fc18",
         "url": "https://www.nfhsnetwork.com/events/grace-baptist-academy-kankakee-il/gam63c498fc18",
         "label": "Tri-Point Junior High School vs. Grace Christian",
-        "start": "2026-11-16T23:30:00.000Z"
+        "start": "2026-11-16T23:30:00Z"
       },
       {
         "key": "gam78e278e519",
         "url": "https://www.nfhsnetwork.com/events/grace-baptist-academy-kankakee-il/gam78e278e519",
         "label": "Tri-Point Junior High School vs. Grace Christian",
-        "start": "2026-11-17T00:30:00.000Z"
+        "start": "2026-11-17T00:30:00Z"
       },
       {
         "key": "gamae33f96963",
         "url": "https://www.nfhsnetwork.com/events/milford-high-school-milford-il/gamae33f96963",
         "label": "Middle School Girls Basketball",
-        "start": "2026-11-23T23:30:00.000Z"
+        "start": "2026-11-23T23:30:00Z"
       },
       {
         "key": "gam3a49755424",
         "url": "https://www.nfhsnetwork.com/events/milford-high-school-milford-il/gam3a49755424",
         "label": "Middle School Girls Basketball",
-        "start": "2026-11-30T23:00:00.000Z"
+        "start": "2026-11-30T23:00:00Z"
       },
       {
         "key": "gam89e5cd331d",
         "url": "https://www.nfhsnetwork.com/events/milford-high-school-milford-il/gam89e5cd331d",
         "label": "Middle School Girls Basketball",
-        "start": "2026-12-01T23:30:00.000Z"
+        "start": "2026-12-01T23:30:00Z"
       }
     ],
     "trivalley-middle-school-downs-il": [
@@ -3363,7 +3363,7 @@
         "key": "gam9723f950ec",
         "url": "https://www.nfhsnetwork.com/events/orion-high-school-orion-il/gam9723f950ec",
         "label": "United Junior High School vs. Orion",
-        "start": "2026-10-08T22:30:00.000Z"
+        "start": "2026-10-08T22:30:00Z"
       }
     ],
     "unity-high-school-tolono-tolono-il": [
@@ -3435,13 +3435,13 @@
         "key": "gam538b457e5e",
         "url": "https://www.nfhsnetwork.com/events/unity-high-school-tolono-tolono-il/gam538b457e5e",
         "label": "Villa Grove vs. Unity",
-        "start": "2026-10-13T22:55:00.000Z"
+        "start": "2026-10-13T22:55:00Z"
       },
       {
         "key": "gam41d4206068",
         "url": "https://www.nfhsnetwork.com/events/neoga-high-school-neoga-il/gam41d4206068",
         "label": "Villa Grove vs. Neoga",
-        "start": "2026-11-03T23:55:00.000Z"
+        "start": "2026-11-03T23:55:00Z"
       }
     ],
     "vit-high-school-astoriatable-grove-coop-table-grove-il": [
@@ -3449,37 +3449,37 @@
         "key": "gam86273b9c0b",
         "url": "https://www.nfhsnetwork.com/events/vit-high-school-astoriatable-grove-coop-table-grove-il/gam86273b9c0b",
         "label": "Cuba vs. VIT",
-        "start": "2026-09-28T22:30:00.000Z"
+        "start": "2026-09-28T22:30:00Z"
       },
       {
         "key": "gamc7209aaf47",
         "url": "https://www.nfhsnetwork.com/events/vit-high-school-astoriatable-grove-coop-table-grove-il/gamc7209aaf47",
         "label": "Havana vs. VIT",
-        "start": "2026-10-22T22:30:00.000Z"
+        "start": "2026-10-22T22:30:00Z"
       },
       {
         "key": "gamfa17172edd",
         "url": "https://www.nfhsnetwork.com/events/vit-high-school-astoriatable-grove-coop-table-grove-il/gamfa17172edd",
         "label": "PORTA vs. VIT",
-        "start": "2026-10-27T22:30:00.000Z"
+        "start": "2026-10-27T22:30:00Z"
       },
       {
         "key": "gam33d952068d",
         "url": "https://www.nfhsnetwork.com/events/vit-high-school-astoriatable-grove-coop-table-grove-il/gam33d952068d",
         "label": "MCMS vs. VIT",
-        "start": "2026-11-09T23:30:00.000Z"
+        "start": "2026-11-09T23:30:00Z"
       },
       {
         "key": "gam1b2f60c1e9",
         "url": "https://www.nfhsnetwork.com/events/vit-high-school-astoriatable-grove-coop-table-grove-il/gam1b2f60c1e9",
         "label": "Macomb vs. VIT",
-        "start": "2026-11-12T23:30:00.000Z"
+        "start": "2026-11-12T23:30:00Z"
       },
       {
         "key": "gam32009ce900",
         "url": "https://www.nfhsnetwork.com/events/vit-high-school-astoriatable-grove-coop-table-grove-il/gam32009ce900",
         "label": "Illini Central vs. VIT",
-        "start": "2026-11-18T23:30:00.000Z"
+        "start": "2026-11-18T23:30:00Z"
       }
     ],
     "wallace-school-ottawa-il": [
@@ -3495,7 +3495,7 @@
         "key": "gam9856a51ea0",
         "url": "https://www.nfhsnetwork.com/events/clinton-high-school-clinton-il/gam9856a51ea0",
         "label": "W'burg-Latham vs. Clinton",
-        "start": "2026-10-01T22:30:00.000Z"
+        "start": "2026-10-01T22:30:00Z"
       }
     ],
     "washington-middle-school-washington-il": [
@@ -3511,7 +3511,7 @@
         "key": "gam4ef0d221fa",
         "url": "https://www.nfhsnetwork.com/events/milford-high-school-milford-il/gam4ef0d221fa",
         "label": "Watseka vs. Milford",
-        "start": "2026-11-16T22:30:00.000Z"
+        "start": "2026-11-16T22:30:00Z"
       }
     ],
     "west-central-high-school-coop-w-winchester-biggsville-il": [
@@ -3519,31 +3519,31 @@
         "key": "gam2b7e83c79b",
         "url": "https://www.nfhsnetwork.com/events/mercer-county-high-school-aledo-il/gam2b7e83c79b",
         "label": "WCHS vs. Mercer County",
-        "start": "2026-09-28T22:25:00.000Z"
+        "start": "2026-09-28T22:25:00Z"
       },
       {
         "key": "gam76444b7a90",
         "url": "https://www.nfhsnetwork.com/events/west-central-high-school-coop-w-winchester-biggsville-il/gam76444b7a90",
         "label": "Away vs. WCHS",
-        "start": "2026-10-05T22:30:00.000Z"
+        "start": "2026-10-05T22:30:00Z"
       },
       {
         "key": "gam84740a45a8",
         "url": "https://www.nfhsnetwork.com/events/west-central-high-school-coop-w-winchester-biggsville-il/gam84740a45a8",
         "label": "Away vs. WCHS",
-        "start": "2026-10-08T22:30:00.000Z"
+        "start": "2026-10-08T22:30:00Z"
       },
       {
         "key": "gam9a7da6c995",
         "url": "https://www.nfhsnetwork.com/events/franklin-high-school-franklin-il/gam9a7da6c995",
         "label": "WCHS vs. Franklin",
-        "start": "2026-11-05T00:00:00.000Z"
+        "start": "2026-11-05T00:00:00Z"
       },
       {
         "key": "gam43d1b795b9",
         "url": "https://www.nfhsnetwork.com/events/west-central-high-school-coop-w-winchester-biggsville-il/gam43d1b795b9",
         "label": "Monmouth-Roseville Junior High School vs. WCHS",
-        "start": "2026-11-19T23:30:00.000Z"
+        "start": "2026-11-19T23:30:00Z"
       }
     ],
     "west-prairie-middle-school-colchester-il": [
@@ -3551,7 +3551,7 @@
         "key": "gam47a3dfa968",
         "url": "https://www.nfhsnetwork.com/events/central-high-school-camp-point-camp-point-il/gam47a3dfa968",
         "label": "West Prairie Middle School vs. Camp Point",
-        "start": "2026-10-15T23:00:00.000Z"
+        "start": "2026-10-15T23:00:00Z"
       }
     ],
     "western-junior-high-school-kinderhook-il": [
@@ -3559,7 +3559,7 @@
         "key": "gamb170fa3353",
         "url": "https://www.nfhsnetwork.com/events/central-high-school-camp-point-camp-point-il/gamb170fa3353",
         "label": "Western Junior High School vs. Camp Point",
-        "start": "2026-10-26T23:00:00.000Z"
+        "start": "2026-10-26T23:00:00Z"
       }
     ],
     "westville-junior-high-school-westville-il": [
@@ -3567,13 +3567,13 @@
         "key": "gamd4f15961f8",
         "url": "https://www.nfhsnetwork.com/events/chrisman-high-school-chrisman-il/gamd4f15961f8",
         "label": "Westville Junior High School vs. Chrisman",
-        "start": "2026-10-06T23:00:00.000Z"
+        "start": "2026-10-06T23:00:00Z"
       },
       {
         "key": "gamfdf10a14ca",
         "url": "https://www.nfhsnetwork.com/events/bismarck-henning-rossville-alvin/gamfdf10a14ca",
         "label": "Westville Junior High School vs. BHRA",
-        "start": "2026-10-15T23:00:00.000Z"
+        "start": "2026-10-15T23:00:00Z"
       }
     ],
     "wethersfield-high-school-kewanee-il": [
@@ -3637,22 +3637,16 @@
         "key": "gama9ba31dae4",
         "url": "https://www.nfhsnetwork.com/events/galva-high-school-galva-il/gama9ba31dae4",
         "label": "Middle School Girls Basketball",
-        "start": "2026-11-14T15:20:00.000Z"
+        "start": "2026-11-14T15:20:00Z"
       },
       {
         "key": "gamb78867056e",
         "url": "https://www.nfhsnetwork.com/events/galva-high-school-galva-il/gamb78867056e",
         "label": "Middle School Girls Basketball",
-        "start": "2026-11-14T20:20:00.000Z"
+        "start": "2026-11-14T20:20:00Z"
       }
     ],
     "williamsville-high-school-williamsville-il": [
-      {
-        "key": "gam124490a919",
-        "url": "https://www.nfhsnetwork.com/events/williamsville-high-school-williamsville-il/gam124490a919",
-        "label": "8th Grade Girls Basketball — Illini Central Junior High vs. Williamsville Junior High",
-        "start": "2026-11-11T01:25:00.000Z"
-      },
       {
         "key": "gamd8b2743dc0",
         "url": "https://www.nfhsnetwork.com/events/williamsville-high-school-williamsville-il/gamd8b2743dc0",
@@ -3727,13 +3721,13 @@
         "key": "gam9f73df3b45",
         "url": "https://www.nfhsnetwork.com/events/flanagancornell-high-school-flanagan-il/gam9f73df3b45",
         "label": "Middle School Girls Basketball - Part 1 — Woodland vs. St. Mary's, Odell vs. Grand Ridge",
-        "start": "2026-11-07T15:00:00.000Z"
+        "start": "2026-11-07T15:00:00Z"
       },
       {
         "key": "gam81d7207619",
         "url": "https://www.nfhsnetwork.com/events/flanagancornell-high-school-flanagan-il/gam81d7207619",
         "label": "Woodland vs. FCHS",
-        "start": "2026-11-07T18:00:00.000Z"
+        "start": "2026-11-07T18:00:00Z"
       }
     ]
   }

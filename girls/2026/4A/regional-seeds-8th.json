@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-04 03:52",
+  "updatedAt": "2026-12-04 09:14",
   "year": 2026,
   "grade": "8th",
   "regionalBrackets": {
@@ -1639,10 +1639,10 @@
               "Chatham Glenwood"
             ],
             "scores": [
-              null,
-              null
+              25,
+              37
             ],
-            "winner": null,
+            "winner": "Chatham Glenwood",
             "bye": false
           }
         ]

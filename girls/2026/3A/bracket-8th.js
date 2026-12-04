@@ -1,24 +1,18 @@
 window.iesaBracketCache = {
-  "updatedAt": "2026-12-04 03:53",
+  "updatedAt": "2026-12-04 09:15",
   "year": 2026,
   "grade": "8th",
   "regionals": {
-    "5": {
-      "winner": "Princeton Logan",
-      "loser": "Peru Parkside",
-      "score": "30-4",
-      "sourceUrl": "https://www.iesa.org/activities/gbk/qualifiers_Sectional.asp?Year=2026&Class=8-3A"
-    },
-    "10": {
-      "winner": "Downs Tri-Valley",
-      "loser": "Maroa-Forsyth",
-      "score": "28-16",
-      "sourceUrl": "https://www.iesa.org/activities/gbk/qualifiers_Sectional.asp?Year=2026&Class=8-3A"
-    },
     "4": {
       "winner": "Channahon",
       "loser": "Sandwich",
       "score": "28-11",
+      "sourceUrl": "https://www.iesa.org/activities/gbk/qualifiers_Sectional.asp?Year=2026&Class=8-3A"
+    },
+    "11": {
+      "winner": "Williamsville",
+      "loser": "Illiopolis Sangamon Valley (Co-op)",
+      "score": "45-15",
       "sourceUrl": "https://www.iesa.org/activities/gbk/qualifiers_Sectional.asp?Year=2026&Class=8-3A"
     },
     "2": {
@@ -27,10 +21,10 @@ window.iesaBracketCache = {
       "score": "27-21",
       "sourceUrl": "https://www.iesa.org/activities/gbk/qualifiers_Sectional.asp?Year=2026&Class=8-3A"
     },
-    "8": {
-      "winner": "Washington MS",
-      "loser": "Metamora GS (Co-op)",
-      "score": "41-39",
+    "5": {
+      "winner": "Princeton Logan",
+      "loser": "Peru Parkside",
+      "score": "30-4",
       "sourceUrl": "https://www.iesa.org/activities/gbk/qualifiers_Sectional.asp?Year=2026&Class=8-3A"
     },
     "3": {
@@ -39,10 +33,16 @@ window.iesaBracketCache = {
       "score": "48-34",
       "sourceUrl": "https://www.iesa.org/activities/gbk/qualifiers_Sectional.asp?Year=2026&Class=8-3A"
     },
-    "11": {
-      "winner": "Williamsville",
-      "loser": "Illiopolis Sangamon Valley (Co-op)",
-      "score": "45-15",
+    "10": {
+      "winner": "Downs Tri-Valley",
+      "loser": "Maroa-Forsyth",
+      "score": "28-16",
+      "sourceUrl": "https://www.iesa.org/activities/gbk/qualifiers_Sectional.asp?Year=2026&Class=8-3A"
+    },
+    "8": {
+      "winner": "Washington MS",
+      "loser": "Metamora GS (Co-op)",
+      "score": "41-39",
       "sourceUrl": "https://www.iesa.org/activities/gbk/qualifiers_Sectional.asp?Year=2026&Class=8-3A"
     }
   },
@@ -55,6 +55,14 @@ window.iesaBracketCache = {
   },
   "sectionals": {},
   "quarterfinalMatchups": {
+    "1": [
+      4,
+      5
+    ],
+    "4": [
+      6,
+      8
+    ],
     "2": [
       3,
       2
@@ -62,17 +70,35 @@ window.iesaBracketCache = {
     "3": [
       7,
       1
-    ],
-    "4": [
-      6,
-      8
-    ],
-    "1": [
-      4,
-      5
     ]
   },
   "games": {
+    "4": {
+      "teams": [
+        null,
+        null
+      ],
+      "scores": [
+        null,
+        null
+      ],
+      "winner": null,
+      "loser": null,
+      "sourceUrl": "https://www.iesa.org/activities/gbk/scoreboards/index.asp?Year=2026&Class=8-3A"
+    },
+    "2": {
+      "teams": [
+        null,
+        null
+      ],
+      "scores": [
+        null,
+        null
+      ],
+      "winner": null,
+      "loser": null,
+      "sourceUrl": "https://www.iesa.org/activities/gbk/scoreboards/index.asp?Year=2026&Class=8-3A"
+    },
     "5": {
       "teams": [
         null,
@@ -99,58 +125,6 @@ window.iesaBracketCache = {
       "loser": null,
       "sourceUrl": "https://www.iesa.org/activities/gbk/scoreboards/index.asp?Year=2026&Class=8-3A"
     },
-    "6": {
-      "teams": [
-        null,
-        null
-      ],
-      "scores": [
-        null,
-        null
-      ],
-      "winner": null,
-      "loser": null,
-      "sourceUrl": "https://www.iesa.org/activities/gbk/scoreboards/index.asp?Year=2026&Class=8-3A"
-    },
-    "4": {
-      "teams": [
-        null,
-        null
-      ],
-      "scores": [
-        null,
-        null
-      ],
-      "winner": null,
-      "loser": null,
-      "sourceUrl": "https://www.iesa.org/activities/gbk/scoreboards/index.asp?Year=2026&Class=8-3A"
-    },
-    "2": {
-      "teams": [
-        null,
-        null
-      ],
-      "scores": [
-        null,
-        null
-      ],
-      "winner": null,
-      "loser": null,
-      "sourceUrl": "https://www.iesa.org/activities/gbk/scoreboards/index.asp?Year=2026&Class=8-3A"
-    },
-    "8": {
-      "teams": [
-        null,
-        null
-      ],
-      "scores": [
-        null,
-        null
-      ],
-      "winner": null,
-      "loser": null,
-      "sourceUrl": "https://www.iesa.org/activities/gbk/scoreboards/index.asp?Year=2026&Class=8-3A"
-    },
     "3": {
       "teams": [
         null,
@@ -164,7 +138,33 @@ window.iesaBracketCache = {
       "loser": null,
       "sourceUrl": "https://www.iesa.org/activities/gbk/scoreboards/index.asp?Year=2026&Class=8-3A"
     },
+    "6": {
+      "teams": [
+        null,
+        null
+      ],
+      "scores": [
+        null,
+        null
+      ],
+      "winner": null,
+      "loser": null,
+      "sourceUrl": "https://www.iesa.org/activities/gbk/scoreboards/index.asp?Year=2026&Class=8-3A"
+    },
     "1": {
+      "teams": [
+        null,
+        null
+      ],
+      "scores": [
+        null,
+        null
+      ],
+      "winner": null,
+      "loser": null,
+      "sourceUrl": "https://www.iesa.org/activities/gbk/scoreboards/index.asp?Year=2026&Class=8-3A"
+    },
+    "8": {
       "teams": [
         null,
         null
