@@ -39,7 +39,7 @@ jobs:
         working-directory: boys
     steps:
       - name: Check out repository
-        uses: actions/checkout@v4
+        uses: actions/checkout@v5
 
       # Cron has no end date, so scheduled runs stop themselves after the live
       # season's last day (endDate in live-season.json: the day before IESA's
@@ -72,6 +72,22 @@ jobs:
           "ended=$($ended.ToString().ToLowerInvariant())" >> $env:GITHUB_OUTPUT
           "year=$($season.year)" >> $env:GITHUB_OUTPUT
 
+      - name: Save previous scores
+        if: steps.season.outputs.active == 'true'
+        shell: pwsh
+        run: |
+          $year = "${{ steps.season.outputs.year }}"
+          $before = Join-Path $env:RUNNER_TEMP "iesa-scores-before-boys"
+          foreach ($class in "", "1A", "2A", "3A", "4A") {
+            $source = if ($class) { Join-Path $year $class } else { $year }
+            if (!(Test-Path -LiteralPath $source)) { continue }
+            $target = if ($class) { Join-Path $before $class } else { $before }
+            New-Item -ItemType Directory -Force -Path $target | Out-Null
+            Get-ChildItem -LiteralPath $source -File | Where-Object {
+              $_.Name -match '^(scores|bracket|regional-seeds)-(7th|8th)\.json$'
+            } | Copy-Item -Destination $target
+          }
+
       - name: Run score refresh script
         id: refresh
         if: steps.season.outputs.active == 'true'
@@ -82,6 +98,15 @@ jobs:
           $evening = "${{ steps.season.outputs.evening }}" -eq "true"
           $bracketsOnly = "${{ inputs.brackets_only }}" -eq "true"
           ./2026/Update-IesaScores.ps1 -SitePath "${{ github.workspace }}/boys/${{ steps.season.outputs.year }}" -Evening:$evening -BracketsOnly:$bracketsOnly
+
+      - name: Summarize scores
+        if: steps.season.outputs.active == 'true'
+        shell: pwsh
+        run: |
+          $year = [int]"${{ steps.season.outputs.year }}"
+          $season = @(Get-Content -Raw seasons.json | ConvertFrom-Json | Where-Object { $_.year -eq $year })[0]
+          if (!$season -or !$season.className) { throw "No primary class found for season $year." }
+          ./2026/Write-ScoreSummary.ps1 -SitePath "$year" -BeforePath (Join-Path $env:RUNNER_TEMP "iesa-scores-before-boys") -SummaryPath $env:GITHUB_STEP_SUMMARY -PrimaryClass $season.className
 
       - name: Commit and push refreshed data
         if: steps.season.outputs.active == 'true'

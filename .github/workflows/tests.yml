@@ -15,7 +15,7 @@ jobs:
     runs-on: windows-latest
     timeout-minutes: 15
     steps:
-      - uses: actions/checkout@v4
+      - uses: actions/checkout@v5
       - name: Run tests for both sports (no IESA requests)
         shell: powershell
         run: ./tests/Run-Tests.ps1

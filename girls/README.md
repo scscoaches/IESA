@@ -179,6 +179,13 @@ team's top-four state finishes with links to those brackets; closing it reloads
 the page so the brackets and menus re-highlight. The chosen team is highlighted
 in every bracket and the mobile view opens beside it (`2026\my-team.js`).
 
+For browser-only shortcuts to the girls' and boys' GitHub score workflows, open
+a site page with `?scoreActions=1` once. The **Update Scores** links then appear
+in Settings in that browser; open a site page with `?scoreActions=0` to remove
+them. This is a convenience
+preference, not access control: GitHub still requires the appropriate account
+permissions.
+
 **Team links.** Adding `?team=<school>` to any page address (for example
 `2026/1A/8th/index.html?team=Annawan`) chooses that school for the visitor, the
 same as picking it in Settings (the parameter stays in the address). Opened on
@@ -344,7 +351,9 @@ brackets, with no strength of schedule, watch links or roster check
 
 Each run writes a **job summary** (open the run in the Actions tab): the run type,
 Central time, whether it refreshed or was skipped and why, and the files and
-grades/classes that changed.
+grades/classes that changed. It also lists newly recorded or corrected school
+and bracket scores by class and grade, comparing the data before and after the
+run. A bracket-only run lists bracket results without school scores.
 
 **Official brackets only.** When IESA releases seeds or brackets and the school
 scores are not needed, start *Girls: Update scores* by hand with *Only the

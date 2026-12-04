@@ -13,6 +13,31 @@
     var sport = /\/boys\/$/i.test(root.pathname) ? SPORTS.boys : SPORTS.girls;
     var STORAGE_KEY = sport.storagePrefix + "my-team";
     var DEFAULT_PAGE_KEY = "iesa-default-page";
+    var WORKFLOW_KEY = "iesa-score-workflow-shortcut";
+    var workflowShortcut = false;
+    var workflowPageUrl = new URL(window.location.href);
+    var workflowRequest = workflowPageUrl.searchParams.get("scoreActions");
+    try {
+        if (workflowRequest === "1") {
+            window.localStorage.setItem(WORKFLOW_KEY, "1");
+        } else if (workflowRequest === "0") {
+            window.localStorage.removeItem(WORKFLOW_KEY);
+        }
+        workflowShortcut = window.localStorage.getItem(WORKFLOW_KEY) === "1";
+    } catch (error) {
+        console.warn("Unable to save the score workflow shortcut:", error);
+        if (workflowRequest === "1" || workflowRequest === "0") {
+            window.alert("The score workflow shortcut could not be saved. Check your browser storage settings.");
+        }
+    }
+    if (workflowRequest === "1" || workflowRequest === "0") {
+        workflowPageUrl.searchParams.delete("scoreActions");
+        try {
+            window.history.replaceState(window.history.state, "", workflowPageUrl.href);
+        } catch (error) {
+            console.warn("Unable to remove the score workflow option from the address:", error);
+        }
+    }
     // Every name the chosen school appears under (IESA sometimes drops or adds
     // the town), saved with the choice so highlighting needs no extra request.
     var KEYS_KEY = sport.storagePrefix + "my-team-keys";
@@ -466,6 +491,25 @@
         defaultRow.appendChild(defaultStatus);
         dialog.appendChild(defaultRow);
         render();
+
+        if (workflowShortcut) {
+            var workflowRow = element("div", "settings-row");
+            workflowRow.appendChild(element("span", "", "Update Scores"));
+            var workflowLinks = element("div", "default-page-options");
+            [
+                ["Girls", "update-scores.yml"],
+                ["Boys", "update-scores-boys.yml"]
+            ].forEach(function (item) {
+                var link = element("a", "", item[0]);
+                link.href = "https://github.com/scscoaches/IESA/actions/workflows/" + item[1];
+                link.target = "_blank";
+                link.rel = "noopener noreferrer";
+                link.setAttribute("aria-label", "Update Scores: " + item[0]);
+                workflowLinks.appendChild(link);
+            });
+            workflowRow.appendChild(workflowLinks);
+            dialog.appendChild(workflowRow);
+        }
 
         // The dark-mode toggle lives here rather than in the crowded header.
         // theme.js finds it by id, so it is moved, not recreated.
