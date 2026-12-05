@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-05 04:05",
+  "updatedAt": "2026-12-05 11:24",
   "year": 2026,
   "grade": "8th",
   "regionalBrackets": {
@@ -1133,10 +1133,10 @@
               "Tolono Unity"
             ],
             "scores": [
-              null,
-              null
+              26,
+              14
             ],
-            "winner": null,
+            "winner": "St. Joseph",
             "bye": false
           }
         ]

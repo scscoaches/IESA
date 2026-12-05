@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-05 04:05",
+  "updatedAt": "2026-12-05 11:24",
   "year": 2026,
   "grade": "8th",
   "regionalBrackets": {
@@ -1001,11 +1001,12 @@
               "Glasford Illini Bluffs"
             ],
             "scores": [
-              null,
-              null
+              32,
+              29
             ],
-            "winner": null,
-            "bye": false
+            "winner": "Knoxville JHS",
+            "bye": false,
+            "annotation": "OT"
           }
         ]
       ],
