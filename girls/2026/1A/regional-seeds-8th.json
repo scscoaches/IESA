@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-04 19:38",
+  "updatedAt": "2026-12-05 01:59",
   "year": 2026,
   "grade": "8th",
   "regionalBrackets": {
@@ -622,10 +622,10 @@
               "Henry-Senachwine"
             ],
             "scores": [
-              null,
-              null
+              44,
+              10
             ],
-            "winner": null,
+            "winner": "LaSalle St. Acutis",
             "bye": false
           }
         ]
@@ -750,10 +750,10 @@
               "Annawan"
             ],
             "scores": [
-              null,
-              null
+              44,
+              21
             ],
-            "winner": null,
+            "winner": "Kewanee Wethersfield",
             "bye": false
           }
         ]
@@ -1754,10 +1754,10 @@
               "Griggsville-Perry"
             ],
             "scores": [
-              null,
-              null
+              27,
+              11
             ],
-            "winner": null,
+            "winner": "La Harpe (Co-op)",
             "bye": false
           }
         ]

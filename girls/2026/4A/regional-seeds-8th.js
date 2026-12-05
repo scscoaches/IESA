@@ -1,5 +1,5 @@
 window.iesaRegionalSeedCache = {
-  "updatedAt": "2026-12-04 19:38",
+  "updatedAt": "2026-12-05 01:59",
   "year": 2026,
   "grade": "8th",
   "regionalBrackets": {
@@ -499,10 +499,10 @@ window.iesaRegionalSeedCache = {
               "Lemont Old Quarry"
             ],
             "scores": [
-              null,
-              null
+              37,
+              13
             ],
-            "winner": null,
+            "winner": "Downers Grove Herrick",
             "bye": false
           }
         ]
@@ -1130,10 +1130,10 @@ window.iesaRegionalSeedCache = {
               "Kankakee JHS"
             ],
             "scores": [
-              null,
-              null
+              23,
+              30
             ],
-            "winner": null,
+            "winner": "Kankakee JHS",
             "bye": false
           }
         ]
@@ -1257,10 +1257,10 @@ window.iesaRegionalSeedCache = {
               "Urbana MS"
             ],
             "scores": [
-              null,
-              null
+              46,
+              23
             ],
-            "winner": null,
+            "winner": "Mahomet-Seymour",
             "bye": false
           }
         ]
@@ -1384,10 +1384,10 @@ window.iesaRegionalSeedCache = {
               "Normal Kingsley"
             ],
             "scores": [
-              null,
-              null
+              31,
+              34
             ],
-            "winner": null,
+            "winner": "Normal Kingsley",
             "bye": false
           }
         ]
@@ -1511,10 +1511,10 @@ window.iesaRegionalSeedCache = {
               "East Peoria Central"
             ],
             "scores": [
-              null,
-              null
+              36,
+              11
             ],
-            "winner": null,
+            "winner": "Galesburg JHS",
             "bye": false
           }
         ]
@@ -1893,10 +1893,10 @@ window.iesaRegionalSeedCache = {
               "Edwardsville Lincoln"
             ],
             "scores": [
-              null,
-              null
+              27,
+              22
             ],
-            "winner": null,
+            "winner": "Bethalto Trimpe",
             "bye": false
           }
         ]
