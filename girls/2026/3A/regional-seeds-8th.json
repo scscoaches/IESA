@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-05 01:59",
+  "updatedAt": "2026-12-05 04:05",
   "year": 2026,
   "grade": "8th",
   "regionalBrackets": {
@@ -1514,10 +1514,10 @@
               "Pleasant Plains"
             ],
             "scores": [
-              null,
-              null
+              50,
+              18
             ],
-            "winner": null,
+            "winner": "Virginia (Co-op)",
             "bye": false
           }
         ]
@@ -2014,10 +2014,10 @@
               "Gillespie"
             ],
             "scores": [
-              null,
-              null
+              44,
+              13
             ],
-            "winner": null,
+            "winner": "Staunton",
             "bye": false
           }
         ]

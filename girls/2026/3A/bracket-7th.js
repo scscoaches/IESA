@@ -1,30 +1,12 @@
 window.iesaBracketCache = {
-  "updatedAt": "2026-12-05 02:00",
+  "updatedAt": "2026-12-05 04:06",
   "year": 2026,
   "grade": "7th",
   "regionals": {
-    "6": {
-      "winner": "Chillicothe (Co-op)",
-      "loser": "Monmouth United",
-      "score": "39-24",
-      "sourceUrl": "https://www.iesa.org/activities/gbk/qualifiers_Sectional.asp?Year=2026&Class=7-3A"
-    },
-    "9": {
-      "winner": "Tolono Unity",
-      "loser": "St. Joseph",
-      "score": "45-22",
-      "sourceUrl": "https://www.iesa.org/activities/gbk/qualifiers_Sectional.asp?Year=2026&Class=7-3A"
-    },
-    "4": {
-      "winner": "Channahon",
-      "loser": "Sandwich",
-      "score": "25-6",
-      "sourceUrl": "https://www.iesa.org/activities/gbk/qualifiers_Sectional.asp?Year=2026&Class=7-3A"
-    },
-    "14": {
-      "winner": "Robinson Nuttall",
-      "loser": "Teutopolis",
-      "score": "26-21",
+    "13": {
+      "winner": "Tuscola East Prairie",
+      "loser": "Sidell Salt Fork",
+      "score": "31-10",
       "sourceUrl": "https://www.iesa.org/activities/gbk/qualifiers_Sectional.asp?Year=2026&Class=7-3A"
     },
     "11": {
@@ -33,10 +15,10 @@ window.iesaBracketCache = {
       "score": "40-15",
       "sourceUrl": "https://www.iesa.org/activities/gbk/qualifiers_Sectional.asp?Year=2026&Class=7-3A"
     },
-    "13": {
-      "winner": "Tuscola East Prairie",
-      "loser": "Sidell Salt Fork",
-      "score": "31-10",
+    "8": {
+      "winner": "Metamora GS (Co-op)",
+      "loser": "Germantown Hills",
+      "score": "36-34",
       "sourceUrl": "https://www.iesa.org/activities/gbk/qualifiers_Sectional.asp?Year=2026&Class=7-3A"
     },
     "7": {
@@ -45,10 +27,16 @@ window.iesaBracketCache = {
       "score": "41-10",
       "sourceUrl": "https://www.iesa.org/activities/gbk/qualifiers_Sectional.asp?Year=2026&Class=7-3A"
     },
-    "15": {
-      "winner": "Hillsboro",
-      "loser": "Auburn JHS at Divernon",
-      "score": "20-15",
+    "2": {
+      "winner": "Manteno",
+      "loser": "Lansing Heritage",
+      "score": "42-19",
+      "sourceUrl": "https://www.iesa.org/activities/gbk/qualifiers_Sectional.asp?Year=2026&Class=7-3A"
+    },
+    "16": {
+      "winner": "East St. Louis Lincoln",
+      "loser": "Piasa Southwestern",
+      "score": "29-14",
       "sourceUrl": "https://www.iesa.org/activities/gbk/qualifiers_Sectional.asp?Year=2026&Class=7-3A"
     },
     "1": {
@@ -57,28 +45,34 @@ window.iesaBracketCache = {
       "score": "26-19",
       "sourceUrl": "https://www.iesa.org/activities/gbk/qualifiers_Sectional.asp?Year=2026&Class=7-3A"
     },
+    "15": {
+      "winner": "Hillsboro",
+      "loser": "Auburn JHS at Divernon",
+      "score": "20-15",
+      "sourceUrl": "https://www.iesa.org/activities/gbk/qualifiers_Sectional.asp?Year=2026&Class=7-3A"
+    },
+    "4": {
+      "winner": "Channahon",
+      "loser": "Sandwich",
+      "score": "25-6",
+      "sourceUrl": "https://www.iesa.org/activities/gbk/qualifiers_Sectional.asp?Year=2026&Class=7-3A"
+    },
     "10": {
       "winner": "Maroa-Forsyth",
       "loser": "Stanford Olympia",
       "score": "22-18",
       "sourceUrl": "https://www.iesa.org/activities/gbk/qualifiers_Sectional.asp?Year=2026&Class=7-3A"
     },
-    "8": {
-      "winner": "Metamora GS (Co-op)",
-      "loser": "Germantown Hills",
-      "score": "36-34",
+    "6": {
+      "winner": "Chillicothe (Co-op)",
+      "loser": "Monmouth United",
+      "score": "39-24",
       "sourceUrl": "https://www.iesa.org/activities/gbk/qualifiers_Sectional.asp?Year=2026&Class=7-3A"
     },
-    "3": {
-      "winner": "Crestwood Hale",
-      "loser": "Summit Heritage",
-      "score": "29-23",
-      "sourceUrl": "https://www.iesa.org/activities/gbk/qualifiers_Sectional.asp?Year=2026&Class=7-3A"
-    },
-    "2": {
-      "winner": "Manteno",
-      "loser": "Lansing Heritage",
-      "score": "42-19",
+    "14": {
+      "winner": "Robinson Nuttall",
+      "loser": "Teutopolis",
+      "score": "26-21",
       "sourceUrl": "https://www.iesa.org/activities/gbk/qualifiers_Sectional.asp?Year=2026&Class=7-3A"
     },
     "5": {
@@ -93,32 +87,23 @@ window.iesaBracketCache = {
       "score": "37-24",
       "sourceUrl": "https://www.iesa.org/activities/gbk/qualifiers_Sectional.asp?Year=2026&Class=7-3A"
     },
-    "16": {
-      "winner": "East St. Louis Lincoln",
-      "loser": "Piasa Southwestern",
-      "score": "29-14",
+    "9": {
+      "winner": "Tolono Unity",
+      "loser": "St. Joseph",
+      "score": "45-22",
+      "sourceUrl": "https://www.iesa.org/activities/gbk/qualifiers_Sectional.asp?Year=2026&Class=7-3A"
+    },
+    "3": {
+      "winner": "Crestwood Hale",
+      "loser": "Summit Heritage",
+      "score": "29-23",
       "sourceUrl": "https://www.iesa.org/activities/gbk/qualifiers_Sectional.asp?Year=2026&Class=7-3A"
     }
   },
   "sectionalPairingRecords": {
-    "6": {
-      "team": "Chillicothe (Co-op)",
-      "record": "13-10",
-      "sourceUrl": "https://www.iesa.org/activities/gbk/qualifiers_Sectional.asp?Year=2026&Class=7-3A"
-    },
-    "9": {
-      "team": "Tolono Unity",
-      "record": "21-3",
-      "sourceUrl": "https://www.iesa.org/activities/gbk/qualifiers_Sectional.asp?Year=2026&Class=7-3A"
-    },
-    "4": {
-      "team": "Channahon",
-      "record": "16-5",
-      "sourceUrl": "https://www.iesa.org/activities/gbk/qualifiers_Sectional.asp?Year=2026&Class=7-3A"
-    },
-    "14": {
-      "team": "Robinson Nuttall",
-      "record": "21-1",
+    "13": {
+      "team": "Tuscola East Prairie",
+      "record": "19-4",
       "sourceUrl": "https://www.iesa.org/activities/gbk/qualifiers_Sectional.asp?Year=2026&Class=7-3A"
     },
     "11": {
@@ -126,9 +111,9 @@ window.iesaBracketCache = {
       "record": "18-3",
       "sourceUrl": "https://www.iesa.org/activities/gbk/qualifiers_Sectional.asp?Year=2026&Class=7-3A"
     },
-    "13": {
-      "team": "Tuscola East Prairie",
-      "record": "19-4",
+    "8": {
+      "team": "Metamora GS (Co-op)",
+      "record": "18-6",
       "sourceUrl": "https://www.iesa.org/activities/gbk/qualifiers_Sectional.asp?Year=2026&Class=7-3A"
     },
     "7": {
@@ -136,9 +121,14 @@ window.iesaBracketCache = {
       "record": "21-0",
       "sourceUrl": "https://www.iesa.org/activities/gbk/qualifiers_Sectional.asp?Year=2026&Class=7-3A"
     },
-    "15": {
-      "team": "Hillsboro",
-      "record": "17-6",
+    "2": {
+      "team": "Manteno",
+      "record": "18-4",
+      "sourceUrl": "https://www.iesa.org/activities/gbk/qualifiers_Sectional.asp?Year=2026&Class=7-3A"
+    },
+    "16": {
+      "team": "East St. Louis Lincoln",
+      "record": "17-3",
       "sourceUrl": "https://www.iesa.org/activities/gbk/qualifiers_Sectional.asp?Year=2026&Class=7-3A"
     },
     "1": {
@@ -146,24 +136,29 @@ window.iesaBracketCache = {
       "record": "4-6",
       "sourceUrl": "https://www.iesa.org/activities/gbk/qualifiers_Sectional.asp?Year=2026&Class=7-3A"
     },
+    "15": {
+      "team": "Hillsboro",
+      "record": "17-6",
+      "sourceUrl": "https://www.iesa.org/activities/gbk/qualifiers_Sectional.asp?Year=2026&Class=7-3A"
+    },
+    "4": {
+      "team": "Channahon",
+      "record": "16-5",
+      "sourceUrl": "https://www.iesa.org/activities/gbk/qualifiers_Sectional.asp?Year=2026&Class=7-3A"
+    },
     "10": {
       "team": "Maroa-Forsyth",
       "record": "22-2",
       "sourceUrl": "https://www.iesa.org/activities/gbk/qualifiers_Sectional.asp?Year=2026&Class=7-3A"
     },
-    "8": {
-      "team": "Metamora GS (Co-op)",
-      "record": "18-6",
+    "6": {
+      "team": "Chillicothe (Co-op)",
+      "record": "13-10",
       "sourceUrl": "https://www.iesa.org/activities/gbk/qualifiers_Sectional.asp?Year=2026&Class=7-3A"
     },
-    "3": {
-      "team": "Crestwood Hale",
-      "record": "13-2",
-      "sourceUrl": "https://www.iesa.org/activities/gbk/qualifiers_Sectional.asp?Year=2026&Class=7-3A"
-    },
-    "2": {
-      "team": "Manteno",
-      "record": "18-4",
+    "14": {
+      "team": "Robinson Nuttall",
+      "record": "21-1",
       "sourceUrl": "https://www.iesa.org/activities/gbk/qualifiers_Sectional.asp?Year=2026&Class=7-3A"
     },
     "5": {
@@ -176,9 +171,14 @@ window.iesaBracketCache = {
       "record": "18-2",
       "sourceUrl": "https://www.iesa.org/activities/gbk/qualifiers_Sectional.asp?Year=2026&Class=7-3A"
     },
-    "16": {
-      "team": "East St. Louis Lincoln",
-      "record": "17-3",
+    "9": {
+      "team": "Tolono Unity",
+      "record": "21-3",
+      "sourceUrl": "https://www.iesa.org/activities/gbk/qualifiers_Sectional.asp?Year=2026&Class=7-3A"
+    },
+    "3": {
+      "team": "Crestwood Hale",
+      "record": "13-2",
       "sourceUrl": "https://www.iesa.org/activities/gbk/qualifiers_Sectional.asp?Year=2026&Class=7-3A"
     }
   },
@@ -189,10 +189,10 @@ window.iesaBracketCache = {
       "score": "20-16",
       "sourceUrl": "https://www.iesa.org/activities/gbk/qualifiers_State.asp?Year=2026&Class=7-3A"
     },
-    "2": {
-      "winner": "Channahon",
-      "loser": "Crestwood Hale",
-      "score": "30-16",
+    "3": {
+      "winner": "Chillicothe (Co-op)",
+      "loser": "Orion",
+      "score": "26-25",
       "sourceUrl": "https://www.iesa.org/activities/gbk/qualifiers_State.asp?Year=2026&Class=7-3A"
     },
     "6": {
@@ -207,10 +207,16 @@ window.iesaBracketCache = {
       "score": "38-19",
       "sourceUrl": "https://www.iesa.org/activities/gbk/qualifiers_State.asp?Year=2026&Class=7-3A"
     },
-    "3": {
-      "winner": "Chillicothe (Co-op)",
-      "loser": "Orion",
-      "score": "26-25",
+    "2": {
+      "winner": "Channahon",
+      "loser": "Crestwood Hale",
+      "score": "30-16",
+      "sourceUrl": "https://www.iesa.org/activities/gbk/qualifiers_State.asp?Year=2026&Class=7-3A"
+    },
+    "4": {
+      "winner": "Metamora GS (Co-op)",
+      "loser": "El Paso-Gridley",
+      "score": "30-23",
       "sourceUrl": "https://www.iesa.org/activities/gbk/qualifiers_State.asp?Year=2026&Class=7-3A"
     },
     "8": {
@@ -224,37 +230,31 @@ window.iesaBracketCache = {
       "loser": "Robinson Nuttall",
       "score": "40-39",
       "sourceUrl": "https://www.iesa.org/activities/gbk/qualifiers_State.asp?Year=2026&Class=7-3A"
-    },
-    "4": {
-      "winner": "Metamora GS (Co-op)",
-      "loser": "El Paso-Gridley",
-      "score": "30-23",
-      "sourceUrl": "https://www.iesa.org/activities/gbk/qualifiers_State.asp?Year=2026&Class=7-3A"
     }
   },
   "quarterfinalMatchups": {
-    "3": [
-      6,
-      2
-    ],
     "1": [
       4,
       5
     ],
-    "4": [
-      7,
-      1
+    "3": [
+      6,
+      2
     ],
     "2": [
       8,
       3
+    ],
+    "4": [
+      7,
+      1
     ]
   },
   "games": {
-    "5": {
+    "3": {
       "teams": [
-        null,
-        null
+        "Quincy St. Peter (Co-op)",
+        "Channahon"
       ],
       "scores": [
         null,
@@ -277,46 +277,7 @@ window.iesaBracketCache = {
       "loser": null,
       "sourceUrl": "https://www.iesa.org/activities/gbk/scoreboards/index.asp?Year=2026&Class=7-3A"
     },
-    "6": {
-      "teams": [
-        null,
-        null
-      ],
-      "scores": [
-        null,
-        null
-      ],
-      "winner": null,
-      "loser": null,
-      "sourceUrl": "https://www.iesa.org/activities/gbk/scoreboards/index.asp?Year=2026&Class=7-3A"
-    },
-    "1": {
-      "teams": [
-        "Metamora GS (Co-op)",
-        "Tolono Unity"
-      ],
-      "scores": [
-        null,
-        null
-      ],
-      "winner": null,
-      "loser": null,
-      "sourceUrl": "https://www.iesa.org/activities/gbk/scoreboards/index.asp?Year=2026&Class=7-3A"
-    },
-    "3": {
-      "teams": [
-        "Quincy St. Peter (Co-op)",
-        "Channahon"
-      ],
-      "scores": [
-        null,
-        null
-      ],
-      "winner": null,
-      "loser": null,
-      "sourceUrl": "https://www.iesa.org/activities/gbk/scoreboards/index.asp?Year=2026&Class=7-3A"
-    },
-    "8": {
+    "5": {
       "teams": [
         null,
         null
@@ -342,10 +303,49 @@ window.iesaBracketCache = {
       "loser": null,
       "sourceUrl": "https://www.iesa.org/activities/gbk/scoreboards/index.asp?Year=2026&Class=7-3A"
     },
+    "8": {
+      "teams": [
+        null,
+        null
+      ],
+      "scores": [
+        null,
+        null
+      ],
+      "winner": null,
+      "loser": null,
+      "sourceUrl": "https://www.iesa.org/activities/gbk/scoreboards/index.asp?Year=2026&Class=7-3A"
+    },
+    "6": {
+      "teams": [
+        null,
+        null
+      ],
+      "scores": [
+        null,
+        null
+      ],
+      "winner": null,
+      "loser": null,
+      "sourceUrl": "https://www.iesa.org/activities/gbk/scoreboards/index.asp?Year=2026&Class=7-3A"
+    },
     "4": {
       "teams": [
         "Tuscola East Prairie",
         "Manteno"
+      ],
+      "scores": [
+        null,
+        null
+      ],
+      "winner": null,
+      "loser": null,
+      "sourceUrl": "https://www.iesa.org/activities/gbk/scoreboards/index.asp?Year=2026&Class=7-3A"
+    },
+    "1": {
+      "teams": [
+        "Metamora GS (Co-op)",
+        "Tolono Unity"
       ],
       "scores": [
         null,

@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-05 01:59",
+  "updatedAt": "2026-12-05 04:05",
   "year": 2026,
   "grade": "8th",
   "regionalBrackets": {
@@ -619,11 +619,12 @@
               "Bismarck-Henning"
             ],
             "scores": [
-              null,
-              null
+              28,
+              24
             ],
-            "winner": null,
-            "bye": false
+            "winner": "Champaign St. Matthew",
+            "bye": false,
+            "annotation": "OT"
           }
         ]
       ],

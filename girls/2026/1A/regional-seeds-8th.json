@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-05 01:59",
+  "updatedAt": "2026-12-05 04:05",
   "year": 2026,
   "grade": "8th",
   "regionalBrackets": {
@@ -1373,10 +1373,10 @@
               "Oakland Lake Crest (Co-op)"
             ],
             "scores": [
-              null,
-              null
+              25,
+              35
             ],
-            "winner": null,
+            "winner": "Oakland Lake Crest (Co-op)",
             "bye": false
           }
         ]
