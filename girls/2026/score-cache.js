@@ -28,7 +28,21 @@
     var strengthNote = document.createElement("div");
     strengthNote.className = "strength-note";
     strengthNote.hidden = true;
-    record.insertAdjacentElement("afterend", strengthNote);
+    // The school's all-time stats sit right-aligned on the record line.
+    var recordLine = document.createElement("div");
+    recordLine.className = "record-line";
+    record.parentNode.insertBefore(recordLine, record);
+    recordLine.appendChild(record);
+    var allTime = document.createElement("button");
+    allTime.type = "button";
+    allTime.className = "team-all-time";
+    allTime.textContent = "\uD83C\uDFC6 School history";
+    allTime.hidden = true;
+    allTime.addEventListener("click", function () {
+        if (selected && window.iesaMyTeam) { window.iesaMyTeam.openHistory(selected); }
+    });
+    recordLine.appendChild(allTime);
+    recordLine.insertAdjacentElement("afterend", strengthNote);
     // Only the schedule scrolls; the team name, strength card, close button and Update stay visible.
     var scrollArea = document.createElement("div");
     scrollArea.className = "record-scroll";
@@ -432,9 +446,15 @@
         });
     }
 
+    // The link to the school's history; my-team.js owns that dialog.
+    function showAllTime() {
+        allTime.hidden = !(window.iesaMyTeam && window.iesaMyTeam.openHistory && selected);
+    }
+
     function showSelectedTeam() {
         var team = cache.teams[selected];
         name.textContent = selected;
+        showAllTime();
         body.innerHTML = "";
         otherBroadcasts.textContent = "";
         showStreamLinks();
@@ -447,14 +467,14 @@
             return;
         }
         if (!team) {
-            record.textContent = "Official IESA record unavailable";
+            record.textContent = "IESA record unavailable";
             note.textContent = "No official IESA school match is available in the latest nightly score cache.";
             official.hidden = true;
             showOtherBroadcasts(new Map());
             return;
         }
 
-        record.textContent = "Official IESA record: " + team.record.wins + "-" + team.record.losses;
+        record.textContent = "IESA record: " + team.record.wins + "-" + team.record.losses;
         var ordered = orderGames(team.games);
         var watchLinks = streamLinksFor(team.games || []);
         showOtherBroadcasts(watchLinks);

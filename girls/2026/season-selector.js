@@ -10,7 +10,11 @@
     }
     var labelClass = /Class (A{1,2})$/.exec(data.label || "");
     var pageClass = data.className || (labelClass && labelClass[1]) || null;
-    var TROPHY = " \uD83C\uDFC6";
+    // Only the highest honor is shown, all as emoji so they line up: regional
+    // champion or sectional runner-up (bronze medal), state tournament (sports
+    // medal; every sectional champion goes), or a top-four finish (trophy).
+    var MARKS = [null, null, " \uD83E\uDD49", " \uD83E\uDD49", " \uD83C\uDFC5", " \uD83C\uDFC6"];
+    var HONORS = [null, "regional runner-up", "regional champion", "sectional runner-up", "state tournament"];
 
     var classSelect = document.createElement("select");
     classSelect.id = "class-select";
@@ -47,15 +51,19 @@
     }
 
     function markTrophies(seasons) {
-        return team.finishes().then(function (finishes) {
+        return Promise.all([team.finishes(), team.honors().catch(function () { return {}; })]).then(function (loaded) {
+            var finishes = loaded[0];
+            var honors = loaded[1];
             Array.prototype.forEach.call(select.options, function (option) {
                 var optionYear = Number(option.value);
+                var grade = gradeFor(optionYear);
                 var placed = finishes.filter(function (finish) {
-                    return finish.year === optionYear && finish.grade === gradeFor(optionYear);
+                    return finish.year === optionYear && finish.grade === grade;
                 });
-                if (!placed.length) { return; }
-                option.textContent = option.value + TROPHY;
-                option.title = team.name + ": " + placed.map(team.describe).join(", ");
+                var level = placed.length ? 5 : (honors[optionYear] && honors[optionYear][grade]) || 0;
+                if (!MARKS[level]) { return; }
+                option.textContent = option.value + MARKS[level];
+                option.title = team.name + ": " + (placed.length ? placed.map(team.describe).join(", ") : HONORS[level]);
             });
         }).catch(function (error) {
             console.warn("Unable to mark tournament placements:", error);

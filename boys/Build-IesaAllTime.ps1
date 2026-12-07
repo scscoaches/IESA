@@ -10,6 +10,9 @@
       - bracket-<grade>.json: regional and sectional finals, state games;
       - regional-seeds-<grade>.json: every regional game (seeded years);
       - <grade>\data.js of state-only archives: state games.
+    Also writes honors.json: each school's highest postseason honor per year
+    and grade (1 regional runner-up to 5 top four),
+    which the year menu marks for the chosen team.
     Writes all-time.json. For each school and grade (7th, 8th, combined, or
     "other" for divisions with no grade page, such as the boys' Heavyweight
     tournaments) it records, in this order:
@@ -60,6 +63,18 @@ function Add-Game([string]$winner, [string]$loser, [string]$grade, [int]$winInde
     $w = Get-Row $winner $grade; $l = Get-Row $loser $grade
     $w[$winIndex]++; $l[$lossIndex]++
 }
+# team key -> year -> grade -> highest postseason honor:
+# 2 regional title, 3 sectional runner-up, 4 state tournament (every sectional
+# champion goes), 5 top-four state finish. 1 is a regional runner-up.
+$honors = @{}
+function Set-Honor([string]$team, [string]$grade, [int]$year, [int]$level) {
+    if (!$team -or $grade -eq 'other') { return }
+    $key = Get-TeamKey $team
+    if (!$key) { return }
+    if (!$honors.ContainsKey($key)) { $honors[$key] = @{} }
+    if (!$honors[$key].ContainsKey("$year")) { $honors[$key]["$year"] = @{} }
+    if ([int]$honors[$key]["$year"][$grade] -lt $level) { $honors[$key]["$year"][$grade] = $level }
+}
 # One trip per school, grade and year (boys' ungraded divisions ran alongside the grades).
 $tripSeen = @{}
 function Add-Trip([string]$team, [string]$grade, [int]$year, [string]$division = '') {
@@ -70,6 +85,7 @@ function Add-Trip([string]$team, [string]$grade, [int]$year, [string]$division =
     $row = Get-Row $team $grade
     $row[4]++
     if (!$row[12] -or $year -lt $row[12]) { $row[12] = $year }
+    if (!$division) { Set-Honor $team $grade $year 4 }
 }
 
 # Official state finishes.
@@ -81,6 +97,7 @@ foreach ($result in @($placements.results)) {
         if (!$team) { continue }
         $row = Get-Row $team $grade
         $row[$place]++
+        Set-Honor $team $grade ([int]$result.year) 5
         if ($place -eq 0 -and [int]$result.year -gt $row[11]) { $row[11] = [int]$result.year }
     }
 }
@@ -112,6 +129,8 @@ foreach ($season in Read-IesaCatalogue $SiteRoot) {
                     $final = $regional.Value
                     if (!$final.winner) { continue }
                     (Get-Row $final.winner $grade)[8]++
+                    Set-Honor $final.winner $grade $year 2
+                    Set-Honor $final.loser $grade $year 1
                     # The regional final is already among the seeded games when published.
                     if (!$seeded.ContainsKey($regional.Name)) { Add-Game $final.winner $final.loser $grade 9 10 }
                 }
@@ -119,6 +138,8 @@ foreach ($season in Read-IesaCatalogue $SiteRoot) {
                     $final = $sectional.Value
                     if (!$final.winner) { continue }
                     (Get-Row $final.winner $grade)[7]++
+                    Set-Honor $final.winner $grade $year 4
+                    Set-Honor $final.loser $grade $year 3
                     Add-Game $final.winner $final.loser $grade 9 10
                 }
                 foreach ($game in $bracket.games.PSObject.Properties) {
@@ -174,4 +195,8 @@ $output = [ordered]@{
 $destination = Join-Path $SiteRoot 'all-time.json'
 Write-IesaText "$destination.tmp" ((ConvertTo-Json -InputObject $output -Depth 6 -Compress) + "`n")
 Move-Item -Force "$destination.tmp" $destination
+$honorsOutput = [ordered]@{ generatedAt = $output.generatedAt; levels = @('regional runner-up', 'regional champion', 'sectional runner-up', 'state', 'top four'); honors = $honors }
+$honorsDestination = Join-Path $SiteRoot 'honors.json'
+Write-IesaText "$honorsDestination.tmp" ((ConvertTo-Json -InputObject $honorsOutput -Depth 6 -Compress) + "`n")
+Move-Item -Force "$honorsDestination.tmp" $honorsDestination
 Write-Host "All-time stats for $($schools.Count) schools from $seasonCount season brackets and $(@($placements.results).Count) state tournaments."

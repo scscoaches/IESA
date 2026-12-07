@@ -15,6 +15,7 @@ class Element {
         this.attributes = {};
         this.classList = { add() {} };
         this.open = false;
+        this.parentNode = { insertBefore() {} };
     }
     set textContent(value) { this.text = value; this.children = []; }
     get textContent() { return (this.text || "") + this.children.map(child => child.textContent || "").join(""); }

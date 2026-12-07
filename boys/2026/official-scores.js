@@ -87,11 +87,11 @@
             }, { wins: 0, losses: 0 });
             if (!games.length) { games = [{ opponent: "No IESA contests posted", score: "PENDING" }]; }
             setRows(games);
-            teamRecord.textContent = "Official IESA record: " + record.wins + "–" + record.losses;
+            teamRecord.textContent = "IESA record: " + record.wins + "–" + record.losses;
             note.textContent = "Last refreshed from IESA. PENDING games do not affect the record.";
         } catch (error) {
             setRows([{ opponent: "Unable to load official results", score: "PENDING" }]);
-            teamRecord.textContent = "Official IESA record unavailable";
+            teamRecord.textContent = "IESA record unavailable";
             note.textContent = error.message;
         } finally {
             refresh.disabled = false;

@@ -1,7 +1,8 @@
 (function () {
     "use strict";
     // The visitor's own team: highlighted in every bracket and marked with a
-    // trophy in the year and class menus for each top-four state finish.
+    // trophy in the year menu for a top-four state finish (a medal for other
+    // state trips, a bronze medal for a regional title).
     // Saved per browser; Springfield Christian until a visitor picks another.
     var root = new URL("../", document.currentScript.src);
     // Each sport is its own copy of the site (girls/, boys/) running this same
@@ -44,6 +45,10 @@
     var DEFAULT_TEAM = "Springfield Christian";
     var PLACES = ["state champion", "state runner-up", "third place", "fourth place"];
     var ORDINALS = ["1st", "2nd", "3rd", "4th"];
+    // The furthest a team went when it did not finish in the state top four,
+    // by honors.json level (1 regional runner-up ... 4 state tournament).
+    var FURTHEST = [null, "Regional runner-up", "Regional champion", "Sectional runner-up", "Sectional champion"];
+    var FURTHEST_MARKS = [null, "\uD83D\uDD39", "\uD83E\uDD49", "\uD83E\uDD49", "\uD83C\uDFC5"];
     var files = {};
 
     // Must match Get-TeamKey in Build-IesaTeamIndex.ps1: records, "(Co-op)",
@@ -129,9 +134,9 @@
     }
 
     // Every top-four state finish of the chosen team, newest first.
-    function finishes(selectedSport) {
-        if (!myKey) { return Promise.resolve([]); }
-        var teamKeys = myKeys.slice();
+    function finishes(selectedSport, school) {
+        if (!(school || myKey)) { return Promise.resolve([]); }
+        var teamKeys = school ? [key(school)] : myKeys.slice();
         return Promise.all([load("placements.json", selectedSport), load("teams.json", selectedSport)]).then(function (loaded) {
             var placements = loaded[0];
             var teams = loaded[1];
@@ -147,6 +152,32 @@
                         found.push({ year: result.year, grade: result.grade, className: result.className,
                             title: result.title, place: index + 1, source: result.source });
                     }
+                });
+            });
+            return found;
+        });
+    }
+
+    // The team's highest postseason honor by year and grade (see honors.json:
+    // 1 regional runner-up, 2 regional champion, 3 sectional runner-up,
+    // 4 state tournament, 5 top four).
+    function honors(selectedSport, school) {
+        if (!(school || myKey)) { return Promise.resolve({}); }
+        var teamKeys = school ? [key(school)] : myKeys.slice();
+        return Promise.all([load("honors.json", selectedSport), load("teams.json", selectedSport)]).then(function (loaded) {
+            teamKeys.slice().forEach(function (teamKey) {
+                keysFor(loaded[1], teamKey).forEach(function (alias) {
+                    if (teamKeys.indexOf(alias) < 0) { teamKeys.push(alias); }
+                });
+            });
+            var found = {};
+            teamKeys.forEach(function (teamKey) {
+                var years = (loaded[0].honors || {})[teamKey] || {};
+                Object.keys(years).forEach(function (year) {
+                    found[year] = found[year] || {};
+                    Object.keys(years[year]).forEach(function (grade) {
+                        found[year][grade] = Math.max(found[year][grade] || 0, years[year][grade]);
+                    });
                 });
             });
             return found;
@@ -260,8 +291,22 @@
         results.setAttribute("role", "list");
         dialog.appendChild(results);
 
+        // The history has its own dialog, opened from the team popup.
         var history = element("div", "my-team-history");
-        dialog.appendChild(history);
+        var historyDialog = element("dialog");
+        historyDialog.id = "school-history-dialog";
+        var historyHead = element("div", "dialog-head");
+        var historyTitle = element("strong", "", "School history");
+        historyHead.appendChild(historyTitle);
+        var historyClose = element("button", "", "\u00d7");
+        historyClose.type = "button";
+        historyClose.setAttribute("aria-label", "Close");
+        historyClose.addEventListener("click", function () { historyDialog.close(); });
+        historyHead.appendChild(historyClose);
+        historyDialog.appendChild(historyHead);
+        historyDialog.appendChild(history);
+        document.body.appendChild(historyDialog);
+        var historyToken = 0;
 
         var names = [];
         var teamsData = { names: [] };
@@ -368,22 +413,23 @@
             }
             input.value = "";
             results.replaceChildren();
+            if (!name) { historyTitle.textContent = "School history"; history.replaceChildren(); }
+        }
+
+        function fillHistory(school) {
+            var token = ++historyToken;
             history.replaceChildren();
-            if (!name) { return; }
-            history.appendChild(element("strong", "", "State finishes"));
+            historyTitle.textContent = school + " history";
             ["girls", "boys"].forEach(function (historySport) {
                 var section = element("section", "finish-" + historySport);
                 section.appendChild(element("strong", "", historySport === "girls" ? "Girls" : "Boys"));
                 history.appendChild(section);
-                Promise.all([finishes(historySport), load("seasons.json", historySport)]).then(function (loaded) {
-                    if (token !== rendering) { return; }
+                Promise.all([finishes(historySport, school), load("seasons.json", historySport),
+                    honors(historySport, school).catch(function () { return {}; })]).then(function (loaded) {
+                    if (token !== historyToken) { return; }
                     var list = loaded[0];
                     var seasons = loaded[1];
-                    if (!list.length) {
-                        section.appendChild(element("p", "my-team-empty", "No top-four state finishes on record."));
-                        return;
-                    }
-                    var items = element("ul");
+                    var entries = [];
                     list.forEach(function (finish) {
                         var item = element("li");
                         var season = seasons.filter(function (entry) { return entry.year === finish.year; })[0];
@@ -395,8 +441,8 @@
                         if (season && (!finish.className || classes.indexOf(finish.className) >= 0)) {
                             var link = element("a", "", text);
                             var url = new URL(pageUrl(season, finish.className, finish.grade, historySport));
-                            if (historySport !== sport.sport) {
-                                url.searchParams.set("team", name);
+                            if (historySport !== sport.sport || school !== name) {
+                                url.searchParams.set("team", school);
                                 url.searchParams.set("gender", historySport);
                             }
                             link.href = url.href;
@@ -405,16 +451,38 @@
                             item.textContent = text;
                         }
                         item.insertBefore(document.createTextNode("\uD83C\uDFC6 "), item.firstChild);
-                        items.appendChild(item);
+                        entries.push({ year: finish.year, order: finish.grade === "8th" ? 0 : 10, item: item });
                     });
+                    // Regional and sectional wins from honors.json.
+                    var found = loaded[2];
+                    Object.keys(found).forEach(function (year) {
+                        Object.keys(found[year]).forEach(function (grade) {
+                            var level = found[year][grade];
+                            // Only the highest accomplishment per year; top-four finishes are listed above.
+                            var win = level === 4 ? 4 : (level === 2 || level === 3 ? 2 : 0);
+                            if (!win || list.some(function (finish) { return String(finish.year) === year && finish.grade === grade; })) { return; }
+                            var item = element("li", "", year + " " + (grade === "combined" ? "Combined" : grade) +
+                                " \u2013 " + FURTHEST[win]);
+                            item.insertBefore(document.createTextNode(FURTHEST_MARKS[win] + " "), item.firstChild);
+                            entries.push({ year: Number(year), order: grade === "8th" ? 1 : 11, item: item });
+                        });
+                    });
+                    if (!entries.length) {
+                        section.appendChild(element("p", "my-team-empty", "No postseason finishes on record."));
+                        return;
+                    }
+                    entries.sort(function (a, b) { return b.year - a.year || a.order - b.order; });
+                    var items = element("ul");
+                    entries.forEach(function (entry) { items.appendChild(entry.item); });
                     section.appendChild(items);
                 }).catch(function (error) {
-                    if (token !== rendering) { return; }
-                    section.appendChild(element("p", "my-team-empty", "State finishes could not be loaded."));
-                    console.warn("Unable to load " + historySport + " state finishes:", error);
+                    if (token !== historyToken) { return; }
+                    section.appendChild(element("p", "my-team-empty", "The postseason history could not be loaded."));
+                    console.warn("Unable to load " + historySport + " postseason history:", error);
                 });
             });
         }
+        showHistory = function (school) { fillHistory(school); historyDialog.showModal(); };
         renderDialog = render;
 
         var defaultRow = element("div", "settings-row default-page-row");
@@ -528,6 +596,11 @@
     }
 
     var dialog = null;
+    var showHistory = null;
+    function openHistory(school) {
+        if (!dialog) { dialog = buildDialog(); }
+        showHistory(school);
+    }
     function open() {
         if (!dialog) { dialog = buildDialog(); }
         dialog.showModal();
@@ -559,6 +632,8 @@
         matches: matches,
         load: load,
         finishes: finishes,
+        honors: honors,
+        openHistory: openHistory,
         classFor: classFor,
         pageUrl: pageUrl,
         describe: describe,
