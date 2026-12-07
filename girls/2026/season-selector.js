@@ -75,6 +75,26 @@
         return seasonList.filter(function (season) { return season.year === selectedYear; })[0];
     }
 
+    // The IESA logo opens the matching IESA page for this year, grade and class,
+    // e.g. index.asp?year=2026&class=8-2A. Combined-era pages link to their source.
+    function pointLogo(season) {
+        var logo = document.querySelector(".iesa-logo");
+        if (!logo) { return; }
+        var base = new URL(logo.getAttribute("href"));
+        var pathYear = /\/(\d{4})\/(?:[^/]+\/)*(?:7th|8th|combined)\/?(?:index\.html)?$/.exec(window.location.pathname);
+        var pageYear = pathYear ? Number(pathYear[1]) : year;
+        if (window.earlyTournamentData && /^https:\/\/www\.iesa\.org\//.test(data.source || "")) {
+            logo.href = data.source;
+            return;
+        }
+        var url = new URL("index.asp", base);
+        url.searchParams.set("year", pageYear);
+        var grade = { "7th": "7", "8th": "8" }[data.grade];
+        var className = pageClass || season.className;
+        if (grade && className) { url.searchParams.set("class", grade + "-" + className); }
+        logo.href = url.href;
+    }
+
     Promise.all([team.load("seasons.json"), team.load("sport.json").catch(function () { return {}; })]).then(function (loaded) {
         var seasons = loaded[0];
         ["firstYear", "combinedLast", "gradeOnlyLast", "legacyLast"].forEach(function (key) {
@@ -95,6 +115,7 @@
 
         var current = seasonOf(year);
         pageClass = pageClass || current.className;
+        pointLogo(current);
         var classes = classesOf(current);
         classes.forEach(function (className) {
             classSelect.appendChild(new Option(className, className));
