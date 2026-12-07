@@ -1,5 +1,5 @@
 window.iesaRegionalSeedCache = {
-  "updatedAt": "2026-12-04 19:38",
+  "updatedAt": "2026-12-05 11:24",
   "year": 2026,
   "grade": "8th",
   "regionalBrackets": {
@@ -752,10 +752,10 @@ window.iesaRegionalSeedCache = {
               "Farmington Central"
             ],
             "scores": [
-              null,
-              null
+              28,
+              22
             ],
-            "winner": null,
+            "winner": "Avon Abingdon Avon",
             "bye": false
           }
         ]
@@ -879,10 +879,10 @@ window.iesaRegionalSeedCache = {
               "Forrest Prairie Central"
             ],
             "scores": [
-              null,
-              null
+              37,
+              25
             ],
-            "winner": null,
+            "winner": "El Paso-Gridley",
             "bye": false
           }
         ]
@@ -1133,10 +1133,10 @@ window.iesaRegionalSeedCache = {
               "Tolono Unity"
             ],
             "scores": [
-              null,
-              null
+              26,
+              14
             ],
-            "winner": null,
+            "winner": "St. Joseph",
             "bye": false
           }
         ]
@@ -1514,10 +1514,10 @@ window.iesaRegionalSeedCache = {
               "Pleasant Plains"
             ],
             "scores": [
-              null,
-              null
+              50,
+              18
             ],
-            "winner": null,
+            "winner": "Virginia (Co-op)",
             "bye": false
           }
         ]
@@ -1637,10 +1637,10 @@ window.iesaRegionalSeedCache = {
               "Sidell Salt Fork"
             ],
             "scores": [
-              null,
-              null
+              30,
+              11
             ],
-            "winner": null,
+            "winner": "Paris Mayo",
             "bye": false
           }
         ]
@@ -1764,10 +1764,10 @@ window.iesaRegionalSeedCache = {
               "Teutopolis"
             ],
             "scores": [
-              null,
-              null
+              15,
+              35
             ],
-            "winner": null,
+            "winner": "Teutopolis",
             "bye": false
           }
         ]
@@ -1887,10 +1887,10 @@ window.iesaRegionalSeedCache = {
               "Carlinville"
             ],
             "scores": [
-              null,
-              null
+              39,
+              16
             ],
-            "winner": null,
+            "winner": "Hillsboro",
             "bye": false
           }
         ]
@@ -2014,10 +2014,10 @@ window.iesaRegionalSeedCache = {
               "Gillespie"
             ],
             "scores": [
-              null,
-              null
+              44,
+              13
             ],
-            "winner": null,
+            "winner": "Staunton",
             "bye": false
           }
         ]

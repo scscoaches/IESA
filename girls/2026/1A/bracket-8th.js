@@ -1,24 +1,12 @@
 window.iesaBracketCache = {
-  "updatedAt": "2026-12-04 19:39",
+  "updatedAt": "2026-12-06 11:24",
   "year": 2026,
   "grade": "8th",
   "regionals": {
-    "7": {
-      "winner": "Flanagan (Co-op)",
-      "loser": "Lexington",
-      "score": "36-12",
-      "sourceUrl": "https://www.iesa.org/activities/gbk/qualifiers_Sectional.asp?Year=2026&Class=8-1A"
-    },
-    "8": {
-      "winner": "Lincoln West Lincoln-Broadwell",
-      "loser": "Bloomington Trinity Lutheran",
-      "score": "34-22",
-      "sourceUrl": "https://www.iesa.org/activities/gbk/qualifiers_Sectional.asp?Year=2026&Class=8-1A"
-    },
-    "9": {
-      "winner": "Peoria Christian",
-      "loser": "Washington St. Patrick",
-      "score": "47-22",
+    "2": {
+      "winner": "Cissna Park (Co-op)",
+      "loser": "Milford",
+      "score": "22-20",
       "sourceUrl": "https://www.iesa.org/activities/gbk/qualifiers_Sectional.asp?Year=2026&Class=8-1A"
     },
     "16": {
@@ -27,28 +15,28 @@ window.iesaBracketCache = {
       "score": "41-30",
       "sourceUrl": "https://www.iesa.org/activities/gbk/qualifiers_Sectional.asp?Year=2026&Class=8-1A"
     },
-    "4": {
-      "winner": "Ransom (Co-op)",
-      "loser": "Ottawa Marquette",
-      "score": "26-18",
+    "3": {
+      "winner": "Newark Lisbon",
+      "loser": "Mazon-Verona-Kinsman",
+      "score": "33-19",
       "sourceUrl": "https://www.iesa.org/activities/gbk/qualifiers_Sectional.asp?Year=2026&Class=8-1A"
     },
-    "1": {
-      "winner": "Lockport Taft",
-      "loser": "Kankakee Grace Christian",
-      "score": "40-8",
+    "11": {
+      "winner": "Oakland Lake Crest (Co-op)",
+      "loser": "Hume Shiloh",
+      "score": "35-25",
       "sourceUrl": "https://www.iesa.org/activities/gbk/qualifiers_Sectional.asp?Year=2026&Class=8-1A"
     },
-    "12": {
-      "winner": "Decatur Unity",
-      "loser": "Philo St. Thomas",
-      "score": "34-14",
+    "9": {
+      "winner": "Peoria Christian",
+      "loser": "Washington St. Patrick",
+      "score": "47-22",
       "sourceUrl": "https://www.iesa.org/activities/gbk/qualifiers_Sectional.asp?Year=2026&Class=8-1A"
     },
-    "15": {
-      "winner": "Neoga",
-      "loser": "Sigel St. Michael's",
-      "score": "23-12",
+    "6": {
+      "winner": "Kewanee Wethersfield",
+      "loser": "Annawan",
+      "score": "44-21",
       "sourceUrl": "https://www.iesa.org/activities/gbk/qualifiers_Sectional.asp?Year=2026&Class=8-1A"
     },
     "10": {
@@ -57,10 +45,10 @@ window.iesaBracketCache = {
       "score": "35-23",
       "sourceUrl": "https://www.iesa.org/activities/gbk/qualifiers_Sectional.asp?Year=2026&Class=8-1A"
     },
-    "3": {
-      "winner": "Newark Lisbon",
-      "loser": "Mazon-Verona-Kinsman",
-      "score": "33-19",
+    "4": {
+      "winner": "Ransom (Co-op)",
+      "loser": "Ottawa Marquette",
+      "score": "26-18",
       "sourceUrl": "https://www.iesa.org/activities/gbk/qualifiers_Sectional.asp?Year=2026&Class=8-1A"
     },
     "13": {
@@ -69,52 +57,53 @@ window.iesaBracketCache = {
       "score": "34-31",
       "sourceUrl": "https://www.iesa.org/activities/gbk/qualifiers_Sectional.asp?Year=2026&Class=8-1A"
     },
-    "2": {
-      "winner": "Cissna Park (Co-op)",
-      "loser": "Milford",
-      "score": "22-20",
+    "12": {
+      "winner": "Decatur Unity",
+      "loser": "Philo St. Thomas",
+      "score": "34-14",
+      "sourceUrl": "https://www.iesa.org/activities/gbk/qualifiers_Sectional.asp?Year=2026&Class=8-1A"
+    },
+    "7": {
+      "winner": "Flanagan (Co-op)",
+      "loser": "Lexington",
+      "score": "36-12",
+      "sourceUrl": "https://www.iesa.org/activities/gbk/qualifiers_Sectional.asp?Year=2026&Class=8-1A"
+    },
+    "1": {
+      "winner": "Lockport Taft",
+      "loser": "Kankakee Grace Christian",
+      "score": "40-8",
+      "sourceUrl": "https://www.iesa.org/activities/gbk/qualifiers_Sectional.asp?Year=2026&Class=8-1A"
+    },
+    "8": {
+      "winner": "Lincoln West Lincoln-Broadwell",
+      "loser": "Bloomington Trinity Lutheran",
+      "score": "34-22",
+      "sourceUrl": "https://www.iesa.org/activities/gbk/qualifiers_Sectional.asp?Year=2026&Class=8-1A"
+    },
+    "5": {
+      "winner": "LaSalle St. Acutis",
+      "loser": "Henry-Senachwine",
+      "score": "44-10",
+      "sourceUrl": "https://www.iesa.org/activities/gbk/qualifiers_Sectional.asp?Year=2026&Class=8-1A"
+    },
+    "14": {
+      "winner": "La Harpe (Co-op)",
+      "loser": "Griggsville-Perry",
+      "score": "27-11",
+      "sourceUrl": "https://www.iesa.org/activities/gbk/qualifiers_Sectional.asp?Year=2026&Class=8-1A"
+    },
+    "15": {
+      "winner": "Neoga",
+      "loser": "Sigel St. Michael's",
+      "score": "23-12",
       "sourceUrl": "https://www.iesa.org/activities/gbk/qualifiers_Sectional.asp?Year=2026&Class=8-1A"
     }
   },
   "sectionalPairingRecords": {
-    "7": {
-      "team": "Flanagan (Co-op)",
-      "record": "18-3",
-      "sourceUrl": "https://www.iesa.org/activities/gbk/qualifiers_Sectional.asp?Year=2026&Class=8-1A"
-    },
-    "8": {
-      "team": "Lincoln West Lincoln-Broadwell",
-      "record": "22-1",
-      "sourceUrl": "https://www.iesa.org/activities/gbk/qualifiers_Sectional.asp?Year=2026&Class=8-1A"
-    },
-    "9": {
-      "team": "Peoria Christian",
-      "record": "22-1",
-      "sourceUrl": "https://www.iesa.org/activities/gbk/qualifiers_Sectional.asp?Year=2026&Class=8-1A"
-    },
     "16": {
       "team": "Mt. Olive",
       "record": "17-4",
-      "sourceUrl": "https://www.iesa.org/activities/gbk/qualifiers_Sectional.asp?Year=2026&Class=8-1A"
-    },
-    "4": {
-      "team": "Ransom (Co-op)",
-      "record": "14-4",
-      "sourceUrl": "https://www.iesa.org/activities/gbk/qualifiers_Sectional.asp?Year=2026&Class=8-1A"
-    },
-    "1": {
-      "team": "Lockport Taft",
-      "record": "21-1",
-      "sourceUrl": "https://www.iesa.org/activities/gbk/qualifiers_Sectional.asp?Year=2026&Class=8-1A"
-    },
-    "15": {
-      "team": "Neoga",
-      "record": "18-7",
-      "sourceUrl": "https://www.iesa.org/activities/gbk/qualifiers_Sectional.asp?Year=2026&Class=8-1A"
-    },
-    "10": {
-      "team": "Bartonville Monroe",
-      "record": "22-1",
       "sourceUrl": "https://www.iesa.org/activities/gbk/qualifiers_Sectional.asp?Year=2026&Class=8-1A"
     },
     "3": {
@@ -122,21 +111,81 @@ window.iesaBracketCache = {
       "record": "16-1",
       "sourceUrl": "https://www.iesa.org/activities/gbk/qualifiers_Sectional.asp?Year=2026&Class=8-1A"
     },
+    "11": {
+      "team": "Oakland Lake Crest (Co-op)",
+      "record": "18-7",
+      "sourceUrl": "https://www.iesa.org/activities/gbk/qualifiers_Sectional.asp?Year=2026&Class=8-1A"
+    },
+    "9": {
+      "team": "Peoria Christian",
+      "record": "22-1",
+      "sourceUrl": "https://www.iesa.org/activities/gbk/qualifiers_Sectional.asp?Year=2026&Class=8-1A"
+    },
+    "6": {
+      "team": "Kewanee Wethersfield",
+      "record": "22-0",
+      "sourceUrl": "https://www.iesa.org/activities/gbk/qualifiers_Sectional.asp?Year=2026&Class=8-1A"
+    },
+    "10": {
+      "team": "Bartonville Monroe",
+      "record": "22-1",
+      "sourceUrl": "https://www.iesa.org/activities/gbk/qualifiers_Sectional.asp?Year=2026&Class=8-1A"
+    },
+    "4": {
+      "team": "Ransom (Co-op)",
+      "record": "14-4",
+      "sourceUrl": "https://www.iesa.org/activities/gbk/qualifiers_Sectional.asp?Year=2026&Class=8-1A"
+    },
     "13": {
       "team": "Carrollton St. John",
       "record": "20-2",
+      "sourceUrl": "https://www.iesa.org/activities/gbk/qualifiers_Sectional.asp?Year=2026&Class=8-1A"
+    },
+    "12": {
+      "team": "Decatur Unity",
+      "record": "20-4",
+      "sourceUrl": "https://www.iesa.org/activities/gbk/qualifiers_Sectional.asp?Year=2026&Class=8-1A"
+    },
+    "7": {
+      "team": "Flanagan (Co-op)",
+      "record": "18-3",
+      "sourceUrl": "https://www.iesa.org/activities/gbk/qualifiers_Sectional.asp?Year=2026&Class=8-1A"
+    },
+    "1": {
+      "team": "Lockport Taft",
+      "record": "21-1",
+      "sourceUrl": "https://www.iesa.org/activities/gbk/qualifiers_Sectional.asp?Year=2026&Class=8-1A"
+    },
+    "8": {
+      "team": "Lincoln West Lincoln-Broadwell",
+      "record": "22-1",
+      "sourceUrl": "https://www.iesa.org/activities/gbk/qualifiers_Sectional.asp?Year=2026&Class=8-1A"
+    },
+    "5": {
+      "team": "LaSalle St. Acutis",
+      "record": "9-5",
+      "sourceUrl": "https://www.iesa.org/activities/gbk/qualifiers_Sectional.asp?Year=2026&Class=8-1A"
+    },
+    "14": {
+      "team": "La Harpe (Co-op)",
+      "record": "23-1",
+      "sourceUrl": "https://www.iesa.org/activities/gbk/qualifiers_Sectional.asp?Year=2026&Class=8-1A"
+    },
+    "15": {
+      "team": "Neoga",
+      "record": "18-7",
       "sourceUrl": "https://www.iesa.org/activities/gbk/qualifiers_Sectional.asp?Year=2026&Class=8-1A"
     }
   },
   "sectionals": {},
   "quarterfinalMatchups": {
-    "3": [
-      8,
-      3
-    ],
     "4": [
       7,
       2
+    ],
+    "3": [
+      8,
+      3
     ],
     "2": [
       4,
@@ -148,7 +197,7 @@ window.iesaBracketCache = {
     ]
   },
   "games": {
-    "4": {
+    "5": {
       "teams": [
         null,
         null
@@ -174,20 +223,7 @@ window.iesaBracketCache = {
       "loser": null,
       "sourceUrl": "https://www.iesa.org/activities/gbk/scoreboards/index.asp?Year=2026&Class=8-1A"
     },
-    "8": {
-      "teams": [
-        null,
-        null
-      ],
-      "scores": [
-        null,
-        null
-      ],
-      "winner": null,
-      "loser": null,
-      "sourceUrl": "https://www.iesa.org/activities/gbk/scoreboards/index.asp?Year=2026&Class=8-1A"
-    },
-    "3": {
+    "2": {
       "teams": [
         null,
         null
@@ -213,6 +249,32 @@ window.iesaBracketCache = {
       "loser": null,
       "sourceUrl": "https://www.iesa.org/activities/gbk/scoreboards/index.asp?Year=2026&Class=8-1A"
     },
+    "8": {
+      "teams": [
+        null,
+        null
+      ],
+      "scores": [
+        null,
+        null
+      ],
+      "winner": null,
+      "loser": null,
+      "sourceUrl": "https://www.iesa.org/activities/gbk/scoreboards/index.asp?Year=2026&Class=8-1A"
+    },
+    "4": {
+      "teams": [
+        null,
+        null
+      ],
+      "scores": [
+        null,
+        null
+      ],
+      "winner": null,
+      "loser": null,
+      "sourceUrl": "https://www.iesa.org/activities/gbk/scoreboards/index.asp?Year=2026&Class=8-1A"
+    },
     "1": {
       "teams": [
         null,
@@ -226,20 +288,7 @@ window.iesaBracketCache = {
       "loser": null,
       "sourceUrl": "https://www.iesa.org/activities/gbk/scoreboards/index.asp?Year=2026&Class=8-1A"
     },
-    "5": {
-      "teams": [
-        null,
-        null
-      ],
-      "scores": [
-        null,
-        null
-      ],
-      "winner": null,
-      "loser": null,
-      "sourceUrl": "https://www.iesa.org/activities/gbk/scoreboards/index.asp?Year=2026&Class=8-1A"
-    },
-    "2": {
+    "3": {
       "teams": [
         null,
         null

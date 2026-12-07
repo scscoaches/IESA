@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-04 19:56",
+  "updatedAt": "2026-12-06 12:09",
   "schools": {
     "abingdon-high-school-abingdon-il": [
       {
@@ -1810,7 +1810,7 @@
         "key": "gamfdee99b0ed",
         "url": "https://www.nfhsnetwork.com/events/flanagancornell-high-school-flanagan-il/gamfdee99b0ed",
         "label": "LeRoy vs. FCHS",
-        "start": "2026-12-05T16:30:00.000Z"
+        "start": "2026-12-05T21:00:00.000Z"
       },
       {
         "key": "gambd82d0e16c",
@@ -2075,12 +2075,6 @@
     ],
     "midwest-central-middle-school-green-valley-il": [
       {
-        "key": "gam55072dae80",
-        "url": "https://www.nfhsnetwork.com/events/midwest-central-middle-school-green-valley-il/gam55072dae80",
-        "label": "MCMS",
-        "start": "2026-10-31T16:30:00.000Z"
-      },
-      {
         "key": "gam808de29ea4",
         "url": "https://www.nfhsnetwork.com/events/midwest-central-middle-school-green-valley-il/gam808de29ea4",
         "label": "Delavan Junior High School vs. MCMS",
@@ -2138,7 +2132,7 @@
         "key": "gam1b231979a0",
         "url": "https://www.nfhsnetwork.com/events/midwest-central-middle-school-green-valley-il/gam1b231979a0",
         "label": "MCMS",
-        "start": "2026-12-05T14:00:00.000Z"
+        "start": "2026-12-05T16:00:00.000Z"
       },
       {
         "key": "gam321a3ea176",
@@ -2984,12 +2978,6 @@
         "url": "https://www.nfhsnetwork.com/events/quad-cities-christian-school-moline-il/gam6f9d71e7f7",
         "label": "Quad Cities",
         "start": "2026-11-30T22:30:00.000Z"
-      },
-      {
-        "key": "gam4153c450e5",
-        "url": "https://www.nfhsnetwork.com/events/unity-christian-high-school-fulton-il/gam4153c450e5",
-        "label": "Quad Cities vs. Unity Christian",
-        "start": "2026-12-04T22:30:00.000Z"
       },
       {
         "key": "gam84d8c63fe0",
@@ -4068,12 +4056,6 @@
       }
     ],
     "williamsville-high-school-williamsville-il": [
-      {
-        "key": "gamb6b1387720",
-        "url": "https://www.nfhsnetwork.com/events/williamsville-high-school-williamsville-il/gamb6b1387720",
-        "label": "7th Grade Boys Basketball — Glenwood Middle School vs. Williamsville Junior High School",
-        "start": "2026-11-05T23:45:00.000Z"
-      },
       {
         "key": "gamdc8cce4bb5",
         "url": "https://www.nfhsnetwork.com/events/williamsville-high-school-williamsville-il/gamdc8cce4bb5",

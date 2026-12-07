@@ -1,5 +1,5 @@
 window.iesaRegionalSeedCache = {
-  "updatedAt": "2026-12-04 19:38",
+  "updatedAt": "2026-12-05 11:24",
   "year": 2026,
   "grade": "8th",
   "regionalBrackets": {
@@ -115,10 +115,10 @@ window.iesaRegionalSeedCache = {
               "Lockport Kelvin Grove"
             ],
             "scores": [
-              null,
-              null
+              31,
+              29
             ],
-            "winner": null,
+            "winner": "Riverdale Washington",
             "bye": false
           }
         ]
@@ -242,10 +242,10 @@ window.iesaRegionalSeedCache = {
               "Kankakee Bishop McNamara"
             ],
             "scores": [
-              null,
-              null
+              14,
+              30
             ],
-            "winner": null,
+            "winner": "Kankakee Bishop McNamara",
             "bye": false
           }
         ]
@@ -619,11 +619,12 @@ window.iesaRegionalSeedCache = {
               "Bismarck-Henning"
             ],
             "scores": [
-              null,
-              null
+              28,
+              24
             ],
-            "winner": null,
-            "bye": false
+            "winner": "Champaign St. Matthew",
+            "bye": false,
+            "annotation": "OT"
           }
         ]
       ],
@@ -746,10 +747,10 @@ window.iesaRegionalSeedCache = {
               "Bloomington Corpus Christi"
             ],
             "scores": [
-              null,
-              null
+              40,
+              16
             ],
-            "winner": null,
+            "winner": "Normal Epiphany",
             "bye": false
           }
         ]
@@ -859,10 +860,10 @@ window.iesaRegionalSeedCache = {
               "Peoria Heights GS"
             ],
             "scores": [
-              null,
-              null
+              30,
+              13
             ],
-            "winner": null,
+            "winner": "Peoria St. Philomena",
             "bye": false
           }
         ],
@@ -870,13 +871,13 @@ window.iesaRegionalSeedCache = {
           {
             "teams": [
               "Green Valley Midwest Central",
-              null
+              "Peoria St. Philomena"
             ],
             "scores": [
-              null,
-              null
+              39,
+              34
             ],
-            "winner": null,
+            "winner": "Green Valley Midwest Central",
             "bye": false
           }
         ]
@@ -1000,11 +1001,12 @@ window.iesaRegionalSeedCache = {
               "Glasford Illini Bluffs"
             ],
             "scores": [
-              null,
-              null
+              32,
+              29
             ],
-            "winner": null,
-            "bye": false
+            "winner": "Knoxville JHS",
+            "bye": false,
+            "annotation": "OT"
           }
         ]
       ],
@@ -1127,10 +1129,10 @@ window.iesaRegionalSeedCache = {
               "Bushnell-Prairie City"
             ],
             "scores": [
-              null,
-              null
+              26,
+              25
             ],
-            "winner": null,
+            "winner": "Rushville Schuyler Industry",
             "bye": false
           }
         ]
@@ -1250,10 +1252,10 @@ window.iesaRegionalSeedCache = {
               "Camp Point Central"
             ],
             "scores": [
-              null,
-              null
+              40,
+              28
             ],
-            "winner": null,
+            "winner": "Mt. Sterling Brown County (Co-op)",
             "bye": false
           }
         ]
@@ -1632,10 +1634,10 @@ window.iesaRegionalSeedCache = {
               "Paris Crestwood"
             ],
             "scores": [
-              null,
-              null
+              27,
+              42
             ],
-            "winner": null,
+            "winner": "Paris Crestwood",
             "bye": false
           }
         ]
@@ -1875,10 +1877,10 @@ window.iesaRegionalSeedCache = {
               "Springfield Christian"
             ],
             "scores": [
-              null,
-              null
+              18,
+              26
             ],
-            "winner": null,
+            "winner": "Springfield Christian",
             "bye": false
           }
         ]
