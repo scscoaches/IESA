@@ -92,7 +92,7 @@
 .my-team-history section{margin-top:8px}
 #school-history-dialog .my-team-history{max-height:min(65vh,520px)}
 
-.record-line{display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:6px 12px;margin:2px 0 10px;min-height:28px}.record-line #team-record{margin:0}.team-all-time{margin:0 0 0 auto;padding:3px 10px;line-height:1.3;border:1px solid #c9d3ea;border-radius:999px;background:#eef3ff;color:#1f4fa8;font:inherit;font-size:12px;font-weight:600;white-space:nowrap;cursor:pointer}.team-all-time:hover{background:#dde8ff;border-color:#9db6ea}.team-all-time:focus-visible{outline:2px solid #1f4fa8;outline-offset:2px}
+.record-line{display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:6px 12px;margin:2px 0 10px;min-height:28px}.record-line #team-record{margin:0}.team-all-time{margin:0 0 0 auto;padding:3px 10px;line-height:1.3;border:1px solid #2f3fbf;border-radius:999px;background:#2f3fbf;color:#fff;font:inherit;font-size:12px;font-weight:600;white-space:nowrap;cursor:pointer}.team-all-time:hover{background:#232f94;border-color:#232f94}.team-all-time:focus-visible{outline:2px solid #1f4fa8;outline-offset:2px}
 .my-team-history ul{margin:6px 0 0;padding:0;list-style:none}
 .my-team-history li{padding:5px 0;border-bottom:1px solid #edf0f5}
 .my-team-history .finish-girls,.my-team-history .finish-girls a{color:#a82061}
