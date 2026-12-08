@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-08 01:21",
+  "updatedAt": "2026-12-08 23:14",
   "schools": {
     "Arcola": [
       {
@@ -59,6 +59,14 @@
         "start": "2026-12-07T23:55:00Z"
       },
       {
+        "key": "RmFuQnJvYWRjYXN0NTA0Nzg0MQ==",
+        "url": "https://fan.hudl.com/usa/il/arcola/organization/78055/arcola-high-school/team/570990/boys-jr-high-basketball/watch?b=QnJvYWRjYXN0NTA0Nzg0MQ%3D%3D",
+        "label": "Arcola vs. Hoopeston Area",
+        "team": "Arcola",
+        "title": "Arcola High School vs Hoopeston Area Mens Other Basketball",
+        "start": "2026-12-08T14:59:00Z"
+      },
+      {
         "key": "RmFuQnJvYWRjYXN0Mzc5NzExNA==",
         "url": "https://fan.hudl.com/usa/il/arcola/organization/78055/arcola-high-school/team/570990/boys-jr-high-basketball/watch?b=QnJvYWRjYXN0Mzc5NzExNA%3D%3D",
         "label": "Arcola vs. Mattoon St. Johns Luthern",
@@ -89,6 +97,14 @@
         "team": "Arcola",
         "title": "Arcola High School vs Sullivan High School Mens Other Basketball",
         "start": "2027-01-04T23:55:00Z"
+      },
+      {
+        "key": "RmFuQnJvYWRjYXN0NTA0NzQ5MQ==",
+        "url": "https://fan.hudl.com/usa/il/arcola/organization/78055/arcola-high-school/team/570990/boys-jr-high-basketball/watch?b=QnJvYWRjYXN0NTA0NzQ5MQ%3D%3D",
+        "label": "Arcola vs. Tuscola High School",
+        "team": "Arcola",
+        "title": "Arcola High School vs Tuscola High School Mens Other Basketball",
+        "start": "2027-02-11T23:55:00Z"
       }
     ],
     "Champaign Franklin": [
@@ -213,6 +229,22 @@
         "team": "Collinsville",
         "title": "8th Grade Collinsville Middle  vs Highland MS Boys' Middle School Basketball",
         "start": "2026-11-17T23:30:00Z"
+      },
+      {
+        "key": "RmFuQnJvYWRjYXN0NTA1MDM1Nw==",
+        "url": "https://fan.hudl.com/usa/il/collinsville/organization/159370/collinsville-middle/team/572569/boys-basketball--middle-school/watch?b=QnJvYWRjYXN0NTA1MDM1Nw%3D%3D",
+        "label": "Collinsville vs. Fulton Middle School Boys' Middle School",
+        "team": "Collinsville",
+        "title": "7th Grade- Collinsville Middle  vs Fulton Middle School Boys' Middle School Basketball",
+        "start": "2026-12-10T22:28:00Z"
+      },
+      {
+        "key": "RmFuQnJvYWRjYXN0NTA1MDM4Mg==",
+        "url": "https://fan.hudl.com/usa/il/collinsville/organization/159370/collinsville-middle/team/572569/boys-basketball--middle-school/watch?b=QnJvYWRjYXN0NTA1MDM4Mg%3D%3D",
+        "label": "Collinsville vs. Fulton Middle School Boys' Middle School",
+        "team": "Collinsville",
+        "title": "8th Grade- Collinsville Middle  vs Fulton Middle School Boys' Middle School Basketball",
+        "start": "2026-12-10T23:40:00Z"
       }
     ],
     "Dieterich": [
@@ -485,6 +517,14 @@
         "team": "Eureka",
         "title": "Eureka MS vs Germantown Hills Boys Basketball",
         "start": "2026-11-17T23:30:00Z"
+      },
+      {
+        "key": "RmFuQnJvYWRjYXN0NTA1NTMwNw==",
+        "url": "https://fan.hudl.com/usa/il/eureka/organization/2103/eureka-high-school/team/930615/boys-varsity-basketball/watch?b=QnJvYWRjYXN0NTA1NTMwNw%3D%3D",
+        "label": "Eureka vs. Chillicothe Elementary Center",
+        "team": "Eureka",
+        "title": "Eureka MS vs Chillicothe Elementary Center",
+        "start": "2026-12-08T23:30:00Z"
       }
     ],
     "Greenfield (Co-op)": [
@@ -1001,14 +1041,6 @@
         "start": "2026-11-04T23:55:00Z"
       },
       {
-        "key": "RmFuQnJvYWRjYXN0NDU3MTI2Mw==",
-        "url": "https://fan.hudl.com/usa/il/marshall/organization/14708/marshall-high-school/team/855146/junior-high-boys-basketball/watch?b=QnJvYWRjYXN0NDU3MTI2Mw%3D%3D",
-        "label": "Marshall JHS vs. Effingham Boys' High School",
-        "team": "Marshall JHS",
-        "title": "Marshall vs Effingham Boys' High School Basketball",
-        "start": "2026-12-07T23:45:00Z"
-      },
-      {
         "key": "RmFuQnJvYWRjYXN0NDc5NTM2OA==",
         "url": "https://fan.hudl.com/usa/il/marshall/organization/14708/marshall-high-school/team/783832/boys-junior-varsity-basketball/watch?b=QnJvYWRjYXN0NDc5NTM2OA%3D%3D",
         "label": "Marshall JHS vs. Tolono Unity",
@@ -1335,6 +1367,14 @@
         "team": "Peotone",
         "title": "Peotone High School vs M Boys' Sophomore Basketball",
         "start": "2026-12-03T21:59:49Z"
+      },
+      {
+        "key": "RmFuQnJvYWRjYXN0NTA1NjM2MQ==",
+        "url": "https://fan.hudl.com/usa/il/peotone/organization/8012/peotone-high-school/team/907366/boys-sophomore-basketball/watch?b=QnJvYWRjYXN0NTA1NjM2MQ%3D%3D",
+        "label": "Peotone vs. B Boys' Sophomore",
+        "team": "Peotone",
+        "title": "Peotone High School vs B Boys' Sophomore Basketball",
+        "start": "2026-12-08T22:32:19Z"
       }
     ],
     "Riverton": [

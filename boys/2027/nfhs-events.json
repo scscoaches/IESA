@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-08 01:20",
+  "updatedAt": "2026-12-08 23:13",
   "schools": {
     "abingdon-high-school-abingdon-il": [
       {
@@ -880,7 +880,7 @@
         "key": "gam0465720079",
         "url": "https://www.nfhsnetwork.com/events/cissna-park-high-school-cissna-park-il/gam0465720079",
         "label": "Cissna Park",
-        "start": "2027-01-07T23:30:00.000Z"
+        "start": "2027-01-07T23:25:00.000Z"
       }
     ],
     "clinton-junior-high-school-clinton-il": [
@@ -1771,12 +1771,6 @@
     "knoxville-high-school-knoxville-il": [],
     "leroy-high-school-leroy-il": [
       {
-        "key": "gam0c48c8f7bd",
-        "url": "https://www.nfhsnetwork.com/events/clinton-high-school-clinton-il/gam0c48c8f7bd",
-        "label": "LeRoy vs. Clinton",
-        "start": "2026-11-02T23:25:00.000Z"
-      },
-      {
         "key": "gamef0e7df604",
         "url": "https://www.nfhsnetwork.com/events/leroy-high-school-leroy-il/gamef0e7df604",
         "label": "Roanoke-Benson vs. LeRoy",
@@ -1898,7 +1892,7 @@
         "key": "gam57ad03e7ad",
         "url": "https://www.nfhsnetwork.com/events/trivalley-high-school-downs-il/gam57ad03e7ad",
         "label": "Lexington vs. Tri-Valley",
-        "start": "2027-01-07T23:30:00.000Z"
+        "start": "2027-01-07T23:00:00.000Z"
       },
       {
         "key": "gambb1b24aa28",
@@ -1955,6 +1949,12 @@
         "url": "https://www.nfhsnetwork.com/events/lowpointwashburn-high-school-washburn-il/gam7d4eaebcc3",
         "label": "LWHS",
         "start": "2026-12-07T23:25:00.000Z"
+      },
+      {
+        "key": "gam3160ae8566",
+        "url": "https://www.nfhsnetwork.com/events/lowpointwashburn-high-school-washburn-il/gam3160ae8566",
+        "label": "LWHS",
+        "start": "2026-12-08T23:25:00.000Z"
       }
     ],
     "macomb-high-school-macomb-il": [
@@ -2104,12 +2104,6 @@
       }
     ],
     "midwest-central-middle-school-green-valley-il": [
-      {
-        "key": "gam808de29ea4",
-        "url": "https://www.nfhsnetwork.com/events/midwest-central-middle-school-green-valley-il/gam808de29ea4",
-        "label": "Delavan Junior High School vs. MCMS",
-        "start": "2026-11-03T23:15:00.000Z"
-      },
       {
         "key": "gamc65f560251",
         "url": "https://www.nfhsnetwork.com/events/midwest-central-middle-school-green-valley-il/gamc65f560251",
@@ -3082,12 +3076,6 @@
     ],
     "ridgeview-high-school-colfax-il": [
       {
-        "key": "gama8e51c3b67",
-        "url": "https://www.nfhsnetwork.com/events/ridgeview-high-school-colfax-il/gama8e51c3b67",
-        "label": "Ridgeview",
-        "start": "2026-11-03T23:20:00.000Z"
-      },
-      {
         "key": "gambce27a9e8b",
         "url": "https://www.nfhsnetwork.com/events/ridgeview-high-school-colfax-il/gambce27a9e8b",
         "label": "Ridgeview",
@@ -3908,7 +3896,7 @@
         "key": "gam57ad03e7ad",
         "url": "https://www.nfhsnetwork.com/events/trivalley-high-school-downs-il/gam57ad03e7ad",
         "label": "Lexington vs. Tri-Valley",
-        "start": "2027-01-07T23:30:00.000Z"
+        "start": "2027-01-07T23:00:00.000Z"
       },
       {
         "key": "gambb1b24aa28",
