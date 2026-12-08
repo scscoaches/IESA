@@ -278,18 +278,20 @@
         var current = element("div", "my-team-current");
         dialog.appendChild(current);
 
+        var picker = element("div");
+        dialog.appendChild(picker);
         var label = element("label", "", "Choose a team");
         label.htmlFor = "my-team-search";
-        dialog.appendChild(label);
+        picker.appendChild(label);
         var input = element("input");
         input.id = "my-team-search";
         input.type = "search";
         input.autocomplete = "off";
         input.placeholder = "Search all schools";
-        dialog.appendChild(input);
+        picker.appendChild(input);
         var results = element("div", "my-team-results");
         results.setAttribute("role", "list");
-        dialog.appendChild(results);
+        picker.appendChild(results);
 
         // The history has its own dialog, opened from the team popup.
         var history = element("div", "my-team-history");
@@ -411,8 +413,10 @@
                 current.appendChild(shareWrap);
                 current.appendChild(clear);
             }
+            picker.hidden = Boolean(name);
             input.value = "";
             results.replaceChildren();
+            if (dialog.open) { (name ? clear : input).focus(); }
             if (!name) { historyTitle.textContent = "School history"; history.replaceChildren(); }
         }
 
@@ -604,7 +608,7 @@
     function open() {
         if (!dialog) { dialog = buildDialog(); }
         dialog.showModal();
-        document.getElementById("my-team-search").focus();
+        if (!name) { document.getElementById("my-team-search").focus(); }
     }
 
     function addButton() {
