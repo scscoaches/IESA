@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-06 12:09",
+  "updatedAt": "2026-12-08 01:20",
   "schools": {
     "abingdon-high-school-abingdon-il": [
       {
@@ -35,10 +35,16 @@
         "start": "2026-12-01T23:55:00.000Z"
       },
       {
+        "key": "gam11a77bb6a2",
+        "url": "https://www.nfhsnetwork.com/events/ac-central-high-school-ashland-il/gam11a77bb6a2",
+        "label": "A-C Central",
+        "start": "2026-12-08T23:55:00.000Z"
+      },
+      {
         "key": "gamadc2f9bbe9",
         "url": "https://www.nfhsnetwork.com/events/ac-central-high-school-ashland-il/gamadc2f9bbe9",
         "label": "Waverly vs. A-C Central",
-        "start": "2026-12-11T00:00:00.000Z"
+        "start": "2026-12-10T23:55:00.000Z"
       },
       {
         "key": "gamd70251c7ef",
@@ -971,6 +977,18 @@
         "url": "https://www.nfhsnetwork.com/events/cornerstone-christian-academy-bloomington-il/gam0c8673ea3a",
         "label": "Corpus Christi vs. Cornerstone",
         "start": "2026-12-04T00:00:00.000Z"
+      },
+      {
+        "key": "gamfb8fe66a05",
+        "url": "https://www.nfhsnetwork.com/events/bloomington-central-catholic-high-school-bloomington-il/gamfb8fe66a05",
+        "label": "Corpus Christi vs. CCHS",
+        "start": "2026-12-12T20:00:00.000Z"
+      },
+      {
+        "key": "gam3877be90c2",
+        "url": "https://www.nfhsnetwork.com/events/bloomington-central-catholic-high-school-bloomington-il/gam3877be90c2",
+        "label": "Corpus Christi vs. CCHS",
+        "start": "2026-12-12T23:00:00.000Z"
       }
     ],
     "cowdenherrick-high-school-cowden-il": [
@@ -1643,7 +1661,7 @@
       {
         "key": "gam07d2fec599",
         "url": "https://www.nfhsnetwork.com/events/illini-bluffs-high-school-glasford-il/gam07d2fec599",
-        "label": "Away vs. Illini Bluffs",
+        "label": "Tremont vs. Illini Bluffs",
         "start": "2026-12-10T23:00:00.000Z"
       },
       {
@@ -1865,6 +1883,12 @@
         "start": "2026-11-19T23:58:00.000Z"
       },
       {
+        "key": "gam10ba94fad2",
+        "url": "https://www.nfhsnetwork.com/events/lexington-high-school-lexington-il/gam10ba94fad2",
+        "label": "Roanoke-Benson vs. Lexington",
+        "start": "2026-12-08T23:00:00.000Z"
+      },
+      {
         "key": "game13cc8d3cf",
         "url": "https://www.nfhsnetwork.com/events/leroy-high-school-leroy-il/game13cc8d3cf",
         "label": "Lexington vs. LeRoy",
@@ -1925,6 +1949,12 @@
         "url": "https://www.nfhsnetwork.com/events/lowpointwashburn-high-school-washburn-il/gam49ca72d86a",
         "label": "LWHS",
         "start": "2026-11-30T23:25:00.000Z"
+      },
+      {
+        "key": "gam7d4eaebcc3",
+        "url": "https://www.nfhsnetwork.com/events/lowpointwashburn-high-school-washburn-il/gam7d4eaebcc3",
+        "label": "LWHS",
+        "start": "2026-12-07T23:25:00.000Z"
       }
     ],
     "macomb-high-school-macomb-il": [
@@ -3112,10 +3142,22 @@
         "start": "2026-12-03T22:40:00.000Z"
       },
       {
+        "key": "gamf23b67307f",
+        "url": "https://www.nfhsnetwork.com/events/ridgeview-high-school-colfax-il/gamf23b67307f",
+        "label": "Ridgeview",
+        "start": "2026-12-07T23:25:00.000Z"
+      },
+      {
         "key": "gam10debcf687",
         "url": "https://www.nfhsnetwork.com/events/milford-high-school-milford-il/gam10debcf687",
         "label": "Ridgeview vs. Milford",
         "start": "2026-12-08T23:30:00.000Z"
+      },
+      {
+        "key": "gam6178b97a54",
+        "url": "https://www.nfhsnetwork.com/events/trivalley-high-school-downs-il/gam6178b97a54",
+        "label": "Ridgeview vs. Tri-Valley",
+        "start": "2026-12-14T23:15:00.000Z"
       },
       {
         "key": "gam524077e67f",
@@ -3136,6 +3178,12 @@
         "url": "https://www.nfhsnetwork.com/events/leroy-high-school-leroy-il/gamef0e7df604",
         "label": "Roanoke-Benson vs. LeRoy",
         "start": "2026-11-05T23:20:00.000Z"
+      },
+      {
+        "key": "gam10ba94fad2",
+        "url": "https://www.nfhsnetwork.com/events/lexington-high-school-lexington-il/gam10ba94fad2",
+        "label": "Roanoke-Benson vs. Lexington",
+        "start": "2026-12-08T23:00:00.000Z"
       }
     ],
     "rochester-high-school-rochester-il": [
@@ -3675,6 +3723,12 @@
         "start": "2026-12-07T23:25:00.000Z"
       },
       {
+        "key": "gam07d2fec599",
+        "url": "https://www.nfhsnetwork.com/events/illini-bluffs-high-school-glasford-il/gam07d2fec599",
+        "label": "Tremont vs. Illini Bluffs",
+        "start": "2026-12-10T23:00:00.000Z"
+      },
+      {
         "key": "gam9d41ddb968",
         "url": "https://www.nfhsnetwork.com/events/tremont-high-school-tremont-il/gam9d41ddb968",
         "label": "Tremont",
@@ -3747,6 +3801,12 @@
         "url": "https://www.nfhsnetwork.com/events/tricity-high-school-buffalo-il/gam689fc4039d",
         "label": "Away vs. Tri-City",
         "start": "2027-01-12T00:00:00.000Z"
+      },
+      {
+        "key": "gamec882e4276",
+        "url": "https://www.nfhsnetwork.com/events/tricity-high-school-buffalo-il/gamec882e4276",
+        "label": "Auburn vs. Tri-City",
+        "start": "2027-12-08T00:00:00.000Z"
       }
     ],
     "triopia-high-school-coop-w-meredosiachamb-concord-il": [
@@ -3827,10 +3887,16 @@
         "start": "2026-12-07T23:20:00.000Z"
       },
       {
+        "key": "gam2090a7e7e8",
+        "url": "https://www.nfhsnetwork.com/events/trivalley-high-school-downs-il/gam2090a7e7e8",
+        "label": "Chiddix Jr High vs. Tri-Valley",
+        "start": "2026-12-10T23:30:00.000Z"
+      },
+      {
         "key": "gam6178b97a54",
         "url": "https://www.nfhsnetwork.com/events/trivalley-high-school-downs-il/gam6178b97a54",
-        "label": "Tri-Valley",
-        "start": "2026-12-14T23:30:00.000Z"
+        "label": "Ridgeview vs. Tri-Valley",
+        "start": "2026-12-14T23:15:00.000Z"
       },
       {
         "key": "gama51f6f5160",
