@@ -1,78 +1,12 @@
 window.iesaBracketCache = {
-  "updatedAt": "2026-12-08 00:23",
+  "updatedAt": "2026-12-08 13:52",
   "year": 2026,
   "grade": "8th",
   "regionals": {
-    "6": {
-      "winner": "Normal Epiphany",
-      "loser": "Bloomington Corpus Christi",
-      "score": "40-16",
-      "sourceUrl": "https://www.iesa.org/activities/gbk/qualifiers_Sectional.asp?Year=2026&Class=8-2A"
-    },
-    "8": {
-      "winner": "Knoxville JHS",
-      "loser": "Glasford Illini Bluffs",
-      "score": "32-29",
-      "sourceUrl": "https://www.iesa.org/activities/gbk/qualifiers_Sectional.asp?Year=2026&Class=8-2A"
-    },
     "11": {
       "winner": "Lincoln Chester-East Lincoln (Co-op)",
       "loser": "Cerro Gordo (Co-op)",
       "score": "34-22",
-      "sourceUrl": "https://www.iesa.org/activities/gbk/qualifiers_Sectional.asp?Year=2026&Class=8-2A"
-    },
-    "16": {
-      "winner": "Hardin Calhoun (Co-op)",
-      "loser": "Greenfield (Co-op)",
-      "score": "42-21",
-      "sourceUrl": "https://www.iesa.org/activities/gbk/qualifiers_Sectional.asp?Year=2026&Class=8-2A"
-    },
-    "2": {
-      "winner": "Kankakee Bishop McNamara",
-      "loser": "Dwight",
-      "score": "30-14",
-      "sourceUrl": "https://www.iesa.org/activities/gbk/qualifiers_Sectional.asp?Year=2026&Class=8-2A"
-    },
-    "15": {
-      "winner": "Springfield Christian",
-      "loser": "Morrisonville JHS (Co-op)",
-      "score": "26-18",
-      "sourceUrl": "https://www.iesa.org/activities/gbk/qualifiers_Sectional.asp?Year=2026&Class=8-2A"
-    },
-    "9": {
-      "winner": "Rushville Schuyler Industry",
-      "loser": "Bushnell-Prairie City",
-      "score": "26-25",
-      "sourceUrl": "https://www.iesa.org/activities/gbk/qualifiers_Sectional.asp?Year=2026&Class=8-2A"
-    },
-    "13": {
-      "winner": "Paris Crestwood",
-      "loser": "Albion (Co-op)",
-      "score": "42-27",
-      "sourceUrl": "https://www.iesa.org/activities/gbk/qualifiers_Sectional.asp?Year=2026&Class=8-2A"
-    },
-    "7": {
-      "winner": "Green Valley Midwest Central",
-      "loser": "Peoria St. Philomena",
-      "score": "39-34",
-      "sourceUrl": "https://www.iesa.org/activities/gbk/qualifiers_Sectional.asp?Year=2026&Class=8-2A"
-    },
-    "14": {
-      "winner": "Kinmundy South Central (Co-op)",
-      "loser": "Stewardson-Strasburg (Co-op)",
-      "score": "21-19",
-      "sourceUrl": "https://www.iesa.org/activities/gbk/qualifiers_Sectional.asp?Year=2026&Class=8-2A"
-    },
-    "1": {
-      "winner": "Riverdale Washington",
-      "loser": "Lockport Kelvin Grove",
-      "score": "31-29",
-      "sourceUrl": "https://www.iesa.org/activities/gbk/qualifiers_Sectional.asp?Year=2026&Class=8-2A"
-    },
-    "5": {
-      "winner": "Champaign St. Matthew",
-      "loser": "Bismarck-Henning",
-      "score": "28-24",
       "sourceUrl": "https://www.iesa.org/activities/gbk/qualifiers_Sectional.asp?Year=2026&Class=8-2A"
     },
     "12": {
@@ -81,10 +15,40 @@ window.iesaBracketCache = {
       "score": "35-23",
       "sourceUrl": "https://www.iesa.org/activities/gbk/qualifiers_Sectional.asp?Year=2026&Class=8-2A"
     },
-    "4": {
-      "winner": "Princeville",
-      "loser": "Manlius Bureau Valley JHS",
-      "score": "34-27",
+    "1": {
+      "winner": "Riverdale Washington",
+      "loser": "Lockport Kelvin Grove",
+      "score": "31-29",
+      "sourceUrl": "https://www.iesa.org/activities/gbk/qualifiers_Sectional.asp?Year=2026&Class=8-2A"
+    },
+    "8": {
+      "winner": "Knoxville JHS",
+      "loser": "Glasford Illini Bluffs",
+      "score": "32-29",
+      "sourceUrl": "https://www.iesa.org/activities/gbk/qualifiers_Sectional.asp?Year=2026&Class=8-2A"
+    },
+    "2": {
+      "winner": "Kankakee Bishop McNamara",
+      "loser": "Dwight",
+      "score": "30-14",
+      "sourceUrl": "https://www.iesa.org/activities/gbk/qualifiers_Sectional.asp?Year=2026&Class=8-2A"
+    },
+    "3": {
+      "winner": "Ottawa Wallace",
+      "loser": "Oglesby Washington",
+      "score": "35-13",
+      "sourceUrl": "https://www.iesa.org/activities/gbk/qualifiers_Sectional.asp?Year=2026&Class=8-2A"
+    },
+    "6": {
+      "winner": "Normal Epiphany",
+      "loser": "Bloomington Corpus Christi",
+      "score": "40-16",
+      "sourceUrl": "https://www.iesa.org/activities/gbk/qualifiers_Sectional.asp?Year=2026&Class=8-2A"
+    },
+    "9": {
+      "winner": "Rushville Schuyler Industry",
+      "loser": "Bushnell-Prairie City",
+      "score": "26-25",
       "sourceUrl": "https://www.iesa.org/activities/gbk/qualifiers_Sectional.asp?Year=2026&Class=8-2A"
     },
     "10": {
@@ -93,52 +57,58 @@ window.iesaBracketCache = {
       "score": "40-28",
       "sourceUrl": "https://www.iesa.org/activities/gbk/qualifiers_Sectional.asp?Year=2026&Class=8-2A"
     },
-    "3": {
-      "winner": "Ottawa Wallace",
-      "loser": "Oglesby Washington",
-      "score": "35-13",
+    "13": {
+      "winner": "Paris Crestwood",
+      "loser": "Albion (Co-op)",
+      "score": "42-27",
+      "sourceUrl": "https://www.iesa.org/activities/gbk/qualifiers_Sectional.asp?Year=2026&Class=8-2A"
+    },
+    "5": {
+      "winner": "Champaign St. Matthew",
+      "loser": "Bismarck-Henning",
+      "score": "28-24",
+      "sourceUrl": "https://www.iesa.org/activities/gbk/qualifiers_Sectional.asp?Year=2026&Class=8-2A"
+    },
+    "7": {
+      "winner": "Green Valley Midwest Central",
+      "loser": "Peoria St. Philomena",
+      "score": "39-34",
+      "sourceUrl": "https://www.iesa.org/activities/gbk/qualifiers_Sectional.asp?Year=2026&Class=8-2A"
+    },
+    "4": {
+      "winner": "Princeville",
+      "loser": "Manlius Bureau Valley JHS",
+      "score": "34-27",
+      "sourceUrl": "https://www.iesa.org/activities/gbk/qualifiers_Sectional.asp?Year=2026&Class=8-2A"
+    },
+    "15": {
+      "winner": "Springfield Christian",
+      "loser": "Morrisonville JHS (Co-op)",
+      "score": "26-18",
+      "sourceUrl": "https://www.iesa.org/activities/gbk/qualifiers_Sectional.asp?Year=2026&Class=8-2A"
+    },
+    "16": {
+      "winner": "Hardin Calhoun (Co-op)",
+      "loser": "Greenfield (Co-op)",
+      "score": "42-21",
+      "sourceUrl": "https://www.iesa.org/activities/gbk/qualifiers_Sectional.asp?Year=2026&Class=8-2A"
+    },
+    "14": {
+      "winner": "Kinmundy South Central (Co-op)",
+      "loser": "Stewardson-Strasburg (Co-op)",
+      "score": "21-19",
       "sourceUrl": "https://www.iesa.org/activities/gbk/qualifiers_Sectional.asp?Year=2026&Class=8-2A"
     }
   },
   "sectionalPairingRecords": {
-    "12": {
-      "team": "Macon Meridian",
-      "record": "17-5",
-      "sourceUrl": "https://www.iesa.org/activities/gbk/qualifiers_Sectional.asp?Year=2026&Class=8-2A"
-    },
-    "8": {
-      "team": "Knoxville JHS",
-      "record": "22-0",
-      "sourceUrl": "https://www.iesa.org/activities/gbk/qualifiers_Sectional.asp?Year=2026&Class=8-2A"
-    },
     "11": {
       "team": "Lincoln Chester-East Lincoln (Co-op)",
       "record": "16-4",
       "sourceUrl": "https://www.iesa.org/activities/gbk/qualifiers_Sectional.asp?Year=2026&Class=8-2A"
     },
-    "2": {
-      "team": "Kankakee Bishop McNamara",
-      "record": "19-6",
-      "sourceUrl": "https://www.iesa.org/activities/gbk/qualifiers_Sectional.asp?Year=2026&Class=8-2A"
-    },
-    "4": {
-      "team": "Princeville",
-      "record": "19-2",
-      "sourceUrl": "https://www.iesa.org/activities/gbk/qualifiers_Sectional.asp?Year=2026&Class=8-2A"
-    },
-    "13": {
-      "team": "Paris Crestwood",
-      "record": "18-4",
-      "sourceUrl": "https://www.iesa.org/activities/gbk/qualifiers_Sectional.asp?Year=2026&Class=8-2A"
-    },
-    "7": {
-      "team": "Green Valley Midwest Central",
-      "record": "20-5",
-      "sourceUrl": "https://www.iesa.org/activities/gbk/qualifiers_Sectional.asp?Year=2026&Class=8-2A"
-    },
-    "16": {
-      "team": "Hardin Calhoun (Co-op)",
-      "record": "18-4",
+    "12": {
+      "team": "Macon Meridian",
+      "record": "17-5",
       "sourceUrl": "https://www.iesa.org/activities/gbk/qualifiers_Sectional.asp?Year=2026&Class=8-2A"
     },
     "1": {
@@ -146,14 +116,24 @@ window.iesaBracketCache = {
       "record": "10-5",
       "sourceUrl": "https://www.iesa.org/activities/gbk/qualifiers_Sectional.asp?Year=2026&Class=8-2A"
     },
-    "5": {
-      "team": "Champaign St. Matthew",
-      "record": "10-15",
+    "8": {
+      "team": "Knoxville JHS",
+      "record": "22-0",
       "sourceUrl": "https://www.iesa.org/activities/gbk/qualifiers_Sectional.asp?Year=2026&Class=8-2A"
     },
-    "14": {
-      "team": "Kinmundy South Central (Co-op)",
-      "record": "15-6",
+    "13": {
+      "team": "Paris Crestwood",
+      "record": "18-4",
+      "sourceUrl": "https://www.iesa.org/activities/gbk/qualifiers_Sectional.asp?Year=2026&Class=8-2A"
+    },
+    "2": {
+      "team": "Kankakee Bishop McNamara",
+      "record": "19-6",
+      "sourceUrl": "https://www.iesa.org/activities/gbk/qualifiers_Sectional.asp?Year=2026&Class=8-2A"
+    },
+    "3": {
+      "team": "Ottawa Wallace",
+      "record": "23-0",
       "sourceUrl": "https://www.iesa.org/activities/gbk/qualifiers_Sectional.asp?Year=2026&Class=8-2A"
     },
     "10": {
@@ -161,58 +141,52 @@ window.iesaBracketCache = {
       "record": "21-1",
       "sourceUrl": "https://www.iesa.org/activities/gbk/qualifiers_Sectional.asp?Year=2026&Class=8-2A"
     },
-    "3": {
-      "team": "Ottawa Wallace",
-      "record": "23-0",
+    "5": {
+      "team": "Champaign St. Matthew",
+      "record": "10-15",
+      "sourceUrl": "https://www.iesa.org/activities/gbk/qualifiers_Sectional.asp?Year=2026&Class=8-2A"
+    },
+    "7": {
+      "team": "Green Valley Midwest Central",
+      "record": "20-5",
+      "sourceUrl": "https://www.iesa.org/activities/gbk/qualifiers_Sectional.asp?Year=2026&Class=8-2A"
+    },
+    "4": {
+      "team": "Princeville",
+      "record": "19-2",
+      "sourceUrl": "https://www.iesa.org/activities/gbk/qualifiers_Sectional.asp?Year=2026&Class=8-2A"
+    },
+    "16": {
+      "team": "Hardin Calhoun (Co-op)",
+      "record": "18-4",
+      "sourceUrl": "https://www.iesa.org/activities/gbk/qualifiers_Sectional.asp?Year=2026&Class=8-2A"
+    },
+    "14": {
+      "team": "Kinmundy South Central (Co-op)",
+      "record": "15-6",
       "sourceUrl": "https://www.iesa.org/activities/gbk/qualifiers_Sectional.asp?Year=2026&Class=8-2A"
     }
   },
   "sectionals": {},
   "quarterfinalMatchups": {
-    "3": [
-      2,
-      6
+    "4": [
+      7,
+      4
     ],
     "1": [
       3,
       5
     ],
+    "3": [
+      2,
+      6
+    ],
     "2": [
       8,
       1
-    ],
-    "4": [
-      7,
-      4
     ]
   },
   "games": {
-    "4": {
-      "teams": [
-        null,
-        null
-      ],
-      "scores": [
-        null,
-        null
-      ],
-      "winner": null,
-      "loser": null,
-      "sourceUrl": "https://www.iesa.org/activities/gbk/scoreboards/index.asp?Year=2026&Class=8-2A"
-    },
-    "3": {
-      "teams": [
-        null,
-        null
-      ],
-      "scores": [
-        null,
-        null
-      ],
-      "winner": null,
-      "loser": null,
-      "sourceUrl": "https://www.iesa.org/activities/gbk/scoreboards/index.asp?Year=2026&Class=8-2A"
-    },
     "7": {
       "teams": [
         null,
@@ -226,7 +200,20 @@ window.iesaBracketCache = {
       "loser": null,
       "sourceUrl": "https://www.iesa.org/activities/gbk/scoreboards/index.asp?Year=2026&Class=8-2A"
     },
-    "2": {
+    "4": {
+      "teams": [
+        null,
+        null
+      ],
+      "scores": [
+        null,
+        null
+      ],
+      "winner": null,
+      "loser": null,
+      "sourceUrl": "https://www.iesa.org/activities/gbk/scoreboards/index.asp?Year=2026&Class=8-2A"
+    },
+    "8": {
       "teams": [
         null,
         null
@@ -252,20 +239,7 @@ window.iesaBracketCache = {
       "loser": null,
       "sourceUrl": "https://www.iesa.org/activities/gbk/scoreboards/index.asp?Year=2026&Class=8-2A"
     },
-    "1": {
-      "teams": [
-        null,
-        null
-      ],
-      "scores": [
-        null,
-        null
-      ],
-      "winner": null,
-      "loser": null,
-      "sourceUrl": "https://www.iesa.org/activities/gbk/scoreboards/index.asp?Year=2026&Class=8-2A"
-    },
-    "8": {
+    "3": {
       "teams": [
         null,
         null
@@ -279,6 +253,32 @@ window.iesaBracketCache = {
       "sourceUrl": "https://www.iesa.org/activities/gbk/scoreboards/index.asp?Year=2026&Class=8-2A"
     },
     "5": {
+      "teams": [
+        null,
+        null
+      ],
+      "scores": [
+        null,
+        null
+      ],
+      "winner": null,
+      "loser": null,
+      "sourceUrl": "https://www.iesa.org/activities/gbk/scoreboards/index.asp?Year=2026&Class=8-2A"
+    },
+    "2": {
+      "teams": [
+        null,
+        null
+      ],
+      "scores": [
+        null,
+        null
+      ],
+      "winner": null,
+      "loser": null,
+      "sourceUrl": "https://www.iesa.org/activities/gbk/scoreboards/index.asp?Year=2026&Class=8-2A"
+    },
+    "1": {
       "teams": [
         null,
         null
