@@ -187,6 +187,7 @@ window.iesaTeamLinks = {
     "University Park Crete Monee": { hudl: "https://fan.hudl.com/usa/il/university-park/organization/179752/crete-monee-middle-s" },
     "Vandalia": { nfhs: ["https://www.nfhsnetwork.com/schools/vandalia-high-school-vandalia-il/basketball/girls/middle-school", "https://www.nfhsnetwork.com/schools/vandalia-junior-high-school-vandalia-il"], hudl: "https://fan.hudl.com/usa/il/vandalia/organization/6033/vandalia-high-school/team/967717/girls-varsity-basketball" },
     "Villa Grove": { nfhs: "https://www.nfhsnetwork.com/schools/villa-grove-high-school-villa-grove-il/basketball/girls/middle-school" },
+    "Virginia (Co-op)": { nfhs: "https://www.nfhsnetwork.com/schools/virginia-high-school-virginia-il" },
     "Warrensburg-Latham": { nfhs: "https://www.nfhsnetwork.com/schools/warrensburglatham-high-school-warrensburg-il/basketball/girls/middle-school", hudl: "https://fan.hudl.com/usa/il/warrensburg/organization/5253/warrensburg-latham-high-school", youtube: ["https://www.youtube.com/@wlhsathletics5151", "https://www.youtube.com/@WLMS/streams"] },
     "Washington MS": { nfhs: "https://www.nfhsnetwork.com/schools/washington-middle-school-washington-il/basketball/girls/middle-school" },
     "Waterman Indian Creek": { nfhs: "https://www.nfhsnetwork.com/schools/indian-creek-high-school-shabbona-il/basketball/girls/middle-school" },

@@ -206,7 +206,7 @@ window.iesaTeamLinks = {
     "Tremont": { nfhs: "https://www.nfhsnetwork.com/schools/tremont-high-school-tremont-il/basketball/boys/middle-school" },
     "University Park Crete Monee": { hudl: "https://fan.hudl.com/usa/il/university-park/organization/179752/crete-monee-middle-s" },
     "Vandalia": { nfhs: ["https://www.nfhsnetwork.com/schools/vandalia-high-school-vandalia-il", "https://www.nfhsnetwork.com/schools/vandalia-junior-high-school-vandalia-il"], hudl: "https://fan.hudl.com/usa/il/vandalia/organization/6033/vandalia-high-school" },
-    "Virginia": { nfhs: "https://www.nfhsnetwork.com/schools/virginia-high-school-virginia-il/basketball/boys/middle-school" },
+    "Virginia": { nfhs: "https://www.nfhsnetwork.com/schools/virginia-high-school-virginia-il" },
     "Warrensburg-Latham": { nfhs: "https://www.nfhsnetwork.com/schools/warrensburglatham-high-school-warrensburg-il", hudl: "https://fan.hudl.com/usa/il/warrensburg/organization/5253/warrensburg-latham-high-school", youtube: ["https://www.youtube.com/@wlhsathletics5151", "https://www.youtube.com/@WLMS/streams"] },
     "Washington MS": { nfhs: "https://www.nfhsnetwork.com/schools/washington-middle-school-washington-il/basketball/boys/middle-school" },
     "Waterman Indian Creek": { nfhs: "https://www.nfhsnetwork.com/schools/indian-creek-high-school-shabbona-il" },
