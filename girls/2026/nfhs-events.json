@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-06 11:24",
+  "updatedAt": "2026-12-08 00:23",
   "schools": {
     "abingdonavon-middle-school-avon-il": [
       {
@@ -709,6 +709,12 @@
         "url": "https://www.nfhsnetwork.com/events/milford-high-school-milford-il/gam89e5cd331d",
         "label": "Middle School Girls Basketball",
         "start": "2026-12-01T23:30:00.000Z"
+      },
+      {
+        "key": "gam66cad4eedb",
+        "url": "https://www.nfhsnetwork.com/events/milford-high-school-milford-il/gam66cad4eedb",
+        "label": "2026 IHSA Girls Basketball Final — Cissna Park Junior High School vs. Lockport Twp.",
+        "start": "2026-12-10T00:00:00.000Z"
       }
     ],
     "clinton-high-school-clinton-il": [
@@ -969,6 +975,12 @@
         "url": "https://www.nfhsnetwork.com/events/auburn-high-school-auburn-auburn-il/gam65e78e8763",
         "label": "2026 IHSA Girls Basketball Postseason Tournament — Manteno Middle School vs. East Prairie Middle School",
         "start": "2026-12-05T20:25:00.000Z"
+      },
+      {
+        "key": "gam88c40d841c",
+        "url": "https://www.nfhsnetwork.com/events/auburn-high-school-auburn-auburn-il/gam88c40d841c",
+        "label": "2026 IHSA Girls Basketball Postseason Tournament — East Prairie Middle School vs. Lincoln",
+        "start": "2026-12-10T23:55:00.000Z"
       }
     ],
     "east-st-louis-lincoln-east-st-louis-il": [
@@ -983,6 +995,12 @@
         "url": "https://www.nfhsnetwork.com/events/auburn-high-school-auburn-auburn-il/gam399fb26f7b",
         "label": "2026 IHSA Girls Basketball Postseason Tournament — Chillicothe Junior High School vs. Lincoln",
         "start": "2026-12-05T17:25:00.000Z"
+      },
+      {
+        "key": "gam88c40d841c",
+        "url": "https://www.nfhsnetwork.com/events/auburn-high-school-auburn-auburn-il/gam88c40d841c",
+        "label": "2026 IHSA Girls Basketball Postseason Tournament — East Prairie Middle School vs. Lincoln",
+        "start": "2026-12-10T23:55:00.000Z"
       }
     ],
     "edwards-county-high-school-albion-il": [],

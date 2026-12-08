@@ -1,5 +1,5 @@
 window.iesaRegionalSeedCache = {
-  "updatedAt": "2026-12-06 11:24",
+  "updatedAt": "2026-12-08 00:23",
   "year": 2026,
   "grade": "8th",
   "regionalBrackets": {
@@ -626,10 +626,10 @@ window.iesaRegionalSeedCache = {
               "Markham Prairie-Hills"
             ],
             "scores": [
-              null,
-              null
+              17,
+              37
             ],
-            "winner": null,
+            "winner": "Markham Prairie-Hills",
             "bye": false
           }
         ]
