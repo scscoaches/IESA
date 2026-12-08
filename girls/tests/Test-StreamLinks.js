@@ -59,7 +59,7 @@ async function openTeam(cache, streams, selected, grade = "7th", teamLinks = {},
     click({ target: { closest: () => ({ dataset: { team: selected } }) }, stopImmediatePropagation() {} });
     const section = created.find(element => element.attributes["aria-label"] === "Other broadcasts");
     return {
-        tbody, section, streamLinks: created.filter(element => element.className === "stream-link"),
+        tbody, section, official: elements["official-scores"], streamLinks: created.filter(element => element.className === "stream-link"),
         selectTeam(team) { click({ target: { closest: () => ({ dataset: { team } }) }, stopImmediatePropagation() {} }); }
     };
 }
@@ -70,6 +70,18 @@ function descendants(element, tag) {
 }
 
 async function main() {
+    const schoolLinks = await openTeam({ teams: {
+        "First School": { record: { wins: 1, losses: 0 }, games: [], sourceUrl: "https://example.test/first" },
+        "Second School": { record: { wins: 0, losses: 1 }, games: [], sourceUrl: "https://example.test/second" }
+    } }, { "nfhs-events.json": { schools: {} }, "hudl-events.json": { schools: {} } }, "First School");
+    assert.equal(schoolLinks.official.textContent, "IESA page");
+    assert.equal(schoolLinks.official.href, "https://example.test/first");
+    assert.equal(schoolLinks.official.attributes["aria-label"], "First School IESA page");
+    schoolLinks.selectTeam("Second School");
+    assert.equal(schoolLinks.official.textContent, "IESA page");
+    assert.equal(schoolLinks.official.href, "https://example.test/second");
+    assert.equal(schoolLinks.official.attributes["aria-label"], "Second School IESA page");
+
     const nfhs = { schools: { somonauk: [
         { key: "gam9c7cf83120", url: "https://example.test/gam9c7cf83120", label: "Somonauk MS vs. Leland", start: "2026-10-27T21:30:00Z" },
         { key: "gam751d8f5ad8", url: "https://example.test/gam751d8f5ad8", label: "Somonauk MS vs. Leland", start: "2026-10-30T21:30:00Z" }
