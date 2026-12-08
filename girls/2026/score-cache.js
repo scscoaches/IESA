@@ -536,7 +536,7 @@
         note.textContent = team.updatedAt
             ? "Checked directly with IESA: " + team.updatedAt +
               ". Live result is for this browser session only."
-            : "Nightly cache updated from IESA: " + cache.updatedAt + ".";
+            : "Updated from IESA: " + cache.updatedAt;
         official.hidden = !team.sourceUrl;
         official.href = team.sourceUrl || "#";
         official.textContent = "IESA page";

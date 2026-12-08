@@ -59,7 +59,8 @@ async function openTeam(cache, streams, selected, grade = "7th", teamLinks = {},
     click({ target: { closest: () => ({ dataset: { team: selected } }) }, stopImmediatePropagation() {} });
     const section = created.find(element => element.attributes["aria-label"] === "Other broadcasts");
     return {
-        tbody, section, official: elements["official-scores"], streamLinks: created.filter(element => element.className === "stream-link"),
+        tbody, section, official: elements["official-scores"], note: elements["record-note"],
+        streamLinks: created.filter(element => element.className === "stream-link"),
         selectTeam(team) { click({ target: { closest: () => ({ dataset: { team } }) }, stopImmediatePropagation() {} }); }
     };
 }
@@ -70,17 +71,21 @@ function descendants(element, tag) {
 }
 
 async function main() {
-    const schoolLinks = await openTeam({ teams: {
+    const schoolLinks = await openTeam({ updatedAt: "2026-12-08 13:50", teams: {
         "First School": { record: { wins: 1, losses: 0 }, games: [], sourceUrl: "https://example.test/first" },
-        "Second School": { record: { wins: 0, losses: 1 }, games: [], sourceUrl: "https://example.test/second" }
+        "Second School": { record: { wins: 0, losses: 1 }, games: [], sourceUrl: "https://example.test/second",
+            updatedAt: "2026-12-08 14:00" }
     } }, { "nfhs-events.json": { schools: {} }, "hudl-events.json": { schools: {} } }, "First School");
     assert.equal(schoolLinks.official.textContent, "IESA page");
     assert.equal(schoolLinks.official.href, "https://example.test/first");
     assert.equal(schoolLinks.official.attributes["aria-label"], "First School IESA page");
+    assert.equal(schoolLinks.note.textContent, "Updated from IESA: 2026-12-08 13:50");
     schoolLinks.selectTeam("Second School");
     assert.equal(schoolLinks.official.textContent, "IESA page");
     assert.equal(schoolLinks.official.href, "https://example.test/second");
     assert.equal(schoolLinks.official.attributes["aria-label"], "Second School IESA page");
+    assert.equal(schoolLinks.note.textContent,
+        "Checked directly with IESA: 2026-12-08 14:00. Live result is for this browser session only.");
 
     const nfhs = { schools: { somonauk: [
         { key: "gam9c7cf83120", url: "https://example.test/gam9c7cf83120", label: "Somonauk MS vs. Leland", start: "2026-10-27T21:30:00Z" },
