@@ -72,6 +72,7 @@ window.iesaTeamLinks = {
     "Fisher": { nfhs: "https://www.nfhsnetwork.com/schools/fisher-high-school-fisher-il" },
     "Galesburg JHS": { nfhs: "https://www.nfhsnetwork.com/schools/galesburg-high-school-galesburg-il/basketball/boys/middle-school" },
     "Galva": { nfhs: "https://www.nfhsnetwork.com/schools/galva-high-school-galva-il/basketball/boys/middle-school" },
+    "Gardner (Co-op)": { youtube: "https://www.youtube.com/@GGS72Youtube" },
     "Georgetown La Salette": { nfhs: "https://www.nfhsnetwork.com/schools/notre-dame-de-la-salette-georgetown-il/basketball/boys/middle-school" },
     "Germantown Hills": { nfhs: "https://www.nfhsnetwork.com/schools/germantown-hills-middle-school-germantown-hills-il/basketball/boys/middle-school" },
     "Gillespie": { nfhs: "https://www.nfhsnetwork.com/schools/gillespie-middle-school-gillespie-il/basketball/boys/middle-school" },

@@ -188,6 +188,46 @@ async function main() {
     assert.equal(descendants(warrensburg.tbody.children[0], "a")[0].href,
         "https://www.nfhsnetwork.com/events/new-berlin-high-school-new-berlin-il/gam458df38c7a");
     assert.equal(descendants(warrensburg.section, "a").length, 0);
+    const washingtonStreams = {
+        "nfhs-events.json": { schools: { tremont: [
+            { key: "washington", url: "https://www.nfhsnetwork.com/events/tremont-high-school-tremont-il/gam2b61beca35",
+                label: "Washington Middle School vs. Tremont", start: "2026-10-06T22:25:00Z" },
+            { key: "riverdale", url: "https://example.test/riverdale",
+                label: "Riverdale Washington vs. Tremont", start: "2026-10-07T22:25:00Z" }
+        ] } },
+        "hudl-events.json": { schools: { tremont: [
+            { key: "hudl-washington", url: "https://example.test/hudl-washington",
+                label: "Washington MS vs Tremont", start: "2026-10-08T22:25:00Z" }
+        ] } }
+    };
+    for (const grade of ["7th", "8th"]) {
+        const riverdale = await openTeam({ teams: {} }, washingtonStreams, "Riverdale Washington", grade);
+        assert.deepEqual(descendants(riverdale.section, "a").map(link => link.href), ["https://example.test/riverdale"]);
+        const washington = await openTeam({ teams: {} }, washingtonStreams, "Washington MS", grade);
+        assert.deepEqual(descendants(washington.section, "a").map(link => link.href), [
+            "https://www.nfhsnetwork.com/events/tremont-high-school-tremont-il/gam2b61beca35",
+            "https://example.test/hudl-washington"
+        ]);
+        const washingtonGame = await openTeam({ teams: { "Washington MS": { record: { wins: 1, losses: 0 }, games: [
+            { opponent: "Washington MS def. Tremont", score: "30-20" }
+        ] } } }, { "nfhs-events.json": { schools: { tremont: [washingtonStreams["nfhs-events.json"].schools.tremont[0]] } },
+            "hudl-events.json": { schools: {} } }, "Washington MS", grade);
+        assert.equal(descendants(washingtonGame.tbody, "a")[0].href,
+            "https://www.nfhsnetwork.com/events/tremont-high-school-tremont-il/gam2b61beca35");
+        const riverdaleGame = await openTeam({ teams: { "Riverdale Washington": { record: { wins: 1, losses: 0 }, games: [
+            { opponent: "Riverdale Washington def. Tremont", score: "30-20" }
+        ] } } }, { "nfhs-events.json": { schools: { tremont: [washingtonStreams["nfhs-events.json"].schools.tremont[0]] } },
+            "hudl-events.json": { schools: {} } }, "Riverdale Washington", grade);
+        assert.equal(descendants(riverdaleGame.tbody, "a").length, 0);
+        assert.equal(descendants(riverdaleGame.section, "a").length, 0);
+        const tremontGame = await openTeam({ teams: { Tremont: { record: { wins: 1, losses: 0 }, games: [
+            { opponent: "Tremont def. Riverdale Washington", score: "30-20" }
+        ] } } }, { "nfhs-events.json": { schools: { tremont: [washingtonStreams["nfhs-events.json"].schools.tremont[0]] } },
+            "hudl-events.json": { schools: {} } }, "Tremont", grade);
+        assert.equal(descendants(tremontGame.tbody, "a").length, 0);
+        assert.equal(descendants(tremontGame.section, "a")[0].href,
+            "https://www.nfhsnetwork.com/events/tremont-high-school-tremont-il/gam2b61beca35");
+    }
     const single = await openTeam(vandalia, ejhs, "Vandalia", "7th", { Vandalia: {
         nfhs: "https://example.test/school"
     } });

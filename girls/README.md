@@ -531,7 +531,9 @@ Morrisonville" fits a row when each side's words (ignoring words like "JHS",
 "Middle School" and "Co-op") appear in one of the two IESA team names, and a
 tournament prefix ("2026 ... Championship — A vs. B") is dropped first. A
 full opponent-name match takes precedence over a shorter word match. A
-link is shown when exactly one card fits the row and no other row fits that
+bare "Washington" card is not matched to Riverdale Washington, which is a
+different school from Washington MS.
+A link is shown when exactly one card fits the row and no other row fits that
 card. When repeated matchups have the same number of dated broadcasts as
 score rows, broadcasts are paired in date order with IESA's schedule order;
 these links are labeled as estimates because IESA provides no game dates.

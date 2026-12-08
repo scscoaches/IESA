@@ -60,6 +60,7 @@ window.iesaTeamLinks = {
     "Fisher": { nfhs: "https://www.nfhsnetwork.com/schools/fisher-high-school-fisher-il/basketball/girls/middle-school" },
     "Galesburg JHS": { nfhs: "https://www.nfhsnetwork.com/schools/galesburg-high-school-galesburg-il/basketball/girls/middle-school" },
     "Galva": { nfhs: "https://www.nfhsnetwork.com/schools/galva-high-school-galva-il/basketball/girls/middle-school" },
+    "Gardner (Co-op)": { youtube: "https://www.youtube.com/@GGS72Youtube" },
     "Gillespie": { nfhs: "https://www.nfhsnetwork.com/schools/gillespie-middle-school-gillespie-il/basketball/girls/middle-school" },
     "Girard North Mac": { nfhs: "https://www.nfhsnetwork.com/schools/north-mac-middle-school-girard-il/basketball/girls/middle-school" },
     "Glasford Illini Bluffs": { nfhs: "https://www.nfhsnetwork.com/schools/illini-bluffs-high-school-glasford-il/basketball/girls/middle-school" },

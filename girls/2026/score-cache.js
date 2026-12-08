@@ -136,6 +136,8 @@
     }
 
     function sideMatches(side, words) {
+        // Washington MS and Riverdale Washington are different schools.
+        if (side.length === 1 && side[0] === "washington" && words.indexOf("riverdale") >= 0) { return false; }
         return side.length > 0 && side.every(function (word) { return words.indexOf(word) >= 0; });
     }
 
