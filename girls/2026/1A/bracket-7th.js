@@ -1,44 +1,8 @@
 window.iesaBracketCache = {
-  "updatedAt": "2026-12-08 22:14",
+  "updatedAt": "2026-12-09 07:32",
   "year": 2026,
   "grade": "7th",
   "regionals": {
-    "15": {
-      "winner": "Sigel St. Michael's",
-      "loser": "Palestine (Co-op)",
-      "score": "34-15",
-      "sourceUrl": "https://www.iesa.org/activities/gbk/qualifiers_Sectional.asp?Year=2026&Class=7-1A"
-    },
-    "7": {
-      "winner": "Flanagan (Co-op)",
-      "loser": "Normal Calvary",
-      "score": "30-9",
-      "sourceUrl": "https://www.iesa.org/activities/gbk/qualifiers_Sectional.asp?Year=2026&Class=7-1A"
-    },
-    "2": {
-      "winner": "Milford",
-      "loser": "Cissna Park (Co-op)",
-      "score": "16-11",
-      "sourceUrl": "https://www.iesa.org/activities/gbk/qualifiers_Sectional.asp?Year=2026&Class=7-1A"
-    },
-    "8": {
-      "winner": "Bloomington Trinity Lutheran",
-      "loser": "Lincoln West Lincoln-Broadwell",
-      "score": "42-30",
-      "sourceUrl": "https://www.iesa.org/activities/gbk/qualifiers_Sectional.asp?Year=2026&Class=7-1A"
-    },
-    "5": {
-      "winner": "Utica Waltham",
-      "loser": "LaSalle St. Acutis",
-      "score": "28-20",
-      "sourceUrl": "https://www.iesa.org/activities/gbk/qualifiers_Sectional.asp?Year=2026&Class=7-1A"
-    },
-    "1": {
-      "winner": "Lockport Taft",
-      "loser": "Ford Heights Cottage Grove UGC",
-      "score": "23-18",
-      "sourceUrl": "https://www.iesa.org/activities/gbk/qualifiers_Sectional.asp?Year=2026&Class=7-1A"
-    },
     "10": {
       "winner": "Bartonville Oak Grove",
       "loser": "Bartonville Monroe",
@@ -51,10 +15,22 @@ window.iesaBracketCache = {
       "score": "36-28",
       "sourceUrl": "https://www.iesa.org/activities/gbk/qualifiers_Sectional.asp?Year=2026&Class=7-1A"
     },
-    "16": {
-      "winner": "Pana Sacred Heart",
-      "loser": "Mt. Olive",
-      "score": "38-18",
+    "7": {
+      "winner": "Flanagan (Co-op)",
+      "loser": "Normal Calvary",
+      "score": "30-9",
+      "sourceUrl": "https://www.iesa.org/activities/gbk/qualifiers_Sectional.asp?Year=2026&Class=7-1A"
+    },
+    "12": {
+      "winner": "Rantoul St. Malachy",
+      "loser": "Champaign Next Generation",
+      "score": "13-0",
+      "sourceUrl": "https://www.iesa.org/activities/gbk/qualifiers_Sectional.asp?Year=2026&Class=7-1A"
+    },
+    "1": {
+      "winner": "Lockport Taft",
+      "loser": "Ford Heights Cottage Grove UGC",
+      "score": "23-18",
       "sourceUrl": "https://www.iesa.org/activities/gbk/qualifiers_Sectional.asp?Year=2026&Class=7-1A"
     },
     "9": {
@@ -69,6 +45,18 @@ window.iesaBracketCache = {
       "score": "18-16",
       "sourceUrl": "https://www.iesa.org/activities/gbk/qualifiers_Sectional.asp?Year=2026&Class=7-1A"
     },
+    "15": {
+      "winner": "Sigel St. Michael's",
+      "loser": "Palestine (Co-op)",
+      "score": "34-15",
+      "sourceUrl": "https://www.iesa.org/activities/gbk/qualifiers_Sectional.asp?Year=2026&Class=7-1A"
+    },
+    "16": {
+      "winner": "Pana Sacred Heart",
+      "loser": "Mt. Olive",
+      "score": "38-18",
+      "sourceUrl": "https://www.iesa.org/activities/gbk/qualifiers_Sectional.asp?Year=2026&Class=7-1A"
+    },
     "6": {
       "winner": "Woodhull AlWood",
       "loser": "Kewanee Wethersfield",
@@ -81,10 +69,22 @@ window.iesaBracketCache = {
       "score": "31-11",
       "sourceUrl": "https://www.iesa.org/activities/gbk/qualifiers_Sectional.asp?Year=2026&Class=7-1A"
     },
-    "12": {
-      "winner": "Rantoul St. Malachy",
-      "loser": "Champaign Next Generation",
-      "score": "13-0",
+    "8": {
+      "winner": "Bloomington Trinity Lutheran",
+      "loser": "Lincoln West Lincoln-Broadwell",
+      "score": "42-30",
+      "sourceUrl": "https://www.iesa.org/activities/gbk/qualifiers_Sectional.asp?Year=2026&Class=7-1A"
+    },
+    "5": {
+      "winner": "Utica Waltham",
+      "loser": "LaSalle St. Acutis",
+      "score": "28-20",
+      "sourceUrl": "https://www.iesa.org/activities/gbk/qualifiers_Sectional.asp?Year=2026&Class=7-1A"
+    },
+    "11": {
+      "winner": "Potomac (Co-op)",
+      "loser": "Oakland Lake Crest (Co-op)",
+      "score": "18-13",
       "sourceUrl": "https://www.iesa.org/activities/gbk/qualifiers_Sectional.asp?Year=2026&Class=7-1A"
     },
     "3": {
@@ -93,44 +93,14 @@ window.iesaBracketCache = {
       "score": "14-9",
       "sourceUrl": "https://www.iesa.org/activities/gbk/qualifiers_Sectional.asp?Year=2026&Class=7-1A"
     },
-    "11": {
-      "winner": "Potomac (Co-op)",
-      "loser": "Oakland Lake Crest (Co-op)",
-      "score": "18-13",
+    "2": {
+      "winner": "Milford",
+      "loser": "Cissna Park (Co-op)",
+      "score": "16-11",
       "sourceUrl": "https://www.iesa.org/activities/gbk/qualifiers_Sectional.asp?Year=2026&Class=7-1A"
     }
   },
   "sectionalPairingRecords": {
-    "15": {
-      "team": "Sigel St. Michael's",
-      "record": "16-3",
-      "sourceUrl": "https://www.iesa.org/activities/gbk/qualifiers_Sectional.asp?Year=2026&Class=7-1A"
-    },
-    "7": {
-      "team": "Flanagan (Co-op)",
-      "record": "16-3",
-      "sourceUrl": "https://www.iesa.org/activities/gbk/qualifiers_Sectional.asp?Year=2026&Class=7-1A"
-    },
-    "2": {
-      "team": "Milford",
-      "record": "10-7",
-      "sourceUrl": "https://www.iesa.org/activities/gbk/qualifiers_Sectional.asp?Year=2026&Class=7-1A"
-    },
-    "8": {
-      "team": "Bloomington Trinity Lutheran",
-      "record": "11-2",
-      "sourceUrl": "https://www.iesa.org/activities/gbk/qualifiers_Sectional.asp?Year=2026&Class=7-1A"
-    },
-    "5": {
-      "team": "Utica Waltham",
-      "record": "13-7",
-      "sourceUrl": "https://www.iesa.org/activities/gbk/qualifiers_Sectional.asp?Year=2026&Class=7-1A"
-    },
-    "1": {
-      "team": "Lockport Taft",
-      "record": "16-7",
-      "sourceUrl": "https://www.iesa.org/activities/gbk/qualifiers_Sectional.asp?Year=2026&Class=7-1A"
-    },
     "10": {
       "team": "Bartonville Oak Grove",
       "record": "15-5",
@@ -141,9 +111,19 @@ window.iesaBracketCache = {
       "record": "17-2",
       "sourceUrl": "https://www.iesa.org/activities/gbk/qualifiers_Sectional.asp?Year=2026&Class=7-1A"
     },
-    "16": {
-      "team": "Pana Sacred Heart",
-      "record": "16-2",
+    "7": {
+      "team": "Flanagan (Co-op)",
+      "record": "16-3",
+      "sourceUrl": "https://www.iesa.org/activities/gbk/qualifiers_Sectional.asp?Year=2026&Class=7-1A"
+    },
+    "12": {
+      "team": "Rantoul St. Malachy",
+      "record": "17-3",
+      "sourceUrl": "https://www.iesa.org/activities/gbk/qualifiers_Sectional.asp?Year=2026&Class=7-1A"
+    },
+    "1": {
+      "team": "Lockport Taft",
+      "record": "16-7",
       "sourceUrl": "https://www.iesa.org/activities/gbk/qualifiers_Sectional.asp?Year=2026&Class=7-1A"
     },
     "9": {
@@ -156,6 +136,16 @@ window.iesaBracketCache = {
       "record": "10-8",
       "sourceUrl": "https://www.iesa.org/activities/gbk/qualifiers_Sectional.asp?Year=2026&Class=7-1A"
     },
+    "15": {
+      "team": "Sigel St. Michael's",
+      "record": "16-3",
+      "sourceUrl": "https://www.iesa.org/activities/gbk/qualifiers_Sectional.asp?Year=2026&Class=7-1A"
+    },
+    "16": {
+      "team": "Pana Sacred Heart",
+      "record": "16-2",
+      "sourceUrl": "https://www.iesa.org/activities/gbk/qualifiers_Sectional.asp?Year=2026&Class=7-1A"
+    },
     "6": {
       "team": "Woodhull AlWood",
       "record": "14-3",
@@ -166,9 +156,19 @@ window.iesaBracketCache = {
       "record": "13-6",
       "sourceUrl": "https://www.iesa.org/activities/gbk/qualifiers_Sectional.asp?Year=2026&Class=7-1A"
     },
-    "12": {
-      "team": "Rantoul St. Malachy",
-      "record": "17-3",
+    "8": {
+      "team": "Bloomington Trinity Lutheran",
+      "record": "11-2",
+      "sourceUrl": "https://www.iesa.org/activities/gbk/qualifiers_Sectional.asp?Year=2026&Class=7-1A"
+    },
+    "5": {
+      "team": "Utica Waltham",
+      "record": "13-7",
+      "sourceUrl": "https://www.iesa.org/activities/gbk/qualifiers_Sectional.asp?Year=2026&Class=7-1A"
+    },
+    "11": {
+      "team": "Potomac (Co-op)",
+      "record": "19-2",
       "sourceUrl": "https://www.iesa.org/activities/gbk/qualifiers_Sectional.asp?Year=2026&Class=7-1A"
     },
     "3": {
@@ -176,9 +176,9 @@ window.iesaBracketCache = {
       "record": "14-4",
       "sourceUrl": "https://www.iesa.org/activities/gbk/qualifiers_Sectional.asp?Year=2026&Class=7-1A"
     },
-    "11": {
-      "team": "Potomac (Co-op)",
-      "record": "19-2",
+    "2": {
+      "team": "Milford",
+      "record": "10-7",
       "sourceUrl": "https://www.iesa.org/activities/gbk/qualifiers_Sectional.asp?Year=2026&Class=7-1A"
     }
   },
@@ -189,22 +189,10 @@ window.iesaBracketCache = {
       "score": "37-2",
       "sourceUrl": "https://www.iesa.org/activities/gbk/qualifiers_State.asp?Year=2026&Class=7-1A"
     },
-    "6": {
-      "winner": "Rantoul St. Malachy",
-      "loser": "Potomac (Co-op)",
-      "score": "30-19",
-      "sourceUrl": "https://www.iesa.org/activities/gbk/qualifiers_State.asp?Year=2026&Class=7-1A"
-    },
     "7": {
       "winner": "Carrollton St. John",
       "loser": "Kinderhook Western",
       "score": "35-9",
-      "sourceUrl": "https://www.iesa.org/activities/gbk/qualifiers_State.asp?Year=2026&Class=7-1A"
-    },
-    "8": {
-      "winner": "Sigel St. Michael's",
-      "loser": "Pana Sacred Heart",
-      "score": "23-12",
       "sourceUrl": "https://www.iesa.org/activities/gbk/qualifiers_State.asp?Year=2026&Class=7-1A"
     },
     "3": {
@@ -213,16 +201,16 @@ window.iesaBracketCache = {
       "score": "25-19",
       "sourceUrl": "https://www.iesa.org/activities/gbk/qualifiers_State.asp?Year=2026&Class=7-1A"
     },
+    "8": {
+      "winner": "Sigel St. Michael's",
+      "loser": "Pana Sacred Heart",
+      "score": "23-12",
+      "sourceUrl": "https://www.iesa.org/activities/gbk/qualifiers_State.asp?Year=2026&Class=7-1A"
+    },
     "4": {
       "winner": "Bloomington Trinity Lutheran",
       "loser": "Flanagan (Co-op)",
       "score": "46-30",
-      "sourceUrl": "https://www.iesa.org/activities/gbk/qualifiers_State.asp?Year=2026&Class=7-1A"
-    },
-    "5": {
-      "winner": "Washington St. Patrick",
-      "loser": "Bartonville Oak Grove",
-      "score": "38-22",
       "sourceUrl": "https://www.iesa.org/activities/gbk/qualifiers_State.asp?Year=2026&Class=7-1A"
     },
     "1": {
@@ -230,13 +218,21 @@ window.iesaBracketCache = {
       "loser": "Milford",
       "score": "24-19",
       "sourceUrl": "https://www.iesa.org/activities/gbk/qualifiers_State.asp?Year=2026&Class=7-1A"
+    },
+    "6": {
+      "winner": "Rantoul St. Malachy",
+      "loser": "Potomac (Co-op)",
+      "score": "30-19",
+      "sourceUrl": "https://www.iesa.org/activities/gbk/qualifiers_State.asp?Year=2026&Class=7-1A"
+    },
+    "5": {
+      "winner": "Washington St. Patrick",
+      "loser": "Bartonville Oak Grove",
+      "score": "38-22",
+      "sourceUrl": "https://www.iesa.org/activities/gbk/qualifiers_State.asp?Year=2026&Class=7-1A"
     }
   },
   "quarterfinalMatchups": {
-    "4": [
-      1,
-      5
-    ],
     "1": [
       2,
       3
@@ -244,6 +240,10 @@ window.iesaBracketCache = {
     "3": [
       4,
       6
+    ],
+    "4": [
+      1,
+      5
     ],
     "2": [
       7,
@@ -277,6 +277,19 @@ window.iesaBracketCache = {
       "loser": null,
       "sourceUrl": "https://www.iesa.org/activities/gbk/scoreboards/index.asp?Year=2026&Class=7-1A"
     },
+    "3": {
+      "teams": [
+        "Bloomington Trinity Lutheran",
+        "Rantoul St. Malachy"
+      ],
+      "scores": [
+        51,
+        30
+      ],
+      "winner": "Bloomington Trinity Lutheran",
+      "loser": "Rantoul St. Malachy",
+      "sourceUrl": "https://www.iesa.org/activities/gbk/scoreboards/index.asp?Year=2026&Class=7-1A"
+    },
     "8": {
       "teams": [
         "Sigel St. Michael's",
@@ -288,6 +301,32 @@ window.iesaBracketCache = {
       ],
       "winner": null,
       "loser": null,
+      "sourceUrl": "https://www.iesa.org/activities/gbk/scoreboards/index.asp?Year=2026&Class=7-1A"
+    },
+    "1": {
+      "teams": [
+        "Marseilles Milton Pope (Co-op)",
+        "Woodhull AlWood"
+      ],
+      "scores": [
+        29,
+        17
+      ],
+      "winner": "Marseilles Milton Pope (Co-op)",
+      "loser": "Woodhull AlWood",
+      "sourceUrl": "https://www.iesa.org/activities/gbk/scoreboards/index.asp?Year=2026&Class=7-1A"
+    },
+    "5": {
+      "teams": [
+        "Marseilles Milton Pope (Co-op)",
+        "Sigel St. Michael's"
+      ],
+      "scores": [
+        11,
+        23
+      ],
+      "winner": "Sigel St. Michael's",
+      "loser": "Marseilles Milton Pope (Co-op)",
       "sourceUrl": "https://www.iesa.org/activities/gbk/scoreboards/index.asp?Year=2026&Class=7-1A"
     },
     "6": {
@@ -314,45 +353,6 @@ window.iesaBracketCache = {
       ],
       "winner": "Washington St. Patrick",
       "loser": "Lockport Taft",
-      "sourceUrl": "https://www.iesa.org/activities/gbk/scoreboards/index.asp?Year=2026&Class=7-1A"
-    },
-    "5": {
-      "teams": [
-        "Marseilles Milton Pope (Co-op)",
-        "Sigel St. Michael's"
-      ],
-      "scores": [
-        11,
-        23
-      ],
-      "winner": "Sigel St. Michael's",
-      "loser": "Marseilles Milton Pope (Co-op)",
-      "sourceUrl": "https://www.iesa.org/activities/gbk/scoreboards/index.asp?Year=2026&Class=7-1A"
-    },
-    "1": {
-      "teams": [
-        "Marseilles Milton Pope (Co-op)",
-        "Woodhull AlWood"
-      ],
-      "scores": [
-        29,
-        17
-      ],
-      "winner": "Marseilles Milton Pope (Co-op)",
-      "loser": "Woodhull AlWood",
-      "sourceUrl": "https://www.iesa.org/activities/gbk/scoreboards/index.asp?Year=2026&Class=7-1A"
-    },
-    "3": {
-      "teams": [
-        "Bloomington Trinity Lutheran",
-        "Rantoul St. Malachy"
-      ],
-      "scores": [
-        51,
-        30
-      ],
-      "winner": "Bloomington Trinity Lutheran",
-      "loser": "Rantoul St. Malachy",
       "sourceUrl": "https://www.iesa.org/activities/gbk/scoreboards/index.asp?Year=2026&Class=7-1A"
     }
   }
