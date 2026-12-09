@@ -496,6 +496,10 @@
         stateBoxScoresLink.rel = "noopener noreferrer";
         b.appendChild(stateBoxScoresLink);
 
+        var mobileBoxScoresLink = stateBoxScoresLink.cloneNode(true);
+        mobileBoxScoresLink.classList.add("state-box-scores-mobile");
+        document.body.appendChild(mobileBoxScoresLink);
+
         function positionStateBoxScoresLink() {
             var regionalBottom = 0;
             Array.prototype.forEach.call(b.querySelectorAll(".regional"), function(regionalCard) {
