@@ -209,6 +209,10 @@ bracket. It uses the Clipboard API, falling back to a hidden text area; the
 icon turns into a check mark and a small "Link copied" bubble appears below it
 for a couple of seconds. It never opens a window, share sheet or prompt.
 
+**State box scores.** When a state scoreboard is available, its link appears
+below third place, aligned with the bottom of the regional brackets when space
+allows.
+
 **Stale pages.** Each page carries `<meta name="iesa-site-version">` and loads
 its data scripts with `?v=<version>`. `my-team.js` compares the meta tag with
 `site-version.json` (fetched without the cache) and, when the page is older,

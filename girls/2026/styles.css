@@ -13,8 +13,6 @@
 .state-box-scores-label{display:block;line-height:1.15;text-align:center}
 .dark-theme .state-box-scores{border-color:#536078;background:#202b3e;color:#adbaff}
 @media(max-width:680px){.state-box-scores{padding:7px 9px;font-size:10px}.state-box-scores-logo{width:48px;height:24px}}
-.state-box-scores-mobile{display:none}
-@media(max-width:680px){.state-box-scores-mobile{position:fixed;z-index:5;display:flex;left:8px;bottom:max(8px,env(safe-area-inset-bottom));box-shadow:0 2px 6px #101d4d33}}
 .regional-name{flex:none;white-space:nowrap}
 .regional-location{flex:1;min-width:0;font-size:9px;line-height:1.15;font-weight:normal;text-align:right}
 .match .meta,.match .entry.time{white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
