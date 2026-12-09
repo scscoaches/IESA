@@ -3,3 +3,17 @@ bin/
 obj/
 girls/2026/iesa-pause.json
 boys/2026/iesa-pause.json
+girls/player-stats-source-cache/
+boys/player-stats-source-cache/
+girls/player-stats-progress-*.json
+boys/player-stats-progress-*.json
+girls/player-stats-ingestion.lock
+boys/player-stats-ingestion.lock
+girls/player-stats-ingestion-status.json
+boys/player-stats-ingestion-status.json
+girls/player-stats-ingestion.log
+boys/player-stats-ingestion.log
+girls/player-stats-*.pending
+boys/player-stats-*.pending
+girls/player-stats-*.previous
+boys/player-stats-*.previous

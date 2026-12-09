@@ -214,6 +214,19 @@ below third place, aligned with the bottom of the regional brackets when space
 allows. State game cards show the tournament venue before the game date and
 time when available.
 
+**Player stats pilot.** All-time stats has a Players section for available state
+finals data, with grade and tournament-class filters. Matching names from the
+same school are combined only within a four-year window; ambiguous overlaps stay
+separate. Filters apply to each tournament before totals are combined. It totals contest
+figures rather than adding the cumulative tournament columns and links best-game
+figures to IESA. Player totals use the published individual figures even when
+they exceed the team score; any unassigned points are omitted. Discrepancies
+remain in the source data for review, but are not shown in the player table.
+Players without recorded scoring or free-throw attempts are hidden. Run
+`.\Build-IesaPlayerStats.ps1 -Year 2024` (or `-Year 2025`) to rebuild from
+that year's 64 published box-score links; the player's class is the class of
+that particular tournament.
+
 **Stale pages.** Each page carries `<meta name="iesa-site-version">` and loads
 its data scripts with `?v=<version>`. `my-team.js` compares the meta tag with
 `site-version.json` (fetched without the cache) and, when the page is older,

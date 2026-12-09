@@ -178,10 +178,42 @@
     box-shadow: 0 -1px 0 #ffe08a, 0 1px 0 #ffe08a;
 }
 
+#all-time-dialog .all-time-controls[hidden],
+#all-time-dialog .all-time-scroll[hidden],
+#all-time-dialog .player-stats[hidden] { display: none; }
+
+#all-time-dialog .all-time-sections { margin: 10px 0 8px; align-items: center; gap: 4px; flex-wrap: wrap; }
+.all-time-records-link { margin-left: auto; font-size: 12px; white-space: nowrap; }
+#all-time-dialog > .player-stats {
+    display: flex;
+    flex: 1 1 auto;
+    flex-direction: column;
+    min-height: 0;
+}
+.player-stats-controls { display: flex; flex-wrap: wrap; gap: 6px 12px; margin-bottom: 8px; }
+#all-time-dialog .player-stats-controls input { flex: 1 1 150px; width: auto; min-width: 0; margin: 0; padding: 5px 8px; font-size: 13px; }
+#all-time-dialog .player-filter { margin: 0; gap: 4px; align-items: center; }
+#all-time-dialog .player-filter button { padding: 4px 7px; }
+.player-stats-scroll { flex: 1 1 auto; min-height: 0; overflow: auto; overscroll-behavior: contain; }
+#player-stats-table { width: 100%; border-collapse: separate; border-spacing: 0; font-size: 12px; }
+#player-stats-table th, #player-stats-table td { padding: 6px 7px; border: 0 solid #d8dce5; border-width: 0 1px 1px 0; text-align: right; white-space: nowrap; }
+#player-stats-table th:first-child, #player-stats-table td:first-child { border-left-width: 1px; }
+#player-stats-table th { position: sticky; top: 0; z-index: 1; border-top-width: 1px; background: #f2f4f8; color: #182035; }
+#player-stats-table th button { padding: 0; border: 0; background: transparent; color: inherit; font: inherit; font-weight: bold; cursor: pointer; }
+#player-stats-table th[aria-sort="descending"] button::after { content: " \25BC"; font-size: 9px; }
+#player-stats-table th[aria-sort="ascending"] button::after { content: " \25B2"; font-size: 9px; }
+#player-stats-table th:nth-child(2), #player-stats-table td:nth-child(2),
+#player-stats-table th:nth-child(3), #player-stats-table td:nth-child(3) { text-align: left; }
+.dark-theme #player-stats-table th, .dark-theme #player-stats-table td { border-color: #536078; }
+.dark-theme #player-stats-table th { background: #31415a; color: #f0f3fa; }
 @media (max-width: 680px) {
     #all-time-dialog {
         padding: 10px;
     }
+
+    #all-time-dialog .player-stats-controls input { flex-basis: 100%; }
+    #player-stats-table { font-size: 10px; }
+    #player-stats-table th, #player-stats-table td { padding: 5px 3px; }
 
     #all-time-table {
         font-size: 10px;
