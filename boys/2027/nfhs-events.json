@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-08 23:13",
+  "updatedAt": "2026-12-09 08:27",
   "schools": {
     "abingdon-high-school-abingdon-il": [
       {
@@ -1771,12 +1771,6 @@
     "knoxville-high-school-knoxville-il": [],
     "leroy-high-school-leroy-il": [
       {
-        "key": "gamef0e7df604",
-        "url": "https://www.nfhsnetwork.com/events/leroy-high-school-leroy-il/gamef0e7df604",
-        "label": "Roanoke-Benson vs. LeRoy",
-        "start": "2026-11-05T23:20:00.000Z"
-      },
-      {
         "key": "gam3fe8e9b56a",
         "url": "https://www.nfhsnetwork.com/events/cornerstone-christian-academy-bloomington-il/gam3fe8e9b56a",
         "label": "LeRoy vs. Cornerstone",
@@ -1875,12 +1869,6 @@
         "url": "https://www.nfhsnetwork.com/events/calvary-christian-academy-normal-il/gambaa29be7bb",
         "label": "Lexington vs. Calvary",
         "start": "2026-11-19T23:58:00.000Z"
-      },
-      {
-        "key": "gam10ba94fad2",
-        "url": "https://www.nfhsnetwork.com/events/lexington-high-school-lexington-il/gam10ba94fad2",
-        "label": "Roanoke-Benson vs. Lexington",
-        "start": "2026-12-08T23:00:00.000Z"
       },
       {
         "key": "game13cc8d3cf",
@@ -2104,12 +2092,6 @@
       }
     ],
     "midwest-central-middle-school-green-valley-il": [
-      {
-        "key": "gamc65f560251",
-        "url": "https://www.nfhsnetwork.com/events/midwest-central-middle-school-green-valley-il/gamc65f560251",
-        "label": "MCMS",
-        "start": "2026-11-07T14:30:00.000Z"
-      },
       {
         "key": "gama21e064116",
         "url": "https://www.nfhsnetwork.com/events/midwest-central-middle-school-green-valley-il/gama21e064116",
@@ -3076,12 +3058,6 @@
     ],
     "ridgeview-high-school-colfax-il": [
       {
-        "key": "gambce27a9e8b",
-        "url": "https://www.nfhsnetwork.com/events/ridgeview-high-school-colfax-il/gambce27a9e8b",
-        "label": "Ridgeview",
-        "start": "2026-11-07T16:10:00.000Z"
-      },
-      {
         "key": "gamf14dc5208c",
         "url": "https://www.nfhsnetwork.com/events/ridgeview-high-school-colfax-il/gamf14dc5208c",
         "label": "Ridgeview",
@@ -3166,12 +3142,6 @@
         "url": "https://www.nfhsnetwork.com/events/leroy-high-school-leroy-il/gamef0e7df604",
         "label": "Roanoke-Benson vs. LeRoy",
         "start": "2026-11-05T23:20:00.000Z"
-      },
-      {
-        "key": "gam10ba94fad2",
-        "url": "https://www.nfhsnetwork.com/events/lexington-high-school-lexington-il/gam10ba94fad2",
-        "label": "Roanoke-Benson vs. Lexington",
-        "start": "2026-12-08T23:00:00.000Z"
       }
     ],
     "rochester-high-school-rochester-il": [
@@ -4110,18 +4080,6 @@
       }
     ],
     "williamsville-high-school-williamsville-il": [
-      {
-        "key": "gamdc8cce4bb5",
-        "url": "https://www.nfhsnetwork.com/events/williamsville-high-school-williamsville-il/gamdc8cce4bb5",
-        "label": "8th Grade Boys Basketball — Glenwood Middle School vs. Williamsville Junior High School",
-        "start": "2026-11-06T01:15:00.000Z"
-      },
-      {
-        "key": "gam037bfd10af",
-        "url": "https://www.nfhsnetwork.com/events/williamsville-high-school-williamsville-il/gam037bfd10af",
-        "label": "7th Grade Boys Basketball — Morton Junior High vs. Williamsville Junior High",
-        "start": "2026-11-16T23:45:00.000Z"
-      },
       {
         "key": "gamd647bdc1c9",
         "url": "https://www.nfhsnetwork.com/events/williamsville-high-school-williamsville-il/gamd647bdc1c9",
