@@ -262,7 +262,8 @@
                                        ],
                             "winner":  "Mt. Sterling Brown County",
                             "loser":  "Dwight",
-                            "sourceUrl":  "https://www.iesa.org/activities/bbk/scoreboards/index.asp?Year=2019\u0026Class=8-2A"
+                            "sourceUrl":  "https://www.iesa.org/activities/bbk/scoreboards/index.asp?Year=2019\u0026Class=8-2A",
+                            "boxScoreUrl":  "https://www.iesa.org/activities/bbk/scoreboards/contestDetails.asp?StateContestID=21085\u0026StateID=2678\u0026Year=2019\u0026Class=8-2A\u0026Position=2"
                         },
                   "3":  {
                             "teams":  [
@@ -275,7 +276,8 @@
                                        ],
                             "winner":  "Springfield Christ the King",
                             "loser":  "Peoria Christian",
-                            "sourceUrl":  "https://www.iesa.org/activities/bbk/scoreboards/index.asp?Year=2019\u0026Class=8-2A"
+                            "sourceUrl":  "https://www.iesa.org/activities/bbk/scoreboards/index.asp?Year=2019\u0026Class=8-2A",
+                            "boxScoreUrl":  "https://www.iesa.org/activities/bbk/scoreboards/contestDetails.asp?StateContestID=21081\u0026StateID=2678\u0026Year=2019\u0026Class=8-2A\u0026Position=6"
                         },
                   "2":  {
                             "teams":  [
@@ -288,7 +290,8 @@
                                        ],
                             "winner":  "Decatur Robertson",
                             "loser":  "Casey-Westfield",
-                            "sourceUrl":  "https://www.iesa.org/activities/bbk/scoreboards/index.asp?Year=2019\u0026Class=8-2A"
+                            "sourceUrl":  "https://www.iesa.org/activities/bbk/scoreboards/index.asp?Year=2019\u0026Class=8-2A",
+                            "boxScoreUrl":  "https://www.iesa.org/activities/bbk/scoreboards/contestDetails.asp?StateContestID=21080\u0026StateID=2678\u0026Year=2019\u0026Class=8-2A\u0026Position=7"
                         },
                   "1":  {
                             "teams":  [
@@ -301,7 +304,8 @@
                                        ],
                             "winner":  "Mt. Sterling Brown County",
                             "loser":  "Elmwood",
-                            "sourceUrl":  "https://www.iesa.org/activities/bbk/scoreboards/index.asp?Year=2019\u0026Class=8-2A"
+                            "sourceUrl":  "https://www.iesa.org/activities/bbk/scoreboards/index.asp?Year=2019\u0026Class=8-2A",
+                            "boxScoreUrl":  "https://www.iesa.org/activities/bbk/scoreboards/contestDetails.asp?StateContestID=21079\u0026StateID=2678\u0026Year=2019\u0026Class=8-2A\u0026Position=8"
                         },
                   "4":  {
                             "teams":  [
@@ -314,7 +318,8 @@
                                        ],
                             "winner":  "Dwight",
                             "loser":  "Champaign St. Matthew",
-                            "sourceUrl":  "https://www.iesa.org/activities/bbk/scoreboards/index.asp?Year=2019\u0026Class=8-2A"
+                            "sourceUrl":  "https://www.iesa.org/activities/bbk/scoreboards/index.asp?Year=2019\u0026Class=8-2A",
+                            "boxScoreUrl":  "https://www.iesa.org/activities/bbk/scoreboards/contestDetails.asp?StateContestID=21082\u0026StateID=2678\u0026Year=2019\u0026Class=8-2A\u0026Position=5"
                         },
                   "6":  {
                             "teams":  [
@@ -327,7 +332,8 @@
                                        ],
                             "winner":  "Springfield Christ the King",
                             "loser":  "Dwight",
-                            "sourceUrl":  "https://www.iesa.org/activities/bbk/scoreboards/index.asp?Year=2019\u0026Class=8-2A"
+                            "sourceUrl":  "https://www.iesa.org/activities/bbk/scoreboards/index.asp?Year=2019\u0026Class=8-2A",
+                            "boxScoreUrl":  "https://www.iesa.org/activities/bbk/scoreboards/contestDetails.asp?StateContestID=21084\u0026StateID=2678\u0026Year=2019\u0026Class=8-2A\u0026Position=3"
                         },
                   "5":  {
                             "teams":  [
@@ -340,7 +346,8 @@
                                        ],
                             "winner":  "Decatur Robertson",
                             "loser":  "Mt. Sterling Brown County",
-                            "sourceUrl":  "https://www.iesa.org/activities/bbk/scoreboards/index.asp?Year=2019\u0026Class=8-2A"
+                            "sourceUrl":  "https://www.iesa.org/activities/bbk/scoreboards/index.asp?Year=2019\u0026Class=8-2A",
+                            "boxScoreUrl":  "https://www.iesa.org/activities/bbk/scoreboards/contestDetails.asp?StateContestID=21083\u0026StateID=2678\u0026Year=2019\u0026Class=8-2A\u0026Position=4"
                         },
                   "8":  {
                             "teams":  [
@@ -353,7 +360,8 @@
                                        ],
                             "winner":  "Decatur Robertson",
                             "loser":  "Springfield Christ the King",
-                            "sourceUrl":  "https://www.iesa.org/activities/bbk/scoreboards/index.asp?Year=2019\u0026Class=8-2A"
+                            "sourceUrl":  "https://www.iesa.org/activities/bbk/scoreboards/index.asp?Year=2019\u0026Class=8-2A",
+                            "boxScoreUrl":  "https://www.iesa.org/activities/bbk/scoreboards/contestDetails.asp?StateContestID=21086\u0026StateID=2678\u0026Year=2019\u0026Class=8-2A\u0026Position=1"
                         }
               }
 };

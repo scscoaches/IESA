@@ -262,7 +262,8 @@
                                        ],
                             "winner":  "Glasford Illini Bluffs",
                             "loser":  "Lockport Kelvin Grove",
-                            "sourceUrl":  "https://www.iesa.org/activities/gbk/scoreboards/index.asp?Year=2006\u0026Class=7-3A"
+                            "sourceUrl":  "https://www.iesa.org/activities/gbk/scoreboards/index.asp?Year=2006\u0026Class=7-3A",
+                            "boxScoreUrl":  "https://www.iesa.org/activities/gbk/scoreboards/contestDetails.asp?StateContestID=17146\u0026StateID=1787\u0026Year=2006\u0026Class=7-3A\u0026Position=2"
                         },
                   "3":  {
                             "teams":  [
@@ -275,7 +276,8 @@
                                        ],
                             "winner":  "Lockport Kelvin Grove",
                             "loser":  "Litchfield",
-                            "sourceUrl":  "https://www.iesa.org/activities/gbk/scoreboards/index.asp?Year=2006\u0026Class=7-3A"
+                            "sourceUrl":  "https://www.iesa.org/activities/gbk/scoreboards/index.asp?Year=2006\u0026Class=7-3A",
+                            "boxScoreUrl":  "https://www.iesa.org/activities/gbk/scoreboards/contestDetails.asp?StateContestID=17142\u0026StateID=1787\u0026Year=2006\u0026Class=7-3A\u0026Position=6"
                         },
                   "2":  {
                             "teams":  [
@@ -288,7 +290,8 @@
                                        ],
                             "winner":  "Williamsville",
                             "loser":  "St. Joseph",
-                            "sourceUrl":  "https://www.iesa.org/activities/gbk/scoreboards/index.asp?Year=2006\u0026Class=7-3A"
+                            "sourceUrl":  "https://www.iesa.org/activities/gbk/scoreboards/index.asp?Year=2006\u0026Class=7-3A",
+                            "boxScoreUrl":  "https://www.iesa.org/activities/gbk/scoreboards/contestDetails.asp?StateContestID=17141\u0026StateID=1787\u0026Year=2006\u0026Class=7-3A\u0026Position=7"
                         },
                   "1":  {
                             "teams":  [
@@ -301,7 +304,8 @@
                                        ],
                             "winner":  "Glasford Illini Bluffs",
                             "loser":  "Downs Tri-Valley",
-                            "sourceUrl":  "https://www.iesa.org/activities/gbk/scoreboards/index.asp?Year=2006\u0026Class=7-3A"
+                            "sourceUrl":  "https://www.iesa.org/activities/gbk/scoreboards/index.asp?Year=2006\u0026Class=7-3A",
+                            "boxScoreUrl":  "https://www.iesa.org/activities/gbk/scoreboards/contestDetails.asp?StateContestID=17140\u0026StateID=1787\u0026Year=2006\u0026Class=7-3A\u0026Position=8"
                         },
                   "4":  {
                             "teams":  [
@@ -314,7 +318,8 @@
                                        ],
                             "winner":  "Paris Mayo",
                             "loser":  "Wenona Fieldcrest",
-                            "sourceUrl":  "https://www.iesa.org/activities/gbk/scoreboards/index.asp?Year=2006\u0026Class=7-3A"
+                            "sourceUrl":  "https://www.iesa.org/activities/gbk/scoreboards/index.asp?Year=2006\u0026Class=7-3A",
+                            "boxScoreUrl":  "https://www.iesa.org/activities/gbk/scoreboards/contestDetails.asp?StateContestID=17143\u0026StateID=1787\u0026Year=2006\u0026Class=7-3A\u0026Position=5"
                         },
                   "6":  {
                             "teams":  [
@@ -327,7 +332,8 @@
                                        ],
                             "winner":  "Paris Mayo",
                             "loser":  "Lockport Kelvin Grove",
-                            "sourceUrl":  "https://www.iesa.org/activities/gbk/scoreboards/index.asp?Year=2006\u0026Class=7-3A"
+                            "sourceUrl":  "https://www.iesa.org/activities/gbk/scoreboards/index.asp?Year=2006\u0026Class=7-3A",
+                            "boxScoreUrl":  "https://www.iesa.org/activities/gbk/scoreboards/contestDetails.asp?StateContestID=17145\u0026StateID=1787\u0026Year=2006\u0026Class=7-3A\u0026Position=3"
                         },
                   "5":  {
                             "teams":  [
@@ -340,7 +346,8 @@
                                        ],
                             "winner":  "Williamsville",
                             "loser":  "Glasford Illini Bluffs",
-                            "sourceUrl":  "https://www.iesa.org/activities/gbk/scoreboards/index.asp?Year=2006\u0026Class=7-3A"
+                            "sourceUrl":  "https://www.iesa.org/activities/gbk/scoreboards/index.asp?Year=2006\u0026Class=7-3A",
+                            "boxScoreUrl":  "https://www.iesa.org/activities/gbk/scoreboards/contestDetails.asp?StateContestID=17144\u0026StateID=1787\u0026Year=2006\u0026Class=7-3A\u0026Position=4"
                         },
                   "8":  {
                             "teams":  [
@@ -353,7 +360,8 @@
                                        ],
                             "winner":  "Paris Mayo",
                             "loser":  "Williamsville",
-                            "sourceUrl":  "https://www.iesa.org/activities/gbk/scoreboards/index.asp?Year=2006\u0026Class=7-3A"
+                            "sourceUrl":  "https://www.iesa.org/activities/gbk/scoreboards/index.asp?Year=2006\u0026Class=7-3A",
+                            "boxScoreUrl":  "https://www.iesa.org/activities/gbk/scoreboards/contestDetails.asp?StateContestID=17147\u0026StateID=1787\u0026Year=2006\u0026Class=7-3A\u0026Position=1"
                         }
               }
 }

@@ -262,7 +262,8 @@
                                        ],
                             "winner":  "Dieterich",
                             "loser":  "Decatur Hope",
-                            "sourceUrl":  "https://www.iesa.org/activities/bbk/scoreboards/index.asp?Year=2011\u0026Class=7-1A"
+                            "sourceUrl":  "https://www.iesa.org/activities/bbk/scoreboards/index.asp?Year=2011\u0026Class=7-1A",
+                            "boxScoreUrl":  "https://www.iesa.org/activities/bbk/scoreboards/contestDetails.asp?StateContestID=18266\u0026StateID=2011\u0026Year=2011\u0026Class=7-1A\u0026Position=2"
                         },
                   "3":  {
                             "teams":  [
@@ -275,7 +276,8 @@
                                        ],
                             "winner":  "Flanagan",
                             "loser":  "Griggsville-Perry",
-                            "sourceUrl":  "https://www.iesa.org/activities/bbk/scoreboards/index.asp?Year=2011\u0026Class=7-1A"
+                            "sourceUrl":  "https://www.iesa.org/activities/bbk/scoreboards/index.asp?Year=2011\u0026Class=7-1A",
+                            "boxScoreUrl":  "https://www.iesa.org/activities/bbk/scoreboards/contestDetails.asp?StateContestID=18262\u0026StateID=2011\u0026Year=2011\u0026Class=7-1A\u0026Position=6"
                         },
                   "2":  {
                             "teams":  [
@@ -288,7 +290,8 @@
                                        ],
                             "winner":  "Decatur Hope",
                             "loser":  "Monmouth ICS",
-                            "sourceUrl":  "https://www.iesa.org/activities/bbk/scoreboards/index.asp?Year=2011\u0026Class=7-1A"
+                            "sourceUrl":  "https://www.iesa.org/activities/bbk/scoreboards/index.asp?Year=2011\u0026Class=7-1A",
+                            "boxScoreUrl":  "https://www.iesa.org/activities/bbk/scoreboards/contestDetails.asp?StateContestID=18261\u0026StateID=2011\u0026Year=2011\u0026Class=7-1A\u0026Position=7"
                         },
                   "1":  {
                             "teams":  [
@@ -301,7 +304,8 @@
                                        ],
                             "winner":  "Ottawa Marquette",
                             "loser":  "East St. Louis Jackson",
-                            "sourceUrl":  "https://www.iesa.org/activities/bbk/scoreboards/index.asp?Year=2011\u0026Class=7-1A"
+                            "sourceUrl":  "https://www.iesa.org/activities/bbk/scoreboards/index.asp?Year=2011\u0026Class=7-1A",
+                            "boxScoreUrl":  "https://www.iesa.org/activities/bbk/scoreboards/contestDetails.asp?StateContestID=18260\u0026StateID=2011\u0026Year=2011\u0026Class=7-1A\u0026Position=8"
                         },
                   "4":  {
                             "teams":  [
@@ -314,7 +318,8 @@
                                        ],
                             "winner":  "Dieterich",
                             "loser":  "Bourbonnais Maternity BVM",
-                            "sourceUrl":  "https://www.iesa.org/activities/bbk/scoreboards/index.asp?Year=2011\u0026Class=7-1A"
+                            "sourceUrl":  "https://www.iesa.org/activities/bbk/scoreboards/index.asp?Year=2011\u0026Class=7-1A",
+                            "boxScoreUrl":  "https://www.iesa.org/activities/bbk/scoreboards/contestDetails.asp?StateContestID=18263\u0026StateID=2011\u0026Year=2011\u0026Class=7-1A\u0026Position=5"
                         },
                   "6":  {
                             "teams":  [
@@ -327,7 +332,8 @@
                                        ],
                             "winner":  "Flanagan",
                             "loser":  "Dieterich",
-                            "sourceUrl":  "https://www.iesa.org/activities/bbk/scoreboards/index.asp?Year=2011\u0026Class=7-1A"
+                            "sourceUrl":  "https://www.iesa.org/activities/bbk/scoreboards/index.asp?Year=2011\u0026Class=7-1A",
+                            "boxScoreUrl":  "https://www.iesa.org/activities/bbk/scoreboards/contestDetails.asp?StateContestID=18265\u0026StateID=2011\u0026Year=2011\u0026Class=7-1A\u0026Position=3"
                         },
                   "5":  {
                             "teams":  [
@@ -340,7 +346,8 @@
                                        ],
                             "winner":  "Ottawa Marquette",
                             "loser":  "Decatur Hope",
-                            "sourceUrl":  "https://www.iesa.org/activities/bbk/scoreboards/index.asp?Year=2011\u0026Class=7-1A"
+                            "sourceUrl":  "https://www.iesa.org/activities/bbk/scoreboards/index.asp?Year=2011\u0026Class=7-1A",
+                            "boxScoreUrl":  "https://www.iesa.org/activities/bbk/scoreboards/contestDetails.asp?StateContestID=18264\u0026StateID=2011\u0026Year=2011\u0026Class=7-1A\u0026Position=4"
                         },
                   "8":  {
                             "teams":  [
@@ -353,7 +360,8 @@
                                        ],
                             "winner":  "Ottawa Marquette",
                             "loser":  "Flanagan",
-                            "sourceUrl":  "https://www.iesa.org/activities/bbk/scoreboards/index.asp?Year=2011\u0026Class=7-1A"
+                            "sourceUrl":  "https://www.iesa.org/activities/bbk/scoreboards/index.asp?Year=2011\u0026Class=7-1A",
+                            "boxScoreUrl":  "https://www.iesa.org/activities/bbk/scoreboards/contestDetails.asp?StateContestID=18267\u0026StateID=2011\u0026Year=2011\u0026Class=7-1A\u0026Position=1"
                         }
               }
 };

@@ -262,7 +262,8 @@
                                        ],
                             "winner":  "Matteson Colin Powell",
                             "loser":  "Kankakee JHS",
-                            "sourceUrl":  "https://www.iesa.org/activities/bbk/scoreboards/index.asp?Year=2025\u0026Class=7-4A"
+                            "sourceUrl":  "https://www.iesa.org/activities/bbk/scoreboards/index.asp?Year=2025\u0026Class=7-4A",
+                            "boxScoreUrl":  "https://www.iesa.org/activities/bbk/scoreboards/contestDetails.asp?StateContestID=22714\u0026StateID=3113\u0026Year=2025\u0026Class=7-4A\u0026Position=2"
                         },
                   "3":  {
                             "teams":  [
@@ -275,7 +276,8 @@
                                        ],
                             "winner":  "Springfield Lincoln",
                             "loser":  "Downers Grove Herrick",
-                            "sourceUrl":  "https://www.iesa.org/activities/bbk/scoreboards/index.asp?Year=2025\u0026Class=7-4A"
+                            "sourceUrl":  "https://www.iesa.org/activities/bbk/scoreboards/index.asp?Year=2025\u0026Class=7-4A",
+                            "boxScoreUrl":  "https://www.iesa.org/activities/bbk/scoreboards/contestDetails.asp?StateContestID=22710\u0026StateID=3113\u0026Year=2025\u0026Class=7-4A\u0026Position=6"
                         },
                   "2":  {
                             "teams":  [
@@ -288,7 +290,8 @@
                                        ],
                             "winner":  "Arlington Heights Thomas",
                             "loser":  "Minooka",
-                            "sourceUrl":  "https://www.iesa.org/activities/bbk/scoreboards/index.asp?Year=2025\u0026Class=7-4A"
+                            "sourceUrl":  "https://www.iesa.org/activities/bbk/scoreboards/index.asp?Year=2025\u0026Class=7-4A",
+                            "boxScoreUrl":  "https://www.iesa.org/activities/bbk/scoreboards/contestDetails.asp?StateContestID=22709\u0026StateID=3113\u0026Year=2025\u0026Class=7-4A\u0026Position=7"
                         },
                   "1":  {
                             "teams":  [
@@ -301,7 +304,8 @@
                                        ],
                             "winner":  "Matteson Colin Powell",
                             "loser":  "O\u0027Fallon Carriel",
-                            "sourceUrl":  "https://www.iesa.org/activities/bbk/scoreboards/index.asp?Year=2025\u0026Class=7-4A"
+                            "sourceUrl":  "https://www.iesa.org/activities/bbk/scoreboards/index.asp?Year=2025\u0026Class=7-4A",
+                            "boxScoreUrl":  "https://www.iesa.org/activities/bbk/scoreboards/contestDetails.asp?StateContestID=22708\u0026StateID=3113\u0026Year=2025\u0026Class=7-4A\u0026Position=8"
                         },
                   "4":  {
                             "teams":  [
@@ -314,7 +318,8 @@
                                        ],
                             "winner":  "Kankakee JHS",
                             "loser":  "Dunlap MS",
-                            "sourceUrl":  "https://www.iesa.org/activities/bbk/scoreboards/index.asp?Year=2025\u0026Class=7-4A"
+                            "sourceUrl":  "https://www.iesa.org/activities/bbk/scoreboards/index.asp?Year=2025\u0026Class=7-4A",
+                            "boxScoreUrl":  "https://www.iesa.org/activities/bbk/scoreboards/contestDetails.asp?StateContestID=22711\u0026StateID=3113\u0026Year=2025\u0026Class=7-4A\u0026Position=5"
                         },
                   "6":  {
                             "teams":  [
@@ -327,7 +332,8 @@
                                        ],
                             "winner":  "Springfield Lincoln",
                             "loser":  "Kankakee JHS",
-                            "sourceUrl":  "https://www.iesa.org/activities/bbk/scoreboards/index.asp?Year=2025\u0026Class=7-4A"
+                            "sourceUrl":  "https://www.iesa.org/activities/bbk/scoreboards/index.asp?Year=2025\u0026Class=7-4A",
+                            "boxScoreUrl":  "https://www.iesa.org/activities/bbk/scoreboards/contestDetails.asp?StateContestID=22713\u0026StateID=3113\u0026Year=2025\u0026Class=7-4A\u0026Position=3"
                         },
                   "5":  {
                             "teams":  [
@@ -340,7 +346,8 @@
                                        ],
                             "winner":  "Arlington Heights Thomas",
                             "loser":  "Matteson Colin Powell",
-                            "sourceUrl":  "https://www.iesa.org/activities/bbk/scoreboards/index.asp?Year=2025\u0026Class=7-4A"
+                            "sourceUrl":  "https://www.iesa.org/activities/bbk/scoreboards/index.asp?Year=2025\u0026Class=7-4A",
+                            "boxScoreUrl":  "https://www.iesa.org/activities/bbk/scoreboards/contestDetails.asp?StateContestID=22712\u0026StateID=3113\u0026Year=2025\u0026Class=7-4A\u0026Position=4"
                         },
                   "8":  {
                             "teams":  [
@@ -353,7 +360,8 @@
                                        ],
                             "winner":  "Springfield Lincoln",
                             "loser":  "Arlington Heights Thomas",
-                            "sourceUrl":  "https://www.iesa.org/activities/bbk/scoreboards/index.asp?Year=2025\u0026Class=7-4A"
+                            "sourceUrl":  "https://www.iesa.org/activities/bbk/scoreboards/index.asp?Year=2025\u0026Class=7-4A",
+                            "boxScoreUrl":  "https://www.iesa.org/activities/bbk/scoreboards/contestDetails.asp?StateContestID=22715\u0026StateID=3113\u0026Year=2025\u0026Class=7-4A\u0026Position=1"
                         }
               }
 };

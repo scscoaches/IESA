@@ -262,7 +262,8 @@
                                        ],
                             "winner":  "Peoria Heights St. Thomas",
                             "loser":  "Peoria St. Vincent de Paul",
-                            "sourceUrl":  "https://www.iesa.org/activities/bbk/scoreboards/index.asp?Year=2018\u0026Class=8-2A"
+                            "sourceUrl":  "https://www.iesa.org/activities/bbk/scoreboards/index.asp?Year=2018\u0026Class=8-2A",
+                            "boxScoreUrl":  "https://www.iesa.org/activities/bbk/scoreboards/contestDetails.asp?StateContestID=20891\u0026StateID=2617\u0026Year=2018\u0026Class=8-2A\u0026Position=2"
                         },
                   "3":  {
                             "teams":  [
@@ -275,7 +276,8 @@
                                        ],
                             "winner":  "Madison",
                             "loser":  "Joliet Laraway",
-                            "sourceUrl":  "https://www.iesa.org/activities/bbk/scoreboards/index.asp?Year=2018\u0026Class=8-2A"
+                            "sourceUrl":  "https://www.iesa.org/activities/bbk/scoreboards/index.asp?Year=2018\u0026Class=8-2A",
+                            "boxScoreUrl":  "https://www.iesa.org/activities/bbk/scoreboards/contestDetails.asp?StateContestID=20887\u0026StateID=2617\u0026Year=2018\u0026Class=8-2A\u0026Position=6"
                         },
                   "2":  {
                             "teams":  [
@@ -288,7 +290,8 @@
                                        ],
                             "winner":  "Colchester West Prairie",
                             "loser":  "Effingham St. Anthony",
-                            "sourceUrl":  "https://www.iesa.org/activities/bbk/scoreboards/index.asp?Year=2018\u0026Class=8-2A"
+                            "sourceUrl":  "https://www.iesa.org/activities/bbk/scoreboards/index.asp?Year=2018\u0026Class=8-2A",
+                            "boxScoreUrl":  "https://www.iesa.org/activities/bbk/scoreboards/contestDetails.asp?StateContestID=20886\u0026StateID=2617\u0026Year=2018\u0026Class=8-2A\u0026Position=7"
                         },
                   "1":  {
                             "teams":  [
@@ -301,7 +304,8 @@
                                        ],
                             "winner":  "Peoria St. Vincent de Paul",
                             "loser":  "Decatur Johns Hill",
-                            "sourceUrl":  "https://www.iesa.org/activities/bbk/scoreboards/index.asp?Year=2018\u0026Class=8-2A"
+                            "sourceUrl":  "https://www.iesa.org/activities/bbk/scoreboards/index.asp?Year=2018\u0026Class=8-2A",
+                            "boxScoreUrl":  "https://www.iesa.org/activities/bbk/scoreboards/contestDetails.asp?StateContestID=20885\u0026StateID=2617\u0026Year=2018\u0026Class=8-2A\u0026Position=8"
                         },
                   "4":  {
                             "teams":  [
@@ -314,7 +318,8 @@
                                        ],
                             "winner":  "Peoria Heights St. Thomas",
                             "loser":  "Heyworth",
-                            "sourceUrl":  "https://www.iesa.org/activities/bbk/scoreboards/index.asp?Year=2018\u0026Class=8-2A"
+                            "sourceUrl":  "https://www.iesa.org/activities/bbk/scoreboards/index.asp?Year=2018\u0026Class=8-2A",
+                            "boxScoreUrl":  "https://www.iesa.org/activities/bbk/scoreboards/contestDetails.asp?StateContestID=20888\u0026StateID=2617\u0026Year=2018\u0026Class=8-2A\u0026Position=5"
                         },
                   "6":  {
                             "teams":  [
@@ -327,7 +332,8 @@
                                        ],
                             "winner":  "Madison",
                             "loser":  "Peoria Heights St. Thomas",
-                            "sourceUrl":  "https://www.iesa.org/activities/bbk/scoreboards/index.asp?Year=2018\u0026Class=8-2A"
+                            "sourceUrl":  "https://www.iesa.org/activities/bbk/scoreboards/index.asp?Year=2018\u0026Class=8-2A",
+                            "boxScoreUrl":  "https://www.iesa.org/activities/bbk/scoreboards/contestDetails.asp?StateContestID=20890\u0026StateID=2617\u0026Year=2018\u0026Class=8-2A\u0026Position=3"
                         },
                   "5":  {
                             "teams":  [
@@ -340,7 +346,8 @@
                                        ],
                             "winner":  "Colchester West Prairie",
                             "loser":  "Peoria St. Vincent de Paul",
-                            "sourceUrl":  "https://www.iesa.org/activities/bbk/scoreboards/index.asp?Year=2018\u0026Class=8-2A"
+                            "sourceUrl":  "https://www.iesa.org/activities/bbk/scoreboards/index.asp?Year=2018\u0026Class=8-2A",
+                            "boxScoreUrl":  "https://www.iesa.org/activities/bbk/scoreboards/contestDetails.asp?StateContestID=20889\u0026StateID=2617\u0026Year=2018\u0026Class=8-2A\u0026Position=4"
                         },
                   "8":  {
                             "teams":  [
@@ -353,7 +360,8 @@
                                        ],
                             "winner":  "Madison",
                             "loser":  "Colchester West Prairie",
-                            "sourceUrl":  "https://www.iesa.org/activities/bbk/scoreboards/index.asp?Year=2018\u0026Class=8-2A"
+                            "sourceUrl":  "https://www.iesa.org/activities/bbk/scoreboards/index.asp?Year=2018\u0026Class=8-2A",
+                            "boxScoreUrl":  "https://www.iesa.org/activities/bbk/scoreboards/contestDetails.asp?StateContestID=20892\u0026StateID=2617\u0026Year=2018\u0026Class=8-2A\u0026Position=1"
                         }
               }
 }

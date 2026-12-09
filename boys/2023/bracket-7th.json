@@ -262,7 +262,8 @@
                                        ],
                             "winner":  "Mt. Sterling Brown County",
                             "loser":  "Kincaid South Fork",
-                            "sourceUrl":  "https://www.iesa.org/activities/bbk/scoreboards/index.asp?Year=2023\u0026Class=7-2A"
+                            "sourceUrl":  "https://www.iesa.org/activities/bbk/scoreboards/index.asp?Year=2023\u0026Class=7-2A",
+                            "boxScoreUrl":  "https://www.iesa.org/activities/bbk/scoreboards/contestDetails.asp?StateContestID=22190\u0026StateID=2961\u0026Year=2023\u0026Class=7-2A\u0026Position=2"
                         },
                   "3":  {
                             "teams":  [
@@ -275,7 +276,8 @@
                                        ],
                             "winner":  "Dieterich",
                             "loser":  "Aurora Christian",
-                            "sourceUrl":  "https://www.iesa.org/activities/bbk/scoreboards/index.asp?Year=2023\u0026Class=7-2A"
+                            "sourceUrl":  "https://www.iesa.org/activities/bbk/scoreboards/index.asp?Year=2023\u0026Class=7-2A",
+                            "boxScoreUrl":  "https://www.iesa.org/activities/bbk/scoreboards/contestDetails.asp?StateContestID=22186\u0026StateID=2961\u0026Year=2023\u0026Class=7-2A\u0026Position=6"
                         },
                   "2":  {
                             "teams":  [
@@ -288,7 +290,8 @@
                                        ],
                             "winner":  "Mt. Sterling Brown County",
                             "loser":  "Decatur Montessori Academy for Peace",
-                            "sourceUrl":  "https://www.iesa.org/activities/bbk/scoreboards/index.asp?Year=2023\u0026Class=7-2A"
+                            "sourceUrl":  "https://www.iesa.org/activities/bbk/scoreboards/index.asp?Year=2023\u0026Class=7-2A",
+                            "boxScoreUrl":  "https://www.iesa.org/activities/bbk/scoreboards/contestDetails.asp?StateContestID=22185\u0026StateID=2961\u0026Year=2023\u0026Class=7-2A\u0026Position=7"
                         },
                   "1":  {
                             "teams":  [
@@ -301,7 +304,8 @@
                                        ],
                             "winner":  "Peoria St. Philomena",
                             "loser":  "Roanoke-Benson",
-                            "sourceUrl":  "https://www.iesa.org/activities/bbk/scoreboards/index.asp?Year=2023\u0026Class=7-2A"
+                            "sourceUrl":  "https://www.iesa.org/activities/bbk/scoreboards/index.asp?Year=2023\u0026Class=7-2A",
+                            "boxScoreUrl":  "https://www.iesa.org/activities/bbk/scoreboards/contestDetails.asp?StateContestID=22184\u0026StateID=2961\u0026Year=2023\u0026Class=7-2A\u0026Position=8"
                         },
                   "4":  {
                             "teams":  [
@@ -314,7 +318,8 @@
                                        ],
                             "winner":  "Kincaid South Fork",
                             "loser":  "Colfax Ridgeview",
-                            "sourceUrl":  "https://www.iesa.org/activities/bbk/scoreboards/index.asp?Year=2023\u0026Class=7-2A"
+                            "sourceUrl":  "https://www.iesa.org/activities/bbk/scoreboards/index.asp?Year=2023\u0026Class=7-2A",
+                            "boxScoreUrl":  "https://www.iesa.org/activities/bbk/scoreboards/contestDetails.asp?StateContestID=22187\u0026StateID=2961\u0026Year=2023\u0026Class=7-2A\u0026Position=5"
                         },
                   "6":  {
                             "teams":  [
@@ -327,7 +332,8 @@
                                        ],
                             "winner":  "Dieterich",
                             "loser":  "Kincaid South Fork",
-                            "sourceUrl":  "https://www.iesa.org/activities/bbk/scoreboards/index.asp?Year=2023\u0026Class=7-2A"
+                            "sourceUrl":  "https://www.iesa.org/activities/bbk/scoreboards/index.asp?Year=2023\u0026Class=7-2A",
+                            "boxScoreUrl":  "https://www.iesa.org/activities/bbk/scoreboards/contestDetails.asp?StateContestID=22189\u0026StateID=2961\u0026Year=2023\u0026Class=7-2A\u0026Position=3"
                         },
                   "5":  {
                             "teams":  [
@@ -340,7 +346,8 @@
                                        ],
                             "winner":  "Peoria St. Philomena",
                             "loser":  "Mt. Sterling Brown County",
-                            "sourceUrl":  "https://www.iesa.org/activities/bbk/scoreboards/index.asp?Year=2023\u0026Class=7-2A"
+                            "sourceUrl":  "https://www.iesa.org/activities/bbk/scoreboards/index.asp?Year=2023\u0026Class=7-2A",
+                            "boxScoreUrl":  "https://www.iesa.org/activities/bbk/scoreboards/contestDetails.asp?StateContestID=22188\u0026StateID=2961\u0026Year=2023\u0026Class=7-2A\u0026Position=4"
                         },
                   "8":  {
                             "teams":  [
@@ -353,7 +360,8 @@
                                        ],
                             "winner":  "Peoria St. Philomena",
                             "loser":  "Dieterich",
-                            "sourceUrl":  "https://www.iesa.org/activities/bbk/scoreboards/index.asp?Year=2023\u0026Class=7-2A"
+                            "sourceUrl":  "https://www.iesa.org/activities/bbk/scoreboards/index.asp?Year=2023\u0026Class=7-2A",
+                            "boxScoreUrl":  "https://www.iesa.org/activities/bbk/scoreboards/contestDetails.asp?StateContestID=22191\u0026StateID=2961\u0026Year=2023\u0026Class=7-2A\u0026Position=1"
                         }
               }
 }

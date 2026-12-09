@@ -262,7 +262,8 @@
                                        ],
                             "winner":  "Springfield St. Agnes",
                             "loser":  "Champaign St. Matthew",
-                            "sourceUrl":  "https://www.iesa.org/activities/gbk/scoreboards/index.asp?Year=2013\u0026Class=7-2A"
+                            "sourceUrl":  "https://www.iesa.org/activities/gbk/scoreboards/index.asp?Year=2013\u0026Class=7-2A",
+                            "boxScoreUrl":  "https://www.iesa.org/activities/gbk/scoreboards/contestDetails.asp?StateContestID=19143\u0026StateID=2175\u0026Year=2013\u0026Class=7-2A\u0026Position=2"
                         },
                   "3":  {
                             "teams":  [
@@ -275,7 +276,8 @@
                                        ],
                             "winner":  "Bloomington Holy Trinity",
                             "loser":  "Assumption Central A \u0026 M",
-                            "sourceUrl":  "https://www.iesa.org/activities/gbk/scoreboards/index.asp?Year=2013\u0026Class=7-2A"
+                            "sourceUrl":  "https://www.iesa.org/activities/gbk/scoreboards/index.asp?Year=2013\u0026Class=7-2A",
+                            "boxScoreUrl":  "https://www.iesa.org/activities/gbk/scoreboards/contestDetails.asp?StateContestID=19139\u0026StateID=2175\u0026Year=2013\u0026Class=7-2A\u0026Position=6"
                         },
                   "2":  {
                             "teams":  [
@@ -288,7 +290,8 @@
                                        ],
                             "winner":  "Brimfield",
                             "loser":  "Bourbonnais St. George",
-                            "sourceUrl":  "https://www.iesa.org/activities/gbk/scoreboards/index.asp?Year=2013\u0026Class=7-2A"
+                            "sourceUrl":  "https://www.iesa.org/activities/gbk/scoreboards/index.asp?Year=2013\u0026Class=7-2A",
+                            "boxScoreUrl":  "https://www.iesa.org/activities/gbk/scoreboards/contestDetails.asp?StateContestID=19138\u0026StateID=2175\u0026Year=2013\u0026Class=7-2A\u0026Position=7"
                         },
                   "1":  {
                             "teams":  [
@@ -301,7 +304,8 @@
                                        ],
                             "winner":  "Springfield St. Agnes",
                             "loser":  "Winchester",
-                            "sourceUrl":  "https://www.iesa.org/activities/gbk/scoreboards/index.asp?Year=2013\u0026Class=7-2A"
+                            "sourceUrl":  "https://www.iesa.org/activities/gbk/scoreboards/index.asp?Year=2013\u0026Class=7-2A",
+                            "boxScoreUrl":  "https://www.iesa.org/activities/gbk/scoreboards/contestDetails.asp?StateContestID=19137\u0026StateID=2175\u0026Year=2013\u0026Class=7-2A\u0026Position=8"
                         },
                   "4":  {
                             "teams":  [
@@ -314,7 +318,8 @@
                                        ],
                             "winner":  "Champaign St. Matthew",
                             "loser":  "Mendon Unity",
-                            "sourceUrl":  "https://www.iesa.org/activities/gbk/scoreboards/index.asp?Year=2013\u0026Class=7-2A"
+                            "sourceUrl":  "https://www.iesa.org/activities/gbk/scoreboards/index.asp?Year=2013\u0026Class=7-2A",
+                            "boxScoreUrl":  "https://www.iesa.org/activities/gbk/scoreboards/contestDetails.asp?StateContestID=19140\u0026StateID=2175\u0026Year=2013\u0026Class=7-2A\u0026Position=5"
                         },
                   "6":  {
                             "teams":  [
@@ -327,7 +332,8 @@
                                        ],
                             "winner":  "Bloomington Holy Trinity",
                             "loser":  "Champaign St. Matthew",
-                            "sourceUrl":  "https://www.iesa.org/activities/gbk/scoreboards/index.asp?Year=2013\u0026Class=7-2A"
+                            "sourceUrl":  "https://www.iesa.org/activities/gbk/scoreboards/index.asp?Year=2013\u0026Class=7-2A",
+                            "boxScoreUrl":  "https://www.iesa.org/activities/gbk/scoreboards/contestDetails.asp?StateContestID=19142\u0026StateID=2175\u0026Year=2013\u0026Class=7-2A\u0026Position=3"
                         },
                   "5":  {
                             "teams":  [
@@ -340,7 +346,8 @@
                                        ],
                             "winner":  "Brimfield",
                             "loser":  "Springfield St. Agnes",
-                            "sourceUrl":  "https://www.iesa.org/activities/gbk/scoreboards/index.asp?Year=2013\u0026Class=7-2A"
+                            "sourceUrl":  "https://www.iesa.org/activities/gbk/scoreboards/index.asp?Year=2013\u0026Class=7-2A",
+                            "boxScoreUrl":  "https://www.iesa.org/activities/gbk/scoreboards/contestDetails.asp?StateContestID=19141\u0026StateID=2175\u0026Year=2013\u0026Class=7-2A\u0026Position=4"
                         },
                   "8":  {
                             "teams":  [
@@ -353,7 +360,8 @@
                                        ],
                             "winner":  "Brimfield",
                             "loser":  "Bloomington Holy Trinity",
-                            "sourceUrl":  "https://www.iesa.org/activities/gbk/scoreboards/index.asp?Year=2013\u0026Class=7-2A"
+                            "sourceUrl":  "https://www.iesa.org/activities/gbk/scoreboards/index.asp?Year=2013\u0026Class=7-2A",
+                            "boxScoreUrl":  "https://www.iesa.org/activities/gbk/scoreboards/contestDetails.asp?StateContestID=19144\u0026StateID=2175\u0026Year=2013\u0026Class=7-2A\u0026Position=1"
                         }
               }
 }

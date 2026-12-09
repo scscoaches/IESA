@@ -260,7 +260,8 @@
                                        ],
                             "winner":  "La Harpe",
                             "loser":  "Effingham St. Anthony",
-                            "sourceUrl":  "https://www.iesa.org/activities/gbk/scoreboards/index.asp?Year=2006\u0026Class=8-2A"
+                            "sourceUrl":  "https://www.iesa.org/activities/gbk/scoreboards/index.asp?Year=2006\u0026Class=8-2A",
+                            "boxScoreUrl":  "https://www.iesa.org/activities/gbk/scoreboards/contestDetails.asp?StateContestID=17170\u0026StateID=1790\u0026Year=2006\u0026Class=8-2A\u0026Position=2"
                         },
                   "3":  {
                             "teams":  [
@@ -273,7 +274,8 @@
                                        ],
                             "winner":  "Normal Epiphany",
                             "loser":  "Springfield Blessed Sacrament",
-                            "sourceUrl":  "https://www.iesa.org/activities/gbk/scoreboards/index.asp?Year=2006\u0026Class=8-2A"
+                            "sourceUrl":  "https://www.iesa.org/activities/gbk/scoreboards/index.asp?Year=2006\u0026Class=8-2A",
+                            "boxScoreUrl":  "https://www.iesa.org/activities/gbk/scoreboards/contestDetails.asp?StateContestID=17166\u0026StateID=1790\u0026Year=2006\u0026Class=8-2A\u0026Position=6"
                         },
                   "2":  {
                             "teams":  [
@@ -286,7 +288,8 @@
                                        ],
                             "winner":  "Peoria Pleasant Valley",
                             "loser":  "Champaign Judah Christian",
-                            "sourceUrl":  "https://www.iesa.org/activities/gbk/scoreboards/index.asp?Year=2006\u0026Class=8-2A"
+                            "sourceUrl":  "https://www.iesa.org/activities/gbk/scoreboards/index.asp?Year=2006\u0026Class=8-2A",
+                            "boxScoreUrl":  "https://www.iesa.org/activities/gbk/scoreboards/contestDetails.asp?StateContestID=17165\u0026StateID=1790\u0026Year=2006\u0026Class=8-2A\u0026Position=7"
                         },
                   "1":  {
                             "teams":  [
@@ -299,7 +302,8 @@
                                        ],
                             "winner":  "Effingham St. Anthony",
                             "loser":  "Winchester",
-                            "sourceUrl":  "https://www.iesa.org/activities/gbk/scoreboards/index.asp?Year=2006\u0026Class=8-2A"
+                            "sourceUrl":  "https://www.iesa.org/activities/gbk/scoreboards/index.asp?Year=2006\u0026Class=8-2A",
+                            "boxScoreUrl":  "https://www.iesa.org/activities/gbk/scoreboards/contestDetails.asp?StateContestID=17164\u0026StateID=1790\u0026Year=2006\u0026Class=8-2A\u0026Position=8"
                         },
                   "4":  {
                             "teams":  [
@@ -312,7 +316,8 @@
                                        ],
                             "winner":  "La Harpe",
                             "loser":  "Seneca",
-                            "sourceUrl":  "https://www.iesa.org/activities/gbk/scoreboards/index.asp?Year=2006\u0026Class=8-2A"
+                            "sourceUrl":  "https://www.iesa.org/activities/gbk/scoreboards/index.asp?Year=2006\u0026Class=8-2A",
+                            "boxScoreUrl":  "https://www.iesa.org/activities/gbk/scoreboards/contestDetails.asp?StateContestID=17167\u0026StateID=1790\u0026Year=2006\u0026Class=8-2A\u0026Position=5"
                         },
                   "6":  {
                             "teams":  [
@@ -325,7 +330,8 @@
                                        ],
                             "winner":  "Normal Epiphany",
                             "loser":  "La Harpe",
-                            "sourceUrl":  "https://www.iesa.org/activities/gbk/scoreboards/index.asp?Year=2006\u0026Class=8-2A"
+                            "sourceUrl":  "https://www.iesa.org/activities/gbk/scoreboards/index.asp?Year=2006\u0026Class=8-2A",
+                            "boxScoreUrl":  "https://www.iesa.org/activities/gbk/scoreboards/contestDetails.asp?StateContestID=17169\u0026StateID=1790\u0026Year=2006\u0026Class=8-2A\u0026Position=3"
                         },
                   "5":  {
                             "teams":  [
@@ -338,7 +344,8 @@
                                        ],
                             "winner":  "Peoria Pleasant Valley",
                             "loser":  "Effingham St. Anthony",
-                            "sourceUrl":  "https://www.iesa.org/activities/gbk/scoreboards/index.asp?Year=2006\u0026Class=8-2A"
+                            "sourceUrl":  "https://www.iesa.org/activities/gbk/scoreboards/index.asp?Year=2006\u0026Class=8-2A",
+                            "boxScoreUrl":  "https://www.iesa.org/activities/gbk/scoreboards/contestDetails.asp?StateContestID=17168\u0026StateID=1790\u0026Year=2006\u0026Class=8-2A\u0026Position=4"
                         },
                   "8":  {
                             "teams":  [
@@ -351,7 +358,8 @@
                                        ],
                             "winner":  "Normal Epiphany",
                             "loser":  "Peoria Pleasant Valley",
-                            "sourceUrl":  "https://www.iesa.org/activities/gbk/scoreboards/index.asp?Year=2006\u0026Class=8-2A"
+                            "sourceUrl":  "https://www.iesa.org/activities/gbk/scoreboards/index.asp?Year=2006\u0026Class=8-2A",
+                            "boxScoreUrl":  "https://www.iesa.org/activities/gbk/scoreboards/contestDetails.asp?StateContestID=17171\u0026StateID=1790\u0026Year=2006\u0026Class=8-2A\u0026Position=1"
                         }
               }
 }

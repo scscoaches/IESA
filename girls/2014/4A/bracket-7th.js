@@ -262,7 +262,8 @@
                                        ],
                             "winner":  "Rockford Flinn",
                             "loser":  "Edwardsville Liberty",
-                            "sourceUrl":  "https://www.iesa.org/activities/gbk/scoreboards/index.asp?Year=2014\u0026Class=7-4A"
+                            "sourceUrl":  "https://www.iesa.org/activities/gbk/scoreboards/index.asp?Year=2014\u0026Class=7-4A",
+                            "boxScoreUrl":  "https://www.iesa.org/activities/gbk/scoreboards/contestDetails.asp?StateContestID=19547\u0026StateID=2419\u0026Year=2014\u0026Class=7-4A\u0026Position=2"
                         },
                   "3":  {
                             "teams":  [
@@ -275,7 +276,8 @@
                                        ],
                             "winner":  "Rockford Flinn",
                             "loser":  "Rochester",
-                            "sourceUrl":  "https://www.iesa.org/activities/gbk/scoreboards/index.asp?Year=2014\u0026Class=7-4A"
+                            "sourceUrl":  "https://www.iesa.org/activities/gbk/scoreboards/index.asp?Year=2014\u0026Class=7-4A",
+                            "boxScoreUrl":  "https://www.iesa.org/activities/gbk/scoreboards/contestDetails.asp?StateContestID=19543\u0026StateID=2419\u0026Year=2014\u0026Class=7-4A\u0026Position=6"
                         },
                   "2":  {
                             "teams":  [
@@ -288,7 +290,8 @@
                                        ],
                             "winner":  "Morton JHS",
                             "loser":  "Bellwood Roosevelt",
-                            "sourceUrl":  "https://www.iesa.org/activities/gbk/scoreboards/index.asp?Year=2014\u0026Class=7-4A"
+                            "sourceUrl":  "https://www.iesa.org/activities/gbk/scoreboards/index.asp?Year=2014\u0026Class=7-4A",
+                            "boxScoreUrl":  "https://www.iesa.org/activities/gbk/scoreboards/contestDetails.asp?StateContestID=19542\u0026StateID=2419\u0026Year=2014\u0026Class=7-4A\u0026Position=7"
                         },
                   "1":  {
                             "teams":  [
@@ -301,7 +304,8 @@
                                        ],
                             "winner":  "Edwardsville Liberty",
                             "loser":  "Bloomington JHS",
-                            "sourceUrl":  "https://www.iesa.org/activities/gbk/scoreboards/index.asp?Year=2014\u0026Class=7-4A"
+                            "sourceUrl":  "https://www.iesa.org/activities/gbk/scoreboards/index.asp?Year=2014\u0026Class=7-4A",
+                            "boxScoreUrl":  "https://www.iesa.org/activities/gbk/scoreboards/contestDetails.asp?StateContestID=19541\u0026StateID=2419\u0026Year=2014\u0026Class=7-4A\u0026Position=8"
                         },
                   "4":  {
                             "teams":  [
@@ -314,7 +318,8 @@
                                        ],
                             "winner":  "Mokena",
                             "loser":  "New Lenox Martino",
-                            "sourceUrl":  "https://www.iesa.org/activities/gbk/scoreboards/index.asp?Year=2014\u0026Class=7-4A"
+                            "sourceUrl":  "https://www.iesa.org/activities/gbk/scoreboards/index.asp?Year=2014\u0026Class=7-4A",
+                            "boxScoreUrl":  "https://www.iesa.org/activities/gbk/scoreboards/contestDetails.asp?StateContestID=19544\u0026StateID=2419\u0026Year=2014\u0026Class=7-4A\u0026Position=5"
                         },
                   "6":  {
                             "teams":  [
@@ -327,7 +332,8 @@
                                        ],
                             "winner":  "Mokena",
                             "loser":  "Rockford Flinn",
-                            "sourceUrl":  "https://www.iesa.org/activities/gbk/scoreboards/index.asp?Year=2014\u0026Class=7-4A"
+                            "sourceUrl":  "https://www.iesa.org/activities/gbk/scoreboards/index.asp?Year=2014\u0026Class=7-4A",
+                            "boxScoreUrl":  "https://www.iesa.org/activities/gbk/scoreboards/contestDetails.asp?StateContestID=19546\u0026StateID=2419\u0026Year=2014\u0026Class=7-4A\u0026Position=3"
                         },
                   "5":  {
                             "teams":  [
@@ -340,7 +346,8 @@
                                        ],
                             "winner":  "Morton JHS",
                             "loser":  "Edwardsville Liberty",
-                            "sourceUrl":  "https://www.iesa.org/activities/gbk/scoreboards/index.asp?Year=2014\u0026Class=7-4A"
+                            "sourceUrl":  "https://www.iesa.org/activities/gbk/scoreboards/index.asp?Year=2014\u0026Class=7-4A",
+                            "boxScoreUrl":  "https://www.iesa.org/activities/gbk/scoreboards/contestDetails.asp?StateContestID=19545\u0026StateID=2419\u0026Year=2014\u0026Class=7-4A\u0026Position=4"
                         },
                   "8":  {
                             "teams":  [
@@ -353,7 +360,8 @@
                                        ],
                             "winner":  "Morton JHS",
                             "loser":  "Mokena",
-                            "sourceUrl":  "https://www.iesa.org/activities/gbk/scoreboards/index.asp?Year=2014\u0026Class=7-4A"
+                            "sourceUrl":  "https://www.iesa.org/activities/gbk/scoreboards/index.asp?Year=2014\u0026Class=7-4A",
+                            "boxScoreUrl":  "https://www.iesa.org/activities/gbk/scoreboards/contestDetails.asp?StateContestID=19548\u0026StateID=2419\u0026Year=2014\u0026Class=7-4A\u0026Position=1"
                         }
               }
 };

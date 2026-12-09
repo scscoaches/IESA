@@ -262,7 +262,8 @@
                                        ],
                             "winner":  "Glasford Illini Bluffs",
                             "loser":  "Peotone",
-                            "sourceUrl":  "https://www.iesa.org/activities/gbk/scoreboards/index.asp?Year=2019\u0026Class=8-3A"
+                            "sourceUrl":  "https://www.iesa.org/activities/gbk/scoreboards/index.asp?Year=2019\u0026Class=8-3A",
+                            "boxScoreUrl":  "https://www.iesa.org/activities/gbk/scoreboards/contestDetails.asp?StateContestID=21334\u0026StateID=2748\u0026Year=2019\u0026Class=8-3A\u0026Position=2"
                         },
                   "3":  {
                             "teams":  [
@@ -275,7 +276,8 @@
                                        ],
                             "winner":  "Pleasant Plains",
                             "loser":  "Roxana",
-                            "sourceUrl":  "https://www.iesa.org/activities/gbk/scoreboards/index.asp?Year=2019\u0026Class=8-3A"
+                            "sourceUrl":  "https://www.iesa.org/activities/gbk/scoreboards/index.asp?Year=2019\u0026Class=8-3A",
+                            "boxScoreUrl":  "https://www.iesa.org/activities/gbk/scoreboards/contestDetails.asp?StateContestID=21330\u0026StateID=2748\u0026Year=2019\u0026Class=8-3A\u0026Position=6"
                         },
                   "2":  {
                             "teams":  [
@@ -288,7 +290,8 @@
                                        ],
                             "winner":  "Peotone",
                             "loser":  "Downs Tri-Valley",
-                            "sourceUrl":  "https://www.iesa.org/activities/gbk/scoreboards/index.asp?Year=2019\u0026Class=8-3A"
+                            "sourceUrl":  "https://www.iesa.org/activities/gbk/scoreboards/index.asp?Year=2019\u0026Class=8-3A",
+                            "boxScoreUrl":  "https://www.iesa.org/activities/gbk/scoreboards/contestDetails.asp?StateContestID=21329\u0026StateID=2748\u0026Year=2019\u0026Class=8-3A\u0026Position=7"
                         },
                   "1":  {
                             "teams":  [
@@ -301,7 +304,8 @@
                                        ],
                             "winner":  "Germantown Hills",
                             "loser":  "Robinson Nuttall",
-                            "sourceUrl":  "https://www.iesa.org/activities/gbk/scoreboards/index.asp?Year=2019\u0026Class=8-3A"
+                            "sourceUrl":  "https://www.iesa.org/activities/gbk/scoreboards/index.asp?Year=2019\u0026Class=8-3A",
+                            "boxScoreUrl":  "https://www.iesa.org/activities/gbk/scoreboards/contestDetails.asp?StateContestID=21328\u0026StateID=2748\u0026Year=2019\u0026Class=8-3A\u0026Position=8"
                         },
                   "4":  {
                             "teams":  [
@@ -314,7 +318,8 @@
                                        ],
                             "winner":  "Glasford Illini Bluffs",
                             "loser":  "Lockport Kelvin Grove",
-                            "sourceUrl":  "https://www.iesa.org/activities/gbk/scoreboards/index.asp?Year=2019\u0026Class=8-3A"
+                            "sourceUrl":  "https://www.iesa.org/activities/gbk/scoreboards/index.asp?Year=2019\u0026Class=8-3A",
+                            "boxScoreUrl":  "https://www.iesa.org/activities/gbk/scoreboards/contestDetails.asp?StateContestID=21331\u0026StateID=2748\u0026Year=2019\u0026Class=8-3A\u0026Position=5"
                         },
                   "6":  {
                             "teams":  [
@@ -327,7 +332,8 @@
                                        ],
                             "winner":  "Pleasant Plains",
                             "loser":  "Glasford Illini Bluffs",
-                            "sourceUrl":  "https://www.iesa.org/activities/gbk/scoreboards/index.asp?Year=2019\u0026Class=8-3A"
+                            "sourceUrl":  "https://www.iesa.org/activities/gbk/scoreboards/index.asp?Year=2019\u0026Class=8-3A",
+                            "boxScoreUrl":  "https://www.iesa.org/activities/gbk/scoreboards/contestDetails.asp?StateContestID=21333\u0026StateID=2748\u0026Year=2019\u0026Class=8-3A\u0026Position=3"
                         },
                   "5":  {
                             "teams":  [
@@ -340,7 +346,8 @@
                                        ],
                             "winner":  "Germantown Hills",
                             "loser":  "Peotone",
-                            "sourceUrl":  "https://www.iesa.org/activities/gbk/scoreboards/index.asp?Year=2019\u0026Class=8-3A"
+                            "sourceUrl":  "https://www.iesa.org/activities/gbk/scoreboards/index.asp?Year=2019\u0026Class=8-3A",
+                            "boxScoreUrl":  "https://www.iesa.org/activities/gbk/scoreboards/contestDetails.asp?StateContestID=21332\u0026StateID=2748\u0026Year=2019\u0026Class=8-3A\u0026Position=4"
                         },
                   "8":  {
                             "teams":  [
@@ -353,7 +360,8 @@
                                        ],
                             "winner":  "Germantown Hills",
                             "loser":  "Pleasant Plains",
-                            "sourceUrl":  "https://www.iesa.org/activities/gbk/scoreboards/index.asp?Year=2019\u0026Class=8-3A"
+                            "sourceUrl":  "https://www.iesa.org/activities/gbk/scoreboards/index.asp?Year=2019\u0026Class=8-3A",
+                            "boxScoreUrl":  "https://www.iesa.org/activities/gbk/scoreboards/contestDetails.asp?StateContestID=21335\u0026StateID=2748\u0026Year=2019\u0026Class=8-3A\u0026Position=1"
                         }
               }
 };

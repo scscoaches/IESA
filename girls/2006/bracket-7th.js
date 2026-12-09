@@ -242,7 +242,8 @@
                                        ],
                             "winner":  "London Mills Valley",
                             "loser":  "Jacksonville Our Saviour",
-                            "sourceUrl":  "https://www.iesa.org/activities/gbk/scoreboards/index.asp?Year=2006\u0026Class=7-1A"
+                            "sourceUrl":  "https://www.iesa.org/activities/gbk/scoreboards/index.asp?Year=2006\u0026Class=7-1A",
+                            "boxScoreUrl":  "https://www.iesa.org/activities/gbk/scoreboards/contestDetails.asp?StateContestID=17130\u0026StateID=1785\u0026Year=2006\u0026Class=7-1A\u0026Position=2"
                         },
                   "3":  {
                             "teams":  [
@@ -255,7 +256,8 @@
                                        ],
                             "winner":  "Jerseyville St. Francis HG",
                             "loser":  "Rantoul St. Malachy",
-                            "sourceUrl":  "https://www.iesa.org/activities/gbk/scoreboards/index.asp?Year=2006\u0026Class=7-1A"
+                            "sourceUrl":  "https://www.iesa.org/activities/gbk/scoreboards/index.asp?Year=2006\u0026Class=7-1A",
+                            "boxScoreUrl":  "https://www.iesa.org/activities/gbk/scoreboards/contestDetails.asp?StateContestID=17126\u0026StateID=1785\u0026Year=2006\u0026Class=7-1A\u0026Position=6"
                         },
                   "2":  {
                             "teams":  [
@@ -268,7 +270,8 @@
                                        ],
                             "winner":  "London Mills Valley",
                             "loser":  "Ottawa Wallace",
-                            "sourceUrl":  "https://www.iesa.org/activities/gbk/scoreboards/index.asp?Year=2006\u0026Class=7-1A"
+                            "sourceUrl":  "https://www.iesa.org/activities/gbk/scoreboards/index.asp?Year=2006\u0026Class=7-1A",
+                            "boxScoreUrl":  "https://www.iesa.org/activities/gbk/scoreboards/contestDetails.asp?StateContestID=17125\u0026StateID=1785\u0026Year=2006\u0026Class=7-1A\u0026Position=7"
                         },
                   "1":  {
                             "teams":  [
@@ -281,7 +284,8 @@
                                        ],
                             "winner":  "Springfield Calvary",
                             "loser":  "Sigel St. Michael\u0027s",
-                            "sourceUrl":  "https://www.iesa.org/activities/gbk/scoreboards/index.asp?Year=2006\u0026Class=7-1A"
+                            "sourceUrl":  "https://www.iesa.org/activities/gbk/scoreboards/index.asp?Year=2006\u0026Class=7-1A",
+                            "boxScoreUrl":  "https://www.iesa.org/activities/gbk/scoreboards/contestDetails.asp?StateContestID=17124\u0026StateID=1785\u0026Year=2006\u0026Class=7-1A\u0026Position=8"
                         },
                   "4":  {
                             "teams":  [
@@ -294,7 +298,8 @@
                                        ],
                             "winner":  "Jacksonville Our Saviour",
                             "loser":  "Hume Shiloh",
-                            "sourceUrl":  "https://www.iesa.org/activities/gbk/scoreboards/index.asp?Year=2006\u0026Class=7-1A"
+                            "sourceUrl":  "https://www.iesa.org/activities/gbk/scoreboards/index.asp?Year=2006\u0026Class=7-1A",
+                            "boxScoreUrl":  "https://www.iesa.org/activities/gbk/scoreboards/contestDetails.asp?StateContestID=17127\u0026StateID=1785\u0026Year=2006\u0026Class=7-1A\u0026Position=5"
                         },
                   "6":  {
                             "teams":  [
@@ -307,7 +312,8 @@
                                        ],
                             "winner":  "Jerseyville St. Francis HG",
                             "loser":  "Jacksonville Our Saviour",
-                            "sourceUrl":  "https://www.iesa.org/activities/gbk/scoreboards/index.asp?Year=2006\u0026Class=7-1A"
+                            "sourceUrl":  "https://www.iesa.org/activities/gbk/scoreboards/index.asp?Year=2006\u0026Class=7-1A",
+                            "boxScoreUrl":  "https://www.iesa.org/activities/gbk/scoreboards/contestDetails.asp?StateContestID=17129\u0026StateID=1785\u0026Year=2006\u0026Class=7-1A\u0026Position=3"
                         },
                   "5":  {
                             "teams":  [
@@ -320,7 +326,8 @@
                                        ],
                             "winner":  "Springfield Calvary",
                             "loser":  "London Mills Valley",
-                            "sourceUrl":  "https://www.iesa.org/activities/gbk/scoreboards/index.asp?Year=2006\u0026Class=7-1A"
+                            "sourceUrl":  "https://www.iesa.org/activities/gbk/scoreboards/index.asp?Year=2006\u0026Class=7-1A",
+                            "boxScoreUrl":  "https://www.iesa.org/activities/gbk/scoreboards/contestDetails.asp?StateContestID=17128\u0026StateID=1785\u0026Year=2006\u0026Class=7-1A\u0026Position=4"
                         },
                   "8":  {
                             "teams":  [
@@ -333,7 +340,8 @@
                                        ],
                             "winner":  "Springfield Calvary",
                             "loser":  "Jerseyville St. Francis HG",
-                            "sourceUrl":  "https://www.iesa.org/activities/gbk/scoreboards/index.asp?Year=2006\u0026Class=7-1A"
+                            "sourceUrl":  "https://www.iesa.org/activities/gbk/scoreboards/index.asp?Year=2006\u0026Class=7-1A",
+                            "boxScoreUrl":  "https://www.iesa.org/activities/gbk/scoreboards/contestDetails.asp?StateContestID=17131\u0026StateID=1785\u0026Year=2006\u0026Class=7-1A\u0026Position=1"
                         }
               }
 };

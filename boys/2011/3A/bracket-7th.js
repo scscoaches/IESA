@@ -257,7 +257,8 @@
                                        ],
                             "winner":  "St. Joseph",
                             "loser":  "Tremont",
-                            "sourceUrl":  "https://www.iesa.org/activities/bbk/scoreboards/index.asp?Year=2011\u0026Class=7-3A"
+                            "sourceUrl":  "https://www.iesa.org/activities/bbk/scoreboards/index.asp?Year=2011\u0026Class=7-3A",
+                            "boxScoreUrl":  "https://www.iesa.org/activities/bbk/scoreboards/contestDetails.asp?StateContestID=18282\u0026StateID=2013\u0026Year=2011\u0026Class=7-3A\u0026Position=2"
                         },
                   "3":  {
                             "teams":  [
@@ -270,7 +271,8 @@
                                        ],
                             "winner":  "Crest Hill Richland",
                             "loser":  "Warrensburg-Latham",
-                            "sourceUrl":  "https://www.iesa.org/activities/bbk/scoreboards/index.asp?Year=2011\u0026Class=7-3A"
+                            "sourceUrl":  "https://www.iesa.org/activities/bbk/scoreboards/index.asp?Year=2011\u0026Class=7-3A",
+                            "boxScoreUrl":  "https://www.iesa.org/activities/bbk/scoreboards/contestDetails.asp?StateContestID=18278\u0026StateID=2013\u0026Year=2011\u0026Class=7-3A\u0026Position=6"
                         },
                   "2":  {
                             "teams":  [
@@ -283,7 +285,8 @@
                                        ],
                             "winner":  "St. Joseph",
                             "loser":  "Peoria Christian",
-                            "sourceUrl":  "https://www.iesa.org/activities/bbk/scoreboards/index.asp?Year=2011\u0026Class=7-3A"
+                            "sourceUrl":  "https://www.iesa.org/activities/bbk/scoreboards/index.asp?Year=2011\u0026Class=7-3A",
+                            "boxScoreUrl":  "https://www.iesa.org/activities/bbk/scoreboards/contestDetails.asp?StateContestID=18277\u0026StateID=2013\u0026Year=2011\u0026Class=7-3A\u0026Position=7"
                         },
                   "1":  {
                             "teams":  [
@@ -296,7 +299,8 @@
                                        ],
                             "winner":  "Teutopolis",
                             "loser":  "East St. Louis Younge",
-                            "sourceUrl":  "https://www.iesa.org/activities/bbk/scoreboards/index.asp?Year=2011\u0026Class=7-3A"
+                            "sourceUrl":  "https://www.iesa.org/activities/bbk/scoreboards/index.asp?Year=2011\u0026Class=7-3A",
+                            "boxScoreUrl":  "https://www.iesa.org/activities/bbk/scoreboards/contestDetails.asp?StateContestID=18276\u0026StateID=2013\u0026Year=2011\u0026Class=7-3A\u0026Position=8"
                         },
                   "4":  {
                             "teams":  [
@@ -309,7 +313,8 @@
                                        ],
                             "winner":  "Tremont",
                             "loser":  "Pleasant Plains",
-                            "sourceUrl":  "https://www.iesa.org/activities/bbk/scoreboards/index.asp?Year=2011\u0026Class=7-3A"
+                            "sourceUrl":  "https://www.iesa.org/activities/bbk/scoreboards/index.asp?Year=2011\u0026Class=7-3A",
+                            "boxScoreUrl":  "https://www.iesa.org/activities/bbk/scoreboards/contestDetails.asp?StateContestID=18279\u0026StateID=2013\u0026Year=2011\u0026Class=7-3A\u0026Position=5"
                         },
                   "6":  {
                             "teams":  [
@@ -322,7 +327,8 @@
                                        ],
                             "winner":  "Crest Hill Richland",
                             "loser":  "Tremont",
-                            "sourceUrl":  "https://www.iesa.org/activities/bbk/scoreboards/index.asp?Year=2011\u0026Class=7-3A"
+                            "sourceUrl":  "https://www.iesa.org/activities/bbk/scoreboards/index.asp?Year=2011\u0026Class=7-3A",
+                            "boxScoreUrl":  "https://www.iesa.org/activities/bbk/scoreboards/contestDetails.asp?StateContestID=18281\u0026StateID=2013\u0026Year=2011\u0026Class=7-3A\u0026Position=3"
                         },
                   "5":  {
                             "teams":  [
@@ -335,7 +341,8 @@
                                        ],
                             "winner":  "Teutopolis",
                             "loser":  "St. Joseph",
-                            "sourceUrl":  "https://www.iesa.org/activities/bbk/scoreboards/index.asp?Year=2011\u0026Class=7-3A"
+                            "sourceUrl":  "https://www.iesa.org/activities/bbk/scoreboards/index.asp?Year=2011\u0026Class=7-3A",
+                            "boxScoreUrl":  "https://www.iesa.org/activities/bbk/scoreboards/contestDetails.asp?StateContestID=18280\u0026StateID=2013\u0026Year=2011\u0026Class=7-3A\u0026Position=4"
                         },
                   "8":  {
                             "teams":  [
@@ -348,7 +355,8 @@
                                        ],
                             "winner":  "Teutopolis",
                             "loser":  "Crest Hill Richland",
-                            "sourceUrl":  "https://www.iesa.org/activities/bbk/scoreboards/index.asp?Year=2011\u0026Class=7-3A"
+                            "sourceUrl":  "https://www.iesa.org/activities/bbk/scoreboards/index.asp?Year=2011\u0026Class=7-3A",
+                            "boxScoreUrl":  "https://www.iesa.org/activities/bbk/scoreboards/contestDetails.asp?StateContestID=18283\u0026StateID=2013\u0026Year=2011\u0026Class=7-3A\u0026Position=1"
                         }
               }
 };

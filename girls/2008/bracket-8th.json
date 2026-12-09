@@ -247,7 +247,8 @@
                                        ],
                             "winner":  "Springfield Christian",
                             "loser":  "Buckley St. John\u0027s",
-                            "sourceUrl":  "https://www.iesa.org/activities/gbk/scoreboards/index.asp?Year=2008\u0026Class=8-1A"
+                            "sourceUrl":  "https://www.iesa.org/activities/gbk/scoreboards/index.asp?Year=2008\u0026Class=8-1A",
+                            "boxScoreUrl":  "https://www.iesa.org/activities/gbk/scoreboards/contestDetails.asp?StateContestID=17682\u0026StateID=1900\u0026Year=2008\u0026Class=8-1A\u0026Position=2"
                         },
                   "3":  {
                             "teams":  [
@@ -260,7 +261,8 @@
                                        ],
                             "winner":  "Jacksonville Our Saviour",
                             "loser":  "Effingham Sacred Heart",
-                            "sourceUrl":  "https://www.iesa.org/activities/gbk/scoreboards/index.asp?Year=2008\u0026Class=8-1A"
+                            "sourceUrl":  "https://www.iesa.org/activities/gbk/scoreboards/index.asp?Year=2008\u0026Class=8-1A",
+                            "boxScoreUrl":  "https://www.iesa.org/activities/gbk/scoreboards/contestDetails.asp?StateContestID=17678\u0026StateID=1900\u0026Year=2008\u0026Class=8-1A\u0026Position=6"
                         },
                   "2":  {
                             "teams":  [
@@ -273,7 +275,8 @@
                                        ],
                             "winner":  "Decatur St. Patrick",
                             "loser":  "Gardner",
-                            "sourceUrl":  "https://www.iesa.org/activities/gbk/scoreboards/index.asp?Year=2008\u0026Class=8-1A"
+                            "sourceUrl":  "https://www.iesa.org/activities/gbk/scoreboards/index.asp?Year=2008\u0026Class=8-1A",
+                            "boxScoreUrl":  "https://www.iesa.org/activities/gbk/scoreboards/contestDetails.asp?StateContestID=17677\u0026StateID=1900\u0026Year=2008\u0026Class=8-1A\u0026Position=7"
                         },
                   "1":  {
                             "teams":  [
@@ -286,7 +289,8 @@
                                        ],
                             "winner":  "Buckley St. John\u0027s",
                             "loser":  "Washington St. Patrick",
-                            "sourceUrl":  "https://www.iesa.org/activities/gbk/scoreboards/index.asp?Year=2008\u0026Class=8-1A"
+                            "sourceUrl":  "https://www.iesa.org/activities/gbk/scoreboards/index.asp?Year=2008\u0026Class=8-1A",
+                            "boxScoreUrl":  "https://www.iesa.org/activities/gbk/scoreboards/contestDetails.asp?StateContestID=17676\u0026StateID=1900\u0026Year=2008\u0026Class=8-1A\u0026Position=8"
                         },
                   "4":  {
                             "teams":  [
@@ -299,7 +303,8 @@
                                        ],
                             "winner":  "Springfield Christian",
                             "loser":  "Marseilles Milton Pope",
-                            "sourceUrl":  "https://www.iesa.org/activities/gbk/scoreboards/index.asp?Year=2008\u0026Class=8-1A"
+                            "sourceUrl":  "https://www.iesa.org/activities/gbk/scoreboards/index.asp?Year=2008\u0026Class=8-1A",
+                            "boxScoreUrl":  "https://www.iesa.org/activities/gbk/scoreboards/contestDetails.asp?StateContestID=17679\u0026StateID=1900\u0026Year=2008\u0026Class=8-1A\u0026Position=5"
                         },
                   "6":  {
                             "teams":  [
@@ -312,7 +317,8 @@
                                        ],
                             "winner":  "Jacksonville Our Saviour",
                             "loser":  "Springfield Christian",
-                            "sourceUrl":  "https://www.iesa.org/activities/gbk/scoreboards/index.asp?Year=2008\u0026Class=8-1A"
+                            "sourceUrl":  "https://www.iesa.org/activities/gbk/scoreboards/index.asp?Year=2008\u0026Class=8-1A",
+                            "boxScoreUrl":  "https://www.iesa.org/activities/gbk/scoreboards/contestDetails.asp?StateContestID=17681\u0026StateID=1900\u0026Year=2008\u0026Class=8-1A\u0026Position=3"
                         },
                   "5":  {
                             "teams":  [
@@ -325,7 +331,8 @@
                                        ],
                             "winner":  "Decatur St. Patrick",
                             "loser":  "Buckley St. John\u0027s",
-                            "sourceUrl":  "https://www.iesa.org/activities/gbk/scoreboards/index.asp?Year=2008\u0026Class=8-1A"
+                            "sourceUrl":  "https://www.iesa.org/activities/gbk/scoreboards/index.asp?Year=2008\u0026Class=8-1A",
+                            "boxScoreUrl":  "https://www.iesa.org/activities/gbk/scoreboards/contestDetails.asp?StateContestID=17680\u0026StateID=1900\u0026Year=2008\u0026Class=8-1A\u0026Position=4"
                         },
                   "8":  {
                             "teams":  [
@@ -338,7 +345,8 @@
                                        ],
                             "winner":  "Jacksonville Our Saviour",
                             "loser":  "Decatur St. Patrick",
-                            "sourceUrl":  "https://www.iesa.org/activities/gbk/scoreboards/index.asp?Year=2008\u0026Class=8-1A"
+                            "sourceUrl":  "https://www.iesa.org/activities/gbk/scoreboards/index.asp?Year=2008\u0026Class=8-1A",
+                            "boxScoreUrl":  "https://www.iesa.org/activities/gbk/scoreboards/contestDetails.asp?StateContestID=17683\u0026StateID=1900\u0026Year=2008\u0026Class=8-1A\u0026Position=1"
                         }
               }
 }

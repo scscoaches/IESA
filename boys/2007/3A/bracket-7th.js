@@ -183,7 +183,8 @@
                                        ],
                             "winner":  "Marshall JHS",
                             "loser":  "Tolono Unity",
-                            "sourceUrl":  "https://www.iesa.org/activities/bbk/scoreboards/index.asp?Year=2007\u0026Class=7-3A"
+                            "sourceUrl":  "https://www.iesa.org/activities/bbk/scoreboards/index.asp?Year=2007\u0026Class=7-3A",
+                            "boxScoreUrl":  "https://www.iesa.org/activities/bbk/scoreboards/contestDetails.asp?StateContestID=17226\u0026StateID=1797\u0026Year=2007\u0026Class=7-3A\u0026Position=2"
                         },
                   "3":  {
                             "teams":  [
@@ -196,7 +197,8 @@
                                        ],
                             "winner":  "Wenona Fieldcrest",
                             "loser":  "Williamsville",
-                            "sourceUrl":  "https://www.iesa.org/activities/bbk/scoreboards/index.asp?Year=2007\u0026Class=7-3A"
+                            "sourceUrl":  "https://www.iesa.org/activities/bbk/scoreboards/index.asp?Year=2007\u0026Class=7-3A",
+                            "boxScoreUrl":  "https://www.iesa.org/activities/bbk/scoreboards/contestDetails.asp?StateContestID=17222\u0026StateID=1797\u0026Year=2007\u0026Class=7-3A\u0026Position=6"
                         },
                   "2":  {
                             "teams":  [
@@ -209,7 +211,8 @@
                                        ],
                             "winner":  "Marshall JHS",
                             "loser":  "Staunton",
-                            "sourceUrl":  "https://www.iesa.org/activities/bbk/scoreboards/index.asp?Year=2007\u0026Class=7-3A"
+                            "sourceUrl":  "https://www.iesa.org/activities/bbk/scoreboards/index.asp?Year=2007\u0026Class=7-3A",
+                            "boxScoreUrl":  "https://www.iesa.org/activities/bbk/scoreboards/contestDetails.asp?StateContestID=17221\u0026StateID=1797\u0026Year=2007\u0026Class=7-3A\u0026Position=7"
                         },
                   "1":  {
                             "teams":  [
@@ -222,7 +225,8 @@
                                        ],
                             "winner":  "Herscher Limestone",
                             "loser":  "Glasford Illini Bluffs",
-                            "sourceUrl":  "https://www.iesa.org/activities/bbk/scoreboards/index.asp?Year=2007\u0026Class=7-3A"
+                            "sourceUrl":  "https://www.iesa.org/activities/bbk/scoreboards/index.asp?Year=2007\u0026Class=7-3A",
+                            "boxScoreUrl":  "https://www.iesa.org/activities/bbk/scoreboards/contestDetails.asp?StateContestID=17220\u0026StateID=1797\u0026Year=2007\u0026Class=7-3A\u0026Position=8"
                         },
                   "4":  {
                             "teams":  [
@@ -235,7 +239,8 @@
                                        ],
                             "winner":  "Tolono Unity",
                             "loser":  "Washington MS",
-                            "sourceUrl":  "https://www.iesa.org/activities/bbk/scoreboards/index.asp?Year=2007\u0026Class=7-3A"
+                            "sourceUrl":  "https://www.iesa.org/activities/bbk/scoreboards/index.asp?Year=2007\u0026Class=7-3A",
+                            "boxScoreUrl":  "https://www.iesa.org/activities/bbk/scoreboards/contestDetails.asp?StateContestID=17223\u0026StateID=1797\u0026Year=2007\u0026Class=7-3A\u0026Position=5"
                         },
                   "6":  {
                             "teams":  [
@@ -248,7 +253,8 @@
                                        ],
                             "winner":  "Wenona Fieldcrest",
                             "loser":  "Tolono Unity",
-                            "sourceUrl":  "https://www.iesa.org/activities/bbk/scoreboards/index.asp?Year=2007\u0026Class=7-3A"
+                            "sourceUrl":  "https://www.iesa.org/activities/bbk/scoreboards/index.asp?Year=2007\u0026Class=7-3A",
+                            "boxScoreUrl":  "https://www.iesa.org/activities/bbk/scoreboards/contestDetails.asp?StateContestID=17225\u0026StateID=1797\u0026Year=2007\u0026Class=7-3A\u0026Position=3"
                         },
                   "5":  {
                             "teams":  [
@@ -261,7 +267,8 @@
                                        ],
                             "winner":  "Herscher Limestone",
                             "loser":  "Marshall JHS",
-                            "sourceUrl":  "https://www.iesa.org/activities/bbk/scoreboards/index.asp?Year=2007\u0026Class=7-3A"
+                            "sourceUrl":  "https://www.iesa.org/activities/bbk/scoreboards/index.asp?Year=2007\u0026Class=7-3A",
+                            "boxScoreUrl":  "https://www.iesa.org/activities/bbk/scoreboards/contestDetails.asp?StateContestID=17224\u0026StateID=1797\u0026Year=2007\u0026Class=7-3A\u0026Position=4"
                         },
                   "8":  {
                             "teams":  [
@@ -274,7 +281,8 @@
                                        ],
                             "winner":  "Wenona Fieldcrest",
                             "loser":  "Herscher Limestone",
-                            "sourceUrl":  "https://www.iesa.org/activities/bbk/scoreboards/index.asp?Year=2007\u0026Class=7-3A"
+                            "sourceUrl":  "https://www.iesa.org/activities/bbk/scoreboards/index.asp?Year=2007\u0026Class=7-3A",
+                            "boxScoreUrl":  "https://www.iesa.org/activities/bbk/scoreboards/contestDetails.asp?StateContestID=17227\u0026StateID=1797\u0026Year=2007\u0026Class=7-3A\u0026Position=1"
                         }
               }
 };

@@ -217,7 +217,8 @@
                                        ],
                             "winner":  "Carthage",
                             "loser":  "Springfield Blessed Sacrament",
-                            "sourceUrl":  "https://www.iesa.org/activities/gbk/scoreboards/index.asp?Year=2009\u0026Class=8-2A"
+                            "sourceUrl":  "https://www.iesa.org/activities/gbk/scoreboards/index.asp?Year=2009\u0026Class=8-2A",
+                            "boxScoreUrl":  "https://www.iesa.org/activities/gbk/scoreboards/contestDetails.asp?StateContestID=17966\u0026StateID=1953\u0026Year=2009\u0026Class=8-2A\u0026Position=2"
                         },
                   "3":  {
                             "teams":  [
@@ -230,7 +231,8 @@
                                        ],
                             "winner":  "Springfield Blessed Sacrament",
                             "loser":  "Altamont",
-                            "sourceUrl":  "https://www.iesa.org/activities/gbk/scoreboards/index.asp?Year=2009\u0026Class=8-2A"
+                            "sourceUrl":  "https://www.iesa.org/activities/gbk/scoreboards/index.asp?Year=2009\u0026Class=8-2A",
+                            "boxScoreUrl":  "https://www.iesa.org/activities/gbk/scoreboards/contestDetails.asp?StateContestID=17962\u0026StateID=1953\u0026Year=2009\u0026Class=8-2A\u0026Position=6"
                         },
                   "2":  {
                             "teams":  [
@@ -243,7 +245,8 @@
                                        ],
                             "winner":  "Carthage",
                             "loser":  "Sparland Midland",
-                            "sourceUrl":  "https://www.iesa.org/activities/gbk/scoreboards/index.asp?Year=2009\u0026Class=8-2A"
+                            "sourceUrl":  "https://www.iesa.org/activities/gbk/scoreboards/index.asp?Year=2009\u0026Class=8-2A",
+                            "boxScoreUrl":  "https://www.iesa.org/activities/gbk/scoreboards/contestDetails.asp?StateContestID=17961\u0026StateID=1953\u0026Year=2009\u0026Class=8-2A\u0026Position=7"
                         },
                   "1":  {
                             "teams":  [
@@ -256,7 +259,8 @@
                                        ],
                             "winner":  "Peoria St. Vincent de Paul",
                             "loser":  "Arcola",
-                            "sourceUrl":  "https://www.iesa.org/activities/gbk/scoreboards/index.asp?Year=2009\u0026Class=8-2A"
+                            "sourceUrl":  "https://www.iesa.org/activities/gbk/scoreboards/index.asp?Year=2009\u0026Class=8-2A",
+                            "boxScoreUrl":  "https://www.iesa.org/activities/gbk/scoreboards/contestDetails.asp?StateContestID=17960\u0026StateID=1953\u0026Year=2009\u0026Class=8-2A\u0026Position=8"
                         },
                   "4":  {
                             "teams":  [
@@ -269,7 +273,8 @@
                                        ],
                             "winner":  "Bloomington Holy Trinity",
                             "loser":  "Onarga Iroquois West",
-                            "sourceUrl":  "https://www.iesa.org/activities/gbk/scoreboards/index.asp?Year=2009\u0026Class=8-2A"
+                            "sourceUrl":  "https://www.iesa.org/activities/gbk/scoreboards/index.asp?Year=2009\u0026Class=8-2A",
+                            "boxScoreUrl":  "https://www.iesa.org/activities/gbk/scoreboards/contestDetails.asp?StateContestID=17963\u0026StateID=1953\u0026Year=2009\u0026Class=8-2A\u0026Position=5"
                         },
                   "6":  {
                             "teams":  [
@@ -282,7 +287,8 @@
                                        ],
                             "winner":  "Bloomington Holy Trinity",
                             "loser":  "Springfield Blessed Sacrament",
-                            "sourceUrl":  "https://www.iesa.org/activities/gbk/scoreboards/index.asp?Year=2009\u0026Class=8-2A"
+                            "sourceUrl":  "https://www.iesa.org/activities/gbk/scoreboards/index.asp?Year=2009\u0026Class=8-2A",
+                            "boxScoreUrl":  "https://www.iesa.org/activities/gbk/scoreboards/contestDetails.asp?StateContestID=17965\u0026StateID=1953\u0026Year=2009\u0026Class=8-2A\u0026Position=3"
                         },
                   "5":  {
                             "teams":  [
@@ -295,7 +301,8 @@
                                        ],
                             "winner":  "Peoria St. Vincent de Paul",
                             "loser":  "Carthage",
-                            "sourceUrl":  "https://www.iesa.org/activities/gbk/scoreboards/index.asp?Year=2009\u0026Class=8-2A"
+                            "sourceUrl":  "https://www.iesa.org/activities/gbk/scoreboards/index.asp?Year=2009\u0026Class=8-2A",
+                            "boxScoreUrl":  "https://www.iesa.org/activities/gbk/scoreboards/contestDetails.asp?StateContestID=17964\u0026StateID=1953\u0026Year=2009\u0026Class=8-2A\u0026Position=4"
                         },
                   "8":  {
                             "teams":  [
@@ -308,7 +315,8 @@
                                        ],
                             "winner":  "Peoria St. Vincent de Paul",
                             "loser":  "Bloomington Holy Trinity",
-                            "sourceUrl":  "https://www.iesa.org/activities/gbk/scoreboards/index.asp?Year=2009\u0026Class=8-2A"
+                            "sourceUrl":  "https://www.iesa.org/activities/gbk/scoreboards/index.asp?Year=2009\u0026Class=8-2A",
+                            "boxScoreUrl":  "https://www.iesa.org/activities/gbk/scoreboards/contestDetails.asp?StateContestID=17967\u0026StateID=1953\u0026Year=2009\u0026Class=8-2A\u0026Position=1"
                         }
               }
 };

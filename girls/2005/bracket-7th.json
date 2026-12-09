@@ -1,4 +1,4 @@
-{
+﻿{
     "updatedAt":  "2026-09-30 14:28",
     "year":  2005,
     "grade":  "7th",
@@ -497,7 +497,8 @@
                                         ],
                              "winner":  "Normal Epiphany",
                              "loser":  "Pana Sacred Heart",
-                             "sourceUrl":  "https://www.iesa.org/activities/gbk/scoreboards/index.asp?Year=2005\u0026Class=7A"
+                             "sourceUrl":  "https://www.iesa.org/activities/gbk/scoreboards/index.asp?Year=2005\u0026Class=7A",
+                             "boxScoreUrl":  "https://www.iesa.org/activities/gbk/scoreboards/contestDetails.asp?StateContestID=16851\u0026StateID=1693\u0026Year=2005\u0026Class=7A\u0026Position=5"
                          },
                   "7":  {
                             "teams":  [
@@ -510,7 +511,8 @@
                                        ],
                             "winner":  "Pana Sacred Heart",
                             "loser":  "Fisher",
-                            "sourceUrl":  "https://www.iesa.org/activities/gbk/scoreboards/index.asp?Year=2005\u0026Class=7A"
+                            "sourceUrl":  "https://www.iesa.org/activities/gbk/scoreboards/index.asp?Year=2005\u0026Class=7A",
+                            "boxScoreUrl":  "https://www.iesa.org/activities/gbk/scoreboards/contestDetails.asp?StateContestID=16846\u0026StateID=1693\u0026Year=2005\u0026Class=7A\u0026Position=10"
                         },
                   "5":  {
                             "teams":  [
@@ -523,7 +525,8 @@
                                        ],
                             "winner":  "Springfield Blessed Sacrament",
                             "loser":  "LeRoy",
-                            "sourceUrl":  "https://www.iesa.org/activities/gbk/scoreboards/index.asp?Year=2005\u0026Class=7A"
+                            "sourceUrl":  "https://www.iesa.org/activities/gbk/scoreboards/index.asp?Year=2005\u0026Class=7A",
+                            "boxScoreUrl":  "https://www.iesa.org/activities/gbk/scoreboards/contestDetails.asp?StateContestID=16844\u0026StateID=1693\u0026Year=2005\u0026Class=7A\u0026Position=12"
                         },
                   "16":  {
                              "teams":  [
@@ -536,7 +539,8 @@
                                         ],
                              "winner":  "Normal Epiphany",
                              "loser":  "Effingham St. Anthony",
-                             "sourceUrl":  "https://www.iesa.org/activities/gbk/scoreboards/index.asp?Year=2005\u0026Class=7A"
+                             "sourceUrl":  "https://www.iesa.org/activities/gbk/scoreboards/index.asp?Year=2005\u0026Class=7A",
+                             "boxScoreUrl":  "https://www.iesa.org/activities/gbk/scoreboards/contestDetails.asp?StateContestID=16855\u0026StateID=1693\u0026Year=2005\u0026Class=7A\u0026Position=1"
                          },
                   "10":  {
                              "teams":  [
@@ -549,7 +553,8 @@
                                         ],
                              "winner":  "La Harpe",
                              "loser":  "Peoria Pleasant Valley",
-                             "sourceUrl":  "https://www.iesa.org/activities/gbk/scoreboards/index.asp?Year=2005\u0026Class=7A"
+                             "sourceUrl":  "https://www.iesa.org/activities/gbk/scoreboards/index.asp?Year=2005\u0026Class=7A",
+                             "boxScoreUrl":  "https://www.iesa.org/activities/gbk/scoreboards/contestDetails.asp?StateContestID=16849\u0026StateID=1693\u0026Year=2005\u0026Class=7A\u0026Position=7"
                          },
                   "2":  {
                             "teams":  [
@@ -562,7 +567,8 @@
                                        ],
                             "winner":  "Table Grove VIT (Coop)",
                             "loser":  "Ottawa Wallace",
-                            "sourceUrl":  "https://www.iesa.org/activities/gbk/scoreboards/index.asp?Year=2005\u0026Class=7A"
+                            "sourceUrl":  "https://www.iesa.org/activities/gbk/scoreboards/index.asp?Year=2005\u0026Class=7A",
+                            "boxScoreUrl":  "https://www.iesa.org/activities/gbk/scoreboards/contestDetails.asp?StateContestID=16841\u0026StateID=1693\u0026Year=2005\u0026Class=7A\u0026Position=15"
                         },
                   "3":  {
                             "teams":  [
@@ -575,7 +581,8 @@
                                        ],
                             "winner":  "Peoria Pleasant Valley",
                             "loser":  "Paris Crestwood",
-                            "sourceUrl":  "https://www.iesa.org/activities/gbk/scoreboards/index.asp?Year=2005\u0026Class=7A"
+                            "sourceUrl":  "https://www.iesa.org/activities/gbk/scoreboards/index.asp?Year=2005\u0026Class=7A",
+                            "boxScoreUrl":  "https://www.iesa.org/activities/gbk/scoreboards/contestDetails.asp?StateContestID=16842\u0026StateID=1693\u0026Year=2005\u0026Class=7A\u0026Position=14"
                         },
                   "8":  {
                             "teams":  [
@@ -588,7 +595,8 @@
                                        ],
                             "winner":  "Normal Epiphany",
                             "loser":  "Toluca Fieldcrest West",
-                            "sourceUrl":  "https://www.iesa.org/activities/gbk/scoreboards/index.asp?Year=2005\u0026Class=7A"
+                            "sourceUrl":  "https://www.iesa.org/activities/gbk/scoreboards/index.asp?Year=2005\u0026Class=7A",
+                            "boxScoreUrl":  "https://www.iesa.org/activities/gbk/scoreboards/contestDetails.asp?StateContestID=16847\u0026StateID=1693\u0026Year=2005\u0026Class=7A\u0026Position=9"
                         },
                   "15":  {
                              "teams":  [
@@ -601,7 +609,8 @@
                                         ],
                              "winner":  "La Harpe",
                              "loser":  "Springfield Blessed Sacrament",
-                             "sourceUrl":  "https://www.iesa.org/activities/gbk/scoreboards/index.asp?Year=2005\u0026Class=7A"
+                             "sourceUrl":  "https://www.iesa.org/activities/gbk/scoreboards/index.asp?Year=2005\u0026Class=7A",
+                             "boxScoreUrl":  "https://www.iesa.org/activities/gbk/scoreboards/contestDetails.asp?StateContestID=16854\u0026StateID=1693\u0026Year=2005\u0026Class=7A\u0026Position=2"
                          },
                   "1":  {
                             "teams":  [
@@ -614,7 +623,8 @@
                                        ],
                             "winner":  "Effingham St. Anthony",
                             "loser":  "Crescent City (Coop)",
-                            "sourceUrl":  "https://www.iesa.org/activities/gbk/scoreboards/index.asp?Year=2005\u0026Class=7A"
+                            "sourceUrl":  "https://www.iesa.org/activities/gbk/scoreboards/index.asp?Year=2005\u0026Class=7A",
+                            "boxScoreUrl":  "https://www.iesa.org/activities/gbk/scoreboards/contestDetails.asp?StateContestID=16840\u0026StateID=1693\u0026Year=2005\u0026Class=7A\u0026Position=16"
                         },
                   "9":  {
                             "teams":  [
@@ -627,7 +637,8 @@
                                        ],
                             "winner":  "Effingham St. Anthony",
                             "loser":  "Table Grove VIT (Coop)",
-                            "sourceUrl":  "https://www.iesa.org/activities/gbk/scoreboards/index.asp?Year=2005\u0026Class=7A"
+                            "sourceUrl":  "https://www.iesa.org/activities/gbk/scoreboards/index.asp?Year=2005\u0026Class=7A",
+                            "boxScoreUrl":  "https://www.iesa.org/activities/gbk/scoreboards/contestDetails.asp?StateContestID=16848\u0026StateID=1693\u0026Year=2005\u0026Class=7A\u0026Position=8"
                         },
                   "14":  {
                              "teams":  [
@@ -640,7 +651,8 @@
                                         ],
                              "winner":  "Normal Epiphany",
                              "loser":  "Springfield Blessed Sacrament",
-                             "sourceUrl":  "https://www.iesa.org/activities/gbk/scoreboards/index.asp?Year=2005\u0026Class=7A"
+                             "sourceUrl":  "https://www.iesa.org/activities/gbk/scoreboards/index.asp?Year=2005\u0026Class=7A",
+                             "boxScoreUrl":  "https://www.iesa.org/activities/gbk/scoreboards/contestDetails.asp?StateContestID=16853\u0026StateID=1693\u0026Year=2005\u0026Class=7A\u0026Position=3"
                          },
                   "11":  {
                              "teams":  [
@@ -653,7 +665,8 @@
                                         ],
                              "winner":  "Springfield Blessed Sacrament",
                              "loser":  "Jacksonville Our Saviour",
-                             "sourceUrl":  "https://www.iesa.org/activities/gbk/scoreboards/index.asp?Year=2005\u0026Class=7A"
+                             "sourceUrl":  "https://www.iesa.org/activities/gbk/scoreboards/index.asp?Year=2005\u0026Class=7A",
+                             "boxScoreUrl":  "https://www.iesa.org/activities/gbk/scoreboards/contestDetails.asp?StateContestID=16850\u0026StateID=1693\u0026Year=2005\u0026Class=7A\u0026Position=6"
                          },
                   "6":  {
                             "teams":  [
@@ -666,7 +679,8 @@
                                        ],
                             "winner":  "Jacksonville Our Saviour",
                             "loser":  "Nokomis JHS (Coop)",
-                            "sourceUrl":  "https://www.iesa.org/activities/gbk/scoreboards/index.asp?Year=2005\u0026Class=7A"
+                            "sourceUrl":  "https://www.iesa.org/activities/gbk/scoreboards/index.asp?Year=2005\u0026Class=7A",
+                            "boxScoreUrl":  "https://www.iesa.org/activities/gbk/scoreboards/contestDetails.asp?StateContestID=16845\u0026StateID=1693\u0026Year=2005\u0026Class=7A\u0026Position=11"
                         },
                   "4":  {
                             "teams":  [
@@ -679,7 +693,8 @@
                                        ],
                             "winner":  "La Harpe",
                             "loser":  "Hardin St. Norbert",
-                            "sourceUrl":  "https://www.iesa.org/activities/gbk/scoreboards/index.asp?Year=2005\u0026Class=7A"
+                            "sourceUrl":  "https://www.iesa.org/activities/gbk/scoreboards/index.asp?Year=2005\u0026Class=7A",
+                            "boxScoreUrl":  "https://www.iesa.org/activities/gbk/scoreboards/contestDetails.asp?StateContestID=16843\u0026StateID=1693\u0026Year=2005\u0026Class=7A\u0026Position=13"
                         },
                   "13":  {
                              "teams":  [
@@ -692,7 +707,8 @@
                                         ],
                              "winner":  "Effingham St. Anthony",
                              "loser":  "La Harpe",
-                             "sourceUrl":  "https://www.iesa.org/activities/gbk/scoreboards/index.asp?Year=2005\u0026Class=7A"
+                             "sourceUrl":  "https://www.iesa.org/activities/gbk/scoreboards/index.asp?Year=2005\u0026Class=7A",
+                             "boxScoreUrl":  "https://www.iesa.org/activities/gbk/scoreboards/contestDetails.asp?StateContestID=16852\u0026StateID=1693\u0026Year=2005\u0026Class=7A\u0026Position=4"
                          }
               }
 }

@@ -212,7 +212,8 @@
                                        ],
                             "winner":  "Bartonville Monroe",
                             "loser":  "Cissna Park",
-                            "sourceUrl":  "https://www.iesa.org/activities/gbk/scoreboards/index.asp?Year=2009\u0026Class=7-1A"
+                            "sourceUrl":  "https://www.iesa.org/activities/gbk/scoreboards/index.asp?Year=2009\u0026Class=7-1A",
+                            "boxScoreUrl":  "https://www.iesa.org/activities/gbk/scoreboards/contestDetails.asp?StateContestID=17926\u0026StateID=1948\u0026Year=2009\u0026Class=7-1A\u0026Position=2"
                         },
                   "3":  {
                             "teams":  [
@@ -225,7 +226,8 @@
                                        ],
                             "winner":  "Carrollton GS",
                             "loser":  "Odell",
-                            "sourceUrl":  "https://www.iesa.org/activities/gbk/scoreboards/index.asp?Year=2009\u0026Class=7-1A"
+                            "sourceUrl":  "https://www.iesa.org/activities/gbk/scoreboards/index.asp?Year=2009\u0026Class=7-1A",
+                            "boxScoreUrl":  "https://www.iesa.org/activities/gbk/scoreboards/contestDetails.asp?StateContestID=17922\u0026StateID=1948\u0026Year=2009\u0026Class=7-1A\u0026Position=6"
                         },
                   "2":  {
                             "teams":  [
@@ -238,7 +240,8 @@
                                        ],
                             "winner":  "Sigel St. Michael\u0027s",
                             "loser":  "Springfield Christian",
-                            "sourceUrl":  "https://www.iesa.org/activities/gbk/scoreboards/index.asp?Year=2009\u0026Class=7-1A"
+                            "sourceUrl":  "https://www.iesa.org/activities/gbk/scoreboards/index.asp?Year=2009\u0026Class=7-1A",
+                            "boxScoreUrl":  "https://www.iesa.org/activities/gbk/scoreboards/contestDetails.asp?StateContestID=17921\u0026StateID=1948\u0026Year=2009\u0026Class=7-1A\u0026Position=7"
                         },
                   "1":  {
                             "teams":  [
@@ -251,7 +254,8 @@
                                        ],
                             "winner":  "Bartonville Monroe",
                             "loser":  "Gardner",
-                            "sourceUrl":  "https://www.iesa.org/activities/gbk/scoreboards/index.asp?Year=2009\u0026Class=7-1A"
+                            "sourceUrl":  "https://www.iesa.org/activities/gbk/scoreboards/index.asp?Year=2009\u0026Class=7-1A",
+                            "boxScoreUrl":  "https://www.iesa.org/activities/gbk/scoreboards/contestDetails.asp?StateContestID=17920\u0026StateID=1948\u0026Year=2009\u0026Class=7-1A\u0026Position=8"
                         },
                   "4":  {
                             "teams":  [
@@ -264,7 +268,8 @@
                                        ],
                             "winner":  "Cissna Park",
                             "loser":  "Homer Heritage",
-                            "sourceUrl":  "https://www.iesa.org/activities/gbk/scoreboards/index.asp?Year=2009\u0026Class=7-1A"
+                            "sourceUrl":  "https://www.iesa.org/activities/gbk/scoreboards/index.asp?Year=2009\u0026Class=7-1A",
+                            "boxScoreUrl":  "https://www.iesa.org/activities/gbk/scoreboards/contestDetails.asp?StateContestID=17923\u0026StateID=1948\u0026Year=2009\u0026Class=7-1A\u0026Position=5"
                         },
                   "6":  {
                             "teams":  [
@@ -277,7 +282,8 @@
                                        ],
                             "winner":  "Carrollton GS",
                             "loser":  "Cissna Park",
-                            "sourceUrl":  "https://www.iesa.org/activities/gbk/scoreboards/index.asp?Year=2009\u0026Class=7-1A"
+                            "sourceUrl":  "https://www.iesa.org/activities/gbk/scoreboards/index.asp?Year=2009\u0026Class=7-1A",
+                            "boxScoreUrl":  "https://www.iesa.org/activities/gbk/scoreboards/contestDetails.asp?StateContestID=17925\u0026StateID=1948\u0026Year=2009\u0026Class=7-1A\u0026Position=3"
                         },
                   "5":  {
                             "teams":  [
@@ -290,7 +296,8 @@
                                        ],
                             "winner":  "Sigel St. Michael\u0027s",
                             "loser":  "Bartonville Monroe",
-                            "sourceUrl":  "https://www.iesa.org/activities/gbk/scoreboards/index.asp?Year=2009\u0026Class=7-1A"
+                            "sourceUrl":  "https://www.iesa.org/activities/gbk/scoreboards/index.asp?Year=2009\u0026Class=7-1A",
+                            "boxScoreUrl":  "https://www.iesa.org/activities/gbk/scoreboards/contestDetails.asp?StateContestID=17924\u0026StateID=1948\u0026Year=2009\u0026Class=7-1A\u0026Position=4"
                         },
                   "8":  {
                             "teams":  [
@@ -303,7 +310,8 @@
                                        ],
                             "winner":  "Carrollton GS",
                             "loser":  "Sigel St. Michael\u0027s",
-                            "sourceUrl":  "https://www.iesa.org/activities/gbk/scoreboards/index.asp?Year=2009\u0026Class=7-1A"
+                            "sourceUrl":  "https://www.iesa.org/activities/gbk/scoreboards/index.asp?Year=2009\u0026Class=7-1A",
+                            "boxScoreUrl":  "https://www.iesa.org/activities/gbk/scoreboards/contestDetails.asp?StateContestID=17927\u0026StateID=1948\u0026Year=2009\u0026Class=7-1A\u0026Position=1"
                         }
               }
 };

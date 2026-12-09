@@ -257,7 +257,8 @@
                                        ],
                             "winner":  "Edwardsville Liberty",
                             "loser":  "Rochester",
-                            "sourceUrl":  "https://www.iesa.org/activities/gbk/scoreboards/index.asp?Year=2015\u0026Class=8-4A"
+                            "sourceUrl":  "https://www.iesa.org/activities/gbk/scoreboards/index.asp?Year=2015\u0026Class=8-4A",
+                            "boxScoreUrl":  "https://www.iesa.org/activities/gbk/scoreboards/contestDetails.asp?StateContestID=19839\u0026StateID=2484\u0026Year=2015\u0026Class=8-4A\u0026Position=2"
                         },
                   "3":  {
                             "teams":  [
@@ -270,7 +271,8 @@
                                        ],
                             "winner":  "Edwardsville Liberty",
                             "loser":  "Minooka",
-                            "sourceUrl":  "https://www.iesa.org/activities/gbk/scoreboards/index.asp?Year=2015\u0026Class=8-4A"
+                            "sourceUrl":  "https://www.iesa.org/activities/gbk/scoreboards/index.asp?Year=2015\u0026Class=8-4A",
+                            "boxScoreUrl":  "https://www.iesa.org/activities/gbk/scoreboards/contestDetails.asp?StateContestID=19835\u0026StateID=2484\u0026Year=2015\u0026Class=8-4A\u0026Position=6"
                         },
                   "2":  {
                             "teams":  [
@@ -283,7 +285,8 @@
                                        ],
                             "winner":  "Rockford Flinn",
                             "loser":  "Charleston",
-                            "sourceUrl":  "https://www.iesa.org/activities/gbk/scoreboards/index.asp?Year=2015\u0026Class=8-4A"
+                            "sourceUrl":  "https://www.iesa.org/activities/gbk/scoreboards/index.asp?Year=2015\u0026Class=8-4A",
+                            "boxScoreUrl":  "https://www.iesa.org/activities/gbk/scoreboards/contestDetails.asp?StateContestID=19834\u0026StateID=2484\u0026Year=2015\u0026Class=8-4A\u0026Position=7"
                         },
                   "1":  {
                             "teams":  [
@@ -296,7 +299,8 @@
                                        ],
                             "winner":  "Rochester",
                             "loser":  "Mokena",
-                            "sourceUrl":  "https://www.iesa.org/activities/gbk/scoreboards/index.asp?Year=2015\u0026Class=8-4A"
+                            "sourceUrl":  "https://www.iesa.org/activities/gbk/scoreboards/index.asp?Year=2015\u0026Class=8-4A",
+                            "boxScoreUrl":  "https://www.iesa.org/activities/gbk/scoreboards/contestDetails.asp?StateContestID=19833\u0026StateID=2484\u0026Year=2015\u0026Class=8-4A\u0026Position=8"
                         },
                   "4":  {
                             "teams":  [
@@ -309,7 +313,8 @@
                                        ],
                             "winner":  "Morton JHS",
                             "loser":  "Flossmoor Parker",
-                            "sourceUrl":  "https://www.iesa.org/activities/gbk/scoreboards/index.asp?Year=2015\u0026Class=8-4A"
+                            "sourceUrl":  "https://www.iesa.org/activities/gbk/scoreboards/index.asp?Year=2015\u0026Class=8-4A",
+                            "boxScoreUrl":  "https://www.iesa.org/activities/gbk/scoreboards/contestDetails.asp?StateContestID=19836\u0026StateID=2484\u0026Year=2015\u0026Class=8-4A\u0026Position=5"
                         },
                   "6":  {
                             "teams":  [
@@ -322,7 +327,8 @@
                                        ],
                             "winner":  "Morton JHS",
                             "loser":  "Edwardsville Liberty",
-                            "sourceUrl":  "https://www.iesa.org/activities/gbk/scoreboards/index.asp?Year=2015\u0026Class=8-4A"
+                            "sourceUrl":  "https://www.iesa.org/activities/gbk/scoreboards/index.asp?Year=2015\u0026Class=8-4A",
+                            "boxScoreUrl":  "https://www.iesa.org/activities/gbk/scoreboards/contestDetails.asp?StateContestID=19838\u0026StateID=2484\u0026Year=2015\u0026Class=8-4A\u0026Position=3"
                         },
                   "5":  {
                             "teams":  [
@@ -335,7 +341,8 @@
                                        ],
                             "winner":  "Rockford Flinn",
                             "loser":  "Rochester",
-                            "sourceUrl":  "https://www.iesa.org/activities/gbk/scoreboards/index.asp?Year=2015\u0026Class=8-4A"
+                            "sourceUrl":  "https://www.iesa.org/activities/gbk/scoreboards/index.asp?Year=2015\u0026Class=8-4A",
+                            "boxScoreUrl":  "https://www.iesa.org/activities/gbk/scoreboards/contestDetails.asp?StateContestID=19837\u0026StateID=2484\u0026Year=2015\u0026Class=8-4A\u0026Position=4"
                         },
                   "8":  {
                             "teams":  [
@@ -348,7 +355,8 @@
                                        ],
                             "winner":  "Rockford Flinn",
                             "loser":  "Morton JHS",
-                            "sourceUrl":  "https://www.iesa.org/activities/gbk/scoreboards/index.asp?Year=2015\u0026Class=8-4A"
+                            "sourceUrl":  "https://www.iesa.org/activities/gbk/scoreboards/index.asp?Year=2015\u0026Class=8-4A",
+                            "boxScoreUrl":  "https://www.iesa.org/activities/gbk/scoreboards/contestDetails.asp?StateContestID=19840\u0026StateID=2484\u0026Year=2015\u0026Class=8-4A\u0026Position=1"
                         }
               }
 };

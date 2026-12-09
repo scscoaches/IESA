@@ -1,4 +1,4 @@
-{
+﻿{
     "updatedAt":  "2026-11-11 10:46",
     "year":  2005,
     "grade":  "7th",
@@ -483,7 +483,8 @@
                                         ],
                              "winner":  "Washington MS",
                              "loser":  "Normal Parkside",
-                             "sourceUrl":  "https://www.iesa.org/activities/gbk/scoreboards/index.asp?Year=2005\u0026Class=7AA"
+                             "sourceUrl":  "https://www.iesa.org/activities/gbk/scoreboards/index.asp?Year=2005\u0026Class=7AA",
+                             "boxScoreUrl":  "https://www.iesa.org/activities/gbk/scoreboards/contestDetails.asp?StateContestID=16867\u0026StateID=1694\u0026Year=2005\u0026Class=7AA\u0026Position=5"
                          },
                   "7":  {
                             "teams":  [
@@ -496,7 +497,8 @@
                                        ],
                             "winner":  "Normal Parkside",
                             "loser":  "Pontiac JHS",
-                            "sourceUrl":  "https://www.iesa.org/activities/gbk/scoreboards/index.asp?Year=2005\u0026Class=7AA"
+                            "sourceUrl":  "https://www.iesa.org/activities/gbk/scoreboards/index.asp?Year=2005\u0026Class=7AA",
+                            "boxScoreUrl":  "https://www.iesa.org/activities/gbk/scoreboards/contestDetails.asp?StateContestID=16862\u0026StateID=1694\u0026Year=2005\u0026Class=7AA\u0026Position=10"
                         },
                   "5":  {
                             "teams":  [
@@ -509,7 +511,8 @@
                                        ],
                             "winner":  "Mokena",
                             "loser":  "Petersburg PORTA JHS (Coop)",
-                            "sourceUrl":  "https://www.iesa.org/activities/gbk/scoreboards/index.asp?Year=2005\u0026Class=7AA"
+                            "sourceUrl":  "https://www.iesa.org/activities/gbk/scoreboards/index.asp?Year=2005\u0026Class=7AA",
+                            "boxScoreUrl":  "https://www.iesa.org/activities/gbk/scoreboards/contestDetails.asp?StateContestID=16860\u0026StateID=1694\u0026Year=2005\u0026Class=7AA\u0026Position=12"
                         },
                   "16":  {
                              "teams":  [
@@ -522,7 +525,8 @@
                                         ],
                              "winner":  "Washington MS",
                              "loser":  "Edwardsville Liberty",
-                             "sourceUrl":  "https://www.iesa.org/activities/gbk/scoreboards/index.asp?Year=2005\u0026Class=7AA"
+                             "sourceUrl":  "https://www.iesa.org/activities/gbk/scoreboards/index.asp?Year=2005\u0026Class=7AA",
+                             "boxScoreUrl":  "https://www.iesa.org/activities/gbk/scoreboards/contestDetails.asp?StateContestID=16871\u0026StateID=1694\u0026Year=2005\u0026Class=7AA\u0026Position=1"
                          },
                   "10":  {
                              "teams":  [
@@ -535,7 +539,8 @@
                                         ],
                              "winner":  "Edwardsville Liberty",
                              "loser":  "Shorewood Troy",
-                             "sourceUrl":  "https://www.iesa.org/activities/gbk/scoreboards/index.asp?Year=2005\u0026Class=7AA"
+                             "sourceUrl":  "https://www.iesa.org/activities/gbk/scoreboards/index.asp?Year=2005\u0026Class=7AA",
+                             "boxScoreUrl":  "https://www.iesa.org/activities/gbk/scoreboards/contestDetails.asp?StateContestID=16865\u0026StateID=1694\u0026Year=2005\u0026Class=7AA\u0026Position=7"
                          },
                   "2":  {
                             "teams":  [
@@ -548,7 +553,8 @@
                                        ],
                             "winner":  "Country Club Hills Southwood",
                             "loser":  "Peotone",
-                            "sourceUrl":  "https://www.iesa.org/activities/gbk/scoreboards/index.asp?Year=2005\u0026Class=7AA"
+                            "sourceUrl":  "https://www.iesa.org/activities/gbk/scoreboards/index.asp?Year=2005\u0026Class=7AA",
+                            "boxScoreUrl":  "https://www.iesa.org/activities/gbk/scoreboards/contestDetails.asp?StateContestID=16857\u0026StateID=1694\u0026Year=2005\u0026Class=7AA\u0026Position=15"
                         },
                   "3":  {
                             "teams":  [
@@ -561,7 +567,8 @@
                                        ],
                             "winner":  "Shorewood Troy",
                             "loser":  "St. Joseph",
-                            "sourceUrl":  "https://www.iesa.org/activities/gbk/scoreboards/index.asp?Year=2005\u0026Class=7AA"
+                            "sourceUrl":  "https://www.iesa.org/activities/gbk/scoreboards/index.asp?Year=2005\u0026Class=7AA",
+                            "boxScoreUrl":  "https://www.iesa.org/activities/gbk/scoreboards/contestDetails.asp?StateContestID=16858\u0026StateID=1694\u0026Year=2005\u0026Class=7AA\u0026Position=14"
                         },
                   "8":  {
                             "teams":  [
@@ -574,7 +581,8 @@
                                        ],
                             "winner":  "Washington MS",
                             "loser":  "Mattoon",
-                            "sourceUrl":  "https://www.iesa.org/activities/gbk/scoreboards/index.asp?Year=2005\u0026Class=7AA"
+                            "sourceUrl":  "https://www.iesa.org/activities/gbk/scoreboards/index.asp?Year=2005\u0026Class=7AA",
+                            "boxScoreUrl":  "https://www.iesa.org/activities/gbk/scoreboards/contestDetails.asp?StateContestID=16863\u0026StateID=1694\u0026Year=2005\u0026Class=7AA\u0026Position=9"
                         },
                   "15":  {
                              "teams":  [
@@ -587,7 +595,8 @@
                                         ],
                              "winner":  "Springfield Franklin",
                              "loser":  "Country Club Hills Southwood",
-                             "sourceUrl":  "https://www.iesa.org/activities/gbk/scoreboards/index.asp?Year=2005\u0026Class=7AA"
+                             "sourceUrl":  "https://www.iesa.org/activities/gbk/scoreboards/index.asp?Year=2005\u0026Class=7AA",
+                             "boxScoreUrl":  "https://www.iesa.org/activities/gbk/scoreboards/contestDetails.asp?StateContestID=16870\u0026StateID=1694\u0026Year=2005\u0026Class=7AA\u0026Position=2"
                          },
                   "1":  {
                             "teams":  [
@@ -600,7 +609,8 @@
                                        ],
                             "winner":  "Havana",
                             "loser":  "Rochester",
-                            "sourceUrl":  "https://www.iesa.org/activities/gbk/scoreboards/index.asp?Year=2005\u0026Class=7AA"
+                            "sourceUrl":  "https://www.iesa.org/activities/gbk/scoreboards/index.asp?Year=2005\u0026Class=7AA",
+                            "boxScoreUrl":  "https://www.iesa.org/activities/gbk/scoreboards/contestDetails.asp?StateContestID=16856\u0026StateID=1694\u0026Year=2005\u0026Class=7AA\u0026Position=16"
                         },
                   "9":  {
                             "teams":  [
@@ -613,7 +623,8 @@
                                        ],
                             "winner":  "Country Club Hills Southwood",
                             "loser":  "Havana",
-                            "sourceUrl":  "https://www.iesa.org/activities/gbk/scoreboards/index.asp?Year=2005\u0026Class=7AA"
+                            "sourceUrl":  "https://www.iesa.org/activities/gbk/scoreboards/index.asp?Year=2005\u0026Class=7AA",
+                            "boxScoreUrl":  "https://www.iesa.org/activities/gbk/scoreboards/contestDetails.asp?StateContestID=16864\u0026StateID=1694\u0026Year=2005\u0026Class=7AA\u0026Position=8"
                         },
                   "14":  {
                              "teams":  [
@@ -626,7 +637,8 @@
                                         ],
                              "winner":  "Washington MS",
                              "loser":  "Springfield Franklin",
-                             "sourceUrl":  "https://www.iesa.org/activities/gbk/scoreboards/index.asp?Year=2005\u0026Class=7AA"
+                             "sourceUrl":  "https://www.iesa.org/activities/gbk/scoreboards/index.asp?Year=2005\u0026Class=7AA",
+                             "boxScoreUrl":  "https://www.iesa.org/activities/gbk/scoreboards/contestDetails.asp?StateContestID=16869\u0026StateID=1694\u0026Year=2005\u0026Class=7AA\u0026Position=3"
                          },
                   "11":  {
                              "teams":  [
@@ -639,7 +651,8 @@
                                         ],
                              "winner":  "Springfield Franklin",
                              "loser":  "Mokena",
-                             "sourceUrl":  "https://www.iesa.org/activities/gbk/scoreboards/index.asp?Year=2005\u0026Class=7AA"
+                             "sourceUrl":  "https://www.iesa.org/activities/gbk/scoreboards/index.asp?Year=2005\u0026Class=7AA",
+                             "boxScoreUrl":  "https://www.iesa.org/activities/gbk/scoreboards/contestDetails.asp?StateContestID=16866\u0026StateID=1694\u0026Year=2005\u0026Class=7AA\u0026Position=6"
                          },
                   "6":  {
                             "teams":  [
@@ -652,7 +665,8 @@
                                        ],
                             "winner":  "Springfield Franklin",
                             "loser":  "Teutopolis",
-                            "sourceUrl":  "https://www.iesa.org/activities/gbk/scoreboards/index.asp?Year=2005\u0026Class=7AA"
+                            "sourceUrl":  "https://www.iesa.org/activities/gbk/scoreboards/index.asp?Year=2005\u0026Class=7AA",
+                            "boxScoreUrl":  "https://www.iesa.org/activities/gbk/scoreboards/contestDetails.asp?StateContestID=16861\u0026StateID=1694\u0026Year=2005\u0026Class=7AA\u0026Position=11"
                         },
                   "4":  {
                             "teams":  [
@@ -665,7 +679,8 @@
                                        ],
                             "winner":  "Edwardsville Liberty",
                             "loser":  "Forrest Prairie Central",
-                            "sourceUrl":  "https://www.iesa.org/activities/gbk/scoreboards/index.asp?Year=2005\u0026Class=7AA"
+                            "sourceUrl":  "https://www.iesa.org/activities/gbk/scoreboards/index.asp?Year=2005\u0026Class=7AA",
+                            "boxScoreUrl":  "https://www.iesa.org/activities/gbk/scoreboards/contestDetails.asp?StateContestID=16859\u0026StateID=1694\u0026Year=2005\u0026Class=7AA\u0026Position=13"
                         },
                   "13":  {
                              "teams":  [
@@ -678,7 +693,8 @@
                                         ],
                              "winner":  "Edwardsville Liberty",
                              "loser":  "Country Club Hills Southwood",
-                             "sourceUrl":  "https://www.iesa.org/activities/gbk/scoreboards/index.asp?Year=2005\u0026Class=7AA"
+                             "sourceUrl":  "https://www.iesa.org/activities/gbk/scoreboards/index.asp?Year=2005\u0026Class=7AA",
+                             "boxScoreUrl":  "https://www.iesa.org/activities/gbk/scoreboards/contestDetails.asp?StateContestID=16868\u0026StateID=1694\u0026Year=2005\u0026Class=7AA\u0026Position=4"
                          }
               }
 }

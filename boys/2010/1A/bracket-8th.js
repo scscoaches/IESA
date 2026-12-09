@@ -247,7 +247,8 @@
                                        ],
                             "winner":  "Oglesby Holy Family",
                             "loser":  "Newton St. Thomas",
-                            "sourceUrl":  "https://www.iesa.org/activities/bbk/scoreboards/index.asp?Year=2010\u0026Class=8-1A"
+                            "sourceUrl":  "https://www.iesa.org/activities/bbk/scoreboards/index.asp?Year=2010\u0026Class=8-1A",
+                            "boxScoreUrl":  "https://www.iesa.org/activities/bbk/scoreboards/contestDetails.asp?StateContestID=18022\u0026StateID=1960\u0026Year=2010\u0026Class=8-1A\u0026Position=2"
                         },
                   "3":  {
                             "teams":  [
@@ -260,7 +261,8 @@
                                        ],
                             "winner":  "Joliet Laraway",
                             "loser":  "Decatur Robertson",
-                            "sourceUrl":  "https://www.iesa.org/activities/bbk/scoreboards/index.asp?Year=2010\u0026Class=8-1A"
+                            "sourceUrl":  "https://www.iesa.org/activities/bbk/scoreboards/index.asp?Year=2010\u0026Class=8-1A",
+                            "boxScoreUrl":  "https://www.iesa.org/activities/bbk/scoreboards/contestDetails.asp?StateContestID=18018\u0026StateID=1960\u0026Year=2010\u0026Class=8-1A\u0026Position=6"
                         },
                   "2":  {
                             "teams":  [
@@ -273,7 +275,8 @@
                                        ],
                             "winner":  "Oglesby Holy Family",
                             "loser":  "East St. Louis Jackson",
-                            "sourceUrl":  "https://www.iesa.org/activities/bbk/scoreboards/index.asp?Year=2010\u0026Class=8-1A"
+                            "sourceUrl":  "https://www.iesa.org/activities/bbk/scoreboards/index.asp?Year=2010\u0026Class=8-1A",
+                            "boxScoreUrl":  "https://www.iesa.org/activities/bbk/scoreboards/contestDetails.asp?StateContestID=18017\u0026StateID=1960\u0026Year=2010\u0026Class=8-1A\u0026Position=7"
                         },
                   "1":  {
                             "teams":  [
@@ -286,7 +289,8 @@
                                        ],
                             "winner":  "Peoria Limestone Walters",
                             "loser":  "Griggsville-Perry",
-                            "sourceUrl":  "https://www.iesa.org/activities/bbk/scoreboards/index.asp?Year=2010\u0026Class=8-1A"
+                            "sourceUrl":  "https://www.iesa.org/activities/bbk/scoreboards/index.asp?Year=2010\u0026Class=8-1A",
+                            "boxScoreUrl":  "https://www.iesa.org/activities/bbk/scoreboards/contestDetails.asp?StateContestID=18016\u0026StateID=1960\u0026Year=2010\u0026Class=8-1A\u0026Position=8"
                         },
                   "4":  {
                             "teams":  [
@@ -299,7 +303,8 @@
                                        ],
                             "winner":  "Newton St. Thomas",
                             "loser":  "Royal Prairieview Ogden",
-                            "sourceUrl":  "https://www.iesa.org/activities/bbk/scoreboards/index.asp?Year=2010\u0026Class=8-1A"
+                            "sourceUrl":  "https://www.iesa.org/activities/bbk/scoreboards/index.asp?Year=2010\u0026Class=8-1A",
+                            "boxScoreUrl":  "https://www.iesa.org/activities/bbk/scoreboards/contestDetails.asp?StateContestID=18019\u0026StateID=1960\u0026Year=2010\u0026Class=8-1A\u0026Position=5"
                         },
                   "6":  {
                             "teams":  [
@@ -312,7 +317,8 @@
                                        ],
                             "winner":  "Joliet Laraway",
                             "loser":  "Newton St. Thomas",
-                            "sourceUrl":  "https://www.iesa.org/activities/bbk/scoreboards/index.asp?Year=2010\u0026Class=8-1A"
+                            "sourceUrl":  "https://www.iesa.org/activities/bbk/scoreboards/index.asp?Year=2010\u0026Class=8-1A",
+                            "boxScoreUrl":  "https://www.iesa.org/activities/bbk/scoreboards/contestDetails.asp?StateContestID=18021\u0026StateID=1960\u0026Year=2010\u0026Class=8-1A\u0026Position=3"
                         },
                   "5":  {
                             "teams":  [
@@ -325,7 +331,8 @@
                                        ],
                             "winner":  "Peoria Limestone Walters",
                             "loser":  "Oglesby Holy Family",
-                            "sourceUrl":  "https://www.iesa.org/activities/bbk/scoreboards/index.asp?Year=2010\u0026Class=8-1A"
+                            "sourceUrl":  "https://www.iesa.org/activities/bbk/scoreboards/index.asp?Year=2010\u0026Class=8-1A",
+                            "boxScoreUrl":  "https://www.iesa.org/activities/bbk/scoreboards/contestDetails.asp?StateContestID=18020\u0026StateID=1960\u0026Year=2010\u0026Class=8-1A\u0026Position=4"
                         },
                   "8":  {
                             "teams":  [
@@ -338,7 +345,8 @@
                                        ],
                             "winner":  "Joliet Laraway",
                             "loser":  "Peoria Limestone Walters",
-                            "sourceUrl":  "https://www.iesa.org/activities/bbk/scoreboards/index.asp?Year=2010\u0026Class=8-1A"
+                            "sourceUrl":  "https://www.iesa.org/activities/bbk/scoreboards/index.asp?Year=2010\u0026Class=8-1A",
+                            "boxScoreUrl":  "https://www.iesa.org/activities/bbk/scoreboards/contestDetails.asp?StateContestID=18023\u0026StateID=1960\u0026Year=2010\u0026Class=8-1A\u0026Position=1"
                         }
               }
 };

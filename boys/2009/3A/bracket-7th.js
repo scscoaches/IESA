@@ -252,7 +252,8 @@
                                        ],
                             "winner":  "Eureka",
                             "loser":  "Casey-Westfield",
-                            "sourceUrl":  "https://www.iesa.org/activities/bbk/scoreboards/index.asp?Year=2009\u0026Class=7-3A"
+                            "sourceUrl":  "https://www.iesa.org/activities/bbk/scoreboards/index.asp?Year=2009\u0026Class=7-3A",
+                            "boxScoreUrl":  "https://www.iesa.org/activities/bbk/scoreboards/contestDetails.asp?StateContestID=17746\u0026StateID=1906\u0026Year=2009\u0026Class=7-3A\u0026Position=2"
                         },
                   "3":  {
                             "teams":  [
@@ -265,7 +266,8 @@
                                        ],
                             "winner":  "Eureka",
                             "loser":  "Lincoln JHS",
-                            "sourceUrl":  "https://www.iesa.org/activities/bbk/scoreboards/index.asp?Year=2009\u0026Class=7-3A"
+                            "sourceUrl":  "https://www.iesa.org/activities/bbk/scoreboards/index.asp?Year=2009\u0026Class=7-3A",
+                            "boxScoreUrl":  "https://www.iesa.org/activities/bbk/scoreboards/contestDetails.asp?StateContestID=17742\u0026StateID=1906\u0026Year=2009\u0026Class=7-3A\u0026Position=6"
                         },
                   "2":  {
                             "teams":  [
@@ -278,7 +280,8 @@
                                        ],
                             "winner":  "Casey-Westfield",
                             "loser":  "South Holland McKinley",
-                            "sourceUrl":  "https://www.iesa.org/activities/bbk/scoreboards/index.asp?Year=2009\u0026Class=7-3A"
+                            "sourceUrl":  "https://www.iesa.org/activities/bbk/scoreboards/index.asp?Year=2009\u0026Class=7-3A",
+                            "boxScoreUrl":  "https://www.iesa.org/activities/bbk/scoreboards/contestDetails.asp?StateContestID=17741\u0026StateID=1906\u0026Year=2009\u0026Class=7-3A\u0026Position=7"
                         },
                   "1":  {
                             "teams":  [
@@ -291,7 +294,8 @@
                                        ],
                             "winner":  "Monticello",
                             "loser":  "Madison",
-                            "sourceUrl":  "https://www.iesa.org/activities/bbk/scoreboards/index.asp?Year=2009\u0026Class=7-3A"
+                            "sourceUrl":  "https://www.iesa.org/activities/bbk/scoreboards/index.asp?Year=2009\u0026Class=7-3A",
+                            "boxScoreUrl":  "https://www.iesa.org/activities/bbk/scoreboards/contestDetails.asp?StateContestID=17740\u0026StateID=1906\u0026Year=2009\u0026Class=7-3A\u0026Position=8"
                         },
                   "4":  {
                             "teams":  [
@@ -304,7 +308,8 @@
                                        ],
                             "winner":  "Monmouth-Roseville JHS",
                             "loser":  "Paxton-Buckley-Loda",
-                            "sourceUrl":  "https://www.iesa.org/activities/bbk/scoreboards/index.asp?Year=2009\u0026Class=7-3A"
+                            "sourceUrl":  "https://www.iesa.org/activities/bbk/scoreboards/index.asp?Year=2009\u0026Class=7-3A",
+                            "boxScoreUrl":  "https://www.iesa.org/activities/bbk/scoreboards/contestDetails.asp?StateContestID=17743\u0026StateID=1906\u0026Year=2009\u0026Class=7-3A\u0026Position=5"
                         },
                   "6":  {
                             "teams":  [
@@ -317,7 +322,8 @@
                                        ],
                             "winner":  "Monmouth-Roseville JHS",
                             "loser":  "Eureka",
-                            "sourceUrl":  "https://www.iesa.org/activities/bbk/scoreboards/index.asp?Year=2009\u0026Class=7-3A"
+                            "sourceUrl":  "https://www.iesa.org/activities/bbk/scoreboards/index.asp?Year=2009\u0026Class=7-3A",
+                            "boxScoreUrl":  "https://www.iesa.org/activities/bbk/scoreboards/contestDetails.asp?StateContestID=17745\u0026StateID=1906\u0026Year=2009\u0026Class=7-3A\u0026Position=3"
                         },
                   "5":  {
                             "teams":  [
@@ -330,7 +336,8 @@
                                        ],
                             "winner":  "Monticello",
                             "loser":  "Casey-Westfield",
-                            "sourceUrl":  "https://www.iesa.org/activities/bbk/scoreboards/index.asp?Year=2009\u0026Class=7-3A"
+                            "sourceUrl":  "https://www.iesa.org/activities/bbk/scoreboards/index.asp?Year=2009\u0026Class=7-3A",
+                            "boxScoreUrl":  "https://www.iesa.org/activities/bbk/scoreboards/contestDetails.asp?StateContestID=17744\u0026StateID=1906\u0026Year=2009\u0026Class=7-3A\u0026Position=4"
                         },
                   "8":  {
                             "teams":  [
@@ -343,7 +350,8 @@
                                        ],
                             "winner":  "Monmouth-Roseville JHS",
                             "loser":  "Monticello",
-                            "sourceUrl":  "https://www.iesa.org/activities/bbk/scoreboards/index.asp?Year=2009\u0026Class=7-3A"
+                            "sourceUrl":  "https://www.iesa.org/activities/bbk/scoreboards/index.asp?Year=2009\u0026Class=7-3A",
+                            "boxScoreUrl":  "https://www.iesa.org/activities/bbk/scoreboards/contestDetails.asp?StateContestID=17747\u0026StateID=1906\u0026Year=2009\u0026Class=7-3A\u0026Position=1"
                         }
               }
 };

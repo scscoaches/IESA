@@ -183,7 +183,8 @@
                                        ],
                             "winner":  "Calumet City Schrum",
                             "loser":  "Glasford Illini Bluffs",
-                            "sourceUrl":  "https://www.iesa.org/activities/bbk/scoreboards/index.asp?Year=2007\u0026Class=8-3A"
+                            "sourceUrl":  "https://www.iesa.org/activities/bbk/scoreboards/index.asp?Year=2007\u0026Class=8-3A",
+                            "boxScoreUrl":  "https://www.iesa.org/activities/bbk/scoreboards/contestDetails.asp?StateContestID=17258\u0026StateID=1801\u0026Year=2007\u0026Class=8-3A\u0026Position=2"
                         },
                   "3":  {
                             "teams":  [
@@ -196,7 +197,8 @@
                                        ],
                             "winner":  "Calumet City Schrum",
                             "loser":  "Dwight",
-                            "sourceUrl":  "https://www.iesa.org/activities/bbk/scoreboards/index.asp?Year=2007\u0026Class=8-3A"
+                            "sourceUrl":  "https://www.iesa.org/activities/bbk/scoreboards/index.asp?Year=2007\u0026Class=8-3A",
+                            "boxScoreUrl":  "https://www.iesa.org/activities/bbk/scoreboards/contestDetails.asp?StateContestID=17254\u0026StateID=1801\u0026Year=2007\u0026Class=8-3A\u0026Position=6"
                         },
                   "2":  {
                             "teams":  [
@@ -209,7 +211,8 @@
                                        ],
                             "winner":  "Auburn",
                             "loser":  "Bloomington Holy Trinity",
-                            "sourceUrl":  "https://www.iesa.org/activities/bbk/scoreboards/index.asp?Year=2007\u0026Class=8-3A"
+                            "sourceUrl":  "https://www.iesa.org/activities/bbk/scoreboards/index.asp?Year=2007\u0026Class=8-3A",
+                            "boxScoreUrl":  "https://www.iesa.org/activities/bbk/scoreboards/contestDetails.asp?StateContestID=17253\u0026StateID=1801\u0026Year=2007\u0026Class=8-3A\u0026Position=7"
                         },
                   "1":  {
                             "teams":  [
@@ -222,7 +225,8 @@
                                        ],
                             "winner":  "Glasford Illini Bluffs",
                             "loser":  "Williamsville",
-                            "sourceUrl":  "https://www.iesa.org/activities/bbk/scoreboards/index.asp?Year=2007\u0026Class=8-3A"
+                            "sourceUrl":  "https://www.iesa.org/activities/bbk/scoreboards/index.asp?Year=2007\u0026Class=8-3A",
+                            "boxScoreUrl":  "https://www.iesa.org/activities/bbk/scoreboards/contestDetails.asp?StateContestID=17252\u0026StateID=1801\u0026Year=2007\u0026Class=8-3A\u0026Position=8"
                         },
                   "4":  {
                             "teams":  [
@@ -235,7 +239,8 @@
                                        ],
                             "winner":  "Tolono Unity",
                             "loser":  "Sumner Red Hill",
-                            "sourceUrl":  "https://www.iesa.org/activities/bbk/scoreboards/index.asp?Year=2007\u0026Class=8-3A"
+                            "sourceUrl":  "https://www.iesa.org/activities/bbk/scoreboards/index.asp?Year=2007\u0026Class=8-3A",
+                            "boxScoreUrl":  "https://www.iesa.org/activities/bbk/scoreboards/contestDetails.asp?StateContestID=17255\u0026StateID=1801\u0026Year=2007\u0026Class=8-3A\u0026Position=5"
                         },
                   "6":  {
                             "teams":  [
@@ -248,7 +253,8 @@
                                        ],
                             "winner":  "Tolono Unity",
                             "loser":  "Calumet City Schrum",
-                            "sourceUrl":  "https://www.iesa.org/activities/bbk/scoreboards/index.asp?Year=2007\u0026Class=8-3A"
+                            "sourceUrl":  "https://www.iesa.org/activities/bbk/scoreboards/index.asp?Year=2007\u0026Class=8-3A",
+                            "boxScoreUrl":  "https://www.iesa.org/activities/bbk/scoreboards/contestDetails.asp?StateContestID=17257\u0026StateID=1801\u0026Year=2007\u0026Class=8-3A\u0026Position=3"
                         },
                   "5":  {
                             "teams":  [
@@ -261,7 +267,8 @@
                                        ],
                             "winner":  "Auburn",
                             "loser":  "Glasford Illini Bluffs",
-                            "sourceUrl":  "https://www.iesa.org/activities/bbk/scoreboards/index.asp?Year=2007\u0026Class=8-3A"
+                            "sourceUrl":  "https://www.iesa.org/activities/bbk/scoreboards/index.asp?Year=2007\u0026Class=8-3A",
+                            "boxScoreUrl":  "https://www.iesa.org/activities/bbk/scoreboards/contestDetails.asp?StateContestID=17256\u0026StateID=1801\u0026Year=2007\u0026Class=8-3A\u0026Position=4"
                         },
                   "8":  {
                             "teams":  [
@@ -274,7 +281,8 @@
                                        ],
                             "winner":  "Tolono Unity",
                             "loser":  "Auburn",
-                            "sourceUrl":  "https://www.iesa.org/activities/bbk/scoreboards/index.asp?Year=2007\u0026Class=8-3A"
+                            "sourceUrl":  "https://www.iesa.org/activities/bbk/scoreboards/index.asp?Year=2007\u0026Class=8-3A",
+                            "boxScoreUrl":  "https://www.iesa.org/activities/bbk/scoreboards/contestDetails.asp?StateContestID=17259\u0026StateID=1801\u0026Year=2007\u0026Class=8-3A\u0026Position=1"
                         }
               }
 }

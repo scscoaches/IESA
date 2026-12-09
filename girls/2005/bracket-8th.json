@@ -1,4 +1,4 @@
-{
+﻿{
     "updatedAt":  "2026-09-30 14:28",
     "year":  2005,
     "grade":  "8th",
@@ -502,7 +502,8 @@
                                         ],
                              "winner":  "Sparland Midland",
                              "loser":  "Bismarck-Henning",
-                             "sourceUrl":  "https://www.iesa.org/activities/gbk/scoreboards/index.asp?Year=2005\u0026Class=8A"
+                             "sourceUrl":  "https://www.iesa.org/activities/gbk/scoreboards/index.asp?Year=2005\u0026Class=8A",
+                             "boxScoreUrl":  "https://www.iesa.org/activities/gbk/scoreboards/contestDetails.asp?StateContestID=16883\u0026StateID=1695\u0026Year=2005\u0026Class=8A\u0026Position=5"
                          },
                   "7":  {
                             "teams":  [
@@ -515,7 +516,8 @@
                                        ],
                             "winner":  "Bismarck-Henning",
                             "loser":  "Sigel St. Michael\u0027s",
-                            "sourceUrl":  "https://www.iesa.org/activities/gbk/scoreboards/index.asp?Year=2005\u0026Class=8A"
+                            "sourceUrl":  "https://www.iesa.org/activities/gbk/scoreboards/index.asp?Year=2005\u0026Class=8A",
+                            "boxScoreUrl":  "https://www.iesa.org/activities/gbk/scoreboards/contestDetails.asp?StateContestID=16878\u0026StateID=1695\u0026Year=2005\u0026Class=8A\u0026Position=10"
                         },
                   "5":  {
                             "teams":  [
@@ -528,7 +530,8 @@
                                        ],
                             "winner":  "Lewistown Central",
                             "loser":  "Bunker Hill Meissner",
-                            "sourceUrl":  "https://www.iesa.org/activities/gbk/scoreboards/index.asp?Year=2005\u0026Class=8A"
+                            "sourceUrl":  "https://www.iesa.org/activities/gbk/scoreboards/index.asp?Year=2005\u0026Class=8A",
+                            "boxScoreUrl":  "https://www.iesa.org/activities/gbk/scoreboards/contestDetails.asp?StateContestID=16876\u0026StateID=1695\u0026Year=2005\u0026Class=8A\u0026Position=12"
                         },
                   "16":  {
                              "teams":  [
@@ -541,7 +544,8 @@
                                         ],
                              "winner":  "Brimfield",
                              "loser":  "Jacksonville Our Saviour",
-                             "sourceUrl":  "https://www.iesa.org/activities/gbk/scoreboards/index.asp?Year=2005\u0026Class=8A"
+                             "sourceUrl":  "https://www.iesa.org/activities/gbk/scoreboards/index.asp?Year=2005\u0026Class=8A",
+                             "boxScoreUrl":  "https://www.iesa.org/activities/gbk/scoreboards/contestDetails.asp?StateContestID=16887\u0026StateID=1695\u0026Year=2005\u0026Class=8A\u0026Position=1"
                          },
                   "10":  {
                              "teams":  [
@@ -554,7 +558,8 @@
                                         ],
                              "winner":  "Brimfield",
                              "loser":  "Springfield St. Agnes",
-                             "sourceUrl":  "https://www.iesa.org/activities/gbk/scoreboards/index.asp?Year=2005\u0026Class=8A"
+                             "sourceUrl":  "https://www.iesa.org/activities/gbk/scoreboards/index.asp?Year=2005\u0026Class=8A",
+                             "boxScoreUrl":  "https://www.iesa.org/activities/gbk/scoreboards/contestDetails.asp?StateContestID=16881\u0026StateID=1695\u0026Year=2005\u0026Class=8A\u0026Position=7"
                          },
                   "2":  {
                             "teams":  [
@@ -567,7 +572,8 @@
                                        ],
                             "winner":  "Normal Epiphany",
                             "loser":  "Nokomis JHS (Coop)",
-                            "sourceUrl":  "https://www.iesa.org/activities/gbk/scoreboards/index.asp?Year=2005\u0026Class=8A"
+                            "sourceUrl":  "https://www.iesa.org/activities/gbk/scoreboards/index.asp?Year=2005\u0026Class=8A",
+                            "boxScoreUrl":  "https://www.iesa.org/activities/gbk/scoreboards/contestDetails.asp?StateContestID=16873\u0026StateID=1695\u0026Year=2005\u0026Class=8A\u0026Position=15"
                         },
                   "3":  {
                             "teams":  [
@@ -580,7 +586,8 @@
                                        ],
                             "winner":  "Brimfield",
                             "loser":  "Paris Crestwood",
-                            "sourceUrl":  "https://www.iesa.org/activities/gbk/scoreboards/index.asp?Year=2005\u0026Class=8A"
+                            "sourceUrl":  "https://www.iesa.org/activities/gbk/scoreboards/index.asp?Year=2005\u0026Class=8A",
+                            "boxScoreUrl":  "https://www.iesa.org/activities/gbk/scoreboards/contestDetails.asp?StateContestID=16874\u0026StateID=1695\u0026Year=2005\u0026Class=8A\u0026Position=14"
                         },
                   "8":  {
                             "teams":  [
@@ -593,7 +600,8 @@
                                        ],
                             "winner":  "Sparland Midland",
                             "loser":  "Tuscola East Prairie",
-                            "sourceUrl":  "https://www.iesa.org/activities/gbk/scoreboards/index.asp?Year=2005\u0026Class=8A"
+                            "sourceUrl":  "https://www.iesa.org/activities/gbk/scoreboards/index.asp?Year=2005\u0026Class=8A",
+                            "boxScoreUrl":  "https://www.iesa.org/activities/gbk/scoreboards/contestDetails.asp?StateContestID=16879\u0026StateID=1695\u0026Year=2005\u0026Class=8A\u0026Position=9"
                         },
                   "15":  {
                              "teams":  [
@@ -606,7 +614,8 @@
                                         ],
                              "winner":  "Normal Epiphany",
                              "loser":  "Sparland Midland",
-                             "sourceUrl":  "https://www.iesa.org/activities/gbk/scoreboards/index.asp?Year=2005\u0026Class=8A"
+                             "sourceUrl":  "https://www.iesa.org/activities/gbk/scoreboards/index.asp?Year=2005\u0026Class=8A",
+                             "boxScoreUrl":  "https://www.iesa.org/activities/gbk/scoreboards/contestDetails.asp?StateContestID=16886\u0026StateID=1695\u0026Year=2005\u0026Class=8A\u0026Position=2"
                          },
                   "1":  {
                             "teams":  [
@@ -619,7 +628,8 @@
                                        ],
                             "winner":  "Ottawa Wallace",
                             "loser":  "Buckley St. John\u0027s",
-                            "sourceUrl":  "https://www.iesa.org/activities/gbk/scoreboards/index.asp?Year=2005\u0026Class=8A"
+                            "sourceUrl":  "https://www.iesa.org/activities/gbk/scoreboards/index.asp?Year=2005\u0026Class=8A",
+                            "boxScoreUrl":  "https://www.iesa.org/activities/gbk/scoreboards/contestDetails.asp?StateContestID=16872\u0026StateID=1695\u0026Year=2005\u0026Class=8A\u0026Position=16"
                         },
                   "9":  {
                             "teams":  [
@@ -632,7 +642,8 @@
                                        ],
                             "winner":  "Normal Epiphany",
                             "loser":  "Ottawa Wallace",
-                            "sourceUrl":  "https://www.iesa.org/activities/gbk/scoreboards/index.asp?Year=2005\u0026Class=8A"
+                            "sourceUrl":  "https://www.iesa.org/activities/gbk/scoreboards/index.asp?Year=2005\u0026Class=8A",
+                            "boxScoreUrl":  "https://www.iesa.org/activities/gbk/scoreboards/contestDetails.asp?StateContestID=16880\u0026StateID=1695\u0026Year=2005\u0026Class=8A\u0026Position=8"
                         },
                   "14":  {
                              "teams":  [
@@ -645,7 +656,8 @@
                                         ],
                              "winner":  "Jacksonville Our Saviour",
                              "loser":  "Sparland Midland",
-                             "sourceUrl":  "https://www.iesa.org/activities/gbk/scoreboards/index.asp?Year=2005\u0026Class=8A"
+                             "sourceUrl":  "https://www.iesa.org/activities/gbk/scoreboards/index.asp?Year=2005\u0026Class=8A",
+                             "boxScoreUrl":  "https://www.iesa.org/activities/gbk/scoreboards/contestDetails.asp?StateContestID=16885\u0026StateID=1695\u0026Year=2005\u0026Class=8A\u0026Position=3"
                          },
                   "11":  {
                              "teams":  [
@@ -658,7 +670,8 @@
                                         ],
                              "winner":  "Jacksonville Our Saviour",
                              "loser":  "Lewistown Central",
-                             "sourceUrl":  "https://www.iesa.org/activities/gbk/scoreboards/index.asp?Year=2005\u0026Class=8A"
+                             "sourceUrl":  "https://www.iesa.org/activities/gbk/scoreboards/index.asp?Year=2005\u0026Class=8A",
+                             "boxScoreUrl":  "https://www.iesa.org/activities/gbk/scoreboards/contestDetails.asp?StateContestID=16882\u0026StateID=1695\u0026Year=2005\u0026Class=8A\u0026Position=6"
                          },
                   "6":  {
                             "teams":  [
@@ -671,7 +684,8 @@
                                        ],
                             "winner":  "Jacksonville Our Saviour",
                             "loser":  "Mt. Pulaski (Coop)",
-                            "sourceUrl":  "https://www.iesa.org/activities/gbk/scoreboards/index.asp?Year=2005\u0026Class=8A"
+                            "sourceUrl":  "https://www.iesa.org/activities/gbk/scoreboards/index.asp?Year=2005\u0026Class=8A",
+                            "boxScoreUrl":  "https://www.iesa.org/activities/gbk/scoreboards/contestDetails.asp?StateContestID=16877\u0026StateID=1695\u0026Year=2005\u0026Class=8A\u0026Position=11"
                         },
                   "4":  {
                             "teams":  [
@@ -684,7 +698,8 @@
                                        ],
                             "winner":  "Springfield St. Agnes",
                             "loser":  "Warsaw",
-                            "sourceUrl":  "https://www.iesa.org/activities/gbk/scoreboards/index.asp?Year=2005\u0026Class=8A"
+                            "sourceUrl":  "https://www.iesa.org/activities/gbk/scoreboards/index.asp?Year=2005\u0026Class=8A",
+                            "boxScoreUrl":  "https://www.iesa.org/activities/gbk/scoreboards/contestDetails.asp?StateContestID=16875\u0026StateID=1695\u0026Year=2005\u0026Class=8A\u0026Position=13"
                         },
                   "13":  {
                              "teams":  [
@@ -697,7 +712,8 @@
                                         ],
                              "winner":  "Brimfield",
                              "loser":  "Normal Epiphany",
-                             "sourceUrl":  "https://www.iesa.org/activities/gbk/scoreboards/index.asp?Year=2005\u0026Class=8A"
+                             "sourceUrl":  "https://www.iesa.org/activities/gbk/scoreboards/index.asp?Year=2005\u0026Class=8A",
+                             "boxScoreUrl":  "https://www.iesa.org/activities/gbk/scoreboards/contestDetails.asp?StateContestID=16884\u0026StateID=1695\u0026Year=2005\u0026Class=8A\u0026Position=4"
                          }
               }
 }

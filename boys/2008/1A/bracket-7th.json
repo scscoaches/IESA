@@ -183,7 +183,8 @@
                                        ],
                             "winner":  "Lovejoy",
                             "loser":  "Beecher City",
-                            "sourceUrl":  "https://www.iesa.org/activities/bbk/scoreboards/index.asp?Year=2008\u0026Class=7-1A"
+                            "sourceUrl":  "https://www.iesa.org/activities/bbk/scoreboards/index.asp?Year=2008\u0026Class=7-1A",
+                            "boxScoreUrl":  "https://www.iesa.org/activities/bbk/scoreboards/contestDetails.asp?StateContestID=17470\u0026StateID=1849\u0026Year=2008\u0026Class=7-1A\u0026Position=2"
                         },
                   "3":  {
                             "teams":  [
@@ -196,7 +197,8 @@
                                        ],
                             "winner":  "Cissna Park",
                             "loser":  "Jacksonville Our Saviour",
-                            "sourceUrl":  "https://www.iesa.org/activities/bbk/scoreboards/index.asp?Year=2008\u0026Class=7-1A"
+                            "sourceUrl":  "https://www.iesa.org/activities/bbk/scoreboards/index.asp?Year=2008\u0026Class=7-1A",
+                            "boxScoreUrl":  "https://www.iesa.org/activities/bbk/scoreboards/contestDetails.asp?StateContestID=17466\u0026StateID=1849\u0026Year=2008\u0026Class=7-1A\u0026Position=6"
                         },
                   "2":  {
                             "teams":  [
@@ -209,7 +211,8 @@
                                        ],
                             "winner":  "Beecher City",
                             "loser":  "Decatur Robertson",
-                            "sourceUrl":  "https://www.iesa.org/activities/bbk/scoreboards/index.asp?Year=2008\u0026Class=7-1A"
+                            "sourceUrl":  "https://www.iesa.org/activities/bbk/scoreboards/index.asp?Year=2008\u0026Class=7-1A",
+                            "boxScoreUrl":  "https://www.iesa.org/activities/bbk/scoreboards/contestDetails.asp?StateContestID=17465\u0026StateID=1849\u0026Year=2008\u0026Class=7-1A\u0026Position=7"
                         },
                   "1":  {
                             "teams":  [
@@ -222,7 +225,8 @@
                                        ],
                             "winner":  "Marseilles Milton Pope",
                             "loser":  "Bloomington Cornerstone",
-                            "sourceUrl":  "https://www.iesa.org/activities/bbk/scoreboards/index.asp?Year=2008\u0026Class=7-1A"
+                            "sourceUrl":  "https://www.iesa.org/activities/bbk/scoreboards/index.asp?Year=2008\u0026Class=7-1A",
+                            "boxScoreUrl":  "https://www.iesa.org/activities/bbk/scoreboards/contestDetails.asp?StateContestID=17464\u0026StateID=1849\u0026Year=2008\u0026Class=7-1A\u0026Position=8"
                         },
                   "4":  {
                             "teams":  [
@@ -235,7 +239,8 @@
                                        ],
                             "winner":  "Lovejoy",
                             "loser":  "Joliet Laraway",
-                            "sourceUrl":  "https://www.iesa.org/activities/bbk/scoreboards/index.asp?Year=2008\u0026Class=7-1A"
+                            "sourceUrl":  "https://www.iesa.org/activities/bbk/scoreboards/index.asp?Year=2008\u0026Class=7-1A",
+                            "boxScoreUrl":  "https://www.iesa.org/activities/bbk/scoreboards/contestDetails.asp?StateContestID=17467\u0026StateID=1849\u0026Year=2008\u0026Class=7-1A\u0026Position=5"
                         },
                   "6":  {
                             "teams":  [
@@ -248,7 +253,8 @@
                                        ],
                             "winner":  "Cissna Park",
                             "loser":  "Lovejoy",
-                            "sourceUrl":  "https://www.iesa.org/activities/bbk/scoreboards/index.asp?Year=2008\u0026Class=7-1A"
+                            "sourceUrl":  "https://www.iesa.org/activities/bbk/scoreboards/index.asp?Year=2008\u0026Class=7-1A",
+                            "boxScoreUrl":  "https://www.iesa.org/activities/bbk/scoreboards/contestDetails.asp?StateContestID=17469\u0026StateID=1849\u0026Year=2008\u0026Class=7-1A\u0026Position=3"
                         },
                   "5":  {
                             "teams":  [
@@ -261,7 +267,8 @@
                                        ],
                             "winner":  "Marseilles Milton Pope",
                             "loser":  "Beecher City",
-                            "sourceUrl":  "https://www.iesa.org/activities/bbk/scoreboards/index.asp?Year=2008\u0026Class=7-1A"
+                            "sourceUrl":  "https://www.iesa.org/activities/bbk/scoreboards/index.asp?Year=2008\u0026Class=7-1A",
+                            "boxScoreUrl":  "https://www.iesa.org/activities/bbk/scoreboards/contestDetails.asp?StateContestID=17468\u0026StateID=1849\u0026Year=2008\u0026Class=7-1A\u0026Position=4"
                         },
                   "8":  {
                             "teams":  [
@@ -274,7 +281,8 @@
                                        ],
                             "winner":  "Cissna Park",
                             "loser":  "Marseilles Milton Pope",
-                            "sourceUrl":  "https://www.iesa.org/activities/bbk/scoreboards/index.asp?Year=2008\u0026Class=7-1A"
+                            "sourceUrl":  "https://www.iesa.org/activities/bbk/scoreboards/index.asp?Year=2008\u0026Class=7-1A",
+                            "boxScoreUrl":  "https://www.iesa.org/activities/bbk/scoreboards/contestDetails.asp?StateContestID=17471\u0026StateID=1849\u0026Year=2008\u0026Class=7-1A\u0026Position=1"
                         }
               }
 }

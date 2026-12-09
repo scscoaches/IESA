@@ -45,7 +45,13 @@
     svg.setAttribute("width", width);
     svg.setAttribute("height", height);
     svg.setAttribute("viewBox", "0 0 " + width + " " + height);
-    document.getElementById("state-source").href = data.source;
+    var stateSource = document.getElementById("state-source");
+    stateSource.href = data.source;
+    var statsAvailableFrom = data.source.indexOf("/gbk/") !== -1 ? 2005 :
+        data.source.indexOf("/bbk/") !== -1 ? 2006 : Infinity;
+    if (data.year >= statsAvailableFrom) {
+        stateSource.textContent = "Official bracket and game box scores";
+    }
     document.querySelector(".detail").textContent = data.venue ?
         "State tournament at " + data.venue : "IESA state tournament archive";
 
@@ -64,6 +70,16 @@
         if (text !== undefined) { element.textContent = text; }
         parent.appendChild(element);
         return element;
+    }
+
+    function addBoxScoreLink(parent, game) {
+        if (!/^https:\/\/www\.iesa\.org\/activities\/(?:gbk|bbk)\/scoreboards\/contestDetails\.asp\?/.test(game.boxScoreUrl || "")) {
+            return;
+        }
+        var link = addElement(parent, "a", "box-score-link", "Box score stats");
+        link.href = game.boxScoreUrl;
+        link.target = "_blank";
+        link.rel = "noopener noreferrer";
     }
 
     function showTeam(name) {
@@ -158,6 +174,7 @@
                 addElement(entry, "span", "score", String(game.scores[side]));
                 entry.addEventListener("click", function () { showTeam(team); });
             });
+            addBoxScoreLink(card, game);
             return { x: x, y: center };
         }));
         if (column > 0) {
@@ -183,6 +200,7 @@
         addElement(entry, "span", "score", String(third.scores[side]));
         entry.addEventListener("click", function () { showTeam(team); });
     });
+    addBoxScoreLink(thirdCard, third);
     positions[positions.length - 2].forEach(function (position) {
         drawWire(position, { x: thirdX, y: thirdY }, true);
     });

@@ -460,6 +460,13 @@ function Read-Scoreboard([string]$html, [int]$gradeNumber, [string]$url,
             }
         }
         $scoreMarkup = $row.Groups[2].Value
+        $detailLink = [regex]::Match($row.Groups[3].Value,
+            '(?i)href\s*=\s*[''"](?<href>[^''"]*contestDetails\.asp\?[^''"]+)[''"]')
+        $boxScoreUrl = $null
+        if ($detailLink.Success) {
+            $href = [System.Net.WebUtility]::HtmlDecode($detailLink.Groups['href'].Value)
+            $boxScoreUrl = [uri]::new([uri]$url, $href).AbsoluteUri
+        }
         $scoreMatch = [regex]::Match($scoreMarkup, '^\s*(\d+)\s*<br\s*/?>\s*(\d+)\s*$', 'IgnoreCase')
         $finished = (Get-Text $row.Groups[3].Value) -match '^F(?:\s|$)'
         $winner = $null
@@ -478,13 +485,15 @@ function Read-Scoreboard([string]$html, [int]$gradeNumber, [string]$url,
         } elseif ($scoreMatch.Success -or $victors[0] -or $victors[1]) {
             throw "Unfinished game has score or Victor at position $p in $url"
         }
-        $games["$p"] = [pscustomobject]@{
+        $gameData = [ordered]@{
             teams = @($teams)
             scores = @($scores)
             winner = $winner
             loser = $loser
             sourceUrl = $url
         }
+        if ($boxScoreUrl) { $gameData.boxScoreUrl = $boxScoreUrl }
+        $games["$p"] = [pscustomobject]$gameData
     }
     foreach ($p in $gameCount..1) {
         $game = $games["$p"]

@@ -6,6 +6,14 @@
 .switcher a,.tools button{display:inline-flex;align-items:center;justify-content:center;height:40px}
 .regional{width:240px}
 .regional .head{display:flex;align-items:center;gap:5px}
+.box-score-link{display:block;padding:4px 9px;border-top:1px solid #edf0f5;font-size:10px;font-weight:bold;text-align:left;text-decoration:underline}
+.dark-theme .box-score-link{border-color:#43516a;color:#adbaff}
+.state-box-scores{position:absolute;z-index:2;display:flex;align-items:center;justify-content:center;gap:7px;padding:8px 12px;border:1px solid #c8cfdd;border-radius:5px;background:#fff;color:#464feb;font-size:12px;font-weight:bold;text-align:center;text-decoration:underline}
+.state-box-scores-logo{display:block;flex:none;width:52px;height:26px;background-image:url("iesa-logo.png");background-repeat:no-repeat;background-position:center;background-size:contain}
+.state-box-scores-label{display:block;line-height:1.15;text-align:center}
+.sport-boys .state-box-scores-logo{filter:hue-rotate(280deg) brightness(1.35)}
+.dark-theme .state-box-scores{border-color:#536078;background:#202b3e;color:#adbaff}
+@media(max-width:680px){.state-box-scores{padding:7px 9px;font-size:10px}.state-box-scores-logo{width:48px;height:24px}}
 .regional-name{flex:none;white-space:nowrap}
 .regional-location{flex:1;min-width:0;font-size:9px;line-height:1.15;font-weight:normal;text-align:right}
 .match .meta,.match .entry.time{white-space:nowrap;overflow:hidden;text-overflow:ellipsis}

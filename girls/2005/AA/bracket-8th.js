@@ -1,4 +1,4 @@
-window.iesaBracketCache = {
+﻿window.iesaBracketCache = {
     "updatedAt":  "2026-11-11 10:46",
     "year":  2005,
     "grade":  "8th",
@@ -483,7 +483,8 @@ window.iesaBracketCache = {
                                         ],
                              "winner":  "Canton Ingersoll",
                              "loser":  "Forrest Prairie Central",
-                             "sourceUrl":  "https://www.iesa.org/activities/gbk/scoreboards/index.asp?Year=2005\u0026Class=8AA"
+                             "sourceUrl":  "https://www.iesa.org/activities/gbk/scoreboards/index.asp?Year=2005\u0026Class=8AA",
+                             "boxScoreUrl":  "https://www.iesa.org/activities/gbk/scoreboards/contestDetails.asp?StateContestID=16899\u0026StateID=1696\u0026Year=2005\u0026Class=8AA\u0026Position=5"
                          },
                   "7":  {
                             "teams":  [
@@ -496,7 +497,8 @@ window.iesaBracketCache = {
                                        ],
                             "winner":  "Forrest Prairie Central",
                             "loser":  "Coal City",
-                            "sourceUrl":  "https://www.iesa.org/activities/gbk/scoreboards/index.asp?Year=2005\u0026Class=8AA"
+                            "sourceUrl":  "https://www.iesa.org/activities/gbk/scoreboards/index.asp?Year=2005\u0026Class=8AA",
+                            "boxScoreUrl":  "https://www.iesa.org/activities/gbk/scoreboards/contestDetails.asp?StateContestID=16894\u0026StateID=1696\u0026Year=2005\u0026Class=8AA\u0026Position=10"
                         },
                   "5":  {
                             "teams":  [
@@ -509,7 +511,8 @@ window.iesaBracketCache = {
                                        ],
                             "winner":  "Dunlap MS",
                             "loser":  "Mattoon",
-                            "sourceUrl":  "https://www.iesa.org/activities/gbk/scoreboards/index.asp?Year=2005\u0026Class=8AA"
+                            "sourceUrl":  "https://www.iesa.org/activities/gbk/scoreboards/index.asp?Year=2005\u0026Class=8AA",
+                            "boxScoreUrl":  "https://www.iesa.org/activities/gbk/scoreboards/contestDetails.asp?StateContestID=16892\u0026StateID=1696\u0026Year=2005\u0026Class=8AA\u0026Position=12"
                         },
                   "16":  {
                              "teams":  [
@@ -522,7 +525,8 @@ window.iesaBracketCache = {
                                         ],
                              "winner":  "Canton Ingersoll",
                              "loser":  "Bellwood Roosevelt",
-                             "sourceUrl":  "https://www.iesa.org/activities/gbk/scoreboards/index.asp?Year=2005\u0026Class=8AA"
+                             "sourceUrl":  "https://www.iesa.org/activities/gbk/scoreboards/index.asp?Year=2005\u0026Class=8AA",
+                             "boxScoreUrl":  "https://www.iesa.org/activities/gbk/scoreboards/contestDetails.asp?StateContestID=16903\u0026StateID=1696\u0026Year=2005\u0026Class=8AA\u0026Position=1"
                          },
                   "10":  {
                              "teams":  [
@@ -535,7 +539,8 @@ window.iesaBracketCache = {
                                         ],
                              "winner":  "Bellwood Roosevelt",
                              "loser":  "Hillsboro",
-                             "sourceUrl":  "https://www.iesa.org/activities/gbk/scoreboards/index.asp?Year=2005\u0026Class=8AA"
+                             "sourceUrl":  "https://www.iesa.org/activities/gbk/scoreboards/index.asp?Year=2005\u0026Class=8AA",
+                             "boxScoreUrl":  "https://www.iesa.org/activities/gbk/scoreboards/contestDetails.asp?StateContestID=16897\u0026StateID=1696\u0026Year=2005\u0026Class=8AA\u0026Position=7"
                          },
                   "2":  {
                             "teams":  [
@@ -548,7 +553,8 @@ window.iesaBracketCache = {
                                        ],
                             "winner":  "Joliet Hufford",
                             "loser":  "Markham Prairie-Hills",
-                            "sourceUrl":  "https://www.iesa.org/activities/gbk/scoreboards/index.asp?Year=2005\u0026Class=8AA"
+                            "sourceUrl":  "https://www.iesa.org/activities/gbk/scoreboards/index.asp?Year=2005\u0026Class=8AA",
+                            "boxScoreUrl":  "https://www.iesa.org/activities/gbk/scoreboards/contestDetails.asp?StateContestID=16889\u0026StateID=1696\u0026Year=2005\u0026Class=8AA\u0026Position=15"
                         },
                   "3":  {
                             "teams":  [
@@ -561,7 +567,8 @@ window.iesaBracketCache = {
                                        ],
                             "winner":  "Hillsboro",
                             "loser":  "Frankfort Hickory Creek",
-                            "sourceUrl":  "https://www.iesa.org/activities/gbk/scoreboards/index.asp?Year=2005\u0026Class=8AA"
+                            "sourceUrl":  "https://www.iesa.org/activities/gbk/scoreboards/index.asp?Year=2005\u0026Class=8AA",
+                            "boxScoreUrl":  "https://www.iesa.org/activities/gbk/scoreboards/contestDetails.asp?StateContestID=16890\u0026StateID=1696\u0026Year=2005\u0026Class=8AA\u0026Position=14"
                         },
                   "8":  {
                             "teams":  [
@@ -574,7 +581,8 @@ window.iesaBracketCache = {
                                        ],
                             "winner":  "Canton Ingersoll",
                             "loser":  "Normal Kingsley",
-                            "sourceUrl":  "https://www.iesa.org/activities/gbk/scoreboards/index.asp?Year=2005\u0026Class=8AA"
+                            "sourceUrl":  "https://www.iesa.org/activities/gbk/scoreboards/index.asp?Year=2005\u0026Class=8AA",
+                            "boxScoreUrl":  "https://www.iesa.org/activities/gbk/scoreboards/contestDetails.asp?StateContestID=16895\u0026StateID=1696\u0026Year=2005\u0026Class=8AA\u0026Position=9"
                         },
                   "15":  {
                              "teams":  [
@@ -587,7 +595,8 @@ window.iesaBracketCache = {
                                         ],
                              "winner":  "Champaign Franklin",
                              "loser":  "Chatham Glenwood",
-                             "sourceUrl":  "https://www.iesa.org/activities/gbk/scoreboards/index.asp?Year=2005\u0026Class=8AA"
+                             "sourceUrl":  "https://www.iesa.org/activities/gbk/scoreboards/index.asp?Year=2005\u0026Class=8AA",
+                             "boxScoreUrl":  "https://www.iesa.org/activities/gbk/scoreboards/contestDetails.asp?StateContestID=16902\u0026StateID=1696\u0026Year=2005\u0026Class=8AA\u0026Position=2"
                          },
                   "1":  {
                             "teams":  [
@@ -600,7 +609,8 @@ window.iesaBracketCache = {
                                        ],
                             "winner":  "Champaign Franklin",
                             "loser":  "Pleasant Plains",
-                            "sourceUrl":  "https://www.iesa.org/activities/gbk/scoreboards/index.asp?Year=2005\u0026Class=8AA"
+                            "sourceUrl":  "https://www.iesa.org/activities/gbk/scoreboards/index.asp?Year=2005\u0026Class=8AA",
+                            "boxScoreUrl":  "https://www.iesa.org/activities/gbk/scoreboards/contestDetails.asp?StateContestID=16888\u0026StateID=1696\u0026Year=2005\u0026Class=8AA\u0026Position=16"
                         },
                   "9":  {
                             "teams":  [
@@ -613,7 +623,8 @@ window.iesaBracketCache = {
                                        ],
                             "winner":  "Champaign Franklin",
                             "loser":  "Joliet Hufford",
-                            "sourceUrl":  "https://www.iesa.org/activities/gbk/scoreboards/index.asp?Year=2005\u0026Class=8AA"
+                            "sourceUrl":  "https://www.iesa.org/activities/gbk/scoreboards/index.asp?Year=2005\u0026Class=8AA",
+                            "boxScoreUrl":  "https://www.iesa.org/activities/gbk/scoreboards/contestDetails.asp?StateContestID=16896\u0026StateID=1696\u0026Year=2005\u0026Class=8AA\u0026Position=8"
                         },
                   "14":  {
                              "teams":  [
@@ -626,7 +637,8 @@ window.iesaBracketCache = {
                                         ],
                              "winner":  "Canton Ingersoll",
                              "loser":  "Chatham Glenwood",
-                             "sourceUrl":  "https://www.iesa.org/activities/gbk/scoreboards/index.asp?Year=2005\u0026Class=8AA"
+                             "sourceUrl":  "https://www.iesa.org/activities/gbk/scoreboards/index.asp?Year=2005\u0026Class=8AA",
+                             "boxScoreUrl":  "https://www.iesa.org/activities/gbk/scoreboards/contestDetails.asp?StateContestID=16901\u0026StateID=1696\u0026Year=2005\u0026Class=8AA\u0026Position=3"
                          },
                   "11":  {
                              "teams":  [
@@ -639,7 +651,8 @@ window.iesaBracketCache = {
                                         ],
                              "winner":  "Chatham Glenwood",
                              "loser":  "Dunlap MS",
-                             "sourceUrl":  "https://www.iesa.org/activities/gbk/scoreboards/index.asp?Year=2005\u0026Class=8AA"
+                             "sourceUrl":  "https://www.iesa.org/activities/gbk/scoreboards/index.asp?Year=2005\u0026Class=8AA",
+                             "boxScoreUrl":  "https://www.iesa.org/activities/gbk/scoreboards/contestDetails.asp?StateContestID=16898\u0026StateID=1696\u0026Year=2005\u0026Class=8AA\u0026Position=6"
                          },
                   "6":  {
                             "teams":  [
@@ -652,7 +665,8 @@ window.iesaBracketCache = {
                                        ],
                             "winner":  "Chatham Glenwood",
                             "loser":  "Warrensburg-Latham",
-                            "sourceUrl":  "https://www.iesa.org/activities/gbk/scoreboards/index.asp?Year=2005\u0026Class=8AA"
+                            "sourceUrl":  "https://www.iesa.org/activities/gbk/scoreboards/index.asp?Year=2005\u0026Class=8AA",
+                            "boxScoreUrl":  "https://www.iesa.org/activities/gbk/scoreboards/contestDetails.asp?StateContestID=16893\u0026StateID=1696\u0026Year=2005\u0026Class=8AA\u0026Position=11"
                         },
                   "4":  {
                             "teams":  [
@@ -665,7 +679,8 @@ window.iesaBracketCache = {
                                        ],
                             "winner":  "Bellwood Roosevelt",
                             "loser":  "Toledo Cumberland",
-                            "sourceUrl":  "https://www.iesa.org/activities/gbk/scoreboards/index.asp?Year=2005\u0026Class=8AA"
+                            "sourceUrl":  "https://www.iesa.org/activities/gbk/scoreboards/index.asp?Year=2005\u0026Class=8AA",
+                            "boxScoreUrl":  "https://www.iesa.org/activities/gbk/scoreboards/contestDetails.asp?StateContestID=16891\u0026StateID=1696\u0026Year=2005\u0026Class=8AA\u0026Position=13"
                         },
                   "13":  {
                              "teams":  [
@@ -678,7 +693,8 @@ window.iesaBracketCache = {
                                         ],
                              "winner":  "Bellwood Roosevelt",
                              "loser":  "Champaign Franklin",
-                             "sourceUrl":  "https://www.iesa.org/activities/gbk/scoreboards/index.asp?Year=2005\u0026Class=8AA"
+                             "sourceUrl":  "https://www.iesa.org/activities/gbk/scoreboards/index.asp?Year=2005\u0026Class=8AA",
+                             "boxScoreUrl":  "https://www.iesa.org/activities/gbk/scoreboards/contestDetails.asp?StateContestID=16900\u0026StateID=1696\u0026Year=2005\u0026Class=8AA\u0026Position=4"
                          }
               }
 };

@@ -192,14 +192,18 @@
         summary.textContent += " Last refreshed: " + (cache.updatedAt || "unavailable") + ".";
     }
 
-    var badgeCount = newWindow ? newCount : countIn(WINDOWS[0]);
-    var badgeScope = newWindow ? "new since your last visit" : "in the last 24 hours";
-    button.replaceChildren(label("score-label-full", "Scores (" + badgeCount + ")"),
-        label("score-label-short", "Scores(" + badgeCount + ")"));
-    button.setAttribute("aria-label", "Score updates, " + badgeCount + " " + badgeScope);
-    button.classList.toggle("has-new", badgeCount > 0);
+    function updateButton() {
+        var badgeCount = newWindow ? countIn(newWindow) : countIn(WINDOWS[0]);
+        var badgeScope = newWindow ? "new since your last visit" : "in the last 24 hours";
+        button.replaceChildren(label("score-label-full", "Scores (" + badgeCount + ")"),
+            label("score-label-short", "Scores(" + badgeCount + ")"));
+        button.setAttribute("aria-label", "Score updates, " + badgeCount + " " + badgeScope);
+        button.classList.toggle("has-new", badgeCount > 0);
+    }
 
-    if (windowControls) {
+    function renderWindowControls() {
+        if (!windowControls) { return; }
+        windowControls.replaceChildren();
         WINDOWS.forEach(function (option) {
             var choice = document.createElement("button");
             choice.type = "button";
@@ -216,6 +220,18 @@
         });
     }
 
+    function clearReadChanges() {
+        if (!newWindow) { return; }
+        WINDOWS = WINDOWS.filter(function (option) { return option !== newWindow; });
+        if (activeWindow === newWindow) { activeWindow = WINDOWS[0]; }
+        newWindow = null;
+        renderWindowControls();
+        updateButton();
+        render();
+    }
+
+    updateButton();
+    renderWindowControls();
     render();
 
     // Opening the dialog is the read receipt. A plain page view does not clear the
@@ -224,6 +240,7 @@
         dialog.showModal();
         writeSeen(Date.now());
     });
+    dialog.addEventListener("close", clearReadChanges);
     document.getElementById("close-updates").addEventListener("click", function () { dialog.close(); });
 
     // Only the visitor's own class reports score updates; with four classes the

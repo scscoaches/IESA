@@ -37,6 +37,16 @@
     if (!results || results.year !== year || results.grade !== d.grade) {
         results = null;
     }
+    var boxScoreSource = results && results.games && Object.keys(results.games).map(function(id) {
+        return results.games[id] && results.games[id].sourceUrl;
+    }).filter(function(url) {
+        return /^https:\/\/www\.iesa\.org\/activities\/(?:gbk|bbk)\/scoreboards\/index\.asp\?/.test(url || "");
+    })[0];
+    function isBoxScoreUrl(url) {
+        return /^https:\/\/www\.iesa\.org\/activities\/(?:gbk|bbk)\/scoreboards\/contestDetails\.asp\?/.test(url || "");
+    }
+    var boxScoreStartYear = boxScoreSource && boxScoreSource.indexOf("/gbk/") !== -1 ? 2005 : 2006;
+    var boxScoreFooterUrl = boxScoreSource && year >= boxScoreStartYear ? boxScoreSource : null;
     if (results && results.quarterfinalMatchups) {
         var pairings = openingRound.map(function(q) {
             return results.quarterfinalMatchups[q.game];
@@ -52,6 +62,10 @@
     }
     function result(stage, id) {
         return results && results[stage] && results[stage][id];
+    }
+    function gameBoxScoreUrl(id) {
+        var game = result("games", id);
+        return game && isBoxScoreUrl(game.boxScoreUrl) ? game.boxScoreUrl : null;
     }
     function matchTeam(name, candidates) {
         if (!name) { return null; }
@@ -275,6 +289,14 @@
             }
             n.appendChild(row)
         });
+        if (isBoxScoreUrl(o.boxScoreUrl)) {
+            var boxScoreLink = el("a", "box-score-link", "Box score stats");
+            boxScoreLink.href = o.boxScoreUrl;
+            boxScoreLink.target = "_blank";
+            boxScoreLink.rel = "noopener noreferrer";
+            boxScoreLink.setAttribute("aria-label", "View box score stats for " + o.title);
+            n.appendChild(boxScoreLink);
+        }
         if (o.projected || o.official) {
             var projection = el("button", o.official ? "regional-official-link" : "regional-projection-link",
                 o.official ? "Regional bracket (official)" : "Regional bracket (unofficial)");
@@ -392,6 +414,7 @@
             entries: entrants(q.matchup.map(function(id) {
                 return sectionalWinner(id) || "Winner Sectional " + id;
             }), firstRoundResults[q.game]),
+            boxScoreUrl: gameBoxScoreUrl(q.game),
             time: details(q.date, q.time),
             path: true
         });
@@ -421,6 +444,7 @@
             y: 300 + i * 405,
             title: "State Quarterfinal • Game " + q.game,
             entries: entrants(names, quarterfinalResults[q.game]),
+            boxScoreUrl: gameBoxScoreUrl(q.game),
             time: details(q.date, q.time),
             path: true
         })
@@ -435,6 +459,7 @@
             entries: entrants(q.matchup.map(function(r) {
                 return quarterfinalResults[r] ? quarterfinalResults[r].winner : "Winner Game " + r;
             }), semifinalResults[q.game]),
+            boxScoreUrl: gameBoxScoreUrl(q.game),
             time: details(q.date, q.time),
             path: true
         })
@@ -450,9 +475,45 @@
         }), gameResult(d.firstRound ? 15 : 7, semifinalIds.map(function(id) {
             return semifinalResults[id] && semifinalResults[id].loser;
         })), "Third place confirmed by IESA"),
+        boxScoreUrl: gameBoxScoreUrl(d.firstRound ? 15 : 7),
         time: details(d.thirdPlace.date, d.thirdPlace.time),
         path: true
     });
+    if (boxScoreFooterUrl) {
+        var thirdPlaceCard = document.getElementById("third");
+        var stateBoxScoresLink = el("a", "state-box-scores");
+        var stateBoxScoresLogo = el("span", "state-box-scores-logo");
+        var stateBoxScoresLabel = el("span", "state-box-scores-label");
+        stateBoxScoresLogo.setAttribute("aria-hidden", "true");
+        stateBoxScoresLabel.appendChild(document.createTextNode("State tournament"));
+        stateBoxScoresLabel.appendChild(document.createElement("br"));
+        stateBoxScoresLabel.appendChild(document.createTextNode("box scores"));
+        stateBoxScoresLink.appendChild(stateBoxScoresLogo);
+        stateBoxScoresLink.appendChild(stateBoxScoresLabel);
+        stateBoxScoresLink.setAttribute("aria-label", "State tournament box scores");
+        stateBoxScoresLink.href = boxScoreFooterUrl;
+        stateBoxScoresLink.target = "_blank";
+        stateBoxScoresLink.rel = "noopener noreferrer";
+        b.appendChild(stateBoxScoresLink);
+
+        function positionStateBoxScoresLink() {
+            var regionalBottom = 0;
+            Array.prototype.forEach.call(b.querySelectorAll(".regional"), function(regionalCard) {
+                regionalBottom = Math.max(regionalBottom, regionalCard.offsetTop + regionalCard.offsetHeight);
+            });
+            stateBoxScoresLink.style.left = thirdPlaceCard.offsetLeft + "px";
+            stateBoxScoresLink.style.width = thirdPlaceCard.offsetWidth + "px";
+            stateBoxScoresLink.style.top = Math.max(
+                thirdPlaceCard.offsetTop + thirdPlaceCard.offsetHeight + 8,
+                regionalBottom - stateBoxScoresLink.offsetHeight
+            ) + "px";
+        }
+
+        positionStateBoxScoresLink();
+        window.requestAnimationFrame(function() {
+            positionStateBoxScoresLink();
+        });
+    }
     card({
         id: "final",
         kind: "champion",
@@ -464,6 +525,7 @@
         }), gameResult(d.firstRound ? 16 : 8, semifinalIds.map(function(id) {
             return semifinalResults[id] && semifinalResults[id].winner;
         })), "State champion confirmed by IESA"),
+        boxScoreUrl: gameBoxScoreUrl(d.firstRound ? 16 : 8),
         time: details(d.championship.date, d.championship.time),
         path: true
     });
