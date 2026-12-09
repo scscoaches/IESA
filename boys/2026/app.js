@@ -235,6 +235,9 @@
             return typeof value === "string" && value.trim();
         }).join(" • ");
     }
+    function stateGameTime(date, time) {
+        return details(d.venue === "Venue unavailable from IESA" ? "" : d.venue, date, time);
+    }
     document.querySelector(".detail").textContent = details(d.venue, d.stateDate,
         d.regionalRosterPartial ? "Regional finalists only" : "");
 
@@ -415,7 +418,7 @@
                 return sectionalWinner(id) || "Winner Sectional " + id;
             }), firstRoundResults[q.game]),
             boxScoreUrl: gameBoxScoreUrl(q.game),
-            time: details(q.date, q.time),
+            time: stateGameTime(q.date, q.time),
             path: true
         });
     });
@@ -445,7 +448,7 @@
             title: "State Quarterfinal • Game " + q.game,
             entries: entrants(names, quarterfinalResults[q.game]),
             boxScoreUrl: gameBoxScoreUrl(q.game),
-            time: details(q.date, q.time),
+            time: stateGameTime(q.date, q.time),
             path: true
         })
     });
@@ -460,7 +463,7 @@
                 return quarterfinalResults[r] ? quarterfinalResults[r].winner : "Winner Game " + r;
             }), semifinalResults[q.game]),
             boxScoreUrl: gameBoxScoreUrl(q.game),
-            time: details(q.date, q.time),
+            time: stateGameTime(q.date, q.time),
             path: true
         })
     });
@@ -476,7 +479,7 @@
             return semifinalResults[id] && semifinalResults[id].loser;
         })), "Third place confirmed by IESA"),
         boxScoreUrl: gameBoxScoreUrl(d.firstRound ? 15 : 7),
-        time: details(d.thirdPlace.date, d.thirdPlace.time),
+        time: stateGameTime(d.thirdPlace.date, d.thirdPlace.time),
         path: true
     });
     if (boxScoreFooterUrl) {
@@ -528,7 +531,7 @@
             return semifinalResults[id] && semifinalResults[id].winner;
         })), "State champion confirmed by IESA"),
         boxScoreUrl: gameBoxScoreUrl(d.firstRound ? 16 : 8),
-        time: details(d.championship.date, d.championship.time),
+        time: stateGameTime(d.championship.date, d.championship.time),
         path: true
     });
     d.sectionals.forEach(function(q) {

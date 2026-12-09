@@ -211,7 +211,8 @@ for a couple of seconds. It never opens a window, share sheet or prompt.
 
 **State box scores.** When a state scoreboard is available, its link appears
 below third place, aligned with the bottom of the regional brackets when space
-allows.
+allows. State game cards show the tournament venue before the game date and
+time when available.
 
 **Stale pages.** Each page carries `<meta name="iesa-site-version">` and loads
 its data scripts with `?v=<version>`. `my-team.js` compares the meta tag with
