@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-09 08:27",
+  "updatedAt": "2026-12-10 01:37",
   "schools": {
     "abingdon-high-school-abingdon-il": [
       {
@@ -610,6 +610,12 @@
         "url": "https://www.nfhsnetwork.com/events/franklin-high-school-franklin-il/gamdc0aeba696",
         "label": "Carlinville Middle School vs. Franklin",
         "start": "2027-01-15T00:00:00.000Z"
+      },
+      {
+        "key": "gam4983368bdc",
+        "url": "https://www.nfhsnetwork.com/events/auburn-high-school-auburn-auburn-il/gam4983368bdc",
+        "label": "Carlinville Middle School vs. Auburn Junior High School",
+        "start": "2027-01-19T23:55:00.000Z"
       }
     ],
     "carroll-catholic-school-lincoln-il": [
@@ -2559,6 +2565,12 @@
         "url": "https://www.nfhsnetwork.com/events/mt-pulaski-high-school-mt-pulaski-il/gam262e96138b",
         "label": "Greenview vs. Mt. Pulaski",
         "start": "2027-02-04T23:55:00.000Z"
+      },
+      {
+        "key": "gam1550786917",
+        "url": "https://www.nfhsnetwork.com/events/mt-pulaski-high-school-mt-pulaski-il/gam1550786917",
+        "label": "Greenview vs. Mt. Pulaski",
+        "start": "2027-02-08T23:55:00.000Z"
       }
     ],
     "mulberry-grove-junior-high-school-mulberry-grove-il": [
@@ -2596,7 +2608,14 @@
         "start": "2026-11-23T23:55:00.000Z"
       }
     ],
-    "new-berlin-junior-high-school-new-berlin-il": [],
+    "new-berlin-junior-high-school-new-berlin-il": [
+      {
+        "key": "gamc41f9b9004",
+        "url": "https://www.nfhsnetwork.com/events/auburn-high-school-auburn-auburn-il/gamc41f9b9004",
+        "label": "New Berlin Junior High School vs. Auburn Junior High School",
+        "start": "2027-01-14T23:55:00.000Z"
+      }
+    ],
     "next-generation-school-champaign-il": [
       {
         "key": "gam53047e46fa",
@@ -2743,6 +2762,12 @@
         "url": "https://www.nfhsnetwork.com/events/auburn-high-school-auburn-auburn-il/gam43aa40d777",
         "label": "North Mac Middle School vs. Auburn",
         "start": "2026-11-19T23:55:00.000Z"
+      },
+      {
+        "key": "gamf21f5bbc92",
+        "url": "https://www.nfhsnetwork.com/events/auburn-high-school-auburn-auburn-il/gamf21f5bbc92",
+        "label": "North Mac Middle School vs. Auburn",
+        "start": "2027-02-04T23:55:00.000Z"
       }
     ],
     "notre-dame-de-la-salette-georgetown-il": [
@@ -2943,7 +2968,14 @@
         "start": "2027-01-11T23:55:00.000Z"
       }
     ],
-    "pleasant-plains-middle-school-pleasant-plains-il": [],
+    "pleasant-plains-middle-school-pleasant-plains-il": [
+      {
+        "key": "gamfad940894a",
+        "url": "https://www.nfhsnetwork.com/events/auburn-high-school-auburn-auburn-il/gamfad940894a",
+        "label": "Pleasant Plains Middle School vs. Auburn Junior High School",
+        "start": "2027-02-23T23:55:00.000Z"
+      }
+    ],
     "porta-high-school-petersburg-il": [
       {
         "key": "gam0070db28b9",
@@ -3608,7 +3640,14 @@
         "start": "2026-11-23T23:55:00.000Z"
       }
     ],
-    "taylorville-junior-high-school-taylorville-il": [],
+    "taylorville-junior-high-school-taylorville-il": [
+      {
+        "key": "gam9c4e85d582",
+        "url": "https://www.nfhsnetwork.com/events/auburn-high-school-auburn-auburn-il/gam9c4e85d582",
+        "label": "Taylorville Junior High School vs. Auburn",
+        "start": "2027-01-21T23:55:00.000Z"
+      }
+    ],
     "teutopolis-junior-high-teutopolis-il": [
       {
         "key": "gam309e226007",
@@ -3797,6 +3836,12 @@
         "url": "https://www.nfhsnetwork.com/events/triopia-high-school-coop-w-meredosiachamb-concord-il/gam64ae739a95",
         "label": "Triopia",
         "start": "2026-12-04T00:00:00.000Z"
+      },
+      {
+        "key": "gam06cff5d694",
+        "url": "https://www.nfhsnetwork.com/events/triopia-high-school-coop-w-meredosiachamb-concord-il/gam06cff5d694",
+        "label": "Pleasant Hill vs. Triopia",
+        "start": "2026-12-15T00:00:00.000Z"
       },
       {
         "key": "gamce33e1c278",
