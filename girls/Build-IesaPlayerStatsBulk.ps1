@@ -20,6 +20,9 @@ function Save-JsonAtomic($value, [string]$path, [switch]$NoReplace) {
         if ([IO.File]::Exists($backup)) { [IO.File]::Delete($backup) }
     }
 }
+function Read-Json([string]$path) {
+    return Get-Content -Raw -Encoding UTF8 -LiteralPath $path | ConvertFrom-Json
+}
 function Text([string]$html) {
     return ([Net.WebUtility]::HtmlDecode(($html -replace '(?s)<[^>]*>', '')) -replace '\s+', ' ').Trim()
 }
@@ -77,6 +80,10 @@ function Read-ScoringLeaders($job, [string]$html) {
                     } elseif ($throws -match '^\d+$') {
                         $ft = [int]$throws; $fta = $null
                         $issues[$i].Add("$name`: free throw attempts not recorded")
+                    } elseif ($job.sport -eq 'boys' -and $job.year -eq 2019 -and $job.code -eq '7-4A' -and
+                        $job.url -match '[?&]StateContestID=21070(&|$)' -and $name -eq 'Myles Haythorne' -and $throws -eq '0-Q') {
+                        $ft = 0; $fta = $null
+                        $issues[$i].Add("$name`: free throw attempts unreadable in source ($throws)")
                     } else { throw "Invalid free throws for $($job.url)" }
                 }
                 $players[$i].Add([pscustomobject]@{ number=$cells[$offset]; name=$name; two=(Number $cells[$offset + 2]); three=(Number $cells[$offset + 3]); ft=$ft; fta=$fta; points=(Number $cells[$offset + 5]) })
@@ -172,7 +179,7 @@ function Get-Jobs([string]$sport, $season) {
         foreach ($grade in '7th','8th') {
             $code = $grade.Substring(0,1) + $(if ($class -match '^\d') { "-$class" } else { $class })
             if ($sport -eq 'boys' -and $year -eq 2006) {
-                $raw = Get-Content -Raw -LiteralPath (Join-Path $folder "$grade\data.js")
+                $raw = Get-Content -Raw -Encoding UTF8 -LiteralPath (Join-Path $folder "$grade\data.js")
                 if ($raw -notmatch '(?s)^\s*window\.earlyTournamentData\s*=\s*(\{.*\})\s*;\s*$') { throw "Invalid 2006 archive $folder $grade" }
                 $data = $Matches[1] | ConvertFrom-Json
                 if ($data.year -ne $year -or $data.grade -ne $grade -or $data.className -ne $class) { throw "Archive identity mismatch $folder $grade" }
@@ -185,7 +192,7 @@ function Get-Jobs([string]$sport, $season) {
             } else {
                 $path = Join-Path $folder "bracket-$grade.json"
                 if (!(Test-Path -LiteralPath $path)) { throw "Missing cache $path" }
-                $cache = Get-Content -Raw -LiteralPath $path | ConvertFrom-Json
+                $cache = Read-Json $path
                 if ($cache.year -ne $year -or $cache.grade -ne $grade) { throw "Cache identity mismatch $path" }
                 foreach ($entry in @($cache.games.PSObject.Properties | Sort-Object { [int]$_.Name })) {
                     $jobs.Add([pscustomobject]@{ sport=$sport; year=$year; grade=$grade; className=$class; code=$code; game=[int]$entry.Name; url=[string]$entry.Value.boxScoreUrl; expectedTeams=@($entry.Value.teams); expectedScores=@($entry.Value.scores) })
@@ -209,13 +216,21 @@ function Update-Index([string]$sport, [int]$year) {
     $root = Join-Path $repo $sport
     $path = Join-Path $root 'player-stats-index.json'
     $years = @()
-    if (Test-Path $path) { $years = @((Get-Content -Raw $path | ConvertFrom-Json).years) }
+    if (Test-Path $path) { $years = @((Read-Json $path).years) }
     $years = @($years + $year | Sort-Object -Unique)
     foreach ($y in $years) { if (!(Test-Path (Join-Path $root "player-stats-$y.json"))) { throw "Index refers to missing $sport $y" } }
     Save-JsonAtomic ([pscustomobject]@{ years=$years }) $path
 }
 
 if ($SelfTest) {
+    $unicodePath = Join-Path ([IO.Path]::GetTempPath()) ("iesa-player-utf8-" + [guid]::NewGuid().ToString('N') + '.json')
+    try {
+        $unicodeName = 'Ren' + [char]0x00e9
+        Save-JsonAtomic ([pscustomobject]@{ name=$unicodeName }) $unicodePath
+        if ((Read-Json $unicodePath).name -cne $unicodeName) { throw 'UTF-8 checkpoint round-trip failed' }
+    } finally {
+        if (Test-Path -LiteralPath $unicodePath) { Remove-Item -LiteralPath $unicodePath }
+    }
     $job = [pscustomobject]@{ sport='girls'; year=2021; code='7-1A'; game=1; url='fixture'; expectedTeams=@('Alpha','Beta'); expectedScores=@(3,0) }
     $heading = "<td class='TableTitle'>2021 Class 7-1A Girls Basketball - Game 1</td><td class='TableSubtitle'>Alpha vs. Beta</td>"
     if ((Read-Contest $job $heading).status -ne 'missing-table') { throw 'Missing-table test failed' }
@@ -237,6 +252,15 @@ if ($SelfTest) {
     if ($unknownAttempts.teams[0].players[0].ft -ne 1 -or $null -ne $unknownAttempts.teams[0].players[0].fta -or $unknownAttempts.teams[0].issues.Count -ne 1) { throw 'Unknown free-throw attempts test failed' }
     $invalidAttempts = Read-Contest $job ($heading + $legacy.Replace('1-2', '1-0'))
     if ($invalidAttempts.teams[0].players[0].ft -ne 1 -or $null -ne $invalidAttempts.teams[0].players[0].fta -or $invalidAttempts.teams[0].issues.Count -ne 1) { throw 'Inconsistent free-throw attempts test failed' }
+    $legacyBadJob = [pscustomobject]@{ sport='boys'; year=2019; code='7-4A'; game=8; url='https://www.iesa.org/activities/bbk/scoreboards/contestDetails.asp?StateContestID=21070'; expectedTeams=@('Alpha','Beta'); expectedScores=@(3,3) }
+    $legacyBadHeading = "<td class='TableTitle'>2019 Class 7-4A Boys Basketball - Game 8</td><td class='TableSubtitle'>Alpha vs. Beta</td>"
+    $legacyBad = $legacy.Replace('<td>First</td><td>1</td><td>0</td><td>1-2</td>', '<td>Myles Haythorne</td><td>1</td><td>0</td><td>0-Q</td>')
+    $legacyBadResult = Read-Contest $legacyBadJob ($legacyBadHeading + $legacyBad)
+    if ($legacyBadResult.teams[0].players[0].ft -ne 0 -or $null -ne $legacyBadResult.teams[0].players[0].fta) { throw 'Unreadable legacy free-throw attempts test failed' }
+    $legacyBadJob.url = 'https://www.iesa.org/activities/bbk/scoreboards/contestDetails.asp?StateContestID=21071'
+    $failed = $false
+    try { Read-Contest $legacyBadJob ($legacyBadHeading + $legacyBad) | Out-Null } catch { $failed = $true }
+    if (!$failed) { throw 'Unreadable legacy free-throw exception was not scoped to the source contest' }
     if ((Read-Contest $job ($heading.Replace('Game 1</td>', 'Game 1</th>') + $legacy)).status -ne 'available') { throw 'Mismatched title closing tag test failed' }
     $titleJob = [pscustomobject]@{ sport='girls'; year=2005; code='8A'; game=16; url='https://www.iesa.org/activities/gbk/scoreboards/contestDetails.asp?StateContestID=16887'; expectedTeams=@('Alpha','Beta'); expectedScores=@(3,3) }
     $titleHeading = "<td class='TableTitle'>2005 Class 8A Girls Basketball - Game 1</td><td class='TableSubtitle'>Alpha vs. Beta</td>"
@@ -276,22 +300,22 @@ if ($SelfTest) {
     $aliasJob.year = 2018
     if (Same-Team $aliasJob 'Lewistown Central' 'Lewistown JHS') { throw 'Lewistown alias was applied outside its verified tournament' }
     foreach ($year in 2023,2024) {
-        $catalog = Get-Content -Raw (Join-Path $repo 'girls\seasons.json') | ConvertFrom-Json
+        $catalog = Read-Json (Join-Path $repo 'girls\seasons.json')
         $season = @($catalog | Where-Object { $_.year -eq $year })[0]
         $sourceJob = @(Get-Jobs 'girls' $season | Where-Object { $_.grade -eq '7th' -and $_.className -eq $season.className -and $_.game -eq 1 })[0]
         $fixture = Join-Path $PSScriptRoot "player-stats-source-cache\girls-$year-7th-$($season.className)-1.html"
         if (!(Test-Path $fixture)) { throw "Missing verification source $fixture" }
-        $parsed = Read-Contest $sourceJob (Get-Content -Raw -LiteralPath $fixture)
+        $parsed = Read-Contest $sourceJob (Get-Content -Raw -Encoding UTF8 -LiteralPath $fixture)
         if ($parsed.status -ne 'available' -or $parsed.teams.Count -ne 2) { throw "Official $year source failed" }
         if ($year -eq 2024) {
-            $published = Get-Content -Raw (Join-Path $PSScriptRoot 'player-stats-2024.json') | ConvertFrom-Json
+            $published = Read-Json (Join-Path $PSScriptRoot 'player-stats-2024.json')
             $expected = @($published.games | Where-Object { $_.grade -eq '7th' -and $_.className -eq $season.className -and $_.game -eq 1 })[0]
             if ((ConvertTo-Json -InputObject $parsed.teams -Depth 10 -Compress) -ne (ConvertTo-Json -InputObject $expected.teams -Depth 10 -Compress)) { throw '2024 fixture differs from preserved published data' }
         }
         Write-Output "Official $year fixture: two validated player sections."
     }
     foreach ($sport in 'girls','boys') {
-        $seasons = Get-Content -Raw (Join-Path $repo "$sport\seasons.json") | ConvertFrom-Json
+        $seasons = Read-Json (Join-Path $repo "$sport\seasons.json")
         foreach ($season in $seasons | Where-Object { $_.year -ge $(if ($sport -eq 'girls') {2005} else {2006}) -and $_.year -le 2026 }) {
             $jobs = @(Get-Jobs $sport $season)
             if (!$jobs.Count -or @($jobs | Where-Object { $_.expectedTeams.Count -ne 2 }).Count) { throw "Invalid source games $sport $($season.year)" }
@@ -317,18 +341,21 @@ try {
     Set-Status 'running' 'Starting or resuming girls, then boys.' $counts
     foreach ($sport in 'girls','boys') {
         $root = Join-Path $repo $sport
-        $seasons = Get-Content -Raw (Join-Path $root 'seasons.json') | ConvertFrom-Json
+        $seasons = Read-Json (Join-Path $root 'seasons.json')
         foreach ($season in @($seasons | Where-Object { ($_.archived -or ($sport -eq 'girls' -and $_.year -eq 2026)) -and $_.year -ge $(if ($sport -eq 'girls') {2005} else {2006}) -and $_.year -le 2026 } | Sort-Object year -Descending)) {
             $year = [int]$season.year
             $outputPath = Join-Path $root "player-stats-$year.json"
             $jobs = @(Get-Jobs $sport $season)
             if (!$jobs.Count) { throw "No source games for $sport $year" }
             $progressPath = Join-Path $root "player-stats-progress-$year.json"
+            $partialOutput = $false
             if (Test-Path $outputPath) {
-                if (!($sport -eq 'girls' -and $year -in 2024,2025)) {
+                $saved = Read-Json $outputPath
+                if ($saved.year -ne $year -or $saved.sport -ne $sport) { throw "Existing season identity mismatch: $outputPath" }
+                $partialOutput = $saved.complete -eq $false
+                if (!$partialOutput -and !($sport -eq 'girls' -and $year -in 2024,2025)) {
                     if (!(Test-Path $progressPath)) { throw "Existing season has no completion checkpoint: $outputPath" }
-                    $saved = Get-Content -Raw $outputPath | ConvertFrom-Json
-                    $checkpoint = Get-Content -Raw $progressPath | ConvertFrom-Json
+                    $checkpoint = Read-Json $progressPath
                     if ($saved.year -ne $year -or $saved.sport -ne $sport -or @($saved.games).Count -ne $jobs.Count -or @($checkpoint.records).Count -ne $jobs.Count) { throw "Existing season does not match checkpoint: $outputPath" }
                     $savedByKey = @{}
                     foreach ($game in $saved.games) { $savedByKey["$($game.grade)|$($game.className)|$($game.game)"] = $game }
@@ -346,14 +373,14 @@ try {
                 } else {
                     $repairing = $false
                 }
-                if (!$repairing) {
+                if (!$partialOutput -and !$repairing) {
                     Update-Index $sport $year
                     continue
                 }
             }
             $done = @{}
             if (Test-Path $progressPath) {
-                $progress = Get-Content -Raw $progressPath | ConvertFrom-Json
+                $progress = Read-Json $progressPath
                 if ($progress.sport -ne $sport -or $progress.year -ne $year) { throw "Progress identity mismatch: $progressPath" }
                 foreach ($item in $progress.records) { if ($done.ContainsKey($item.key)) { throw "Duplicate progress key $($item.key)" }; $done[$item.key] = $item }
             }
@@ -366,7 +393,7 @@ try {
                         if ($done[$key].game.status -ne 'missing-table' -or $done[$key].parserVersion -eq 3) {
                             $records.Add($done[$key]); continue
                         }
-                    } elseif ($season.archived -or $done[$key].game.status -ne 'missing-link') { throw "Source changed for $sport $year $key; review $progressPath" }
+                    } elseif ($done[$key].game.status -ne 'missing-link' -or ($season.archived -and !$partialOutput)) { throw "Source changed for $sport $year $key; review $progressPath" }
                 }
                 if ($job.url -and ($job.expectedTeams.Count -ne 2 -or !$job.expectedTeams[0] -or !$job.expectedTeams[1])) { throw "Invalid bracket teams for $sport $year $key" }
                 $result = $null
@@ -410,7 +437,9 @@ try {
             if ($records.Count -ne $jobs.Count -or $done.Count -gt $jobs.Count) { throw "Progress count mismatch $sport $year" }
             $games = @($records | ForEach-Object { $_.game })
             if (!$season.archived) {
-                Set-Status 'running' "Checkpointed active $sport $year ($($games.Count) source games); not published as a complete season." $counts
+                Save-JsonAtomic ([pscustomobject]@{ year=$year; sport=$sport; scope='IESA state finals'; complete=$false; games=$games }) $outputPath
+                Update-Index $sport $year
+                Set-Status 'running' "Published partial $sport $year ($($games.Count) source games)." $counts
                 continue
             }
             Save-JsonAtomic ([pscustomobject]@{ year=$year; sport=$sport; scope='IESA state finals'; games=$games }) $outputPath

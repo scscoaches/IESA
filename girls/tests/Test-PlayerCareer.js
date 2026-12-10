@@ -10,7 +10,8 @@ const start = source.indexOf("        function combinePlayers(");
 const end = source.indexOf("\n        function renderPlayers()", start);
 assert.ok(start >= 0 && end > start, "career aggregation function exists");
 const grade = { value: "all" }, division = { value: "all" };
-const combine = vm.runInNewContext("(" + source.slice(start, end).trim() + ")", { grade, division });
+const team = { sport: { sport: "girls" } };
+const combine = vm.runInNewContext("(" + source.slice(start, end).trim() + ")", { grade, division, team });
 
 function player(year, gradeName, className, points, school = "School") {
     return { name: "Player", school, year, grade: gradeName, division: className, points,
@@ -47,4 +48,78 @@ assert.equal(combine([player(2010, "7th", "1A", 2), player(2014, "8th", "1A", 4)
 assert.equal(combine([player(2020, "7th", "1A", 2), player(2023, "7th", "1A", 4), player(2026, "8th", "1A", 6)]).length, 3, "overlapping possible careers are not merged");
 assert.equal(combine([player(2024, "7th", "1A", 2), player(2024, "8th", "1A", 4), player(2025, "8th", "1A", 6)]).length, 3, "same-year identities are ambiguous");
 assert.equal(combine([player(2024, "7th", "1A", 2), player(2025, "8th", "1A", 4, "Other School")]).length, 2, "different schools stay separate");
+const sameNumber = [player(2024, "7th", "1A", 10), player(2024, "8th", "1A", 12), player(2025, "8th", "1A", 14)]
+    .map(p => Object.assign(p, { number: "15" }));
+assert.equal(combine(sameNumber).length, 1, "same school and jersey across grade tournaments combine");
+assert.equal(combine(sameNumber)[0].points, 36);
+const differentNumbers = sameNumber.map(p => Object.assign({}, p));
+differentNumbers[1].number = "22";
+assert.equal(combine(differentNumbers).length, 3, "unconfirmed different jerseys remain separate");
+const sameGrade = sameNumber.map(p => Object.assign({}, p));
+sameGrade[1].grade = "7th";
+assert.equal(combine(sameGrade).length, 3, "same-grade duplicates remain separate");
+const differentClasses = sameNumber.map(p => Object.assign({}, p));
+differentClasses[1].division = "2A";
+assert.equal(combine(differentClasses).length, 3, "unconfirmed different classes remain separate");
+const kloe = [
+    player(2016, "7th", "1A", 59), player(2017, "7th", "1A", 82),
+    player(2017, "8th", "1A", 69), player(2018, "7th", "1A", 88),
+    player(2018, "8th", "1A", 86), player(2019, "8th", "1A", 72)
+].map(p => Object.assign(p, { name: "Kloe Froebe", school: "Lincoln West Lincoln-Broadwell", number: "5" }));
+result = combine(kloe);
+assert.equal(result.length, 1, "confirmed player can appear in both tournaments in one year");
+assert.equal(result[0].points, 456);
+assert.equal(result[0].yearLabel, "2016-2019");
+grade.value = "7th";
+assert.equal(combine(kloe)[0].points, 229, "grade filter applies to tournaments before combining");
+grade.value = "8th";
+assert.equal(combine(kloe)[0].points, 227);
+grade.value = "all";
+team.sport.sport = "boys";
+const unmatchedKloe = kloe.map(p => Object.assign({}, p));
+unmatchedKloe[2].number = "6";
+assert.equal(combine(unmatchedKloe).length, 6, "confirmation does not apply to boys");
+team.sport.sport = "girls";
+assert.equal(combine(unmatchedKloe).length, 2, "confirmation does not absorb another jersey number");
+const mel = [
+    [2007, "7th", "35", 10], [2008, "7th", "34", 48],
+    [2008, "8th", "4", 45], [2009, "8th", "21", 44]
+].map(([year, gradeName, number, points]) => Object.assign(
+    player(year, gradeName, "1A", points, "Springfield Christian"), { name: "Mel Bremhorst", number }));
+assert.equal(combine(mel).length, 1, "confirmed multi-grade Mel Bremhorst entries combine");
+assert.equal(combine(mel)[0].points, 147);
+const katie = [[2017, "7th", "4", 6], [2017, "7th", "40", 8], [2018, "8th", "40", 9]]
+    .map(([year, gradeName, number, points]) => Object.assign(
+        player(year, gradeName, "3A", points, "Teutopolis"), { name: "Katie Kremer", number }));
+assert.equal(combine(katie).length, 1, "confirmed Katie Kremer jersey variants combine");
+assert.equal(combine(katie)[0].points, 23);
+assert.equal(combine(katie.map(p => Object.assign({}, p, { school: "Another school" }))).length, 3,
+    "confirmation does not apply to another school");
+const aliasStart = source.indexOf('                            if (team.sport.sport === "girls" && school.name === "Ottawa Wallace"');
+const aliasEnd = source.indexOf("\n                            players.set(key, item);", aliasStart);
+assert.ok(aliasStart >= 0 && aliasEnd > aliasStart, "confirmed source-name alias exists");
+const applyKayjahAlias = vm.runInNewContext("(function (team, school, game, p, item) {" +
+    source.slice(aliasStart, aliasEnd) + "\n})");
+const kayjah = [2022, 2023].map(year => {
+    const data = JSON.parse(fs.readFileSync(path.join(__dirname, "..", `player-stats-${year}.json`), "utf8"));
+    for (const game of data.games) {
+        const school = game.teams.find(t => t.name === "Ottawa Wallace");
+        const p = school && school.players.find(candidate => /^Kayjah Froh?lich$/.test(candidate.name));
+        if (p) {
+            const item = player(year, game.grade, game.className, p.points, school.name);
+            item.name = p.name;
+            applyKayjahAlias(team, school, Object.assign({ year }, game), p, item);
+            return item;
+        }
+    }
+    throw new Error(`Missing Kayjah source in ${year}`);
+});
+assert.equal(kayjah[0].name, "Kayjah Frolich");
+assert.equal(kayjah[1].name, "Kayjah Frolich");
+assert.equal(kayjah[0].alias, "Kayjah Frohlich");
+assert.equal(kayjah[1].alias, "Kayjah Frohlich");
+assert.equal(combine(kayjah).length, 1, "both source spellings form one career");
+const other = { name: "Kayjah Frohlich" };
+applyKayjahAlias(team, { name: "Another school" }, { year: 2023, grade: "8th", className: "1A" }, { name: other.name, number: "15" }, other);
+assert.equal(other.name, "Kayjah Frohlich", "alias is scoped to the confirmed school");
 console.log("Player career aggregation tests passed.");

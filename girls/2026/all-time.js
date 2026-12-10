@@ -163,6 +163,10 @@
         var grade = buttonGroup("Player grade", [["all", "All"], ["7th", "7th"], ["8th", "8th"]]);
         var division = buttonGroup("Player class", [["all", "All"], ["1A", "1A"], ["2A", "2A"], ["3A", "3A"], ["4A", "4A"], ["A", "A"], ["AA", "AA"]]);
         view.appendChild(controls);
+        var partialNotice = element("p", "player-stats-note");
+        partialNotice.hidden = true;
+        partialNotice.setAttribute("aria-live", "polite");
+        view.appendChild(partialNotice);
         var playerScroll = element("div", "all-time-scroll player-stats-scroll");
         var playerTable = element("table");
         playerTable.id = "player-stats-table";
@@ -212,14 +216,37 @@
         }
         function combinePlayers(entries) {
             var identities = new Map(), careers = [];
+            function confirmedCareer(p) {
+                if (team.sport.sport !== "girls") { return false; }
+                if (p.school === "Lincoln West Lincoln-Broadwell" &&
+                    p.name === "Kloe Froebe" && p.number === "5" && p.division === "1A" &&
+                    p.year >= 2016 && p.year <= 2019) { return true; }
+                var entry = [p.year, p.grade, p.number].join("|");
+                if (p.school === "Springfield Christian" && p.name === "Mel Bremhorst" && p.division === "1A") {
+                    return ["2007|7th|35", "2008|7th|34", "2008|8th|4", "2009|8th|21"].indexOf(entry) >= 0;
+                }
+                if (p.school === "Teutopolis" && p.name === "Katie Kremer" && p.division === "3A") {
+                    return ["2017|7th|4", "2017|7th|40", "2018|8th|40"].indexOf(entry) >= 0;
+                }
+                return false;
+            }
             entries.forEach(function (player) {
-                var key = JSON.stringify([player.school.toLowerCase(), player.name.toLowerCase()]);
+                var key = JSON.stringify([player.school.toLowerCase(), player.name.toLowerCase(), confirmedCareer(player)]);
                 if (!identities.has(key)) { identities.set(key, []); }
                 identities.get(key).push(player);
             });
             function addGroup(group) {
                 var years = new Set(group.map(function (p) { return p.year; }));
-                if (group[group.length - 1].year - group[0].year > 3 || years.size !== group.length) {
+                var compatibleGrades = Array.from(years).every(function (year) {
+                    var sameYear = group.filter(function (p) { return p.year === year; });
+                    return sameYear.length === 1 || (sameYear.length === 2 &&
+                        sameYear[0].grade !== sameYear[1].grade &&
+                        ["7th", "8th"].indexOf(sameYear[0].grade) >= 0 &&
+                        ["7th", "8th"].indexOf(sameYear[1].grade) >= 0 &&
+                        sameYear[0].division === sameYear[1].division && !!sameYear[0].number &&
+                        sameYear[0].number === sameYear[1].number);
+                });
+                if (group[group.length - 1].year - group[0].year > 3 || (!compatibleGrades && !confirmedCareer(group[0]))) {
                     group.forEach(function (p) { addGroup([p]); });
                     return;
                 }
@@ -269,7 +296,7 @@
                         var key = JSON.stringify([game.year, game.grade, game.className, school.name, p.number, p.name]);
                         var item = players.get(key);
                         if (!item) {
-                            item = { name: p.name, school: school.name, year: game.year, grade: game.grade, division: game.className,
+                            item = { name: p.name, school: school.name, number: p.number, year: game.year, grade: game.grade, division: game.className,
                                 points: 0, two: 0, three: 0, fg: 0, ft: 0, fta: 0, best: -1,
                                 bestFg: -1, bestThree: -1, bestFt: -1, url: "", fgUrl: "", threeUrl: "", ftUrl: "" };
                             if (team.sport.sport === "girls" && school.name === "Springfield Christian" && p.number === "35" && game.className === "2A") {
@@ -278,6 +305,12 @@
                                     item.alias = "Rosetta Maurer";
                                 }
                                 if (game.year === 2025 && game.grade === "8th" && p.name === "Rosie Maurer") { item.alias = "Rosetta Maurer"; }
+                            }
+                            if (team.sport.sport === "girls" && school.name === "Ottawa Wallace" && game.className === "1A" &&
+                                ((game.year === 2022 && game.grade === "7th" && p.number === "34" && p.name === "Kayjah Frolich") ||
+                                 (game.year === 2023 && game.grade === "8th" && p.number === "15" && p.name === "Kayjah Frohlich"))) {
+                                item.name = "Kayjah Frolich";
+                                item.alias = "Kayjah Frohlich";
                             }
                             players.set(key, item);
                         }
@@ -358,16 +391,23 @@
                             if (!response.ok) { throw new Error("player-stats-" + year + ".json returned HTTP " + response.status); }
                             return response.json();
                         }).then(function (loaded) {
-                            if (loaded.year !== year || loaded.sport !== team.sport.sport || !Array.isArray(loaded.games)) {
+                            if (loaded.year !== year || loaded.sport !== team.sport.sport || !Array.isArray(loaded.games) ||
+                                (Object.prototype.hasOwnProperty.call(loaded, "complete") && typeof loaded.complete !== "boolean")) {
                                 throw new Error("Invalid " + year + " player statistics.");
                             }
-                            return loaded.games.map(function (game) { return Object.assign({}, game, { year: year }); });
+                            return { games: loaded.games.map(function (game) { return Object.assign({}, game, { year: year }); }),
+                                incompleteYear: loaded.complete === false ? year : null };
                         });
                     }));
-                }).then(function (games) { return { games: [].concat.apply([], games) }; });
+                }).then(function (seasons) {
+                    return { games: [].concat.apply([], seasons.map(function (season) { return season.games; })),
+                        incompleteYears: seasons.map(function (season) { return season.incompleteYear; }).filter(function (year) { return year !== null; }) };
+                });
             }
             playerLoading.then(function (loaded) {
                 playerData = loaded;
+                partialNotice.hidden = !loaded.incompleteYears.length;
+                partialNotice.textContent = loaded.incompleteYears.join(", ") + " state finals player stats are incomplete.";
                 renderPlayers();
             }).catch(function (error) {
                 playerLoading = null;

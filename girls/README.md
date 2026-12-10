@@ -217,8 +217,16 @@ time when available.
 **Player stats pilot.** All-time stats has a Players section for available state
 finals data, with grade and tournament-class filters, including historical A
 and AA classes. Matching names from the
-same school are combined only within a four-year window; ambiguous overlaps stay
-separate. Filters apply to each tournament before totals are combined. It totals contest
+same school are combined only within a four-year window. Same-year 7th and 8th
+tournament entries also combine when the school, class, name and nonblank jersey
+number match. Other ambiguous overlaps stay separate unless a player is confirmed
+to have played in both grade tournaments in the same year, as with Kloe Froebe of Lincoln West Lincoln-Broadwell in
+2016-2019 and Mel Bremhorst of Springfield Christian in 2007-2009. Confirmed
+jersey-number changes such as Teutopolis player Katie Kremer are also combined.
+Grade filters refer to the tournament, not the player's school grade.
+Ottawa Wallace's Kayjah Frolich and Kayjah Frohlich are the same player; either
+spelling can be searched.
+Filters apply to each tournament before totals are combined. It totals contest
 figures rather than adding the cumulative tournament columns and links best-game
 figures to IESA. Player totals use the published individual figures even when
 they exceed the team score; any unassigned points are omitted. Discrepancies
@@ -229,7 +237,9 @@ that year's 64 published box-score links; the player's class is the class of
 that particular tournament. In FT-FTA, `?` means at least one source game's
 attempts total is missing or inconsistent.
 `.\Build-IesaPlayerStatsBulk.ps1` resumes checkpointed games and publishes
-completed archived seasons, processing girls before boys. It verifies each
+completed archived seasons, processing girls before boys. Available active-season
+games are also published with an incomplete-season notice in Players; rerun the
+importer to pick up newly linked games. It verifies each
 contest's identity and stops on an unrecognized team mismatch. For 2017 girls
 8th grade Class 2A only, the linked contest pages' Lewistown Central is matched
 to the bracket's Lewistown JHS. Older side-by-side Scoring Leaders tables are
