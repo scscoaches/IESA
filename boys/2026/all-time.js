@@ -225,6 +225,9 @@
                 if (p.school === "Springfield Christian" && p.name === "Mel Bremhorst" && p.division === "1A") {
                     return ["2007|7th|35", "2008|7th|34", "2008|8th|4", "2009|8th|21"].indexOf(entry) >= 0;
                 }
+                if (p.school === "Springfield Christian" && p.name === "Kate Varner" && p.division === "1A") {
+                    return ["2007|7th|25", "2008|7th|15", "2008|8th|25", "2009|8th|15"].indexOf(entry) >= 0;
+                }
                 if (p.school === "Teutopolis" && p.name === "Katie Kremer" && p.division === "3A") {
                     return ["2017|7th|4", "2017|7th|40", "2018|8th|40"].indexOf(entry) >= 0;
                 }
@@ -243,8 +246,7 @@
                         sameYear[0].grade !== sameYear[1].grade &&
                         ["7th", "8th"].indexOf(sameYear[0].grade) >= 0 &&
                         ["7th", "8th"].indexOf(sameYear[1].grade) >= 0 &&
-                        sameYear[0].division === sameYear[1].division && !!sameYear[0].number &&
-                        sameYear[0].number === sameYear[1].number);
+                        sameYear[0].division === sameYear[1].division);
                 });
                 if (group[group.length - 1].year - group[0].year > 3 || (!compatibleGrades && !confirmedCareer(group[0]))) {
                     group.forEach(function (p) { addGroup([p]); });

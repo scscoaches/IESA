@@ -20,8 +20,10 @@ function player(year, gradeName, className, points, school = "School") {
         url: String(year), fgUrl: String(year), threeUrl: String(year), ftUrl: String(year) };
 }
 const years = [player(2024, "7th", "1A", 10), player(2025, "8th", "2A", 16)];
+years[0].number = "15";
+years[1].number = "22";
 let result = combine(years);
-assert.equal(result.length, 1);
+assert.equal(result.length, 1, "jersey changes between years do not split a career");
 assert.equal(result[0].points, 26);
 assert.equal(result[0].yearLabel, "2024-2025");
 assert.equal(result[0].url, "2025");
@@ -46,7 +48,7 @@ assert.equal(combine([player(2005, "7th", "AA", 8), player(2006, "8th", "1A", 10
 division.value = "all";
 assert.equal(combine([player(2010, "7th", "1A", 2), player(2014, "8th", "1A", 4)]).length, 2, "years beyond four-year window stay separate");
 assert.equal(combine([player(2020, "7th", "1A", 2), player(2023, "7th", "1A", 4), player(2026, "8th", "1A", 6)]).length, 3, "overlapping possible careers are not merged");
-assert.equal(combine([player(2024, "7th", "1A", 2), player(2024, "8th", "1A", 4), player(2025, "8th", "1A", 6)]).length, 3, "same-year identities are ambiguous");
+assert.equal(combine([player(2024, "7th", "1A", 2), player(2024, "7th", "1A", 4), player(2025, "8th", "1A", 6)]).length, 3, "same-grade duplicates are ambiguous");
 assert.equal(combine([player(2024, "7th", "1A", 2), player(2025, "8th", "1A", 4, "Other School")]).length, 2, "different schools stay separate");
 const sameNumber = [player(2024, "7th", "1A", 10), player(2024, "8th", "1A", 12), player(2025, "8th", "1A", 14)]
     .map(p => Object.assign(p, { number: "15" }));
@@ -55,7 +57,14 @@ assert.equal(combine(sameNumber)[0].points, 36);
 assert.equal(combine(sameNumber.slice(0, 2))[0].breakdown.length, 2, "one year with two grade tournaments can be expanded");
 const differentNumbers = sameNumber.map(p => Object.assign({}, p));
 differentNumbers[1].number = "22";
-assert.equal(combine(differentNumbers).length, 3, "unconfirmed different jerseys remain separate");
+differentNumbers[2].number = "30";
+assert.equal(combine(differentNumbers).length, 1, "jersey changes within and across years do not split a career");
+assert.equal(combine(differentNumbers)[0].points, 36);
+const missingNumbers = sameNumber.map(p => Object.assign({}, p, { number: "" }));
+assert.equal(combine(missingNumbers).length, 1, "missing jersey numbers do not split a career");
+team.sport.sport = "boys";
+assert.equal(combine(differentNumbers).length, 1, "jersey changes are allowed for boys too");
+team.sport.sport = "girls";
 const sameGrade = sameNumber.map(p => Object.assign({}, p));
 sameGrade[1].grade = "7th";
 assert.equal(combine(sameGrade).length, 3, "same-grade duplicates remain separate");
@@ -84,9 +93,10 @@ assert.equal(combine(kloe)[0].points, 227);
 grade.value = "all";
 team.sport.sport = "boys";
 const unmatchedKloe = kloe.map(p => Object.assign({}, p));
-unmatchedKloe[2].number = "6";
+unmatchedKloe[2].grade = "7th";
 assert.equal(combine(unmatchedKloe).length, 6, "confirmation does not apply to boys");
 team.sport.sport = "girls";
+unmatchedKloe[2].number = "6";
 assert.equal(combine(unmatchedKloe).length, 2, "confirmation does not absorb another jersey number");
 const mel = [
     [2007, "7th", "35", 10], [2008, "7th", "34", 48],
@@ -95,6 +105,18 @@ const mel = [
     player(year, gradeName, "1A", points, "Springfield Christian"), { name: "Mel Bremhorst", number }));
 assert.equal(combine(mel).length, 1, "confirmed multi-grade Mel Bremhorst entries combine");
 assert.equal(combine(mel)[0].points, 147);
+const kate = [
+    [2007, "7th", "25", 3], [2008, "7th", "15", 20],
+    [2008, "8th", "25", 9], [2009, "8th", "15", 28]
+].map(([year, gradeName, number, points]) => Object.assign(
+    player(year, gradeName, "1A", points, "Springfield Christian"), { name: "Kate Varner", number }));
+assert.equal(combine(kate).length, 1, "Kate Varner's multi-grade entries combine");
+assert.equal(combine(kate)[0].points, 60);
+assert.deepEqual(Array.from(combine(kate)[0].breakdown, p => [p.year, p.grade, p.points]),
+    [[2007, "7th", 3], [2008, "7th", 20], [2008, "8th", 9], [2009, "8th", 28]]);
+const otherKate = kate.map(p => Object.assign({}, p, { school: "Another school" }));
+otherKate[2].grade = "7th";
+assert.equal(combine(otherKate).length, 4, "Kate Varner's confirmation does not apply to another school");
 const katie = [[2017, "7th", "4", 6], [2017, "7th", "40", 8], [2018, "8th", "40", 9]]
     .map(([year, gradeName, number, points]) => Object.assign(
         player(year, gradeName, "3A", points, "Teutopolis"), { name: "Katie Kremer", number }));

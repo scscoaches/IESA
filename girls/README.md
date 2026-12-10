@@ -218,11 +218,13 @@ time when available.
 finals data, with grade and tournament-class filters, including historical A
 and AA classes. Expand a player to see indented totals by year and tournament
 grade beneath their career row. Matching names from the
-same school are combined only within a four-year window. Same-year 7th and 8th
-tournament entries also combine when the school, class, name and nonblank jersey
-number match. Other ambiguous overlaps stay separate unless a player is confirmed
+same school are combined only within a four-year window, even if jersey numbers
+change. Same-year 7th and 8th tournament entries also combine when the school,
+class and name match; jersey numbers can differ or be missing. These are
+inferred matches, not proof of identity. Other ambiguous overlaps stay separate unless a player is confirmed
 to have played in both grade tournaments in the same year, as with Kloe Froebe of Lincoln West Lincoln-Broadwell in
-2016-2019 and Mel Bremhorst of Springfield Christian in 2007-2009. Confirmed
+2016-2019 and Mel Bremhorst and Kate Varner of Springfield Christian in
+2007-2009. Confirmed
 jersey-number changes such as Teutopolis player Katie Kremer are also combined.
 Grade filters refer to the tournament, not the player's school grade.
 Ottawa Wallace's Kayjah Frolich and Kayjah Frohlich are the same player; either
