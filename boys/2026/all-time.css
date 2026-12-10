@@ -205,6 +205,10 @@
 #player-stats-table th[aria-sort="ascending"] button::after { content: " \25B2"; font-size: 9px; }
 #player-stats-table th:nth-child(2), #player-stats-table td:nth-child(2),
 #player-stats-table th:nth-child(3), #player-stats-table td:nth-child(3) { text-align: left; }
+#player-stats-table .player-year-row td:nth-child(2) { padding-left: 22px; }
+#player-stats-table .player-year-toggle { padding: 0; border: 0; background: transparent; color: inherit; font: inherit; cursor: pointer; text-align: left; }
+#player-stats-table .player-year-toggle::before { content: "\25B6"; display: inline-block; width: 14px; font-size: 9px; }
+#player-stats-table .player-year-toggle[aria-expanded="true"]::before { content: "\25BC"; }
 .dark-theme #player-stats-table th, .dark-theme #player-stats-table td { border-color: #536078; }
 .dark-theme #player-stats-table th { background: #31415a; color: #f0f3fa; }
 @media (max-width: 680px) {

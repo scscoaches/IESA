@@ -52,6 +52,7 @@ const sameNumber = [player(2024, "7th", "1A", 10), player(2024, "8th", "1A", 12)
     .map(p => Object.assign(p, { number: "15" }));
 assert.equal(combine(sameNumber).length, 1, "same school and jersey across grade tournaments combine");
 assert.equal(combine(sameNumber)[0].points, 36);
+assert.equal(combine(sameNumber.slice(0, 2))[0].breakdown.length, 2, "one year with two grade tournaments can be expanded");
 const differentNumbers = sameNumber.map(p => Object.assign({}, p));
 differentNumbers[1].number = "22";
 assert.equal(combine(differentNumbers).length, 3, "unconfirmed different jerseys remain separate");
@@ -70,8 +71,14 @@ result = combine(kloe);
 assert.equal(result.length, 1, "confirmed player can appear in both tournaments in one year");
 assert.equal(result[0].points, 456);
 assert.equal(result[0].yearLabel, "2016-2019");
+assert.deepEqual(Array.from(result[0].breakdown, p => [p.yearLabel, p.grade, p.points]), [
+    ["2016", "7th", 59], ["2017", "7th", 82], ["2017", "8th", 69],
+    ["2018", "7th", 88], ["2018", "8th", 86], ["2019", "8th", 72]
+], "career splits totals by year and tournament grade");
 grade.value = "7th";
 assert.equal(combine(kloe)[0].points, 229, "grade filter applies to tournaments before combining");
+assert.deepEqual(Array.from(combine(kloe)[0].breakdown, p => [p.yearLabel, p.points]), [["2016", 59], ["2017", 82], ["2018", 88]], "breakdown respects grade filter");
+assert.equal(combine(kloe)[0].careerKey, result[0].careerKey, "expanded identity remains stable when filtering");
 grade.value = "8th";
 assert.equal(combine(kloe)[0].points, 227);
 grade.value = "all";

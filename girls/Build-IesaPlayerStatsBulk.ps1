@@ -23,6 +23,17 @@ function Save-JsonAtomic($value, [string]$path, [switch]$NoReplace) {
 function Read-Json([string]$path) {
     return Get-Content -Raw -Encoding UTF8 -LiteralPath $path | ConvertFrom-Json
 }
+function Read-IesaHtml($response) {
+    $html = $response.Content
+    if ([string]$response.Headers['Content-Type'] -notmatch '(?i)\bcharset\s*=' -and
+        $html -match "(?is)<meta\b[^>]*\bcharset\s*=\s*['""]?\s*utf-8\b") {
+        $bytes = $response.RawContentStream.ToArray()
+        $byteText = [Text.Encoding]::GetEncoding(28591).GetString($bytes)
+        $byteText = [regex]::Replace($byteText, "(?is)(<td\b[^>]*\bclass=['""]Info['""][^>]*>\s*<b>\s*Game Comments:\s*</b>).*?(</td>)", '$1$2')
+        $html = [Text.UTF8Encoding]::new($false, $true).GetString([Text.Encoding]::GetEncoding(28591).GetBytes($byteText))
+    }
+    return $html
+}
 function Text([string]$html) {
     return ([Net.WebUtility]::HtmlDecode(($html -replace '(?s)<[^>]*>', '')) -replace '\s+', ' ').Trim()
 }
@@ -107,6 +118,11 @@ function Read-ScoringLeaders($job, [string]$html) {
     return [pscustomobject]@{ status='available'; teams=@($teams.ToArray()) }
 }
 function Read-Contest($job, [string]$html) {
+    if ($job.sport -eq 'boys' -and $job.year -eq 2016 -and $job.code -eq '8-1A' -and $job.game -eq 8 -and
+        $job.url -match '[?&]StateContestID=19968(&|$)' -and
+        $html -match "(?is)<table\s+class=['""]DataNoFile['""][^>]*>.*?<td\s+class=['""]msgFile['""][^>]*>\s*No file to display\.\s*</td>") {
+        return [pscustomobject]@{ status='unavailable-page'; teams=@() }
+    }
     $title = [regex]::Match($html, "(?is)<td\s+class=['""]TableTitle['""][^>]*>(.*?)</(?:td|th)>")
     $expectedTitle = "$($job.year) Class $($job.code) $($job.sport.Substring(0,1).ToUpperInvariant() + $job.sport.Substring(1)) Basketball - Game $($job.game)"
     $actualTitle = if ($title.Success) { Text $title.Groups[1].Value } else { '' }
@@ -231,9 +247,39 @@ if ($SelfTest) {
     } finally {
         if (Test-Path -LiteralPath $unicodePath) { Remove-Item -LiteralPath $unicodePath }
     }
+    $utf8Html = '<meta http-equiv="Content-Type" content="text/html; charset=UTF-8"><td>Reh' + [char]0x2019 + 'Nylah</td>'
+    $utf8Bytes = [Text.Encoding]::UTF8.GetBytes($utf8Html)
+    $response = [pscustomobject]@{
+        Content=[Text.Encoding]::GetEncoding(28591).GetString($utf8Bytes)
+        Headers=@{'Content-Type'='text/html'}
+        RawContentStream=[IO.MemoryStream]::new($utf8Bytes)
+    }
+    if ((Read-IesaHtml $response) -cne $utf8Html) { throw 'UTF-8 HTML meta charset decoding failed' }
+    $response.Headers['Content-Type'] = 'text/html; charset=iso-8859-1'
+    if ((Read-IesaHtml $response) -cne $response.Content) { throw 'HTTP charset was not preserved' }
+    $legacyHtml = '<meta charset="utf-8"><td colspan=3 class=''Info''><b>Game Comments:</b>Cole Hern' + [char]0x00e1 + 'ndez</td><td>Scoring</td>'
+    $legacyBytes = [Text.Encoding]::GetEncoding(1252).GetBytes($legacyHtml)
+    $legacyResponse = [pscustomobject]@{
+        Content=[Text.Encoding]::GetEncoding(28591).GetString($legacyBytes)
+        Headers=@{'Content-Type'='text/html'}
+        RawContentStream=[IO.MemoryStream]::new($legacyBytes)
+    }
+    $expectedHtml = '<meta charset="utf-8"><td colspan=3 class=''Info''><b>Game Comments:</b></td><td>Scoring</td>'
+    if ((Read-IesaHtml $legacyResponse) -cne $expectedHtml) { throw 'Non-scoring commentary encoding test failed' }
+    $legacyResponse.RawContentStream = [IO.MemoryStream]::new([Text.Encoding]::GetEncoding(1252).GetBytes('<meta charset="utf-8"><td>Hern' + [char]0x00e1 + 'ndez</td>'))
+    $failed = $false
+    try { Read-IesaHtml $legacyResponse | Out-Null } catch [Text.DecoderFallbackException] { $failed = $true }
+    if (!$failed) { throw 'Invalid UTF-8 outside commentary was not rejected' }
     $job = [pscustomobject]@{ sport='girls'; year=2021; code='7-1A'; game=1; url='fixture'; expectedTeams=@('Alpha','Beta'); expectedScores=@(3,0) }
     $heading = "<td class='TableTitle'>2021 Class 7-1A Girls Basketball - Game 1</td><td class='TableSubtitle'>Alpha vs. Beta</td>"
     if ((Read-Contest $job $heading).status -ne 'missing-table') { throw 'Missing-table test failed' }
+    $noFileJob = [pscustomobject]@{ sport='boys'; year=2016; code='8-1A'; game=8; url='https://www.iesa.org/activities/bbk/scoreboards/contestDetails.asp?StateContestID=19968'; expectedTeams=@('Alpha','Beta'); expectedScores=@(53,36) }
+    $noFile = "<table class='DataNoFile'><tr><td class='msgFile'>No file to display.</td></tr></table>"
+    if ((Read-Contest $noFileJob $noFile).status -ne 'unavailable-page') { throw 'Known unavailable contest page test failed' }
+    $noFileJob.url = 'https://www.iesa.org/activities/bbk/scoreboards/contestDetails.asp?StateContestID=19969'
+    $failed = $false
+    try { Read-Contest $noFileJob $noFile | Out-Null } catch { $failed = $true }
+    if (!$failed) { throw 'Unavailable contest exception was not scoped to the source contest' }
     $headers = "<tr><th>Contest</th><th>Tournament</th><th>No</th><th>Player</th><th>2FG</th><th>3FG</th><th>FT-FTA</th><th>Total</th><th>2FG</th><th>3FG</th><th>FT-FTA</th><th>Total</th></tr>"
     $tables = foreach ($name in 'Alpha','Beta') { "<table class='Data'><tr><td class='TableSubtitle'>$name Statistical Leaders</td></tr>$headers<tr><td>1</td><td>Player</td><td>1</td><td>0</td><td>1-2</td><td>3</td><td>9</td><td>9</td><td>9-9</td><td>99</td></tr><tr><td>Team Totals</td><td>1</td><td>0</td><td>1-2</td><td>3</td><td>9</td><td>9</td><td>9-9</td><td>99</td></tr></table>" }
     $result = Read-Contest $job ($heading + ($tables -join ''))
@@ -411,7 +457,7 @@ try {
                     $script:IesaPausePath = Join-Path $repo 'girls\2026\iesa-pause.json'
                     if ($paused) { throw $paused }
                     Set-Status 'running' "$sport $year $key" $counts
-                    try { $html = (Invoke-IesaPage $job.url).Content }
+                    try { $html = Read-IesaHtml (Invoke-IesaPage $job.url) }
                     catch {
                         if ($_.Exception.Response -and [int]$_.Exception.Response.StatusCode -eq 404) { $html = $null; $result = [pscustomobject]@{status='unavailable-page'; teams=@()} }
                         else { throw }

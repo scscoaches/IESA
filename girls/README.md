@@ -216,7 +216,8 @@ time when available.
 
 **Player stats pilot.** All-time stats has a Players section for available state
 finals data, with grade and tournament-class filters, including historical A
-and AA classes. Matching names from the
+and AA classes. Expand a player to see indented totals by year and tournament
+grade beneath their career row. Matching names from the
 same school are combined only within a four-year window. Same-year 7th and 8th
 tournament entries also combine when the school, class, name and nonblank jersey
 number match. Other ambiguous overlaps stay separate unless a player is confirmed
@@ -246,7 +247,11 @@ to the bracket's Lewistown JHS. Older side-by-side Scoring Leaders tables are
 also supported; earlier missing-table checkpoints are rechecked before a
 corrected season is published. An unnamed player with no recorded scoring is
 omitted and noted in the source data; an unnamed scoring row stops the import
-for review. The shared request guard still applies.
+for review. UTF-8 is used for checkpoints and for source pages that declare it
+in HTML when the HTTP response omits a charset. Non-scoring game comments are
+excluded before decoding because some contain legacy-encoded characters despite
+the UTF-8 declaration; invalid scoring data still stops the import. The shared
+request guard still applies.
 
 **Stale pages.** Each page carries `<meta name="iesa-site-version">` and loads
 its data scripts with `?v=<version>`. `my-team.js` compares the meta tag with

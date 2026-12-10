@@ -143,9 +143,9 @@
             group.setAttribute("aria-label", label);
             var control = { value: "all" };
             options.forEach(function (option) {
-                var button = element("button", option[0] === "all" ? "active" : "", option[1]);
+                var button = element("button", option[0] === control.value ? "active" : "", option[1]);
                 button.type = "button";
-                button.setAttribute("aria-pressed", option[0] === "all" ? "true" : "false");
+                button.setAttribute("aria-pressed", option[0] === control.value ? "true" : "false");
                 button.addEventListener("click", function () {
                     control.value = option[0];
                     Array.prototype.forEach.call(group.querySelectorAll("button"), function (item) {
@@ -172,7 +172,7 @@
         playerTable.id = "player-stats-table";
         playerTable.setAttribute("aria-label", "State finals player stats");
         var header = element("thead"), row = element("tr");
-        var sortKey = "points", ascending = false;
+        var sortKey = "points", ascending = false, expandedPlayers = new Set();
         var playerColumns = [
             { label: "#" }, { label: "Player", key: "name", text: true }, { label: "School", key: "school", text: true },
             { label: "Year", key: "year" }, { label: "Grade", key: "grade", text: true }, { label: "Class", key: "division", text: true },
@@ -255,6 +255,21 @@
                         (division.value === "all" || p.division === division.value);
                 });
                 if (!selected.length) { return; }
+                var result = addTotals(selected), breakdown = new Map();
+                selected.forEach(function (p) {
+                    var key = JSON.stringify([p.year, p.grade]);
+                    if (!breakdown.has(key)) { breakdown.set(key, []); }
+                    breakdown.get(key).push(p);
+                });
+                result.breakdown = breakdown.size > 1 ? Array.from(breakdown.values()).map(addTotals).sort(function (a, b) {
+                    return a.year - b.year || a.grade.localeCompare(b.grade);
+                }) : [];
+                result.careerKey = JSON.stringify([result.school, result.name, group.map(function (p) {
+                    return [p.year, p.grade, p.division, p.number];
+                })]);
+                careers.push(result);
+            }
+            function addTotals(selected) {
                 var result = Object.assign({}, selected[0]);
                 selected.slice(1).forEach(function (p) {
                     ["points", "two", "three", "fg", "ft"].forEach(function (key) { result[key] += p[key]; });
@@ -268,7 +283,7 @@
                 result.grade = Array.from(new Set(selected.map(function (p) { return p.grade; }))).sort().join(", ");
                 result.division = Array.from(new Set(selected.map(function (p) { return p.division; }))).sort().join(", ");
                 result.alias = selected.map(function (p) { return p.alias || ""; }).join(" ");
-                careers.push(result);
+                return result;
             }
             identities.forEach(function (items) {
                 items.sort(function (a, b) { return a.year - b.year; });
@@ -339,11 +354,31 @@
                 else { th.removeAttribute("aria-sort"); }
             });
             rows.replaceChildren();
-            list.forEach(function (p, index) {
-                if (query && (p.name + " " + p.school + " " + (p.alias || "")).toLowerCase().indexOf(query) < 0) { return; }
+            function appendPlayer(p, rank, isYear) {
                 var tr = element("tr");
-                [index + 1, p.name, p.school, p.yearLabel, p.grade, p.division, p.points].forEach(function (value) {
-                    tr.appendChild(element("td", "", String(value)));
+                if (isYear) { tr.className = "player-year-row"; }
+                [rank, p.name, p.school, p.yearLabel, p.grade, p.division, p.points].forEach(function (value, column) {
+                    var cell = element("td");
+                    if (column === 1 && p.breakdown && p.breakdown.length) {
+                        var expanded = expandedPlayers.has(p.careerKey);
+                        var toggle = element("button", "player-year-toggle", p.name);
+                        toggle.type = "button";
+                        toggle.setAttribute("aria-expanded", String(expanded));
+                        toggle.setAttribute("aria-label", (expanded ? "Hide" : "Show") + " stats by year and grade for " + p.name);
+                        toggle.dataset.careerKey = p.careerKey;
+                        toggle.addEventListener("click", function () {
+                            var top = playerScroll.scrollTop;
+                            if (expandedPlayers.has(p.careerKey)) { expandedPlayers.delete(p.careerKey); }
+                            else { expandedPlayers.add(p.careerKey); }
+                            renderPlayers();
+                            Array.prototype.forEach.call(rows.querySelectorAll(".player-year-toggle"), function (button) {
+                                if (button.dataset.careerKey === p.careerKey) { button.focus(); }
+                            });
+                            playerScroll.scrollTop = top;
+                        });
+                        cell.appendChild(toggle);
+                    } else { cell.textContent = String(value); }
+                    tr.appendChild(cell);
                 });
                 function gameCell(value, url, label) {
                     var cell = element("td"), link = element("a", "", String(value));
@@ -364,6 +399,13 @@
                 tr.appendChild(freeThrows);
                 gameCell(p.bestFt, p.ftUrl, "free throws");
                 rows.appendChild(tr);
+            }
+            list.forEach(function (p, index) {
+                if (query && (p.name + " " + p.school + " " + (p.alias || "")).toLowerCase().indexOf(query) < 0) { return; }
+                appendPlayer(p, index + 1, false);
+                if (p.breakdown && expandedPlayers.has(p.careerKey)) {
+                    p.breakdown.forEach(function (entry) { appendPlayer(entry, "", true); });
+                }
             });
             if (!rows.rows.length) { messagePlayer("No players match the selected filters."); }
             playerScroll.scrollTop = 0;
