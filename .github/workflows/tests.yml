@@ -25,3 +25,5 @@ jobs:
         run: node girls\tests\Test-ScoreUpdates.js
       - name: Test bracket navigation
         run: node girls\tests\Test-BracketNavigation.js
+      - name: Test player career totals
+        run: node girls\tests\Test-PlayerCareer.js

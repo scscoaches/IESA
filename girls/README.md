@@ -215,7 +215,8 @@ allows. State game cards show the tournament venue before the game date and
 time when available.
 
 **Player stats pilot.** All-time stats has a Players section for available state
-finals data, with grade and tournament-class filters. Matching names from the
+finals data, with grade and tournament-class filters, including historical A
+and AA classes. Matching names from the
 same school are combined only within a four-year window; ambiguous overlaps stay
 separate. Filters apply to each tournament before totals are combined. It totals contest
 figures rather than adding the cumulative tournament columns and links best-game
@@ -225,7 +226,17 @@ remain in the source data for review, but are not shown in the player table.
 Players without recorded scoring or free-throw attempts are hidden. Run
 `.\Build-IesaPlayerStats.ps1 -Year 2024` (or `-Year 2025`) to rebuild from
 that year's 64 published box-score links; the player's class is the class of
-that particular tournament.
+that particular tournament. In FT-FTA, `?` means at least one source game's
+attempts total is missing or inconsistent.
+`.\Build-IesaPlayerStatsBulk.ps1` resumes checkpointed games and publishes
+completed archived seasons, processing girls before boys. It verifies each
+contest's identity and stops on an unrecognized team mismatch. For 2017 girls
+8th grade Class 2A only, the linked contest pages' Lewistown Central is matched
+to the bracket's Lewistown JHS. Older side-by-side Scoring Leaders tables are
+also supported; earlier missing-table checkpoints are rechecked before a
+corrected season is published. An unnamed player with no recorded scoring is
+omitted and noted in the source data; an unnamed scoring row stops the import
+for review. The shared request guard still applies.
 
 **Stale pages.** Each page carries `<meta name="iesa-site-version">` and loads
 its data scripts with `?v=<version>`. `my-team.js` compares the meta tag with

@@ -161,7 +161,7 @@
             return control;
         }
         var grade = buttonGroup("Player grade", [["all", "All"], ["7th", "7th"], ["8th", "8th"]]);
-        var division = buttonGroup("Player class", [["all", "All"], ["1A", "1A"], ["2A", "2A"], ["3A", "3A"], ["4A", "4A"]]);
+        var division = buttonGroup("Player class", [["all", "All"], ["1A", "1A"], ["2A", "2A"], ["3A", "3A"], ["4A", "4A"], ["A", "A"], ["AA", "AA"]]);
         view.appendChild(controls);
         var playerScroll = element("div", "all-time-scroll player-stats-scroll");
         var playerTable = element("table");
@@ -230,7 +230,8 @@
                 if (!selected.length) { return; }
                 var result = Object.assign({}, selected[0]);
                 selected.slice(1).forEach(function (p) {
-                    ["points", "two", "three", "fg", "ft", "fta"].forEach(function (key) { result[key] += p[key]; });
+                    ["points", "two", "three", "fg", "ft"].forEach(function (key) { result[key] += p[key]; });
+                    result.fta = result.fta === null || p.fta === null ? null : result.fta + p.fta;
                     [["best", "url"], ["bestFg", "fgUrl"], ["bestThree", "threeUrl"], ["bestFt", "ftUrl"]].forEach(function (pair) {
                         if (p[pair[0]] > result[pair[0]]) { result[pair[0]] = p[pair[0]]; result[pair[1]] = p[pair[1]]; }
                     });
@@ -285,7 +286,7 @@
                         item.three += p.three;
                         item.fg += p.two + p.three;
                         item.ft += p.ft;
-                        item.fta += p.fta;
+                        item.fta = item.fta === null || p.fta === null ? null : item.fta + p.fta;
                         if (p.points > item.best) { item.best = p.points; item.url = game.url; }
                         if (p.two + p.three > item.bestFg) { item.bestFg = p.two + p.three; item.fgUrl = game.url; }
                         if (p.three > item.bestThree) { item.bestThree = p.three; item.threeUrl = game.url; }
@@ -325,7 +326,9 @@
                 gameCell(p.bestFg, p.fgUrl, "field goals");
                 tr.appendChild(element("td", "", String(p.three)));
                 gameCell(p.bestThree, p.threeUrl, "three-point field goals");
-                tr.appendChild(element("td", "", p.ft + "-" + p.fta));
+                var freeThrows = element("td", "", p.ft + "-" + (p.fta === null ? "?" : p.fta));
+                if (p.fta === null) { freeThrows.title = "Free throw attempts are unavailable for at least one game"; }
+                tr.appendChild(freeThrows);
                 gameCell(p.bestFt, p.ftUrl, "free throws");
                 rows.appendChild(tr);
             });
