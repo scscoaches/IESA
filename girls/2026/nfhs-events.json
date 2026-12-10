@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-09 07:32",
+  "updatedAt": "2026-12-10 01:18",
   "schools": {
     "abingdonavon-middle-school-avon-il": [
       {
@@ -1564,6 +1564,12 @@
         "url": "https://www.nfhsnetwork.com/events/morton-jr-high-school-morton-il/gam85fcff03b5",
         "label": "2026 Girls Basketball Championship — Kingsley Jr vs. Washington Cent",
         "start": "2026-12-04T22:15:00.000Z"
+      },
+      {
+        "key": "gam86018a1808",
+        "url": "https://www.nfhsnetwork.com/events/morton-jr-high-school-morton-il/gam86018a1808",
+        "label": "2026 Girls Basketball Playoffs — Kingsley Jr",
+        "start": "2026-12-09T23:45:00.000Z"
       }
     ],
     "knoxville-high-school-knoxville-il": [
@@ -1596,6 +1602,12 @@
         "url": "https://www.nfhsnetwork.com/events/knoxville-high-school-knoxville-il/gam338e33c3a8",
         "label": "2026 IHSA Girls Basketball Playoffs — Knoxville",
         "start": "2026-12-04T23:30:00.000Z"
+      },
+      {
+        "key": "gam708f0a0b2a",
+        "url": "https://www.nfhsnetwork.com/events/illini-bluffs-high-school-glasford-il/gam708f0a0b2a",
+        "label": "2026 IHSA Girls Basketball Final — Knoxville vs. Midwest Central",
+        "start": "2026-12-10T00:00:00.000Z"
       }
     ],
     "leroy-high-school-leroy-il": [
