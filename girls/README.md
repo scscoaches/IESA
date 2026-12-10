@@ -226,6 +226,8 @@ to have played in both grade tournaments in the same year, as with Kloe Froebe o
 2016-2019 and Mel Bremhorst and Kate Varner of Springfield Christian in
 2007-2009. Confirmed
 jersey-number changes such as Teutopolis player Katie Kremer are also combined.
+Confirmed same-tournament jersey variants for Cierra Gaines, Alexa Frank and
+Dennis Crisler are combined without changing the source box scores.
 Grade filters refer to the tournament, not the player's school grade.
 Ottawa Wallace's Kayjah Frolich and Kayjah Frohlich are the same player; either
 spelling can be searched.
@@ -247,7 +249,16 @@ contest's identity and stops on an unrecognized team mismatch. For 2017 girls
 8th grade Class 2A only, the linked contest pages' Lewistown Central is matched
 to the bracket's Lewistown JHS. Older side-by-side Scoring Leaders tables are
 also supported; earlier missing-table checkpoints are rechecked before a
-corrected season is published. An unnamed player with no recorded scoring is
+corrected season is published, including when scoring headings wrap across
+lines. For boys 2006 8A game 6, the source's Royal Prairieview is matched to
+the bracket's Royal Prairieview Ogden; the 2015 boys 8-3A source's Calumet Park
+is matched to Calumet Park Calumet, and boys 2007 8-2A game 1's Ford Heights
+Beck to Ford Heights Cottage Grove UGC. The `boys\player-stats-extra-<year>.json`
+files retain official scoreboard games for classes missing from the bracket
+archives; `.\Build-IesaPlayerStatsExtraSources.ps1` creates those files without
+overwriting existing ones. Girls' seasons before 2005 and boys' seasons before
+2006 are not in the player-stat index; the older scoreboards checked had no
+direct player-stat links. An unnamed player with no recorded scoring is
 omitted and noted in the source data; an unnamed scoring row stops the import
 for review. UTF-8 is used for checkpoints and for source pages that declare it
 in HTML when the HTTP response omits a charset. Non-scoring game comments are

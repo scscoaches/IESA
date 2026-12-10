@@ -44,8 +44,16 @@ function Same-Team($job, [string]$actual, [string]$expected) {
     $actualKey = TeamKey $actual
     $expectedKey = TeamKey $expected
     if ($actualKey -eq $expectedKey) { return $true }
-    return ($job.sport -eq 'girls' -and $job.year -eq 2017 -and $job.grade -eq '8th' -and
-        $job.className -eq '2A' -and $actualKey -eq 'lewistowncentral' -and $expectedKey -eq 'lewistownjhs')
+    return (($job.sport -eq 'girls' -and $job.year -eq 2017 -and $job.grade -eq '8th' -and
+        $job.className -eq '2A' -and $actualKey -eq 'lewistowncentral' -and $expectedKey -eq 'lewistownjhs') -or
+        ($job.sport -eq 'boys' -and $job.year -eq 2006 -and $job.grade -eq '8th' -and
+        $job.className -eq 'A' -and $job.url -match '[?&]StateContestID=16957(&|$)' -and
+        $actualKey -eq 'royalprairieview' -and $expectedKey -eq 'royalprairieviewogden') -or
+        ($job.sport -eq 'boys' -and $job.year -eq 2015 -and $job.grade -eq '8th' -and
+        $job.className -eq '3A' -and $actualKey -eq 'calumetpark' -and $expectedKey -eq 'calumetparkcalumet') -or
+        ($job.sport -eq 'boys' -and $job.year -eq 2007 -and $job.grade -eq '8th' -and
+        $job.className -eq '2A' -and $job.url -match '[?&]StateContestID=17244(&|$)' -and
+        $actualKey -eq 'fordheightsbeck' -and $expectedKey -eq 'fordheightscottagegroveugc'))
 }
 function Number([string]$value) {
     if (!$value) { return 0 }
@@ -53,11 +61,11 @@ function Number([string]$value) {
     return [int]$value
 }
 function Read-ScoringLeaders($job, [string]$html) {
-    $tables = @([regex]::Matches($html, "(?is)<table\s+class=['""]Data['""][^>]*>\s*<tr>\s*<td\s+class=['""]TableSubtitle2['""][^>]*>[^<]*Scoring Leaders</td>.*?</table>"))
+    $tables = @([regex]::Matches($html, "(?is)<table\s+class=['""]Data['""][^>]*>\s*<tr>\s*<td\s+class=['""]TableSubtitle2['""][^>]*>[^<]*Scoring\s+Leaders</td>.*?</table>"))
     if (!$tables.Count) { return $null }
     if ($tables.Count -ne 1) { throw "Unexpected scoring tables for $($job.url)" }
     $table = $tables[0].Value
-    $names = @([regex]::Matches($table, "(?is)<td\s+class=['""]TableSubtitle2['""][^>]*>(.*?)\s+Scoring Leaders</td>") | ForEach-Object { Text $_.Groups[1].Value })
+    $names = @([regex]::Matches($table, "(?is)<td\s+class=['""]TableSubtitle2['""][^>]*>(.*?)\s+Scoring\s+Leaders</td>") | ForEach-Object { Text $_.Groups[1].Value })
     if ($names.Count -ne 2) { throw "Expected two scoring teams for $($job.url)" }
     foreach ($i in 0,1) {
         if (!(Same-Team $job $names[$i] $job.expectedTeams[$i])) { throw "Scoring table team mismatch for $($job.url)" }
@@ -216,6 +224,26 @@ function Get-Jobs([string]$sport, $season) {
             }
         }
     }
+    $extraPath = Join-Path $repo "$sport\player-stats-extra-$year.json"
+    if (Test-Path -LiteralPath $extraPath) {
+        $extra = Read-Json $extraPath
+        if ($extra.sport -ne $sport -or $extra.year -ne $year -or !@($extra.games).Count) { throw "Invalid supplemental sources $extraPath" }
+        foreach ($entry in $extra.games) {
+            if ($entry.grade -notin '7th','8th' -or $entry.className -notin '1A','2A','3A','4A' -or
+                $entry.className -in $season.classes -or $entry.game -lt 1 -or $entry.game -gt 8 -or
+                @($entry.expectedTeams).Count -ne 2 -or @($entry.expectedScores).Count -ne 2) {
+                throw "Invalid supplemental game in $extraPath"
+            }
+            $code = $entry.grade.Substring(0,1) + '-' + $entry.className
+            $jobs.Add([pscustomobject]@{ sport=$sport; year=$year; grade=$entry.grade; className=$entry.className; code=$code; game=[int]$entry.game; url=[string]$entry.url; expectedTeams=@($entry.expectedTeams); expectedScores=@($entry.expectedScores) })
+        }
+    }
+    $keys = @{}
+    foreach ($job in $jobs) {
+        $key = "$($job.grade)|$($job.className)|$($job.game)"
+        if ($keys.ContainsKey($key)) { throw "Duplicate source game $sport $year $key" }
+        $keys[$key] = $true
+    }
     return $jobs.ToArray()
 }
 function Fingerprint($job) {
@@ -289,6 +317,9 @@ if ($SelfTest) {
     $legacy = "<table class='Data'><tr><td class='TableSubtitle2' colspan=6>Alpha Scoring Leaders</td><td class='Fill'></td><td class='TableSubtitle2' colspan=6>Beta Scoring Leaders</td></tr><tr><th>No</th><th>Player</th><th>2FG</th><th>3FG</th><th>FT-FTA</th><th>Total</th><td></td><th>No</th><th>Player</th><th>2FG</th><th>3FG</th><th>FT-FTA</th><th>Total</th></tr><tr><td>1</td><td>First</td><td>1</td><td>0</td><td>1-2</td><td>3</td><td></td><td>2</td><td>Second</td><td>0</td><td>1</td><td>0-0</td><td>3</td></tr><tr><td></td><td></td><td></td><td></td><td></td><td>0</td><td></td><td>3</td><td>Third</td><td>0</td><td>0</td><td></td><td>0</td></tr><tr><td colspan=2>Team Totals</td><td>1</td><td>0</td><td>1-2</td><td>3</td><td></td><td colspan=2>Team Totals</td><td>0</td><td>1</td><td>0-0</td><td>3</td></tr></table>"
     $legacyResult = Read-Contest $job ($heading + $legacy)
     if ($legacyResult.status -ne 'available' -or $legacyResult.teams[0].players.Count -ne 1 -or $legacyResult.teams[1].players.Count -ne 2 -or $legacyResult.teams[1].players[0].three -ne 1 -or $legacyResult.teams[0].players[0].fta -ne 2) { throw 'Side-by-side scoring table test failed' }
+    $wrappedLeaders = $legacy.Replace('Alpha Scoring Leaders', "Alpha Scoring `n Leaders").Replace('Beta Scoring Leaders', "Beta `n Scoring `n Leaders")
+    $wrappedResult = Read-Contest $job ($heading + $wrappedLeaders)
+    if ($wrappedResult.status -ne 'available' -or $wrappedResult.teams[0].players[0].points -ne 3 -or $wrappedResult.teams[1].players[0].three -ne 1) { throw 'Wrapped scoring heading test failed' }
     $emptyLegacy = $legacy -replace '(?s)(</th></tr>).*?(<tr><td colspan=2>Team Totals)', '$1$2'
     if ((Read-Contest $job ($heading + $emptyLegacy)).status -ne 'missing-players') { throw 'Empty scoring table test failed' }
     if ((Read-Contest $job ($heading + $legacy.Replace('1-2', '1/2'))).teams[0].players[0].fta -ne 2) { throw 'Slash free-throw notation test failed' }
@@ -345,6 +376,24 @@ if ($SelfTest) {
     if ((Read-Contest $aliasJob ($aliasHeading + $aliasTables)).teams[0].name -ne 'Lewistown Central') { throw 'Lewistown player table alias test failed' }
     $aliasJob.year = 2018
     if (Same-Team $aliasJob 'Lewistown Central' 'Lewistown JHS') { throw 'Lewistown alias was applied outside its verified tournament' }
+    $royalJob = [pscustomobject]@{ sport='boys'; year=2006; grade='8th'; className='A'; code='8A'; game=6; url='https://www.iesa.org/activities/bbk/scoreboards/contestDetails.asp?StateContestID=16957'; expectedTeams=@('Effingham St. Anthony','Royal Prairieview Ogden'); expectedScores=@(3,3) }
+    $royalHeading = "<td class='TableTitle'>2006 Class 8A Boys Basketball - Game 6</td><td class='TableSubtitle'>Effingham St. Anthony vs. Royal Prairieview</td>"
+    $royalTables = $legacy.Replace('Alpha','Effingham St. Anthony').Replace('Beta','Royal Prairieview')
+    if ((Read-Contest $royalJob ($royalHeading + $royalTables)).status -ne 'available') { throw 'Royal Prairieview game alias test failed' }
+    $royalJob.url = 'https://www.iesa.org/activities/bbk/scoreboards/contestDetails.asp?StateContestID=16958'
+    if (Same-Team $royalJob 'Royal Prairieview' 'Royal Prairieview Ogden') { throw 'Royal Prairieview alias was applied outside its verified contest' }
+    $calumetJob = [pscustomobject]@{ sport='boys'; year=2015; grade='8th'; className='3A'; code='8-3A'; game=1; url='fixture'; expectedTeams=@('Farmington Central','Calumet Park Calumet'); expectedScores=@(3,3) }
+    $calumetHeading = "<td class='TableTitle'>2015 Class 8-3A Boys Basketball - Game 1</td><td class='TableSubtitle'>Farmington Central vs. Calumet Park</td>"
+    $calumetTables = $legacy.Replace('Alpha','Farmington Central').Replace('Beta','Calumet Park')
+    if ((Read-Contest $calumetJob ($calumetHeading + $calumetTables)).status -ne 'available') { throw 'Calumet Park game alias test failed' }
+    $calumetJob.year = 2016
+    if (Same-Team $calumetJob 'Calumet Park' 'Calumet Park Calumet') { throw 'Calumet Park alias was applied outside its verified tournament' }
+    $fordJob = [pscustomobject]@{ sport='boys'; year=2007; grade='8th'; className='2A'; code='8-2A'; game=1; url='https://www.iesa.org/activities/bbk/scoreboards/contestDetails.asp?StateContestID=17244'; expectedTeams=@('Ford Heights Cottage Grove UGC','Springfield Christ the King'); expectedScores=@(3,3) }
+    $fordHeading = "<td class='TableTitle'>2007 Class 8-2A Boys Basketball - Game 1</td><td class='TableSubtitle'>Ford Heights Beck vs. Springfield Christ the King</td>"
+    $fordTables = $legacy.Replace('Alpha','Ford Heights Beck').Replace('Beta','Springfield Christ the King')
+    if ((Read-Contest $fordJob ($fordHeading + $fordTables)).status -ne 'available') { throw 'Ford Heights game alias test failed' }
+    $fordJob.url = 'https://www.iesa.org/activities/bbk/scoreboards/contestDetails.asp?StateContestID=17245'
+    if (Same-Team $fordJob 'Ford Heights Beck' 'Ford Heights Cottage Grove UGC') { throw 'Ford Heights alias was applied outside its verified contest' }
     foreach ($year in 2023,2024) {
         $catalog = Read-Json (Join-Path $repo 'girls\seasons.json')
         $season = @($catalog | Where-Object { $_.year -eq $year })[0]
@@ -402,19 +451,33 @@ try {
                 if (!$partialOutput -and !($sport -eq 'girls' -and $year -in 2024,2025)) {
                     if (!(Test-Path $progressPath)) { throw "Existing season has no completion checkpoint: $outputPath" }
                     $checkpoint = Read-Json $progressPath
-                    if ($saved.year -ne $year -or $saved.sport -ne $sport -or @($saved.games).Count -ne $jobs.Count -or @($checkpoint.records).Count -ne $jobs.Count) { throw "Existing season does not match checkpoint: $outputPath" }
+                    if ($saved.year -ne $year -or $saved.sport -ne $sport -or @($saved.games).Count -gt $jobs.Count -or @($checkpoint.records).Count -gt $jobs.Count) { throw "Existing season does not match checkpoint: $outputPath" }
+                    $jobKeys = @{}
+                    foreach ($job in $jobs) { $jobKeys["$($job.grade)|$($job.className)|$($job.game)"] = $true }
                     $savedByKey = @{}
-                    foreach ($game in $saved.games) { $savedByKey["$($game.grade)|$($game.className)|$($game.game)"] = $game }
-                    $needsRepair = $false
+                    foreach ($game in $saved.games) {
+                        $key = "$($game.grade)|$($game.className)|$($game.game)"
+                        if (!$jobKeys.ContainsKey($key) -or $savedByKey.ContainsKey($key)) { throw "Invalid game in $outputPath`: $key" }
+                        $savedByKey[$key] = $game
+                    }
+                    foreach ($job in $jobs) {
+                        $key = "$($job.grade)|$($job.className)|$($job.game)"
+                        if ($job.className -in $season.classes -and !$savedByKey.ContainsKey($key)) { throw "Missing archived game in $outputPath`: $key" }
+                    }
+                    $needsRepair = @($saved.games).Count -ne $jobs.Count
+                    $checkpointKeys = @{}
                     foreach ($record in $checkpoint.records) {
+                        if (!$jobKeys.ContainsKey($record.key) -or $checkpointKeys.ContainsKey($record.key)) { throw "Invalid checkpoint game in $progressPath`: $($record.key)" }
+                        $checkpointKeys[$record.key] = $true
+                        if (!$savedByKey.ContainsKey($record.key)) { $needsRepair = $true; continue }
                         $old = $savedByKey[$record.key]
-                        if (!$old) { throw "Missing game in $outputPath`: $($record.key)" }
-                        if ($old.status -eq 'missing-table' -and $record.parserVersion -ne 3) { $needsRepair = $true }
+                        if ($old.status -eq 'missing-table' -and $record.parserVersion -ne 4) { $needsRepair = $true }
                         if ((ConvertTo-Json -InputObject $old -Depth 20 -Compress) -ne (ConvertTo-Json -InputObject $record.game -Depth 20 -Compress)) {
-                            if ($old.status -ne 'missing-table' -or $record.parserVersion -ne 3) { throw "Existing season does not match checkpoint: $outputPath" }
+                            if ($old.status -ne 'missing-table' -or $record.parserVersion -ne 4) { throw "Existing season does not match checkpoint: $outputPath" }
                             $needsRepair = $true
                         }
                     }
+                    foreach ($key in $savedByKey.Keys) { if (!$checkpointKeys.ContainsKey($key)) { throw "Missing checkpoint in $progressPath`: $key" } }
                     if ($needsRepair) { $repairing = $true } else { $repairing = $false }
                 } else {
                     $repairing = $false
@@ -436,7 +499,7 @@ try {
                 $hash = Fingerprint $job
                 if ($done.ContainsKey($key)) {
                     if ($done[$key].fingerprint -eq $hash) {
-                        if ($done[$key].game.status -ne 'missing-table' -or $done[$key].parserVersion -eq 3) {
+                        if ($done[$key].game.status -ne 'missing-table' -or $done[$key].parserVersion -eq 4) {
                             $records.Add($done[$key]); continue
                         }
                     } elseif ($done[$key].game.status -ne 'missing-link' -or ($season.archived -and !$partialOutput)) { throw "Source changed for $sport $year $key; review $progressPath" }
@@ -473,7 +536,7 @@ try {
                     default { throw "Unexpected result status $($result.status)" }
                 }
                 $game = [pscustomobject]@{ grade=$job.grade; className=$job.className; game=$job.game; url=$job.url; status=$result.status; expectedTeams=$job.expectedTeams; expectedScores=$job.expectedScores; teams=$result.teams }
-                $records.Add([pscustomobject]@{ key=$key; fingerprint=$hash; parserVersion=3; game=$game })
+                $records.Add([pscustomobject]@{ key=$key; fingerprint=$hash; parserVersion=4; game=$game })
                 $processed = @{}
                 foreach ($record in $records) { $processed[$record.key] = $true }
                 $remaining = @($done.Values | Where-Object { !$processed.ContainsKey($_.key) })

@@ -124,6 +124,57 @@ assert.equal(combine(katie).length, 1, "confirmed Katie Kremer jersey variants c
 assert.equal(combine(katie)[0].points, 23);
 assert.equal(combine(katie.map(p => Object.assign({}, p, { school: "Another school" }))).length, 3,
     "confirmation does not apply to another school");
+const confirmedJerseys = [
+    { sport: "girls", name: "Cierra Gaines", school: "Edwardsville Liberty", year: 2005, grade: "7th",
+        records: [["24", 21, 8, 0, 5, null], ["10", 11, 4, 0, 3, 6]], points: 32, fg: 12, three: 0, ft: 8, fta: null },
+    { sport: "girls", name: "Alexa Frank", school: "Chatham Glenwood", year: 2005, grade: "8th",
+        records: [["44", 17, 5, 0, 7, 14], ["40", 13, 5, 0, 3, 3]], points: 30, fg: 10, three: 0, ft: 10, fta: 17 },
+    { sport: "boys", name: "Dennis Crisler", school: "Harvey Brooks", year: 2006, grade: "8th",
+        records: [["15", 11, 3, 0, 5, 10], ["1", 60, 11, 9, 11, 13]], points: 71, fg: 23, three: 9, ft: 16, fta: 23 }
+];
+for (const fixture of confirmedJerseys) {
+    team.sport.sport = fixture.sport;
+    const entries = fixture.records.map(([number, points, two, three, ft, fta]) => Object.assign(
+        player(fixture.year, fixture.grade, "AA", points, fixture.school),
+        { name: fixture.name, number, two, three, fg: two + three, ft, fta }));
+    const career = combine(entries);
+    assert.equal(career.length, 1, `${fixture.name} jersey variants combine`);
+    for (const key of ["points", "fg", "three", "ft", "fta"]) {
+        assert.equal(career[0][key], fixture[key], `${fixture.name} ${key} total`);
+    }
+    assert.equal(combine(entries.map(p => Object.assign({}, p, { school: "Another school" }))).length, 2,
+        `${fixture.name} confirmation is school-specific`);
+    assert.equal(combine(entries.map(p => Object.assign({}, p, { year: fixture.year + 1 }))).length, 2,
+        `${fixture.name} confirmation is year-specific`);
+    const data = JSON.parse(fs.readFileSync(path.join(__dirname, "..", "..", fixture.sport, `player-stats-${fixture.year}.json`), "utf8"));
+    const actual = new Map();
+    for (const game of data.games) {
+        if (game.grade !== fixture.grade || game.className !== "AA") { continue; }
+        for (const school of game.teams) {
+            if (school.name !== fixture.school) { continue; }
+            for (const p of school.players) {
+                if (p.name !== fixture.name) { continue; }
+                if (!actual.has(p.number)) {
+                    actual.set(p.number, Object.assign(player(fixture.year, fixture.grade, "AA", 0, fixture.school),
+                        { name: fixture.name, number: p.number }));
+                }
+                const total = actual.get(p.number);
+                for (const key of ["points", "two", "three", "ft"]) { total[key] += p[key]; }
+                total.fg += p.two + p.three;
+                total.fta = total.fta === null || p.fta === null ? null : total.fta + p.fta;
+            }
+        }
+    }
+    assert.equal(actual.size, 2, `${fixture.name} source jersey variants`);
+    const sourceCareer = combine(Array.from(actual.values()));
+    assert.equal(sourceCareer.length, 1, `${fixture.name} source records combine`);
+    for (const key of ["points", "fg", "three", "ft", "fta"]) {
+        assert.equal(sourceCareer[0][key], fixture[key], `${fixture.name} source ${key} total`);
+    }
+    team.sport.sport = fixture.sport === "girls" ? "boys" : "girls";
+    assert.equal(combine(entries).length, 2, `${fixture.name} confirmation is sport-specific`);
+}
+team.sport.sport = "girls";
 const aliasStart = source.indexOf('                            if (team.sport.sport === "girls" && school.name === "Ottawa Wallace"');
 const aliasEnd = source.indexOf("\n                            players.set(key, item);", aliasStart);
 assert.ok(aliasStart >= 0 && aliasEnd > aliasStart, "confirmed source-name alias exists");

@@ -217,7 +217,20 @@
         function combinePlayers(entries) {
             var identities = new Map(), careers = [];
             function confirmedCareer(p) {
+                if (team.sport.sport === "boys") {
+                    return p.school === "Harvey Brooks" && p.name === "Dennis Crisler" &&
+                        p.year === 2006 && p.grade === "8th" && p.division === "AA" &&
+                        ["1", "15"].indexOf(p.number) >= 0;
+                }
                 if (team.sport.sport !== "girls") { return false; }
+                if (p.school === "Edwardsville Liberty" && p.name === "Cierra Gaines" &&
+                    p.year === 2005 && p.grade === "7th" && p.division === "AA") {
+                    return ["10", "24"].indexOf(p.number) >= 0;
+                }
+                if (p.school === "Chatham Glenwood" && p.name === "Alexa Frank" &&
+                    p.year === 2005 && p.grade === "8th" && p.division === "AA") {
+                    return ["40", "44"].indexOf(p.number) >= 0;
+                }
                 if (p.school === "Lincoln West Lincoln-Broadwell" &&
                     p.name === "Kloe Froebe" && p.number === "5" && p.division === "1A" &&
                     p.year >= 2016 && p.year <= 2019) { return true; }
