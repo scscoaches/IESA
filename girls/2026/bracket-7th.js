@@ -1,12 +1,18 @@
 window.iesaBracketCache = {
-  "updatedAt": "2026-12-10 04:35",
+  "updatedAt": "2026-12-10 17:29",
   "year": 2026,
   "grade": "7th",
   "regionals": {
-    "7": {
-      "winner": "Peoria St. Philomena",
-      "loser": "Marquette Heights Georgetowne",
-      "score": "36-10",
+    "13": {
+      "winner": "Paris Crestwood",
+      "loser": "Albion (Co-op)",
+      "score": "27-25",
+      "sourceUrl": "https://www.iesa.org/activities/gbk/qualifiers_Sectional.asp?Year=2026&Class=7-2A"
+    },
+    "1": {
+      "winner": "Lockport Kelvin Grove",
+      "loser": "Riverdale Washington",
+      "score": "34-24",
       "sourceUrl": "https://www.iesa.org/activities/gbk/qualifiers_Sectional.asp?Year=2026&Class=7-2A"
     },
     "4": {
@@ -15,10 +21,16 @@ window.iesaBracketCache = {
       "score": "16-12",
       "sourceUrl": "https://www.iesa.org/activities/gbk/qualifiers_Sectional.asp?Year=2026&Class=7-2A"
     },
-    "6": {
-      "winner": "Bloomington Corpus Christi",
-      "loser": "Normal Epiphany",
-      "score": "36-24",
+    "7": {
+      "winner": "Peoria St. Philomena",
+      "loser": "Marquette Heights Georgetowne",
+      "score": "36-10",
+      "sourceUrl": "https://www.iesa.org/activities/gbk/qualifiers_Sectional.asp?Year=2026&Class=7-2A"
+    },
+    "5": {
+      "winner": "Champaign St. Matthew",
+      "loser": "Oakwood GS",
+      "score": "29-15",
       "sourceUrl": "https://www.iesa.org/activities/gbk/qualifiers_Sectional.asp?Year=2026&Class=7-2A"
     },
     "14": {
@@ -27,40 +39,10 @@ window.iesaBracketCache = {
       "score": "32-22",
       "sourceUrl": "https://www.iesa.org/activities/gbk/qualifiers_Sectional.asp?Year=2026&Class=7-2A"
     },
-    "16": {
-      "winner": "Hardin Calhoun (Co-op)",
-      "loser": "Greenfield (Co-op)",
-      "score": "39-38",
-      "sourceUrl": "https://www.iesa.org/activities/gbk/qualifiers_Sectional.asp?Year=2026&Class=7-2A"
-    },
-    "10": {
-      "winner": "Mt. Sterling Brown County (Co-op)",
-      "loser": "Carthage",
-      "score": "34-21",
-      "sourceUrl": "https://www.iesa.org/activities/gbk/qualifiers_Sectional.asp?Year=2026&Class=7-2A"
-    },
-    "2": {
-      "winner": "Joliet Laraway",
-      "loser": "Seneca",
-      "score": "40-12",
-      "sourceUrl": "https://www.iesa.org/activities/gbk/qualifiers_Sectional.asp?Year=2026&Class=7-2A"
-    },
     "15": {
       "winner": "Springfield Christ the King",
       "loser": "Springfield Blessed Sacrament",
       "score": "24-19",
-      "sourceUrl": "https://www.iesa.org/activities/gbk/qualifiers_Sectional.asp?Year=2026&Class=7-2A"
-    },
-    "11": {
-      "winner": "Lincoln Chester-East Lincoln (Co-op)",
-      "loser": "Cerro Gordo (Co-op)",
-      "score": "21-14",
-      "sourceUrl": "https://www.iesa.org/activities/gbk/qualifiers_Sectional.asp?Year=2026&Class=7-2A"
-    },
-    "1": {
-      "winner": "Lockport Kelvin Grove",
-      "loser": "Riverdale Washington",
-      "score": "34-24",
       "sourceUrl": "https://www.iesa.org/activities/gbk/qualifiers_Sectional.asp?Year=2026&Class=7-2A"
     },
     "12": {
@@ -75,18 +57,6 @@ window.iesaBracketCache = {
       "score": "24-12",
       "sourceUrl": "https://www.iesa.org/activities/gbk/qualifiers_Sectional.asp?Year=2026&Class=7-2A"
     },
-    "5": {
-      "winner": "Champaign St. Matthew",
-      "loser": "Oakwood GS",
-      "score": "29-15",
-      "sourceUrl": "https://www.iesa.org/activities/gbk/qualifiers_Sectional.asp?Year=2026&Class=7-2A"
-    },
-    "13": {
-      "winner": "Paris Crestwood",
-      "loser": "Albion (Co-op)",
-      "score": "27-25",
-      "sourceUrl": "https://www.iesa.org/activities/gbk/qualifiers_Sectional.asp?Year=2026&Class=7-2A"
-    },
     "8": {
       "winner": "Glasford Illini Bluffs",
       "loser": "London Mills Valley (Co-op)",
@@ -98,12 +68,47 @@ window.iesaBracketCache = {
       "loser": "Stronghurst West Central",
       "score": "33-18",
       "sourceUrl": "https://www.iesa.org/activities/gbk/qualifiers_Sectional.asp?Year=2026&Class=7-2A"
+    },
+    "16": {
+      "winner": "Hardin Calhoun (Co-op)",
+      "loser": "Greenfield (Co-op)",
+      "score": "39-38",
+      "sourceUrl": "https://www.iesa.org/activities/gbk/qualifiers_Sectional.asp?Year=2026&Class=7-2A"
+    },
+    "11": {
+      "winner": "Lincoln Chester-East Lincoln (Co-op)",
+      "loser": "Cerro Gordo (Co-op)",
+      "score": "21-14",
+      "sourceUrl": "https://www.iesa.org/activities/gbk/qualifiers_Sectional.asp?Year=2026&Class=7-2A"
+    },
+    "2": {
+      "winner": "Joliet Laraway",
+      "loser": "Seneca",
+      "score": "40-12",
+      "sourceUrl": "https://www.iesa.org/activities/gbk/qualifiers_Sectional.asp?Year=2026&Class=7-2A"
+    },
+    "6": {
+      "winner": "Bloomington Corpus Christi",
+      "loser": "Normal Epiphany",
+      "score": "36-24",
+      "sourceUrl": "https://www.iesa.org/activities/gbk/qualifiers_Sectional.asp?Year=2026&Class=7-2A"
+    },
+    "10": {
+      "winner": "Mt. Sterling Brown County (Co-op)",
+      "loser": "Carthage",
+      "score": "34-21",
+      "sourceUrl": "https://www.iesa.org/activities/gbk/qualifiers_Sectional.asp?Year=2026&Class=7-2A"
     }
   },
   "sectionalPairingRecords": {
-    "7": {
-      "team": "Peoria St. Philomena",
-      "record": "17-2",
+    "13": {
+      "team": "Paris Crestwood",
+      "record": "20-2",
+      "sourceUrl": "https://www.iesa.org/activities/gbk/qualifiers_Sectional.asp?Year=2026&Class=7-2A"
+    },
+    "1": {
+      "team": "Lockport Kelvin Grove",
+      "record": "23-1",
       "sourceUrl": "https://www.iesa.org/activities/gbk/qualifiers_Sectional.asp?Year=2026&Class=7-2A"
     },
     "4": {
@@ -111,9 +116,14 @@ window.iesaBracketCache = {
       "record": "19-2",
       "sourceUrl": "https://www.iesa.org/activities/gbk/qualifiers_Sectional.asp?Year=2026&Class=7-2A"
     },
-    "6": {
-      "team": "Bloomington Corpus Christi",
-      "record": "23-0",
+    "7": {
+      "team": "Peoria St. Philomena",
+      "record": "17-2",
+      "sourceUrl": "https://www.iesa.org/activities/gbk/qualifiers_Sectional.asp?Year=2026&Class=7-2A"
+    },
+    "5": {
+      "team": "Champaign St. Matthew",
+      "record": "17-6",
       "sourceUrl": "https://www.iesa.org/activities/gbk/qualifiers_Sectional.asp?Year=2026&Class=7-2A"
     },
     "14": {
@@ -121,34 +131,9 @@ window.iesaBracketCache = {
       "record": "16-4",
       "sourceUrl": "https://www.iesa.org/activities/gbk/qualifiers_Sectional.asp?Year=2026&Class=7-2A"
     },
-    "16": {
-      "team": "Hardin Calhoun (Co-op)",
-      "record": "17-1",
-      "sourceUrl": "https://www.iesa.org/activities/gbk/qualifiers_Sectional.asp?Year=2026&Class=7-2A"
-    },
-    "10": {
-      "team": "Mt. Sterling Brown County (Co-op)",
-      "record": "23-0",
-      "sourceUrl": "https://www.iesa.org/activities/gbk/qualifiers_Sectional.asp?Year=2026&Class=7-2A"
-    },
-    "2": {
-      "team": "Joliet Laraway",
-      "record": "15-0",
-      "sourceUrl": "https://www.iesa.org/activities/gbk/qualifiers_Sectional.asp?Year=2026&Class=7-2A"
-    },
     "15": {
       "team": "Springfield Christ the King",
       "record": "10-8",
-      "sourceUrl": "https://www.iesa.org/activities/gbk/qualifiers_Sectional.asp?Year=2026&Class=7-2A"
-    },
-    "11": {
-      "team": "Lincoln Chester-East Lincoln (Co-op)",
-      "record": "17-3",
-      "sourceUrl": "https://www.iesa.org/activities/gbk/qualifiers_Sectional.asp?Year=2026&Class=7-2A"
-    },
-    "1": {
-      "team": "Lockport Kelvin Grove",
-      "record": "23-1",
       "sourceUrl": "https://www.iesa.org/activities/gbk/qualifiers_Sectional.asp?Year=2026&Class=7-2A"
     },
     "12": {
@@ -161,16 +146,6 @@ window.iesaBracketCache = {
       "record": "19-4",
       "sourceUrl": "https://www.iesa.org/activities/gbk/qualifiers_Sectional.asp?Year=2026&Class=7-2A"
     },
-    "5": {
-      "team": "Champaign St. Matthew",
-      "record": "17-6",
-      "sourceUrl": "https://www.iesa.org/activities/gbk/qualifiers_Sectional.asp?Year=2026&Class=7-2A"
-    },
-    "13": {
-      "team": "Paris Crestwood",
-      "record": "20-2",
-      "sourceUrl": "https://www.iesa.org/activities/gbk/qualifiers_Sectional.asp?Year=2026&Class=7-2A"
-    },
     "8": {
       "team": "Glasford Illini Bluffs",
       "record": "16-4",
@@ -180,6 +155,31 @@ window.iesaBracketCache = {
       "team": "Lewistown JHS",
       "record": "19-3",
       "sourceUrl": "https://www.iesa.org/activities/gbk/qualifiers_Sectional.asp?Year=2026&Class=7-2A"
+    },
+    "16": {
+      "team": "Hardin Calhoun (Co-op)",
+      "record": "17-1",
+      "sourceUrl": "https://www.iesa.org/activities/gbk/qualifiers_Sectional.asp?Year=2026&Class=7-2A"
+    },
+    "11": {
+      "team": "Lincoln Chester-East Lincoln (Co-op)",
+      "record": "17-3",
+      "sourceUrl": "https://www.iesa.org/activities/gbk/qualifiers_Sectional.asp?Year=2026&Class=7-2A"
+    },
+    "2": {
+      "team": "Joliet Laraway",
+      "record": "15-0",
+      "sourceUrl": "https://www.iesa.org/activities/gbk/qualifiers_Sectional.asp?Year=2026&Class=7-2A"
+    },
+    "6": {
+      "team": "Bloomington Corpus Christi",
+      "record": "23-0",
+      "sourceUrl": "https://www.iesa.org/activities/gbk/qualifiers_Sectional.asp?Year=2026&Class=7-2A"
+    },
+    "10": {
+      "team": "Mt. Sterling Brown County (Co-op)",
+      "record": "23-0",
+      "sourceUrl": "https://www.iesa.org/activities/gbk/qualifiers_Sectional.asp?Year=2026&Class=7-2A"
     }
   },
   "sectionals": {
@@ -187,24 +187,6 @@ window.iesaBracketCache = {
       "winner": "Hardin Calhoun (Co-op)",
       "loser": "Springfield Christ the King",
       "score": "38-17",
-      "sourceUrl": "https://www.iesa.org/activities/gbk/qualifiers_State.asp?Year=2026&Class=7-2A"
-    },
-    "6": {
-      "winner": "Macon Meridian",
-      "loser": "Lincoln Chester-East Lincoln (Co-op)",
-      "score": "43-5",
-      "sourceUrl": "https://www.iesa.org/activities/gbk/qualifiers_State.asp?Year=2026&Class=7-2A"
-    },
-    "7": {
-      "winner": "Paris Crestwood",
-      "loser": "Brownstown (Co-op)",
-      "score": "44-14",
-      "sourceUrl": "https://www.iesa.org/activities/gbk/qualifiers_State.asp?Year=2026&Class=7-2A"
-    },
-    "2": {
-      "winner": "Ottawa Wallace",
-      "loser": "Manlius Bureau Valley JHS",
-      "score": "35-28",
       "sourceUrl": "https://www.iesa.org/activities/gbk/qualifiers_State.asp?Year=2026&Class=7-2A"
     },
     "4": {
@@ -217,6 +199,24 @@ window.iesaBracketCache = {
       "winner": "Mt. Sterling Brown County (Co-op)",
       "loser": "Lewistown JHS",
       "score": "35-23",
+      "sourceUrl": "https://www.iesa.org/activities/gbk/qualifiers_State.asp?Year=2026&Class=7-2A"
+    },
+    "6": {
+      "winner": "Macon Meridian",
+      "loser": "Lincoln Chester-East Lincoln (Co-op)",
+      "score": "43-5",
+      "sourceUrl": "https://www.iesa.org/activities/gbk/qualifiers_State.asp?Year=2026&Class=7-2A"
+    },
+    "2": {
+      "winner": "Ottawa Wallace",
+      "loser": "Manlius Bureau Valley JHS",
+      "score": "35-28",
+      "sourceUrl": "https://www.iesa.org/activities/gbk/qualifiers_State.asp?Year=2026&Class=7-2A"
+    },
+    "7": {
+      "winner": "Paris Crestwood",
+      "loser": "Brownstown (Co-op)",
+      "score": "44-14",
       "sourceUrl": "https://www.iesa.org/activities/gbk/qualifiers_State.asp?Year=2026&Class=7-2A"
     },
     "1": {
@@ -233,36 +233,37 @@ window.iesaBracketCache = {
     }
   },
   "quarterfinalMatchups": {
-    "1": [
-      6,
-      2
+    "4": [
+      3,
+      4
     ],
     "2": [
       7,
       1
     ],
-    "4": [
-      3,
-      4
-    ],
     "3": [
       5,
       8
+    ],
+    "1": [
+      6,
+      2
     ]
   },
   "games": {
-    "8": {
+    "1": {
       "teams": [
         "Macon Meridian",
-        "Mt. Sterling Brown County (Co-op)"
+        "Ottawa Wallace"
       ],
       "scores": [
-        null,
-        null
+        32,
+        19
       ],
-      "winner": null,
-      "loser": null,
-      "sourceUrl": "https://www.iesa.org/activities/gbk/scoreboards/index.asp?Year=2026&Class=7-2A"
+      "winner": "Macon Meridian",
+      "loser": "Ottawa Wallace",
+      "sourceUrl": "https://www.iesa.org/activities/gbk/scoreboards/index.asp?Year=2026&Class=7-2A",
+      "boxScoreUrl": "https://www.iesa.org/activities/gbk/scoreboards/contestDetails.asp?StateContestID=23192&StateID=3251&Year=2026&Class=7-2A&Position=8"
     },
     "4": {
       "teams": [
@@ -278,19 +279,19 @@ window.iesaBracketCache = {
       "sourceUrl": "https://www.iesa.org/activities/gbk/scoreboards/index.asp?Year=2026&Class=7-2A",
       "boxScoreUrl": "https://www.iesa.org/activities/gbk/scoreboards/contestDetails.asp?StateContestID=23195&StateID=3251&Year=2026&Class=7-2A&Position=5"
     },
-    "2": {
+    "5": {
       "teams": [
-        "Paris Crestwood",
-        "Joliet Laraway"
+        "Macon Meridian",
+        "Paris Crestwood"
       ],
       "scores": [
-        43,
-        21
+        36,
+        30
       ],
-      "winner": "Paris Crestwood",
-      "loser": "Joliet Laraway",
+      "winner": "Macon Meridian",
+      "loser": "Paris Crestwood",
       "sourceUrl": "https://www.iesa.org/activities/gbk/scoreboards/index.asp?Year=2026&Class=7-2A",
-      "boxScoreUrl": "https://www.iesa.org/activities/gbk/scoreboards/contestDetails.asp?StateContestID=23193&StateID=3251&Year=2026&Class=7-2A&Position=7"
+      "boxScoreUrl": "https://www.iesa.org/activities/gbk/scoreboards/contestDetails.asp?StateContestID=23196&StateID=3251&Year=2026&Class=7-2A&Position=4"
     },
     "6": {
       "teams": [
@@ -306,19 +307,19 @@ window.iesaBracketCache = {
       "sourceUrl": "https://www.iesa.org/activities/gbk/scoreboards/index.asp?Year=2026&Class=7-2A",
       "boxScoreUrl": "https://www.iesa.org/activities/gbk/scoreboards/contestDetails.asp?StateContestID=23197&StateID=3251&Year=2026&Class=7-2A&Position=3"
     },
-    "5": {
+    "2": {
       "teams": [
-        "Macon Meridian",
-        "Paris Crestwood"
+        "Paris Crestwood",
+        "Joliet Laraway"
       ],
       "scores": [
-        36,
-        30
+        43,
+        21
       ],
-      "winner": "Macon Meridian",
-      "loser": "Paris Crestwood",
+      "winner": "Paris Crestwood",
+      "loser": "Joliet Laraway",
       "sourceUrl": "https://www.iesa.org/activities/gbk/scoreboards/index.asp?Year=2026&Class=7-2A",
-      "boxScoreUrl": "https://www.iesa.org/activities/gbk/scoreboards/contestDetails.asp?StateContestID=23196&StateID=3251&Year=2026&Class=7-2A&Position=4"
+      "boxScoreUrl": "https://www.iesa.org/activities/gbk/scoreboards/contestDetails.asp?StateContestID=23193&StateID=3251&Year=2026&Class=7-2A&Position=7"
     },
     "7": {
       "teams": [
@@ -333,19 +334,18 @@ window.iesaBracketCache = {
       "loser": null,
       "sourceUrl": "https://www.iesa.org/activities/gbk/scoreboards/index.asp?Year=2026&Class=7-2A"
     },
-    "1": {
+    "8": {
       "teams": [
         "Macon Meridian",
-        "Ottawa Wallace"
+        "Mt. Sterling Brown County (Co-op)"
       ],
       "scores": [
-        32,
-        19
+        null,
+        null
       ],
-      "winner": "Macon Meridian",
-      "loser": "Ottawa Wallace",
-      "sourceUrl": "https://www.iesa.org/activities/gbk/scoreboards/index.asp?Year=2026&Class=7-2A",
-      "boxScoreUrl": "https://www.iesa.org/activities/gbk/scoreboards/contestDetails.asp?StateContestID=23192&StateID=3251&Year=2026&Class=7-2A&Position=8"
+      "winner": null,
+      "loser": null,
+      "sourceUrl": "https://www.iesa.org/activities/gbk/scoreboards/index.asp?Year=2026&Class=7-2A"
     },
     "3": {
       "teams": [
