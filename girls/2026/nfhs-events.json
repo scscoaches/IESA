@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-10 01:18",
+  "updatedAt": "2026-12-11 04:08",
   "schools": {
     "abingdonavon-middle-school-avon-il": [
       {
@@ -359,6 +359,12 @@
         "url": "https://www.nfhsnetwork.com/events/central-high-school-camp-point-camp-point-il/gamd19b5658fa",
         "label": "Brown County vs. Camp Point",
         "start": "2026-11-10T00:00:00.000Z"
+      },
+      {
+        "key": "gam5fb4f3adf0",
+        "url": "https://www.nfhsnetwork.com/events/mt-pulaski-high-school-mt-pulaski-il/gam5fb4f3adf0",
+        "label": "2026 IHSA Girls Basketball Quarterfinal — Epiphany School vs. Brown County",
+        "start": "2026-12-12T15:55:00.000Z"
       }
     ],
     "bureau-valley-junior-high-school-manlius-il": [
@@ -653,6 +659,12 @@
         "url": "https://www.nfhsnetwork.com/events/midwest-central-middle-school-green-valley-il/gam46b9cd68cd",
         "label": "Chester East vs. MCMS",
         "start": "2026-11-05T23:15:00.000Z"
+      },
+      {
+        "key": "gama52206abc1",
+        "url": "https://www.nfhsnetwork.com/events/mt-pulaski-high-school-mt-pulaski-il/gama52206abc1",
+        "label": "2026 IHSA Girls Basketball Quarterfinal — Princeville vs. Chester East",
+        "start": "2026-12-12T18:55:00.000Z"
       }
     ],
     "chiddix-junior-high-school-normal-il": [
@@ -690,31 +702,31 @@
         "key": "gamae33f96963",
         "url": "https://www.nfhsnetwork.com/events/milford-high-school-milford-il/gamae33f96963",
         "label": "Middle School Girls Basketball",
-        "start": "2026-11-23T23:30:00.000Z"
+        "start": "2026-11-23T23:30:00Z"
       },
       {
         "key": "gama6e36a9bcc",
         "url": "https://www.nfhsnetwork.com/events/milford-high-school-milford-il/gama6e36a9bcc",
         "label": "2026 IHSA Girls Basketball Regional — Milford vs. Cissna Park Junior High School",
-        "start": "2026-11-24T23:30:00.000Z"
+        "start": "2026-11-24T23:30:00Z"
       },
       {
         "key": "gam3a49755424",
         "url": "https://www.nfhsnetwork.com/events/milford-high-school-milford-il/gam3a49755424",
         "label": "Middle School Girls Basketball",
-        "start": "2026-11-30T23:00:00.000Z"
+        "start": "2026-11-30T23:00:00Z"
       },
       {
         "key": "gam89e5cd331d",
         "url": "https://www.nfhsnetwork.com/events/milford-high-school-milford-il/gam89e5cd331d",
         "label": "Middle School Girls Basketball",
-        "start": "2026-12-01T23:30:00.000Z"
+        "start": "2026-12-01T23:30:00Z"
       },
       {
         "key": "gam66cad4eedb",
         "url": "https://www.nfhsnetwork.com/events/milford-high-school-milford-il/gam66cad4eedb",
         "label": "2026 IHSA Girls Basketball Final — Cissna Park Junior High School vs. Lockport Twp.",
-        "start": "2026-12-10T00:00:00.000Z"
+        "start": "2026-12-10T00:00:00Z"
       }
     ],
     "clinton-high-school-clinton-il": [
@@ -1092,6 +1104,12 @@
         "url": "https://www.nfhsnetwork.com/events/calvary-christian-academy-normal-il/gam268eedf728",
         "label": "Epiphany School vs. Calvary",
         "start": "2026-10-19T22:55:00.000Z"
+      },
+      {
+        "key": "gam5fb4f3adf0",
+        "url": "https://www.nfhsnetwork.com/events/mt-pulaski-high-school-mt-pulaski-il/gam5fb4f3adf0",
+        "label": "2026 IHSA Girls Basketball Quarterfinal — Epiphany School vs. Brown County",
+        "start": "2026-12-12T15:55:00.000Z"
       }
     ],
     "evans-junior-high-school-bloomington-il": [
@@ -1333,7 +1351,7 @@
         "key": "game2b77f7345",
         "url": "https://www.nfhsnetwork.com/events/auburn-high-school-auburn-auburn-il/game2b77f7345",
         "label": "2026 IHSA Girls Basketball Postseason Tournament — Lincoln vs. Hillsboro Junior High School",
-        "start": "2026-12-02T23:55:00.000Z"
+        "start": "2026-12-02T23:55:00Z"
       }
     ],
     "holy-cross-school-champaign-il": [
@@ -1604,10 +1622,10 @@
         "start": "2026-12-04T23:30:00.000Z"
       },
       {
-        "key": "gam708f0a0b2a",
-        "url": "https://www.nfhsnetwork.com/events/illini-bluffs-high-school-glasford-il/gam708f0a0b2a",
-        "label": "2026 IHSA Girls Basketball Final — Knoxville vs. Midwest Central",
-        "start": "2026-12-10T00:00:00.000Z"
+        "key": "gam89466b182d",
+        "url": "https://www.nfhsnetwork.com/events/mt-pulaski-high-school-mt-pulaski-il/gam89466b182d",
+        "label": "2026 IHSA Girls Basketball Quarterfinal — Knoxville",
+        "start": "2026-12-12T20:25:00.000Z"
       }
     ],
     "leroy-high-school-leroy-il": [
@@ -2007,61 +2025,61 @@
         "key": "gam46b9cd68cd",
         "url": "https://www.nfhsnetwork.com/events/midwest-central-middle-school-green-valley-il/gam46b9cd68cd",
         "label": "Chester East vs. MCMS",
-        "start": "2026-11-05T23:15:00.000Z"
+        "start": "2026-11-05T23:15:00Z"
       },
       {
         "key": "gam66315a0073",
         "url": "https://www.nfhsnetwork.com/events/brimfield-high-school-brimfield-il/gam66315a0073",
         "label": "MCMS vs. Brimfield",
-        "start": "2026-11-06T23:00:00.000Z"
+        "start": "2026-11-06T23:00:00Z"
       },
       {
         "key": "gam33d952068d",
         "url": "https://www.nfhsnetwork.com/events/vit-high-school-astoriatable-grove-coop-table-grove-il/gam33d952068d",
         "label": "MCMS vs. VIT",
-        "start": "2026-11-09T23:30:00.000Z"
+        "start": "2026-11-09T23:30:00Z"
       },
       {
         "key": "gameccebcc192",
         "url": "https://www.nfhsnetwork.com/events/midwest-central-middle-school-green-valley-il/gameccebcc192",
         "label": "MCMS",
-        "start": "2026-11-10T23:15:00.000Z"
+        "start": "2026-11-10T23:15:00Z"
       },
       {
         "key": "gamd38950249b",
         "url": "https://www.nfhsnetwork.com/events/midwest-central-middle-school-green-valley-il/gamd38950249b",
         "label": "MCMS",
-        "start": "2026-11-13T23:15:00.000Z"
+        "start": "2026-11-13T23:15:00Z"
       },
       {
         "key": "gambb4a50e20a",
         "url": "https://www.nfhsnetwork.com/events/midwest-central-middle-school-green-valley-il/gambb4a50e20a",
         "label": "MCMS",
-        "start": "2026-11-16T23:15:00.000Z"
+        "start": "2026-11-16T23:15:00Z"
       },
       {
         "key": "gamd38e754000",
         "url": "https://www.nfhsnetwork.com/events/midwest-central-middle-school-green-valley-il/gamd38e754000",
         "label": "2026 Girls Basketball Regional — MCMS",
-        "start": "2026-11-30T23:00:00.000Z"
+        "start": "2026-11-30T23:00:00Z"
       },
       {
         "key": "gam23a5495056",
         "url": "https://www.nfhsnetwork.com/events/midwest-central-middle-school-green-valley-il/gam23a5495056",
         "label": "2026 Girls Basketball Regional — MCMS",
-        "start": "2026-12-01T23:00:00.000Z"
+        "start": "2026-12-01T23:00:00Z"
       },
       {
         "key": "gam2f7eee051b",
         "url": "https://www.nfhsnetwork.com/events/midwest-central-middle-school-green-valley-il/gam2f7eee051b",
         "label": "2026 Girls Basketball Semifinal — MCMS",
-        "start": "2026-12-03T23:00:00.000Z"
+        "start": "2026-12-03T23:00:00Z"
       },
       {
         "key": "gama74703bf17",
         "url": "https://www.nfhsnetwork.com/events/midwest-central-middle-school-green-valley-il/gama74703bf17",
         "label": "2026 Girls Basketball Championship — MCMS",
-        "start": "2026-12-04T23:00:00.000Z"
+        "start": "2026-12-04T23:00:00Z"
       }
     ],
     "milford-high-school-milford-il": [
@@ -2367,43 +2385,43 @@
         "key": "gam3e058169e7",
         "url": "https://www.nfhsnetwork.com/events/neoga-high-school-neoga-il/gam3e058169e7",
         "label": "East Prairie Middle School vs. Neoga",
-        "start": "2026-09-28T22:55:00.000Z"
+        "start": "2026-09-28T22:55:00Z"
       },
       {
         "key": "gam1804a54443",
         "url": "https://www.nfhsnetwork.com/events/neoga-high-school-neoga-il/gam1804a54443",
         "label": "S-S vs. Neoga",
-        "start": "2026-10-06T22:55:00.000Z"
+        "start": "2026-10-06T22:55:00Z"
       },
       {
         "key": "gamb28d6ceea5",
         "url": "https://www.nfhsnetwork.com/events/neoga-high-school-neoga-il/gamb28d6ceea5",
         "label": "Arcola vs. Neoga",
-        "start": "2026-10-12T22:55:00.000Z"
+        "start": "2026-10-12T22:55:00Z"
       },
       {
         "key": "gam65f98948de",
         "url": "https://www.nfhsnetwork.com/events/neoga-high-school-neoga-il/gam65f98948de",
         "label": "Neoga",
-        "start": "2026-11-02T23:00:00.000Z"
+        "start": "2026-11-02T23:00:00Z"
       },
       {
         "key": "gam41d4206068",
         "url": "https://www.nfhsnetwork.com/events/neoga-high-school-neoga-il/gam41d4206068",
         "label": "Villa Grove vs. Neoga",
-        "start": "2026-11-03T23:55:00.000Z"
+        "start": "2026-11-03T23:55:00Z"
       },
       {
         "key": "gam35de95f545",
         "url": "https://www.nfhsnetwork.com/events/neoga-high-school-neoga-il/gam35de95f545",
         "label": "Kansas vs. Neoga",
-        "start": "2026-11-12T23:55:00.000Z"
+        "start": "2026-11-12T23:55:00Z"
       },
       {
         "key": "gam40def8b1fe",
         "url": "https://www.nfhsnetwork.com/events/neoga-high-school-neoga-il/gam40def8b1fe",
         "label": "Beecher City vs. Neoga",
-        "start": "2026-11-19T23:10:00.000Z"
+        "start": "2026-11-19T23:10:00Z"
       }
     ],
     "next-generation-school-champaign-il": [
@@ -2798,6 +2816,12 @@
         "url": "https://www.nfhsnetwork.com/events/spoon-river-valley-high-school-coop-w-cuba-london-mills-il/gam96a4791930",
         "label": "Princeville vs. SRV",
         "start": "2026-09-29T23:00:00.000Z"
+      },
+      {
+        "key": "gama52206abc1",
+        "url": "https://www.nfhsnetwork.com/events/mt-pulaski-high-school-mt-pulaski-il/gama52206abc1",
+        "label": "2026 IHSA Girls Basketball Quarterfinal — Princeville vs. Chester East",
+        "start": "2026-12-12T18:55:00.000Z"
       }
     ],
     "putnam-county-junior-high-school-mc-nabb-il": [
@@ -3147,13 +3171,13 @@
         "key": "gamb6ef8c9334",
         "url": "https://www.nfhsnetwork.com/events/st-thomas-catholic-school-philo-il/gamb6ef8c9334",
         "label": "St Matthew vs. St Thomas",
-        "start": "2026-10-07T22:30:00.000Z"
+        "start": "2026-10-07T22:30:00Z"
       },
       {
         "key": "gam415d2eb185",
         "url": "https://www.nfhsnetwork.com/events/leroy-high-school-leroy-il/gam415d2eb185",
         "label": "St Matthew vs. LeRoy",
-        "start": "2026-11-02T23:20:00.000Z"
+        "start": "2026-11-02T23:20:00Z"
       }
     ],
     "st-thomas-catholic-school-philo-il": [
@@ -3544,7 +3568,7 @@
         "key": "gam24f16c0144",
         "url": "https://www.nfhsnetwork.com/events/indian-creek-high-school-shabbona-il/gam24f16c0144",
         "label": "2026 IHSA Girls Basketball Postseason Tournament — Bureau Valley Junior High School vs. Wallace School",
-        "start": "2026-12-02T23:55:00.000Z"
+        "start": "2026-12-02T23:55:00Z"
       }
     ],
     "warrensburglatham-high-school-warrensburg-il": [
@@ -3560,7 +3584,7 @@
         "key": "gam2b61beca35",
         "url": "https://www.nfhsnetwork.com/events/tremont-high-school-tremont-il/gam2b61beca35",
         "label": "Washington Middle School vs. Tremont",
-        "start": "2026-10-06T22:25:00.000Z"
+        "start": "2026-10-06T22:25:00Z"
       }
     ],
     "watseka-high-school-watseka-il": [
@@ -3708,61 +3732,61 @@
         "key": "gamd8b2743dc0",
         "url": "https://www.nfhsnetwork.com/events/williamsville-high-school-williamsville-il/gamd8b2743dc0",
         "label": "7th Grade Girls Basketball — PORTA Junior High vs. Williamsville Junior High",
-        "start": "2026-11-12T23:55:00.000Z"
+        "start": "2026-11-12T23:55:00Z"
       },
       {
         "key": "gam9b3ffe28a7",
         "url": "https://www.nfhsnetwork.com/events/williamsville-high-school-williamsville-il/gam9b3ffe28a7",
         "label": "8th Grade Girls Basketball — PORTA Junior High vs. Williamsville Junior High",
-        "start": "2026-11-13T01:25:00.000Z"
+        "start": "2026-11-13T01:25:00Z"
       },
       {
         "key": "gamc4130d3926",
         "url": "https://www.nfhsnetwork.com/events/williamsville-high-school-williamsville-il/gamc4130d3926",
         "label": "7th Grade Girls Basketball — Riverton MS vs. Williamsville Junior High",
-        "start": "2026-11-16T23:55:00.000Z"
+        "start": "2026-11-16T23:55:00Z"
       },
       {
         "key": "gam0e30dd2e0c",
         "url": "https://www.nfhsnetwork.com/events/williamsville-high-school-williamsville-il/gam0e30dd2e0c",
         "label": "8th Grade Girls Basketball — Riverton MS vs. Williamsville Junior High",
-        "start": "2026-11-17T01:25:00.000Z"
+        "start": "2026-11-17T01:25:00Z"
       },
       {
         "key": "gameaaafea7e5",
         "url": "https://www.nfhsnetwork.com/events/williamsville-high-school-williamsville-il/gameaaafea7e5",
         "label": "IESA 8th Grade 3A Girls Basketball Regional Quarterfinal — Rochester Junior High vs Springfield Calvary",
-        "start": "2026-11-30T22:55:00.000Z"
+        "start": "2026-11-30T22:55:00Z"
       },
       {
         "key": "gamde3971f84b",
         "url": "https://www.nfhsnetwork.com/events/williamsville-high-school-williamsville-il/gamde3971f84b",
         "label": "IESA 8th Grade 3A Girls Basketball Regional Quarterfinal — Sangamon Valley Junior High vs. Lincoln Junior High",
-        "start": "2026-12-01T00:25:00.000Z"
+        "start": "2026-12-01T00:25:00Z"
       },
       {
         "key": "gamf84fc22682",
         "url": "https://www.nfhsnetwork.com/events/williamsville-high-school-williamsville-il/gamf84fc22682",
         "label": "IESA 8th Grade 3A Girls Basketball Regional Quarterfinal — Riverton Middle School vs. Illini Central Middle School",
-        "start": "2026-12-01T01:55:00.000Z"
+        "start": "2026-12-01T01:55:00Z"
       },
       {
         "key": "gamac0b231764",
         "url": "https://www.nfhsnetwork.com/events/williamsville-high-school-williamsville-il/gamac0b231764",
         "label": "IESA 8th Grade 3A Girls Basketball Regional Semifinal — Rochester Junior High vs Williamsville Junior High",
-        "start": "2026-12-01T23:55:00.000Z"
+        "start": "2026-12-01T23:55:00Z"
       },
       {
         "key": "gam4567758cbb",
         "url": "https://www.nfhsnetwork.com/events/williamsville-high-school-williamsville-il/gam4567758cbb",
         "label": "IESA 8th Grade 3A Girls Basketball Regional Semifinal — Sangamon Valley Junior High vs. Riverton Middle School",
-        "start": "2026-12-02T01:25:00.000Z"
+        "start": "2026-12-02T01:25:00Z"
       },
       {
         "key": "gama536f6a727",
         "url": "https://www.nfhsnetwork.com/events/williamsville-high-school-williamsville-il/gama536f6a727",
         "label": "IESA 8th Grade 3A Girls Basketball Regional Championship — Williamsville Junior High vs Sangamon Valley Middle School",
-        "start": "2026-12-03T23:55:00.000Z"
+        "start": "2026-12-03T23:55:00Z"
       }
     ],
     "williamsville-junior-high-school-williamsville-il": [
@@ -3770,7 +3794,7 @@
         "key": "gamfcfcbb4980",
         "url": "https://www.nfhsnetwork.com/events/auburn-high-school-auburn-auburn-il/gamfcfcbb4980",
         "label": "Williamsville Junior High School vs. Auburn Junior High School",
-        "start": "2026-11-17T23:55:00.000Z"
+        "start": "2026-11-17T23:55:00Z"
       }
     ],
     "woodland-high-school-streator-il": [
