@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-10 01:37",
+  "updatedAt": "2026-12-11 05:08",
   "schools": {
     "abingdon-high-school-abingdon-il": [
       {
@@ -59,7 +59,14 @@
         "start": "2027-01-20T00:00:00.000Z"
       }
     ],
-    "altamont-high-school-altamont-il": [],
+    "altamont-high-school-altamont-il": [
+      {
+        "key": "gam49bd4d13bf",
+        "url": "https://www.nfhsnetwork.com/events/mulberry-grove-high-school-mulberry-grove-il/gam49bd4d13bf",
+        "label": "Altamont vs. Mulberry Grove",
+        "start": "2026-12-18T00:00:00.000Z"
+      }
+    ],
     "alwood-high-school-woodhull-il": [
       {
         "key": "gam8c7e868ba5",
@@ -372,12 +379,6 @@
       }
     ],
     "bureau-valley-high-school-manlius-il": [
-      {
-        "key": "gam166e2aed78",
-        "url": "https://www.nfhsnetwork.com/events/bureau-valley-high-school-manlius-il/gam166e2aed78",
-        "label": "Bureau Valley",
-        "start": "2026-12-10T22:30:00.000Z"
-      },
       {
         "key": "gamca534ca9a6",
         "url": "https://www.nfhsnetwork.com/events/bureau-valley-high-school-manlius-il/gamca534ca9a6",
@@ -1147,6 +1148,12 @@
         "url": "https://www.nfhsnetwork.com/events/brimfield-high-school-brimfield-il/gam377f67e681",
         "label": "Dunlap Middle School vs. Brimfield",
         "start": "2026-11-14T16:00:00.000Z"
+      },
+      {
+        "key": "gam70a5aec6ce",
+        "url": "https://www.nfhsnetwork.com/events/morton-jr-high-school-morton-il/gam70a5aec6ce",
+        "label": "Dunlap Middle School vs. Morton Jr",
+        "start": "2026-12-10T22:15:00.000Z"
       }
     ],
     "dunlap-valley-middle-school-dunlap-il": [
@@ -1665,12 +1672,6 @@
     ],
     "illini-bluffs-high-school-glasford-il": [
       {
-        "key": "gam07d2fec599",
-        "url": "https://www.nfhsnetwork.com/events/illini-bluffs-high-school-glasford-il/gam07d2fec599",
-        "label": "Tremont vs. Illini Bluffs",
-        "start": "2026-12-10T23:00:00.000Z"
-      },
-      {
         "key": "gam5a0a7ca50c",
         "url": "https://www.nfhsnetwork.com/events/illini-bluffs-high-school-glasford-il/gam5a0a7ca50c",
         "label": "Away vs. Illini Bluffs",
@@ -1949,6 +1950,12 @@
         "url": "https://www.nfhsnetwork.com/events/lowpointwashburn-high-school-washburn-il/gam3160ae8566",
         "label": "LWHS",
         "start": "2026-12-08T23:25:00.000Z"
+      },
+      {
+        "key": "gamff1c3d6d86",
+        "url": "https://www.nfhsnetwork.com/events/lowpointwashburn-high-school-washburn-il/gamff1c3d6d86",
+        "label": "LWHS",
+        "start": "2026-12-10T23:25:00.000Z"
       }
     ],
     "macomb-high-school-macomb-il": [
@@ -2098,12 +2105,6 @@
       }
     ],
     "midwest-central-middle-school-green-valley-il": [
-      {
-        "key": "gama21e064116",
-        "url": "https://www.nfhsnetwork.com/events/midwest-central-middle-school-green-valley-il/gama21e064116",
-        "label": "Lincoln Junior High School vs. MCMS",
-        "start": "2026-11-07T19:45:00.000Z"
-      },
       {
         "key": "gamc5ca0867a8",
         "url": "https://www.nfhsnetwork.com/events/midwest-central-middle-school-green-valley-il/gamc5ca0867a8",
@@ -2433,6 +2434,12 @@
         "url": "https://www.nfhsnetwork.com/events/morton-jr-high-school-morton-il/gam1ca7dcbd46",
         "label": "Edison Junior High School vs. Morton Jr",
         "start": "2026-12-03T22:15:00.000Z"
+      },
+      {
+        "key": "gam70a5aec6ce",
+        "url": "https://www.nfhsnetwork.com/events/morton-jr-high-school-morton-il/gam70a5aec6ce",
+        "label": "Dunlap Middle School vs. Morton Jr",
+        "start": "2026-12-10T22:15:00.000Z"
       }
     ],
     "mossville-junior-high-school-mossville-il": [
@@ -3066,6 +3073,12 @@
         "url": "https://www.nfhsnetwork.com/events/ramsey-high-school-ramsey-il/gam239e8ce630",
         "label": "Ramsey",
         "start": "2026-12-18T00:00:00.000Z"
+      },
+      {
+        "key": "gam7908ad09a5",
+        "url": "https://www.nfhsnetwork.com/events/mulberry-grove-high-school-mulberry-grove-il/gam7908ad09a5",
+        "label": "Ramsey vs. Mulberry Grove",
+        "start": "2027-01-05T00:00:00.000Z"
       },
       {
         "key": "gam25ebee4060",
@@ -3720,12 +3733,6 @@
         "start": "2026-12-07T23:25:00.000Z"
       },
       {
-        "key": "gam07d2fec599",
-        "url": "https://www.nfhsnetwork.com/events/illini-bluffs-high-school-glasford-il/gam07d2fec599",
-        "label": "Tremont vs. Illini Bluffs",
-        "start": "2026-12-10T23:00:00.000Z"
-      },
-      {
         "key": "gam9d41ddb968",
         "url": "https://www.nfhsnetwork.com/events/tremont-high-school-tremont-il/gam9d41ddb968",
         "label": "Tremont",
@@ -3888,12 +3895,6 @@
         "url": "https://www.nfhsnetwork.com/events/leroy-high-school-leroy-il/gambd82d0e16c",
         "label": "Tri-Valley vs. LeRoy",
         "start": "2026-12-07T23:20:00.000Z"
-      },
-      {
-        "key": "gam2090a7e7e8",
-        "url": "https://www.nfhsnetwork.com/events/trivalley-high-school-downs-il/gam2090a7e7e8",
-        "label": "Chiddix Jr High vs. Tri-Valley",
-        "start": "2026-12-10T23:30:00.000Z"
       },
       {
         "key": "gam6178b97a54",

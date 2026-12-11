@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-10 01:37",
+  "updatedAt": "2026-12-11 05:09",
   "schools": {
     "Arcola": [
       {
@@ -315,14 +315,6 @@
     ],
     "Effingham St. Anthony": [
       {
-        "key": "RmFuQnJvYWRjYXN0NDY5ODY5Ng==",
-        "url": "https://fan.hudl.com/usa/il/effingham/organization/131445/st-anthony-effingham-high-school/team/840388/jh-boys-basketball/watch?b=QnJvYWRjYXN0NDY5ODY5Ng%3D%3D",
-        "label": "Effingham St. Anthony vs. Centrailia School",
-        "team": "Effingham St. Anthony",
-        "title": "7th Gr. followed by 8th Gr. - St Anthony Effingham vs Centrailia Jr. High School Mens Basketball",
-        "start": "2026-12-10T23:55:00Z"
-      },
-      {
         "key": "RmFuQnJvYWRjYXN0NDY5ODY5OQ==",
         "url": "https://fan.hudl.com/usa/il/effingham/organization/131445/st-anthony-effingham-high-school/team/840388/jh-boys-basketball/watch?b=QnJvYWRjYXN0NDY5ODY5OQ%3D%3D",
         "label": "Effingham St. Anthony vs. Altamont Lutheran",
@@ -528,14 +520,6 @@
       }
     ],
     "Greenfield (Co-op)": [
-      {
-        "key": "RmFuQnJvYWRjYXN0NDcxMDA5OA==",
-        "url": "https://fan.hudl.com/usa/il/greenfield/organization/20029/greenfieldnorthwest-high-school/team/870915/gnw-jh-boys-basketball/watch?b=QnJvYWRjYXN0NDcxMDA5OA%3D%3D",
-        "label": "Greenfield vs. Triopia",
-        "team": "Greenfield (Co-op)",
-        "title": "GNW vs. Triopia JH BBB",
-        "start": "2026-12-09T23:55:00Z"
-      },
       {
         "key": "RmFuQnJvYWRjYXN0NDcxMDExNg==",
         "url": "https://fan.hudl.com/usa/il/greenfield/organization/20029/greenfieldnorthwest-high-school/team/870915/gnw-jh-boys-basketball/watch?b=QnJvYWRjYXN0NDcxMDExNg%3D%3D",
@@ -1210,22 +1194,6 @@
       }
     ],
     "Monticello": [
-      {
-        "key": "RmFuQnJvYWRjYXN0NDY1NjY4Ng==",
-        "url": "https://fan.hudl.com/usa/il/monticello/organization/11398/monticello-high-school/team/570734/boys-ms-7th-grade-basketball/watch?b=QnJvYWRjYXN0NDY1NjY4Ng%3D%3D",
-        "label": "Monticello vs. St. Matthew",
-        "team": "Monticello",
-        "title": "7th Boys Bkb vs St. Matthew",
-        "start": "2026-12-10T23:50:00Z"
-      },
-      {
-        "key": "RmFuQnJvYWRjYXN0NDc0OTY4Ng==",
-        "url": "https://fan.hudl.com/usa/il/monticello/organization/11398/monticello-high-school/team/570733/boys-ms-8th-grade-basketball/watch?b=QnJvYWRjYXN0NDc0OTY4Ng%3D%3D",
-        "label": "Monticello vs. St. Matthew",
-        "team": "Monticello",
-        "title": "8th Boys Bkb vs St. Matthew",
-        "start": "2026-12-11T00:50:00Z"
-      },
       {
         "key": "RmFuQnJvYWRjYXN0NDc0OTY4Nw==",
         "url": "https://fan.hudl.com/usa/il/monticello/organization/11398/monticello-high-school/team/570734/boys-ms-7th-grade-basketball/watch?b=QnJvYWRjYXN0NDc0OTY4Nw%3D%3D",
