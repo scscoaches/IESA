@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-11 05:08",
+  "updatedAt": "2026-12-12 04:55",
   "schools": {
     "abingdon-high-school-abingdon-il": [
       {
@@ -2306,12 +2306,6 @@
     ],
     "morrisonville-high-school-morrisonville-il": [
       {
-        "key": "gambd515b5027",
-        "url": "https://www.nfhsnetwork.com/events/morrisonville-high-school-morrisonville-il/gambd515b5027",
-        "label": "Lincolnwood vs. Morrisonville",
-        "start": "2026-10-30T23:55:00.000Z"
-      },
-      {
         "key": "gam9a40386d2a",
         "url": "https://www.nfhsnetwork.com/events/morrisonville-high-school-morrisonville-il/gam9a40386d2a",
         "label": "Morrisonville",
@@ -2370,6 +2364,12 @@
         "url": "https://www.nfhsnetwork.com/events/morrisonville-high-school-morrisonville-il/gamffe878d69c",
         "label": "Morrisonville",
         "start": "2026-12-11T23:55:00.000Z"
+      },
+      {
+        "key": "gam310ace18ee",
+        "url": "https://www.nfhsnetwork.com/events/lincolnwood-high-school-raymond-il/gam310ace18ee",
+        "label": "Middle School Boys Basketball",
+        "start": "2026-12-15T00:00:00.000Z"
       },
       {
         "key": "gam58ade45ef9",

@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-11 05:09",
+  "updatedAt": "2026-12-12 04:56",
   "schools": {
     "Arcola": [
       {
@@ -332,14 +332,6 @@
       }
     ],
     "El Paso-Gridley": [
-      {
-        "key": "RmFuQnJvYWRjYXN0NDg4MjI0Ng==",
-        "url": "https://fan.hudl.com/usa/il/el-paso/organization/2677/el-paso-gridley-high-school/team/975910/boys-junior-varsity-basketball/watch?b=QnJvYWRjYXN0NDg4MjI0Ng%3D%3D",
-        "label": "El Paso-Gridley vs. Eureka Freshman",
-        "team": "El Paso-Gridley",
-        "title": "El Paso-Gridley High School vs Eureka Freshman Mens JV Basketball",
-        "start": "2026-12-12T15:55:00Z"
-      },
       {
         "key": "RmFuQnJvYWRjYXN0NDg4MjIzMw==",
         "url": "https://fan.hudl.com/usa/il/el-paso/organization/2677/el-paso-gridley-high-school/team/975910/boys-junior-varsity-basketball/watch?b=QnJvYWRjYXN0NDg4MjIzMw%3D%3D",
@@ -1033,14 +1025,6 @@
         "start": "2026-11-04T23:55:00Z"
       },
       {
-        "key": "RmFuQnJvYWRjYXN0NDc5NTQxNw==",
-        "url": "https://fan.hudl.com/usa/il/marshall/organization/14708/marshall-high-school/team/783832/boys-junior-varsity-basketball/watch?b=QnJvYWRjYXN0NDc5NTQxNw%3D%3D",
-        "label": "Marshall JHS vs. Paris High School",
-        "team": "Marshall JHS",
-        "title": "Marshall vs Paris High School Boys' JuniorVarsity Basketball",
-        "start": "2026-12-11T23:55:00Z"
-      },
-      {
         "key": "RmFuQnJvYWRjYXN0NDU3MTI2OQ==",
         "url": "https://fan.hudl.com/usa/il/marshall/organization/14708/marshall-high-school/team/855146/junior-high-boys-basketball/watch?b=QnJvYWRjYXN0NDU3MTI2OQ%3D%3D",
         "label": "Marshall JHS vs. Charleston Boys' School",
@@ -1277,6 +1261,14 @@
         "team": "Pawnee",
         "title": "Pawnee High School vs South County Boys' JuniorVarsity Basketball",
         "start": "2026-12-10T00:00:00Z"
+      },
+      {
+        "key": "RmFuQnJvYWRjYXN0NTA4ODI4NA==",
+        "url": "https://fan.hudl.com/usa/il/pawnee/organization/1154/pawnee-high-school/team/566465/boys-junior-varsity-basketball/watch?b=QnJvYWRjYXN0NTA4ODI4NA%3D%3D",
+        "label": "Pawnee vs. Trinity Lutheran",
+        "team": "Pawnee",
+        "title": "Pawnee High School vs Trinity Lutheran Boys' JuniorVarsity Basketball",
+        "start": "2026-12-15T00:00:00Z"
       }
     ],
     "Peotone": [
@@ -1559,6 +1551,22 @@
         "team": "Vandalia",
         "title": "Vandalia 8th Boys vs St. Anthony 8th Basketball",
         "start": "2026-11-25T01:00:00Z"
+      },
+      {
+        "key": "RmFuQnJvYWRjYXN0NTA5MzA0OQ==",
+        "url": "https://fan.hudl.com/usa/il/vandalia/organization/6033/vandalia-high-school/team/911310/jh-basketball---boys-6th---8th/watch?b=QnJvYWRjYXN0NTA5MzA0OQ%3D%3D",
+        "label": "Vandalia vs. 7th Grade Tournament",
+        "team": "Vandalia",
+        "title": "VJHS vs 7th Grade Tournament Mens Basketball",
+        "start": "2026-12-12T15:00:00Z"
+      },
+      {
+        "key": "RmFuQnJvYWRjYXN0NTA5MzE0OQ==",
+        "url": "https://fan.hudl.com/usa/il/vandalia/organization/6033/vandalia-high-school/team/911310/jh-basketball---boys-6th---8th/watch?b=QnJvYWRjYXN0NTA5MzE0OQ%3D%3D",
+        "label": "Vandalia vs. 7th Grade Tourney Part 2",
+        "team": "Vandalia",
+        "title": "VJHS vs 7th Grade Tourney Part 2  Basketball",
+        "start": "2026-12-12T18:00:00Z"
       }
     ],
     "Warrensburg-Latham": [
