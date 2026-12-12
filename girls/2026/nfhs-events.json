@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-11 04:08",
+  "updatedAt": "2026-12-12 03:57",
   "schools": {
     "abingdonavon-middle-school-avon-il": [
       {
@@ -359,12 +359,6 @@
         "url": "https://www.nfhsnetwork.com/events/central-high-school-camp-point-camp-point-il/gamd19b5658fa",
         "label": "Brown County vs. Camp Point",
         "start": "2026-11-10T00:00:00.000Z"
-      },
-      {
-        "key": "gam5fb4f3adf0",
-        "url": "https://www.nfhsnetwork.com/events/mt-pulaski-high-school-mt-pulaski-il/gam5fb4f3adf0",
-        "label": "2026 IHSA Girls Basketball Quarterfinal — Epiphany School vs. Brown County",
-        "start": "2026-12-12T15:55:00.000Z"
       }
     ],
     "bureau-valley-junior-high-school-manlius-il": [
@@ -659,12 +653,6 @@
         "url": "https://www.nfhsnetwork.com/events/midwest-central-middle-school-green-valley-il/gam46b9cd68cd",
         "label": "Chester East vs. MCMS",
         "start": "2026-11-05T23:15:00.000Z"
-      },
-      {
-        "key": "gama52206abc1",
-        "url": "https://www.nfhsnetwork.com/events/mt-pulaski-high-school-mt-pulaski-il/gama52206abc1",
-        "label": "2026 IHSA Girls Basketball Quarterfinal — Princeville vs. Chester East",
-        "start": "2026-12-12T18:55:00.000Z"
       }
     ],
     "chiddix-junior-high-school-normal-il": [
@@ -858,19 +846,19 @@
         "key": "gamf49e39b6f5",
         "url": "https://www.nfhsnetwork.com/events/olympia-high-school-stanford-il/gamf49e39b6f5",
         "label": "Corpus Christi vs. Olympia",
-        "start": "2026-09-28T22:00:00.000Z"
+        "start": "2026-09-28T22:00:00Z"
       },
       {
         "key": "gamc61d3850cd",
         "url": "https://www.nfhsnetwork.com/events/calvary-christian-academy-normal-il/gamc61d3850cd",
         "label": "Corpus Christi vs. Calvary",
-        "start": "2026-10-15T22:25:00.000Z"
+        "start": "2026-10-15T22:25:00Z"
       },
       {
         "key": "gam15c2d56c58",
         "url": "https://www.nfhsnetwork.com/events/cornerstone-christian-academy-bloomington-il/gam15c2d56c58",
         "label": "Corpus Christi vs. Cornerstone",
-        "start": "2026-10-22T23:00:00.000Z"
+        "start": "2026-10-22T23:00:00Z"
       }
     ],
     "cumberland-middle-school-toledo-il": [
@@ -980,19 +968,19 @@
         "key": "gam3e058169e7",
         "url": "https://www.nfhsnetwork.com/events/neoga-high-school-neoga-il/gam3e058169e7",
         "label": "East Prairie Middle School vs. Neoga",
-        "start": "2026-09-28T22:55:00.000Z"
+        "start": "2026-09-28T22:55:00Z"
       },
       {
         "key": "gam65e78e8763",
         "url": "https://www.nfhsnetwork.com/events/auburn-high-school-auburn-auburn-il/gam65e78e8763",
         "label": "2026 IHSA Girls Basketball Postseason Tournament — Manteno Middle School vs. East Prairie Middle School",
-        "start": "2026-12-05T20:25:00.000Z"
+        "start": "2026-12-05T20:25:00Z"
       },
       {
         "key": "gam88c40d841c",
         "url": "https://www.nfhsnetwork.com/events/auburn-high-school-auburn-auburn-il/gam88c40d841c",
         "label": "2026 IHSA Girls Basketball Postseason Tournament — East Prairie Middle School vs. Lincoln",
-        "start": "2026-12-10T23:55:00.000Z"
+        "start": "2026-12-10T23:55:00Z"
       }
     ],
     "east-st-louis-lincoln-east-st-louis-il": [
@@ -1000,19 +988,19 @@
         "key": "game2b77f7345",
         "url": "https://www.nfhsnetwork.com/events/auburn-high-school-auburn-auburn-il/game2b77f7345",
         "label": "2026 IHSA Girls Basketball Postseason Tournament — Lincoln vs. Hillsboro Junior High School",
-        "start": "2026-12-02T23:55:00.000Z"
+        "start": "2026-12-02T23:55:00Z"
       },
       {
         "key": "gam399fb26f7b",
         "url": "https://www.nfhsnetwork.com/events/auburn-high-school-auburn-auburn-il/gam399fb26f7b",
         "label": "2026 IHSA Girls Basketball Postseason Tournament — Chillicothe Junior High School vs. Lincoln",
-        "start": "2026-12-05T17:25:00.000Z"
+        "start": "2026-12-05T17:25:00Z"
       },
       {
         "key": "gam88c40d841c",
         "url": "https://www.nfhsnetwork.com/events/auburn-high-school-auburn-auburn-il/gam88c40d841c",
         "label": "2026 IHSA Girls Basketball Postseason Tournament — East Prairie Middle School vs. Lincoln",
-        "start": "2026-12-10T23:55:00.000Z"
+        "start": "2026-12-10T23:55:00Z"
       }
     ],
     "edwards-county-high-school-albion-il": [],
@@ -1104,12 +1092,6 @@
         "url": "https://www.nfhsnetwork.com/events/calvary-christian-academy-normal-il/gam268eedf728",
         "label": "Epiphany School vs. Calvary",
         "start": "2026-10-19T22:55:00.000Z"
-      },
-      {
-        "key": "gam5fb4f3adf0",
-        "url": "https://www.nfhsnetwork.com/events/mt-pulaski-high-school-mt-pulaski-il/gam5fb4f3adf0",
-        "label": "2026 IHSA Girls Basketball Quarterfinal — Epiphany School vs. Brown County",
-        "start": "2026-12-12T15:55:00.000Z"
       }
     ],
     "evans-junior-high-school-bloomington-il": [
@@ -1575,19 +1557,19 @@
         "key": "gam2a60649ffd",
         "url": "https://www.nfhsnetwork.com/events/morton-jr-high-school-morton-il/gam2a60649ffd",
         "label": "Kingsley Jr vs. Morton Jr",
-        "start": "2026-10-08T21:15:00.000Z"
+        "start": "2026-10-08T21:15:00Z"
       },
       {
         "key": "gam85fcff03b5",
         "url": "https://www.nfhsnetwork.com/events/morton-jr-high-school-morton-il/gam85fcff03b5",
         "label": "2026 Girls Basketball Championship — Kingsley Jr vs. Washington Cent",
-        "start": "2026-12-04T22:15:00.000Z"
+        "start": "2026-12-04T22:15:00Z"
       },
       {
         "key": "gam86018a1808",
         "url": "https://www.nfhsnetwork.com/events/morton-jr-high-school-morton-il/gam86018a1808",
         "label": "2026 Girls Basketball Playoffs — Kingsley Jr",
-        "start": "2026-12-09T23:45:00.000Z"
+        "start": "2026-12-09T23:45:00Z"
       }
     ],
     "knoxville-high-school-knoxville-il": [
@@ -1620,12 +1602,6 @@
         "url": "https://www.nfhsnetwork.com/events/knoxville-high-school-knoxville-il/gam338e33c3a8",
         "label": "2026 IHSA Girls Basketball Playoffs — Knoxville",
         "start": "2026-12-04T23:30:00.000Z"
-      },
-      {
-        "key": "gam89466b182d",
-        "url": "https://www.nfhsnetwork.com/events/mt-pulaski-high-school-mt-pulaski-il/gam89466b182d",
-        "label": "2026 IHSA Girls Basketball Quarterfinal — Knoxville",
-        "start": "2026-12-12T20:25:00.000Z"
       }
     ],
     "leroy-high-school-leroy-il": [
@@ -2017,7 +1993,7 @@
         "key": "gam1b0124b1e7",
         "url": "https://www.nfhsnetwork.com/events/sangamon-valley-high-school-niantic-il/gam1b0124b1e7",
         "label": "Meridian Macon vs. Sangamon Valley",
-        "start": "2026-11-10T22:55:00.000Z"
+        "start": "2026-11-10T22:55:00Z"
       }
     ],
     "midwest-central-middle-school-green-valley-il": [
@@ -2816,12 +2792,6 @@
         "url": "https://www.nfhsnetwork.com/events/spoon-river-valley-high-school-coop-w-cuba-london-mills-il/gam96a4791930",
         "label": "Princeville vs. SRV",
         "start": "2026-09-29T23:00:00.000Z"
-      },
-      {
-        "key": "gama52206abc1",
-        "url": "https://www.nfhsnetwork.com/events/mt-pulaski-high-school-mt-pulaski-il/gama52206abc1",
-        "label": "2026 IHSA Girls Basketball Quarterfinal — Princeville vs. Chester East",
-        "start": "2026-12-12T18:55:00.000Z"
       }
     ],
     "putnam-county-junior-high-school-mc-nabb-il": [
