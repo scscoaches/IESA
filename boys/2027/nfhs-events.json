@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-12 04:55",
+  "updatedAt": "2026-12-13 17:50",
   "schools": {
     "abingdon-high-school-abingdon-il": [
       {
@@ -159,12 +159,6 @@
         "url": "https://www.nfhsnetwork.com/events/annawan-high-school-annawan-il/gam5f9ce3faec",
         "label": "Williamsfield vs. Annawan",
         "start": "2026-12-16T23:30:00.000Z"
-      },
-      {
-        "key": "gam84fdf50798",
-        "url": "https://www.nfhsnetwork.com/events/stark-county-high-school-toulon-il/gam84fdf50798",
-        "label": "Annawan vs. Stark County",
-        "start": "2026-12-17T23:30:00.000Z"
       },
       {
         "key": "gam8664c2a416",
@@ -3169,6 +3163,18 @@
         "start": "2026-12-14T23:15:00.000Z"
       },
       {
+        "key": "gam3c71b62837",
+        "url": "https://www.nfhsnetwork.com/events/ridgeview-high-school-colfax-il/gam3c71b62837",
+        "label": "Ridgeview",
+        "start": "2026-12-15T23:25:00.000Z"
+      },
+      {
+        "key": "gam0a3df3eb4d",
+        "url": "https://www.nfhsnetwork.com/events/ridgeview-high-school-colfax-il/gam0a3df3eb4d",
+        "label": "Ridgeview",
+        "start": "2026-12-17T23:25:00.000Z"
+      },
+      {
         "key": "gam524077e67f",
         "url": "https://www.nfhsnetwork.com/events/flanagancornell-high-school-flanagan-il/gam524077e67f",
         "label": "Ridgeview vs. FCHS",
@@ -3271,6 +3277,12 @@
         "url": "https://www.nfhsnetwork.com/events/schlarman-academy-danville-il/gam421cb18db2",
         "label": "Middle School Boys Basketball",
         "start": "2026-11-07T19:15:00.000Z"
+      },
+      {
+        "key": "gam372d4a0b12",
+        "url": "https://www.nfhsnetwork.com/events/schlarman-academy-danville-il/gam372d4a0b12",
+        "label": "Schlarman",
+        "start": "2026-12-12T15:00:00.000Z"
       }
     ],
     "schuyler-industry-middle-school-rushville-il": [],
@@ -3611,12 +3623,6 @@
         "url": "https://www.nfhsnetwork.com/events/stark-county-high-school-toulon-il/gam0cf27c16f9",
         "label": "AlWood vs. Stark County",
         "start": "2026-12-16T23:30:00.000Z"
-      },
-      {
-        "key": "gam84fdf50798",
-        "url": "https://www.nfhsnetwork.com/events/stark-county-high-school-toulon-il/gam84fdf50798",
-        "label": "Annawan vs. Stark County",
-        "start": "2026-12-17T23:30:00.000Z"
       },
       {
         "key": "gamd0eb986d39",

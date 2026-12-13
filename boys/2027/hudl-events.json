@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-12 04:56",
+  "updatedAt": "2026-12-13 17:51",
   "schools": {
     "Arcola": [
       {
@@ -333,14 +333,6 @@
     ],
     "El Paso-Gridley": [
       {
-        "key": "RmFuQnJvYWRjYXN0NDg4MjIzMw==",
-        "url": "https://fan.hudl.com/usa/il/el-paso/organization/2677/el-paso-gridley-high-school/team/975910/boys-junior-varsity-basketball/watch?b=QnJvYWRjYXN0NDg4MjIzMw%3D%3D",
-        "label": "El Paso-Gridley vs. Coal City High School",
-        "team": "El Paso-Gridley",
-        "title": "El Paso-Gridley High School vs Coal City High School Mens JV Basketball",
-        "start": "2026-12-12T20:25:00Z"
-      },
-      {
         "key": "RmFuQnJvYWRjYXN0NDg4MjMwMg==",
         "url": "https://fan.hudl.com/usa/il/el-paso/organization/2677/el-paso-gridley-high-school/team/975910/boys-junior-varsity-basketball/watch?b=QnJvYWRjYXN0NDg4MjMwMg%3D%3D",
         "label": "El Paso-Gridley vs. Flanagan-Cornell High School",
@@ -509,6 +501,14 @@
         "team": "Eureka",
         "title": "Eureka MS vs Chillicothe Elementary Center",
         "start": "2026-12-08T23:30:00Z"
+      },
+      {
+        "key": "RmFuQnJvYWRjYXN0NTA5NjEwNw==",
+        "url": "https://fan.hudl.com/usa/il/eureka/organization/2103/eureka-high-school/team/930615/boys-varsity-basketball/watch?b=QnJvYWRjYXN0NTA5NjEwNw%3D%3D",
+        "label": "Eureka vs. Prairie Central",
+        "team": "Eureka",
+        "title": "Eureka High School vs Prairie Central Boys' Varsity Basketball",
+        "start": "2026-12-12T16:00:00Z"
       }
     ],
     "Greenfield (Co-op)": [
