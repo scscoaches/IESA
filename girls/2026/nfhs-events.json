@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-12 03:57",
+  "updatedAt": "2026-12-13 16:58",
   "schools": {
     "abingdonavon-middle-school-avon-il": [
       {
@@ -640,19 +640,19 @@
         "key": "gam25f442737e",
         "url": "https://www.nfhsnetwork.com/events/cornerstone-christian-academy-bloomington-il/gam25f442737e",
         "label": "Chester East vs. Cornerstone",
-        "start": "2026-09-29T23:00:00.000Z"
+        "start": "2026-09-29T23:00:00Z"
       },
       {
         "key": "gam4df162f0c8",
         "url": "https://www.nfhsnetwork.com/events/mt-pulaski-high-school-mt-pulaski-il/gam4df162f0c8",
         "label": "Chester East vs. Mt. Pulaski",
-        "start": "2026-10-22T21:55:00.000Z"
+        "start": "2026-10-22T21:55:00Z"
       },
       {
         "key": "gam46b9cd68cd",
         "url": "https://www.nfhsnetwork.com/events/midwest-central-middle-school-green-valley-il/gam46b9cd68cd",
         "label": "Chester East vs. MCMS",
-        "start": "2026-11-05T23:15:00.000Z"
+        "start": "2026-11-05T23:15:00Z"
       }
     ],
     "chiddix-junior-high-school-normal-il": [
@@ -874,13 +874,13 @@
         "key": "gam36e5753a72",
         "url": "https://www.nfhsnetwork.com/events/cerro-gordo-high-school-cerro-gordo-il/gam36e5753a72",
         "label": "Decatur Unity vs. Cerro Gordo",
-        "start": "2026-10-01T22:00:00.000Z"
+        "start": "2026-10-01T22:00:00Z"
       },
       {
         "key": "gam169cff75f3",
         "url": "https://www.nfhsnetwork.com/events/sangamon-valley-high-school-niantic-il/gam169cff75f3",
         "label": "Decatur Unity vs. Sangamon Valley",
-        "start": "2026-11-17T23:55:00.000Z"
+        "start": "2026-11-17T23:55:00Z"
       }
     ],
     "deemack-junior-high-school-mackinaw-il": [
@@ -1085,13 +1085,13 @@
         "key": "gam3941ee62be",
         "url": "https://www.nfhsnetwork.com/events/leroy-high-school-leroy-il/gam3941ee62be",
         "label": "Epiphany School vs. LeRoy",
-        "start": "2026-10-13T22:25:00.000Z"
+        "start": "2026-10-13T22:25:00Z"
       },
       {
         "key": "gam268eedf728",
         "url": "https://www.nfhsnetwork.com/events/calvary-christian-academy-normal-il/gam268eedf728",
         "label": "Epiphany School vs. Calvary",
-        "start": "2026-10-19T22:55:00.000Z"
+        "start": "2026-10-19T22:55:00Z"
       }
     ],
     "evans-junior-high-school-bloomington-il": [
@@ -1117,7 +1117,7 @@
         "key": "gam1fa4c6324a",
         "url": "https://www.nfhsnetwork.com/events/orion-high-school-orion-il/gam1fa4c6324a",
         "label": "Galesburg vs. Orion",
-        "start": "2026-10-26T22:30:00.000Z"
+        "start": "2026-10-26T22:30:00Z"
       }
     ],
     "galva-high-school-galva-il": [
@@ -1729,7 +1729,7 @@
         "key": "gameb30228748",
         "url": "https://www.nfhsnetwork.com/events/earlville-high-school-earlville-il/gameb30228748",
         "label": "Lisbon JR vs. Earlville JHS",
-        "start": "2026-10-13T21:30:00.000Z"
+        "start": "2026-10-13T21:30:00Z"
       }
     ],
     "litchfield-high-school-litchfield-il": [
@@ -1815,7 +1815,7 @@
         "key": "gam0e1908ea87",
         "url": "https://www.nfhsnetwork.com/events/morton-jr-high-school-morton-il/gam0e1908ea87",
         "label": "Mahomet-Seymour Junior High School vs. Morton Jr",
-        "start": "2026-10-29T21:15:00.000Z"
+        "start": "2026-10-29T21:15:00Z"
       }
     ],
     "maroaforsyth-high-school-maroa-il": [
@@ -2284,13 +2284,13 @@
         "key": "gam39749149f4",
         "url": "https://www.nfhsnetwork.com/events/southwestern-high-school-piasa-il/gam39749149f4",
         "label": "Mt. Olive vs. Southwestern",
-        "start": "2026-11-06T00:00:00.000Z"
+        "start": "2026-11-06T00:00:00Z"
       },
       {
         "key": "gamddbe0a21a1",
         "url": "https://www.nfhsnetwork.com/events/bunker-hill-high-school-bunker-hill-il/gamddbe0a21a1",
         "label": "Mt. Olive vs. Bunker Hill",
-        "start": "2026-11-13T00:00:00.000Z"
+        "start": "2026-11-13T00:00:00Z"
       }
     ],
     "mt-pulaski-high-school-mt-pulaski-il": [
@@ -2695,7 +2695,7 @@
         "key": "gam97a719c5a9",
         "url": "https://www.nfhsnetwork.com/events/martinsville-high-school-martinsville-il/gam97a719c5a9",
         "label": "Paris vs. Martinsville",
-        "start": "2026-10-20T23:00:00.000Z"
+        "start": "2026-10-20T23:00:00Z"
       }
     ],
     "parkview-junior-high-school-lawrenceville-il": [
@@ -3275,19 +3275,19 @@
         "key": "gamd46607b2b9",
         "url": "https://www.nfhsnetwork.com/events/bunker-hill-high-school-bunker-hill-il/gamd46607b2b9",
         "label": "Staunton vs. Bunker Hill",
-        "start": "2026-10-26T23:00:00.000Z"
+        "start": "2026-10-26T23:00:00Z"
       },
       {
         "key": "gam0938891078",
         "url": "https://www.nfhsnetwork.com/events/williamsville-high-school-williamsville-il/gam0938891078",
         "label": "7th Grade Girls Basketball — Staunton Junior High vs. Williamsville Junior High",
-        "start": "2026-11-09T23:55:00.000Z"
+        "start": "2026-11-09T23:55:00Z"
       },
       {
         "key": "gama2f345841d",
         "url": "https://www.nfhsnetwork.com/events/williamsville-high-school-williamsville-il/gama2f345841d",
         "label": "8th Grade Girls Basketball — Staunton Junior High vs. Williamsville Junior High",
-        "start": "2026-11-10T01:25:00.000Z"
+        "start": "2026-11-10T01:25:00Z"
       }
     ],
     "stewardsonstrasburg-high-school-strasburg-il": [
@@ -3405,7 +3405,7 @@
         "key": "gam7343466328",
         "url": "https://www.nfhsnetwork.com/events/tremont-high-school-tremont-il/gam7343466328",
         "label": "Tri-Valley Middle School vs. Tremont",
-        "start": "2026-10-31T13:55:00.000Z"
+        "start": "2026-10-31T13:55:00Z"
       }
     ],
     "united-junior-high-school-monmouth-il": [
