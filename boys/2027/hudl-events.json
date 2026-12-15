@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-13 17:51",
+  "updatedAt": "2026-12-15 09:18",
   "schools": {
     "Arcola": [
       {
@@ -173,8 +173,24 @@
         "start": "2026-12-14T22:30:00Z"
       },
       {
+        "key": "RmFuQnJvYWRjYXN0NTExMDUwNA==",
+        "url": "https://fan.hudl.com/usa/il/champaign/organization/178038/franklin-steam-acade/team/779348/7th-grade-boys-basketball/watch?b=QnJvYWRjYXN0NTExMDUwNA%3D%3D",
+        "label": "Champaign Franklin vs. Mattoon Middle School",
+        "team": "Champaign Franklin",
+        "title": "Franklin STEAM Academy vs Mattoon Middle School Mens Other Basketball",
+        "start": "2026-12-14T23:00:00Z"
+      },
+      {
         "key": "RmFuQnJvYWRjYXN0NDYyOTExMg==",
         "url": "https://fan.hudl.com/usa/il/champaign/organization/178038/franklin-steam-acade/team/765574/8th-grade-boys-basketball/watch?b=QnJvYWRjYXN0NDYyOTExMg%3D%3D",
+        "label": "Champaign Franklin vs. Edison Middle School",
+        "team": "Champaign Franklin",
+        "title": "Franklin STEAM Academy vs Edison Middle School Mens Other Basketball",
+        "start": "2026-12-15T22:30:00Z"
+      },
+      {
+        "key": "RmFuQnJvYWRjYXN0NTExMDUxNQ==",
+        "url": "https://fan.hudl.com/usa/il/champaign/organization/178038/franklin-steam-acade/team/779348/7th-grade-boys-basketball/watch?b=QnJvYWRjYXN0NTExMDUxNQ%3D%3D",
         "label": "Champaign Franklin vs. Edison Middle School",
         "team": "Champaign Franklin",
         "title": "Franklin STEAM Academy vs Edison Middle School Mens Other Basketball",
@@ -245,6 +261,22 @@
         "team": "Collinsville",
         "title": "8th Grade- Collinsville Middle  vs Fulton Middle School Boys' Middle School Basketball",
         "start": "2026-12-10T23:40:00Z"
+      },
+      {
+        "key": "RmFuQnJvYWRjYXN0NTExNDMyOA==",
+        "url": "https://fan.hudl.com/usa/il/collinsville/organization/159370/collinsville-middle/team/572569/boys-basketball--middle-school/watch?b=QnJvYWRjYXN0NTExNDMyOA%3D%3D",
+        "label": "Collinsville vs. Younge",
+        "team": "Collinsville",
+        "title": "7th Grade vs Younge",
+        "start": "2026-12-14T23:10:59Z"
+      },
+      {
+        "key": "RmFuQnJvYWRjYXN0NTExNDMzNg==",
+        "url": "https://fan.hudl.com/usa/il/collinsville/organization/159370/collinsville-middle/team/572569/boys-basketball--middle-school/watch?b=QnJvYWRjYXN0NTExNDMzNg%3D%3D",
+        "label": "Collinsville vs. Younge MS Boys' Middle School",
+        "team": "Collinsville",
+        "title": "8th Grade- Collinsville Middle  vs Younge MS Boys' Middle School Basketball",
+        "start": "2026-12-14T23:45:00Z"
       }
     ],
     "Dieterich": [
@@ -1178,22 +1210,6 @@
       }
     ],
     "Monticello": [
-      {
-        "key": "RmFuQnJvYWRjYXN0NDc0OTY4Nw==",
-        "url": "https://fan.hudl.com/usa/il/monticello/organization/11398/monticello-high-school/team/570734/boys-ms-7th-grade-basketball/watch?b=QnJvYWRjYXN0NDc0OTY4Nw%3D%3D",
-        "label": "Monticello vs. MTZ",
-        "team": "Monticello",
-        "title": "7th Boys Bkb vs MTZ",
-        "start": "2026-12-14T23:50:00Z"
-      },
-      {
-        "key": "RmFuQnJvYWRjYXN0NDY1NjgyMw==",
-        "url": "https://fan.hudl.com/usa/il/monticello/organization/11398/monticello-high-school/team/570733/boys-ms-8th-grade-basketball/watch?b=QnJvYWRjYXN0NDY1NjgyMw%3D%3D",
-        "label": "Monticello vs. MTZ",
-        "team": "Monticello",
-        "title": "8th Boys Bkb vs MTZ",
-        "start": "2026-12-15T00:50:00Z"
-      },
       {
         "key": "RmFuQnJvYWRjYXN0NDY1NjcwNQ==",
         "url": "https://fan.hudl.com/usa/il/monticello/organization/11398/monticello-high-school/team/570734/boys-ms-7th-grade-basketball/watch?b=QnJvYWRjYXN0NDY1NjcwNQ%3D%3D",

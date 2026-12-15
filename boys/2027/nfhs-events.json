@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-13 17:50",
+  "updatedAt": "2026-12-15 09:17",
   "schools": {
     "abingdon-high-school-abingdon-il": [
       {
@@ -373,12 +373,6 @@
       }
     ],
     "bureau-valley-high-school-manlius-il": [
-      {
-        "key": "gamca534ca9a6",
-        "url": "https://www.nfhsnetwork.com/events/bureau-valley-high-school-manlius-il/gamca534ca9a6",
-        "label": "Bureau Valley",
-        "start": "2026-12-14T22:30:00.000Z"
-      },
       {
         "key": "gamd6dabe7961",
         "url": "https://www.nfhsnetwork.com/events/bureau-valley-high-school-manlius-il/gamd6dabe7961",
@@ -1730,6 +1724,12 @@
         "url": "https://www.nfhsnetwork.com/events/indian-creek-high-school-shabbona-il/gam34ce703f75",
         "label": "Paw Paw vs. Indian Creek",
         "start": "2026-12-11T22:25:00.000Z"
+      },
+      {
+        "key": "gam633a7d5c69",
+        "url": "https://www.nfhsnetwork.com/events/indian-creek-high-school-shabbona-il/gam633a7d5c69",
+        "label": "Sandwich vs. Indian Creek",
+        "start": "2026-12-14T22:25:00.000Z"
       }
     ],
     "international-prep-academy-champaign-il": [],
@@ -1752,7 +1752,7 @@
         "key": "gam0fa3f96d1e",
         "url": "https://www.nfhsnetwork.com/events/martinsville-high-school-martinsville-il/gam0fa3f96d1e",
         "label": "Jasper County Junior High School vs. Martinsville",
-        "start": "2026-12-15T00:00:00.000Z"
+        "start": "2027-01-14T00:00:00.000Z"
       }
     ],
     "judah-christian-high-school-champaign-il": [
@@ -1771,12 +1771,6 @@
     ],
     "knoxville-high-school-knoxville-il": [],
     "leroy-high-school-leroy-il": [
-      {
-        "key": "gam3fe8e9b56a",
-        "url": "https://www.nfhsnetwork.com/events/cornerstone-christian-academy-bloomington-il/gam3fe8e9b56a",
-        "label": "LeRoy vs. Cornerstone",
-        "start": "2026-11-13T00:00:00.000Z"
-      },
       {
         "key": "gambee560f9ee",
         "url": "https://www.nfhsnetwork.com/events/leroy-high-school-leroy-il/gambee560f9ee",
@@ -2052,12 +2046,6 @@
         "start": "2026-12-08T00:00:00.000Z"
       },
       {
-        "key": "gam0fa3f96d1e",
-        "url": "https://www.nfhsnetwork.com/events/martinsville-high-school-martinsville-il/gam0fa3f96d1e",
-        "label": "Jasper County Junior High School vs. Martinsville",
-        "start": "2026-12-15T00:00:00.000Z"
-      },
-      {
         "key": "gam9884440748",
         "url": "https://www.nfhsnetwork.com/events/chrisman-high-school-chrisman-il/gam9884440748",
         "label": "Martinsville vs. Chrisman",
@@ -2068,6 +2056,12 @@
         "url": "https://www.nfhsnetwork.com/events/martinsville-high-school-martinsville-il/gamd094183b8f",
         "label": "Martinsville",
         "start": "2027-01-09T18:00:00.000Z"
+      },
+      {
+        "key": "gam0fa3f96d1e",
+        "url": "https://www.nfhsnetwork.com/events/martinsville-high-school-martinsville-il/gam0fa3f96d1e",
+        "label": "Jasper County Junior High School vs. Martinsville",
+        "start": "2027-01-14T00:00:00.000Z"
       },
       {
         "key": "gamc1b082a5c1",
@@ -2099,12 +2093,6 @@
       }
     ],
     "midwest-central-middle-school-green-valley-il": [
-      {
-        "key": "gamc5ca0867a8",
-        "url": "https://www.nfhsnetwork.com/events/midwest-central-middle-school-green-valley-il/gamc5ca0867a8",
-        "label": "MCMS",
-        "start": "2026-11-09T23:15:00.000Z"
-      },
       {
         "key": "gam6fdfd7edca",
         "url": "https://www.nfhsnetwork.com/events/midwest-central-middle-school-green-valley-il/gam6fdfd7edca",
@@ -2300,12 +2288,6 @@
     ],
     "morrisonville-high-school-morrisonville-il": [
       {
-        "key": "gam9a40386d2a",
-        "url": "https://www.nfhsnetwork.com/events/morrisonville-high-school-morrisonville-il/gam9a40386d2a",
-        "label": "Morrisonville",
-        "start": "2026-11-09T23:55:00.000Z"
-      },
-      {
         "key": "gam695c913631",
         "url": "https://www.nfhsnetwork.com/events/morrisonville-high-school-morrisonville-il/gam695c913631",
         "label": "Morrisonville",
@@ -2454,12 +2436,6 @@
     ],
     "mt-pulaski-high-school-mt-pulaski-il": [
       {
-        "key": "gamc860ae2c20",
-        "url": "https://www.nfhsnetwork.com/events/sangamon-valley-high-school-niantic-il/gamc860ae2c20",
-        "label": "Mt. Pulaski vs. Sangamon Valley",
-        "start": "2026-11-03T23:55:00.000Z"
-      },
-      {
         "key": "gamf74154795a",
         "url": "https://www.nfhsnetwork.com/events/new-berlin-elementary-school-new-berlin-il/gamf74154795a",
         "label": "Mt. Pulaski vs. New Berlin Elem",
@@ -2572,6 +2548,12 @@
         "url": "https://www.nfhsnetwork.com/events/mt-pulaski-high-school-mt-pulaski-il/gam1550786917",
         "label": "Greenview vs. Mt. Pulaski",
         "start": "2027-02-08T23:55:00.000Z"
+      },
+      {
+        "key": "gam254550a9d5",
+        "url": "https://www.nfhsnetwork.com/events/mt-pulaski-high-school-mt-pulaski-il/gam254550a9d5",
+        "label": "Illini Central Middle School vs. Mt. Pulaski",
+        "start": "2027-02-10T23:55:00.000Z"
       }
     ],
     "mulberry-grove-junior-high-school-mulberry-grove-il": [
@@ -2665,12 +2647,6 @@
         "url": "https://www.nfhsnetwork.com/events/triopia-high-school-coop-w-meredosiachamb-concord-il/gambdc5c7af57",
         "label": "North Greene vs. Triopia",
         "start": "2026-11-20T00:00:00.000Z"
-      },
-      {
-        "key": "gam3158237e58",
-        "url": "https://www.nfhsnetwork.com/events/north-greene-high-school-white-hall-il/gam3158237e58",
-        "label": "Away vs. North Greene",
-        "start": "2026-12-15T00:00:00.000Z"
       },
       {
         "key": "game9ec11c464",
@@ -2997,7 +2973,14 @@
         "start": "2026-12-01T00:00:00.000Z"
       }
     ],
-    "princeville-high-school-princeville-il": [],
+    "princeville-high-school-princeville-il": [
+      {
+        "key": "gam6881e8a339",
+        "url": "https://www.nfhsnetwork.com/events/rw-cougars-coop-williamsfield-il/gam6881e8a339",
+        "label": "Princeville vs. RW Cougars",
+        "start": "2026-12-14T23:55:00.000Z"
+      }
+    ],
     "putnam-county-junior-high-school-mc-nabb-il": [],
     "quad-cities-christian-school-moline-il": [
       {
@@ -3155,12 +3138,6 @@
         "url": "https://www.nfhsnetwork.com/events/milford-high-school-milford-il/gam10debcf687",
         "label": "Ridgeview vs. Milford",
         "start": "2026-12-08T23:30:00.000Z"
-      },
-      {
-        "key": "gam6178b97a54",
-        "url": "https://www.nfhsnetwork.com/events/trivalley-high-school-downs-il/gam6178b97a54",
-        "label": "Ridgeview vs. Tri-Valley",
-        "start": "2026-12-14T23:15:00.000Z"
       },
       {
         "key": "gam3c71b62837",
@@ -3903,12 +3880,6 @@
         "start": "2026-12-07T23:20:00.000Z"
       },
       {
-        "key": "gam6178b97a54",
-        "url": "https://www.nfhsnetwork.com/events/trivalley-high-school-downs-il/gam6178b97a54",
-        "label": "Ridgeview vs. Tri-Valley",
-        "start": "2026-12-14T23:15:00.000Z"
-      },
-      {
         "key": "gama51f6f5160",
         "url": "https://www.nfhsnetwork.com/events/trivalley-high-school-downs-il/gama51f6f5160",
         "label": "Monticello vs. Tri-Valley",
@@ -4132,18 +4103,6 @@
       }
     ],
     "williamsville-high-school-williamsville-il": [
-      {
-        "key": "gamd647bdc1c9",
-        "url": "https://www.nfhsnetwork.com/events/williamsville-high-school-williamsville-il/gamd647bdc1c9",
-        "label": "8th Grade Boys Basketball — Morton Junior High vs. Williamsville Junior High",
-        "start": "2026-11-17T01:15:00.000Z"
-      },
-      {
-        "key": "gam666fbfef89",
-        "url": "https://www.nfhsnetwork.com/events/new-berlin-elementary-school-new-berlin-il/gam666fbfef89",
-        "label": "Williamsville vs. New Berlin Elem",
-        "start": "2026-11-17T23:55:00.000Z"
-      },
       {
         "key": "gamc19f2d1fdb",
         "url": "https://www.nfhsnetwork.com/events/williamsville-high-school-williamsville-il/gamc19f2d1fdb",
