@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-15 09:17",
+  "updatedAt": "2026-12-16 05:15",
   "schools": {
     "abingdon-high-school-abingdon-il": [
       {
@@ -396,12 +396,6 @@
     "bushnellprairie-city-high-school-bushnell-il": [],
     "calhoun-high-school-hardin-il": [],
     "calvary-academy-springfield-il": [
-      {
-        "key": "gam9a4f8f62c8",
-        "url": "https://www.nfhsnetwork.com/events/calvary-academy-springfield-il/gam9a4f8f62c8",
-        "label": "Calvary",
-        "start": "2026-11-16T23:55:00.000Z"
-      },
       {
         "key": "gam88bfaec96e",
         "url": "https://www.nfhsnetwork.com/events/calvary-academy-springfield-il/gam88bfaec96e",
@@ -1421,12 +1415,6 @@
     ],
     "greenview-high-school-greenview-il": [
       {
-        "key": "gamb9e1fe4884",
-        "url": "https://www.nfhsnetwork.com/events/greenview-high-school-greenview-il/gamb9e1fe4884",
-        "label": "ISD vs. Greenview",
-        "start": "2026-11-10T00:00:00.000Z"
-      },
-      {
         "key": "gam015b1a0347",
         "url": "https://www.nfhsnetwork.com/events/greenview-high-school-greenview-il/gam015b1a0347",
         "label": "PORTA vs. Greenview",
@@ -1490,7 +1478,7 @@
         "key": "gam16aeef3f8a",
         "url": "https://www.nfhsnetwork.com/events/greenview-high-school-greenview-il/gam16aeef3f8a",
         "label": "Away vs. Greenview",
-        "start": "2026-12-17T23:00:00.000Z"
+        "start": "2026-12-18T00:00:00.000Z"
       },
       {
         "key": "gam05510242af",
@@ -3040,12 +3028,6 @@
         "start": "2026-12-08T00:00:00.000Z"
       },
       {
-        "key": "gam61968f33cf",
-        "url": "https://www.nfhsnetwork.com/events/ramsey-high-school-ramsey-il/gam61968f33cf",
-        "label": "Ramsey",
-        "start": "2026-12-16T00:00:00.000Z"
-      },
-      {
         "key": "gam239e8ce630",
         "url": "https://www.nfhsnetwork.com/events/ramsey-high-school-ramsey-il/gam239e8ce630",
         "label": "Ramsey",
@@ -3079,12 +3061,6 @@
       }
     ],
     "ridgeview-high-school-colfax-il": [
-      {
-        "key": "gamf14dc5208c",
-        "url": "https://www.nfhsnetwork.com/events/ridgeview-high-school-colfax-il/gamf14dc5208c",
-        "label": "Ridgeview",
-        "start": "2026-11-09T23:25:00.000Z"
-      },
       {
         "key": "gam244892246f",
         "url": "https://www.nfhsnetwork.com/events/cornerstone-christian-academy-bloomington-il/gam244892246f",
@@ -3260,6 +3236,12 @@
         "url": "https://www.nfhsnetwork.com/events/schlarman-academy-danville-il/gam372d4a0b12",
         "label": "Schlarman",
         "start": "2026-12-12T15:00:00.000Z"
+      },
+      {
+        "key": "gameefd1a462e",
+        "url": "https://www.nfhsnetwork.com/events/schlarman-academy-danville-il/gameefd1a462e",
+        "label": "MGS vs. Schlarman",
+        "start": "2026-12-16T00:00:00.000Z"
       }
     ],
     "schuyler-industry-middle-school-rushville-il": [],

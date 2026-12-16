@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-15 09:18",
+  "updatedAt": "2026-12-16 05:16",
   "schools": {
     "Arcola": [
       {
@@ -277,6 +277,22 @@
         "team": "Collinsville",
         "title": "8th Grade- Collinsville Middle  vs Younge MS Boys' Middle School Basketball",
         "start": "2026-12-14T23:45:00Z"
+      },
+      {
+        "key": "RmFuQnJvYWRjYXN0NTExOTYxNg==",
+        "url": "https://fan.hudl.com/usa/il/collinsville/organization/159370/collinsville-middle/team/572569/boys-basketball--middle-school/watch?b=QnJvYWRjYXN0NTExOTYxNg%3D%3D",
+        "label": "Collinsville vs. ESTL- Lincoln MS Boys' Middle School",
+        "team": "Collinsville",
+        "title": "7th Grade- Collinsville Middle  vs ESTL- Lincoln MS Boys' Middle School Basketball",
+        "start": "2026-12-16T22:25:00Z"
+      },
+      {
+        "key": "RmFuQnJvYWRjYXN0NTExOTYyNw==",
+        "url": "https://fan.hudl.com/usa/il/collinsville/organization/159370/collinsville-middle/team/572569/boys-basketball--middle-school/watch?b=QnJvYWRjYXN0NTExOTYyNw%3D%3D",
+        "label": "Collinsville vs. ESTL- Lincoln Boys' Middle School",
+        "team": "Collinsville",
+        "title": "8th Grade- Collinsville Middle  vs ESTL- Lincoln Boys' Middle School Basketball",
+        "start": "2026-12-16T23:40:00Z"
       }
     ],
     "Dieterich": [
@@ -365,14 +381,6 @@
     ],
     "El Paso-Gridley": [
       {
-        "key": "RmFuQnJvYWRjYXN0NDg4MjMwMg==",
-        "url": "https://fan.hudl.com/usa/il/el-paso/organization/2677/el-paso-gridley-high-school/team/975910/boys-junior-varsity-basketball/watch?b=QnJvYWRjYXN0NDg4MjMwMg%3D%3D",
-        "label": "El Paso-Gridley vs. Flanagan-Cornell High School",
-        "team": "El Paso-Gridley",
-        "title": "El Paso-Gridley High School vs Flanagan-Cornell High School Mens JV Basketball",
-        "start": "2026-12-15T23:25:00Z"
-      },
-      {
         "key": "RmFuQnJvYWRjYXN0NDg4MjMzMw==",
         "url": "https://fan.hudl.com/usa/il/el-paso/organization/2677/el-paso-gridley-high-school/team/975910/boys-junior-varsity-basketball/watch?b=QnJvYWRjYXN0NDg4MjMzMw%3D%3D",
         "label": "El Paso-Gridley vs. Lexington Freshman",
@@ -429,129 +437,8 @@
         "start": "2027-02-16T23:30:00Z"
       }
     ],
-    "Eureka": [
-      {
-        "key": "RmFuQnJvYWRjYXN0NDcwNjc3OA==",
-        "url": "https://fan.hudl.com/usa/il/eureka/organization/2103/eureka-high-school/team/930615/boys-varsity-basketball/watch?b=QnJvYWRjYXN0NDcwNjc3OA%3D%3D",
-        "label": "Eureka vs. Green & White Scrimmage",
-        "team": "Eureka",
-        "title": "Eureka Middle School vs. Green & White Scrimmage",
-        "start": "2026-10-27T22:30:00Z"
-      },
-      {
-        "key": "RmFuQnJvYWRjYXN0NDc0NDg0Ng==",
-        "url": "https://fan.hudl.com/usa/il/eureka/organization/2103/eureka-high-school/team/930615/boys-varsity-basketball/watch?b=QnJvYWRjYXN0NDc0NDg0Ng%3D%3D",
-        "label": "Eureka vs. Olympia",
-        "team": "Eureka",
-        "title": "EMS TipOff: Peoria Christian vs Olympia",
-        "start": "2026-11-03T22:30:00Z"
-      },
-      {
-        "key": "RmFuQnJvYWRjYXN0NDc0NDg5Ng==",
-        "url": "https://fan.hudl.com/usa/il/eureka/organization/2103/eureka-high-school/team/930615/boys-varsity-basketball/watch?b=QnJvYWRjYXN0NDc0NDg5Ng%3D%3D",
-        "label": "Eureka vs. Dee-Mack JHS",
-        "team": "Eureka",
-        "title": "EMS TipOff: Eureka MS vs Dee-Mack JHS",
-        "start": "2026-11-04T00:45:00Z"
-      },
-      {
-        "key": "RmFuQnJvYWRjYXN0NDc2NDY2NQ==",
-        "url": "https://fan.hudl.com/usa/il/eureka/organization/2103/eureka-high-school/team/930615/boys-varsity-basketball/watch?b=QnJvYWRjYXN0NDc2NDY2NQ%3D%3D",
-        "label": "Eureka vs. Olympia",
-        "team": "Eureka",
-        "title": "EMS TipOff: Dee-Mack vs Olympia",
-        "start": "2026-11-05T22:30:00Z"
-      },
-      {
-        "key": "RmFuQnJvYWRjYXN0NDc2NTU3NQ==",
-        "url": "https://fan.hudl.com/usa/il/eureka/organization/2103/eureka-high-school/team/930615/boys-varsity-basketball/watch?b=QnJvYWRjYXN0NDc2NTU3NQ%3D%3D",
-        "label": "Eureka vs. Olympia",
-        "team": "Eureka",
-        "title": "EMS TipOff: EMS vs Olympia",
-        "start": "2026-11-06T00:45:00Z"
-      },
-      {
-        "key": "RmFuQnJvYWRjYXN0NDc3NDQ1Nw==",
-        "url": "https://fan.hudl.com/usa/il/eureka/organization/2103/eureka-high-school/team/930615/boys-varsity-basketball/watch?b=QnJvYWRjYXN0NDc3NDQ1Nw%3D%3D",
-        "label": "Eureka vs. Dee-Mack",
-        "team": "Eureka",
-        "title": "Eureka High School vs Dee-Mack Boys' Varsity Basketball",
-        "start": "2026-11-07T14:05:34Z"
-      },
-      {
-        "key": "RmFuQnJvYWRjYXN0NDc3NDQ3NQ==",
-        "url": "https://fan.hudl.com/usa/il/eureka/organization/2103/eureka-high-school/team/930615/boys-varsity-basketball/watch?b=QnJvYWRjYXN0NDc3NDQ3NQ%3D%3D",
-        "label": "Eureka vs. Dee-Mack",
-        "team": "Eureka",
-        "title": "Eureka High School vs Dee-Mack Boys' Varsity Basketball",
-        "start": "2026-11-07T16:00:43Z"
-      },
-      {
-        "key": "RmFuQnJvYWRjYXN0NDc3NDQ5Mw==",
-        "url": "https://fan.hudl.com/usa/il/eureka/organization/2103/eureka-high-school/team/930615/boys-varsity-basketball/watch?b=QnJvYWRjYXN0NDc3NDQ5Mw%3D%3D",
-        "label": "Eureka vs. Peoria Christian High School",
-        "team": "Eureka",
-        "title": "Eureka High School vs Peoria Christian High School Boys' Varsity Basketball",
-        "start": "2026-11-07T18:15:00Z"
-      },
-      {
-        "key": "RmFuQnJvYWRjYXN0NDc5ODU2Mw==",
-        "url": "https://fan.hudl.com/usa/il/eureka/organization/2103/eureka-high-school/team/930615/boys-varsity-basketball/watch?b=QnJvYWRjYXN0NDc5ODU2Mw%3D%3D",
-        "label": "Eureka vs. Tremont Middle School",
-        "team": "Eureka",
-        "title": "Eureka Middle School vs Tremont Middle School",
-        "start": "2026-11-10T23:30:00Z"
-      },
-      {
-        "key": "RmFuQnJvYWRjYXN0NDgxNTQwNQ==",
-        "url": "https://fan.hudl.com/usa/il/eureka/organization/2103/eureka-high-school/team/930615/boys-varsity-basketball/watch?b=QnJvYWRjYXN0NDgxNTQwNQ%3D%3D",
-        "label": "Eureka vs. Mossville",
-        "team": "Eureka",
-        "title": "Eureka MS vs Mossville JH Boys Basketball",
-        "start": "2026-11-12T23:30:00Z"
-      },
-      {
-        "key": "RmFuQnJvYWRjYXN0NDg0NTcwNw==",
-        "url": "https://fan.hudl.com/usa/il/eureka/organization/2103/eureka-high-school/team/930615/boys-varsity-basketball/watch?b=QnJvYWRjYXN0NDg0NTcwNw%3D%3D",
-        "label": "Eureka vs. Roanoke-Benson",
-        "team": "Eureka",
-        "title": "Eureka Middle School vs Roanoke-Benson JH Basketball",
-        "start": "2026-11-16T23:30:00Z"
-      },
-      {
-        "key": "RmFuQnJvYWRjYXN0NDg1NTY2Mg==",
-        "url": "https://fan.hudl.com/usa/il/eureka/organization/2103/eureka-high-school/team/930615/boys-varsity-basketball/watch?b=QnJvYWRjYXN0NDg1NTY2Mg%3D%3D",
-        "label": "Eureka vs. Germantown Hills",
-        "team": "Eureka",
-        "title": "Eureka MS vs Germantown Hills Boys Basketball",
-        "start": "2026-11-17T23:30:00Z"
-      },
-      {
-        "key": "RmFuQnJvYWRjYXN0NTA1NTMwNw==",
-        "url": "https://fan.hudl.com/usa/il/eureka/organization/2103/eureka-high-school/team/930615/boys-varsity-basketball/watch?b=QnJvYWRjYXN0NTA1NTMwNw%3D%3D",
-        "label": "Eureka vs. Chillicothe Elementary Center",
-        "team": "Eureka",
-        "title": "Eureka MS vs Chillicothe Elementary Center",
-        "start": "2026-12-08T23:30:00Z"
-      },
-      {
-        "key": "RmFuQnJvYWRjYXN0NTA5NjEwNw==",
-        "url": "https://fan.hudl.com/usa/il/eureka/organization/2103/eureka-high-school/team/930615/boys-varsity-basketball/watch?b=QnJvYWRjYXN0NTA5NjEwNw%3D%3D",
-        "label": "Eureka vs. Prairie Central",
-        "team": "Eureka",
-        "title": "Eureka High School vs Prairie Central Boys' Varsity Basketball",
-        "start": "2026-12-12T16:00:00Z"
-      }
-    ],
+    "Eureka": [],
     "Greenfield (Co-op)": [
-      {
-        "key": "RmFuQnJvYWRjYXN0NDcxMDExNg==",
-        "url": "https://fan.hudl.com/usa/il/greenfield/organization/20029/greenfieldnorthwest-high-school/team/870915/gnw-jh-boys-basketball/watch?b=QnJvYWRjYXN0NDcxMDExNg%3D%3D",
-        "label": "Greenfield vs. AC Central",
-        "team": "Greenfield (Co-op)",
-        "title": "GNW vs. AC Central JH BBB",
-        "start": "2026-12-15T23:55:00Z"
-      },
       {
         "key": "RmFuQnJvYWRjYXN0NDc3MDUwMw==",
         "url": "https://fan.hudl.com/usa/il/greenfield/organization/20029/greenfieldnorthwest-high-school/team/870915/gnw-jh-boys-basketball/watch?b=QnJvYWRjYXN0NDc3MDUwMw%3D%3D",
@@ -823,6 +710,14 @@
         "team": "Hume Shiloh",
         "title": "Arcola High School vs Shiloh High School Mens Other Basketball",
         "start": "2026-12-10T23:55:00Z"
+      },
+      {
+        "key": "RmFuQnJvYWRjYXN0NTEzMzQ4Mg==",
+        "url": "https://fan.hudl.com/usa/il/hume/organization/48101/shilohheritage-high-school/team/870997/jr-high-boys-basketball/watch?b=QnJvYWRjYXN0NTEzMzQ4Mg%3D%3D",
+        "label": "Shiloh CUSD Recording",
+        "team": "Hume Shiloh",
+        "title": "Shiloh CUSD Recording",
+        "start": "2026-12-16T00:31:26Z"
       }
     ],
     "Kansas (Co-op)": [
@@ -1235,6 +1130,22 @@
         "team": "Oneida ROWVA (Co-op)",
         "title": "ROWVA/Galva/Williams vs Galva Boys' JuniorVarsity Basketball",
         "start": "2026-11-28T19:02:09Z"
+      },
+      {
+        "key": "RmFuQnJvYWRjYXN0NTEyNjMxMQ==",
+        "url": "https://fan.hudl.com/usa/il/oneida/organization/29965/rowvagalvawilliams-high-school/team/854831/boys-junior-varsity-basketball/watch?b=QnJvYWRjYXN0NTEyNjMxMQ%3D%3D",
+        "label": "Oneida ROWVA vs. North Fulton JV",
+        "team": "Oneida ROWVA (Co-op)",
+        "title": "Rowva/Williamsfield High School vs North Fulton JV Mens JV Basketball",
+        "start": "2026-12-15T23:45:00Z"
+      },
+      {
+        "key": "RmFuQnJvYWRjYXN0NTEzMzEwMw==",
+        "url": "https://fan.hudl.com/usa/il/oneida/organization/29965/rowvagalvawilliams-high-school/team/854831/boys-junior-varsity-basketball/watch?b=QnJvYWRjYXN0NTEzMzEwMw%3D%3D",
+        "label": "Oneida ROWVA vs. NF",
+        "team": "Oneida ROWVA (Co-op)",
+        "title": "ROWVA/Galva/Williams vs NF Boys' JuniorVarsity Basketball",
+        "start": "2026-12-16T00:01:26Z"
       }
     ],
     "Pawnee": [
