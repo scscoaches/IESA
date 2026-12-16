@@ -1,12 +1,24 @@
 window.iesaBracketCache = {
-  "updatedAt": "2026-12-15 22:24",
+  "updatedAt": "2026-12-16 04:56",
   "year": 2026,
   "grade": "8th",
   "regionals": {
+    "4": {
+      "winner": "Channahon",
+      "loser": "Sandwich",
+      "score": "28-11",
+      "sourceUrl": "https://www.iesa.org/activities/gbk/qualifiers_Sectional.asp?Year=2026&Class=8-3A"
+    },
     "1": {
       "winner": "Country Club Hills Southwood",
       "loser": "Calumet Park Calumet",
       "score": "35-23",
+      "sourceUrl": "https://www.iesa.org/activities/gbk/qualifiers_Sectional.asp?Year=2026&Class=8-3A"
+    },
+    "3": {
+      "winner": "Burr Ridge Gower",
+      "loser": "Crestwood Hale",
+      "score": "48-34",
       "sourceUrl": "https://www.iesa.org/activities/gbk/qualifiers_Sectional.asp?Year=2026&Class=8-3A"
     },
     "7": {
@@ -21,22 +33,28 @@ window.iesaBracketCache = {
       "score": "39-16",
       "sourceUrl": "https://www.iesa.org/activities/gbk/qualifiers_Sectional.asp?Year=2026&Class=8-3A"
     },
-    "4": {
-      "winner": "Channahon",
-      "loser": "Sandwich",
-      "score": "28-11",
-      "sourceUrl": "https://www.iesa.org/activities/gbk/qualifiers_Sectional.asp?Year=2026&Class=8-3A"
-    },
     "10": {
       "winner": "Downs Tri-Valley",
       "loser": "Maroa-Forsyth",
       "score": "28-16",
       "sourceUrl": "https://www.iesa.org/activities/gbk/qualifiers_Sectional.asp?Year=2026&Class=8-3A"
     },
-    "16": {
-      "winner": "Staunton",
-      "loser": "Gillespie",
-      "score": "44-13",
+    "8": {
+      "winner": "Washington MS",
+      "loser": "Metamora GS (Co-op)",
+      "score": "41-39",
+      "sourceUrl": "https://www.iesa.org/activities/gbk/qualifiers_Sectional.asp?Year=2026&Class=8-3A"
+    },
+    "9": {
+      "winner": "St. Joseph",
+      "loser": "Tolono Unity",
+      "score": "26-14",
+      "sourceUrl": "https://www.iesa.org/activities/gbk/qualifiers_Sectional.asp?Year=2026&Class=8-3A"
+    },
+    "2": {
+      "winner": "Manteno",
+      "loser": "Peotone",
+      "score": "27-21",
       "sourceUrl": "https://www.iesa.org/activities/gbk/qualifiers_Sectional.asp?Year=2026&Class=8-3A"
     },
     "5": {
@@ -57,28 +75,10 @@ window.iesaBracketCache = {
       "score": "50-18",
       "sourceUrl": "https://www.iesa.org/activities/gbk/qualifiers_Sectional.asp?Year=2026&Class=8-3A"
     },
-    "8": {
-      "winner": "Washington MS",
-      "loser": "Metamora GS (Co-op)",
-      "score": "41-39",
-      "sourceUrl": "https://www.iesa.org/activities/gbk/qualifiers_Sectional.asp?Year=2026&Class=8-3A"
-    },
     "11": {
       "winner": "Williamsville",
       "loser": "Illiopolis Sangamon Valley (Co-op)",
       "score": "45-15",
-      "sourceUrl": "https://www.iesa.org/activities/gbk/qualifiers_Sectional.asp?Year=2026&Class=8-3A"
-    },
-    "2": {
-      "winner": "Manteno",
-      "loser": "Peotone",
-      "score": "27-21",
-      "sourceUrl": "https://www.iesa.org/activities/gbk/qualifiers_Sectional.asp?Year=2026&Class=8-3A"
-    },
-    "9": {
-      "winner": "St. Joseph",
-      "loser": "Tolono Unity",
-      "score": "26-14",
       "sourceUrl": "https://www.iesa.org/activities/gbk/qualifiers_Sectional.asp?Year=2026&Class=8-3A"
     },
     "13": {
@@ -93,17 +93,27 @@ window.iesaBracketCache = {
       "score": "35-15",
       "sourceUrl": "https://www.iesa.org/activities/gbk/qualifiers_Sectional.asp?Year=2026&Class=8-3A"
     },
-    "3": {
-      "winner": "Burr Ridge Gower",
-      "loser": "Crestwood Hale",
-      "score": "48-34",
+    "16": {
+      "winner": "Staunton",
+      "loser": "Gillespie",
+      "score": "44-13",
       "sourceUrl": "https://www.iesa.org/activities/gbk/qualifiers_Sectional.asp?Year=2026&Class=8-3A"
     }
   },
   "sectionalPairingRecords": {
+    "4": {
+      "team": "Channahon",
+      "record": "15-4",
+      "sourceUrl": "https://www.iesa.org/activities/gbk/qualifiers_Sectional.asp?Year=2026&Class=8-3A"
+    },
     "1": {
       "team": "Country Club Hills Southwood",
       "record": "9-0",
+      "sourceUrl": "https://www.iesa.org/activities/gbk/qualifiers_Sectional.asp?Year=2026&Class=8-3A"
+    },
+    "3": {
+      "team": "Burr Ridge Gower",
+      "record": "11-2",
       "sourceUrl": "https://www.iesa.org/activities/gbk/qualifiers_Sectional.asp?Year=2026&Class=8-3A"
     },
     "7": {
@@ -116,34 +126,9 @@ window.iesaBracketCache = {
       "record": "20-3",
       "sourceUrl": "https://www.iesa.org/activities/gbk/qualifiers_Sectional.asp?Year=2026&Class=8-3A"
     },
-    "4": {
-      "team": "Channahon",
-      "record": "15-4",
-      "sourceUrl": "https://www.iesa.org/activities/gbk/qualifiers_Sectional.asp?Year=2026&Class=8-3A"
-    },
     "10": {
       "team": "Downs Tri-Valley",
       "record": "22-2",
-      "sourceUrl": "https://www.iesa.org/activities/gbk/qualifiers_Sectional.asp?Year=2026&Class=8-3A"
-    },
-    "6": {
-      "team": "Avon Abingdon Avon",
-      "record": "16-6",
-      "sourceUrl": "https://www.iesa.org/activities/gbk/qualifiers_Sectional.asp?Year=2026&Class=8-3A"
-    },
-    "16": {
-      "team": "Staunton",
-      "record": "24-1",
-      "sourceUrl": "https://www.iesa.org/activities/gbk/qualifiers_Sectional.asp?Year=2026&Class=8-3A"
-    },
-    "9": {
-      "team": "St. Joseph",
-      "record": "19-4",
-      "sourceUrl": "https://www.iesa.org/activities/gbk/qualifiers_Sectional.asp?Year=2026&Class=8-3A"
-    },
-    "12": {
-      "team": "Virginia (Co-op)",
-      "record": "21-1",
       "sourceUrl": "https://www.iesa.org/activities/gbk/qualifiers_Sectional.asp?Year=2026&Class=8-3A"
     },
     "8": {
@@ -151,14 +136,29 @@ window.iesaBracketCache = {
       "record": "21-3",
       "sourceUrl": "https://www.iesa.org/activities/gbk/qualifiers_Sectional.asp?Year=2026&Class=8-3A"
     },
-    "11": {
-      "team": "Williamsville",
-      "record": "18-2",
+    "9": {
+      "team": "St. Joseph",
+      "record": "19-4",
       "sourceUrl": "https://www.iesa.org/activities/gbk/qualifiers_Sectional.asp?Year=2026&Class=8-3A"
     },
     "2": {
       "team": "Manteno",
       "record": "13-11",
+      "sourceUrl": "https://www.iesa.org/activities/gbk/qualifiers_Sectional.asp?Year=2026&Class=8-3A"
+    },
+    "11": {
+      "team": "Williamsville",
+      "record": "18-2",
+      "sourceUrl": "https://www.iesa.org/activities/gbk/qualifiers_Sectional.asp?Year=2026&Class=8-3A"
+    },
+    "6": {
+      "team": "Avon Abingdon Avon",
+      "record": "16-6",
+      "sourceUrl": "https://www.iesa.org/activities/gbk/qualifiers_Sectional.asp?Year=2026&Class=8-3A"
+    },
+    "12": {
+      "team": "Virginia (Co-op)",
+      "record": "21-1",
       "sourceUrl": "https://www.iesa.org/activities/gbk/qualifiers_Sectional.asp?Year=2026&Class=8-3A"
     },
     "13": {
@@ -171,49 +171,13 @@ window.iesaBracketCache = {
       "record": "23-3",
       "sourceUrl": "https://www.iesa.org/activities/gbk/qualifiers_Sectional.asp?Year=2026&Class=8-3A"
     },
-    "3": {
-      "team": "Burr Ridge Gower",
-      "record": "11-2",
+    "16": {
+      "team": "Staunton",
+      "record": "24-1",
       "sourceUrl": "https://www.iesa.org/activities/gbk/qualifiers_Sectional.asp?Year=2026&Class=8-3A"
     }
   },
   "sectionals": {
-    "8": {
-      "winner": "Staunton",
-      "loser": "Hillsboro",
-      "score": "38-23",
-      "sourceUrl": "https://www.iesa.org/activities/gbk/qualifiers_State.asp?Year=2026&Class=8-3A"
-    },
-    "5": {
-      "winner": "Downs Tri-Valley",
-      "loser": "St. Joseph",
-      "score": "25-17",
-      "sourceUrl": "https://www.iesa.org/activities/gbk/qualifiers_State.asp?Year=2026&Class=8-3A"
-    },
-    "3": {
-      "winner": "Avon Abingdon Avon",
-      "loser": "Princeton Logan",
-      "score": "22-20",
-      "sourceUrl": "https://www.iesa.org/activities/gbk/qualifiers_State.asp?Year=2026&Class=8-3A"
-    },
-    "2": {
-      "winner": "Channahon",
-      "loser": "Burr Ridge Gower",
-      "score": "48-25",
-      "sourceUrl": "https://www.iesa.org/activities/gbk/qualifiers_State.asp?Year=2026&Class=8-3A"
-    },
-    "7": {
-      "winner": "Teutopolis",
-      "loser": "Paris Mayo",
-      "score": "35-23",
-      "sourceUrl": "https://www.iesa.org/activities/gbk/qualifiers_State.asp?Year=2026&Class=8-3A"
-    },
-    "6": {
-      "winner": "Virginia (Co-op)",
-      "loser": "Williamsville",
-      "score": "33-31",
-      "sourceUrl": "https://www.iesa.org/activities/gbk/qualifiers_State.asp?Year=2026&Class=8-3A"
-    },
     "1": {
       "winner": "Country Club Hills Southwood",
       "loser": "Manteno",
@@ -225,9 +189,49 @@ window.iesaBracketCache = {
       "loser": "Washington MS",
       "score": "44-37",
       "sourceUrl": "https://www.iesa.org/activities/gbk/qualifiers_State.asp?Year=2026&Class=8-3A"
+    },
+    "5": {
+      "winner": "Downs Tri-Valley",
+      "loser": "St. Joseph",
+      "score": "25-17",
+      "sourceUrl": "https://www.iesa.org/activities/gbk/qualifiers_State.asp?Year=2026&Class=8-3A"
+    },
+    "7": {
+      "winner": "Teutopolis",
+      "loser": "Paris Mayo",
+      "score": "35-23",
+      "sourceUrl": "https://www.iesa.org/activities/gbk/qualifiers_State.asp?Year=2026&Class=8-3A"
+    },
+    "2": {
+      "winner": "Channahon",
+      "loser": "Burr Ridge Gower",
+      "score": "48-25",
+      "sourceUrl": "https://www.iesa.org/activities/gbk/qualifiers_State.asp?Year=2026&Class=8-3A"
+    },
+    "8": {
+      "winner": "Staunton",
+      "loser": "Hillsboro",
+      "score": "38-23",
+      "sourceUrl": "https://www.iesa.org/activities/gbk/qualifiers_State.asp?Year=2026&Class=8-3A"
+    },
+    "6": {
+      "winner": "Virginia (Co-op)",
+      "loser": "Williamsville",
+      "score": "33-31",
+      "sourceUrl": "https://www.iesa.org/activities/gbk/qualifiers_State.asp?Year=2026&Class=8-3A"
+    },
+    "3": {
+      "winner": "Avon Abingdon Avon",
+      "loser": "Princeton Logan",
+      "score": "22-20",
+      "sourceUrl": "https://www.iesa.org/activities/gbk/qualifiers_State.asp?Year=2026&Class=8-3A"
     }
   },
   "quarterfinalMatchups": {
+    "4": [
+      6,
+      8
+    ],
     "2": [
       3,
       2
@@ -239,10 +243,6 @@ window.iesaBracketCache = {
     "3": [
       7,
       1
-    ],
-    "4": [
-      6,
-      8
     ]
   },
   "games": {
@@ -259,20 +259,6 @@ window.iesaBracketCache = {
       "loser": null,
       "sourceUrl": "https://www.iesa.org/activities/gbk/scoreboards/index.asp?Year=2026&Class=8-3A"
     },
-    "5": {
-      "teams": [
-        "El Paso-Gridley",
-        "Avon Abingdon Avon"
-      ],
-      "scores": [
-        36,
-        27
-      ],
-      "winner": "El Paso-Gridley",
-      "loser": "Avon Abingdon Avon",
-      "sourceUrl": "https://www.iesa.org/activities/gbk/scoreboards/index.asp?Year=2026&Class=8-3A",
-      "boxScoreUrl": "https://www.iesa.org/activities/gbk/scoreboards/contestDetails.asp?StateContestID=23236&StateID=3256&Year=2026&Class=8-3A&Position=4"
-    },
     "3": {
       "teams": [
         "Teutopolis",
@@ -286,6 +272,33 @@ window.iesaBracketCache = {
       "loser": "Country Club Hills Southwood",
       "sourceUrl": "https://www.iesa.org/activities/gbk/scoreboards/index.asp?Year=2026&Class=8-3A",
       "boxScoreUrl": "https://www.iesa.org/activities/gbk/scoreboards/contestDetails.asp?StateContestID=23234&StateID=3256&Year=2026&Class=8-3A&Position=6"
+    },
+    "4": {
+      "teams": [
+        "Virginia (Co-op)",
+        "Staunton"
+      ],
+      "scores": [
+        45,
+        31
+      ],
+      "winner": "Virginia (Co-op)",
+      "loser": "Staunton",
+      "sourceUrl": "https://www.iesa.org/activities/gbk/scoreboards/index.asp?Year=2026&Class=8-3A",
+      "boxScoreUrl": "https://www.iesa.org/activities/gbk/scoreboards/contestDetails.asp?StateContestID=23235&StateID=3256&Year=2026&Class=8-3A&Position=5"
+    },
+    "7": {
+      "teams": [
+        "Avon Abingdon Avon",
+        "Teutopolis"
+      ],
+      "scores": [
+        null,
+        null
+      ],
+      "winner": null,
+      "loser": null,
+      "sourceUrl": "https://www.iesa.org/activities/gbk/scoreboards/index.asp?Year=2026&Class=8-3A"
     },
     "2": {
       "teams": [
@@ -301,19 +314,6 @@ window.iesaBracketCache = {
       "sourceUrl": "https://www.iesa.org/activities/gbk/scoreboards/index.asp?Year=2026&Class=8-3A",
       "boxScoreUrl": "https://www.iesa.org/activities/gbk/scoreboards/contestDetails.asp?StateContestID=23233&StateID=3256&Year=2026&Class=8-3A&Position=7"
     },
-    "7": {
-      "teams": [
-        "Avon Abingdon Avon",
-        "Teutopolis"
-      ],
-      "scores": [
-        null,
-        null
-      ],
-      "winner": null,
-      "loser": null,
-      "sourceUrl": "https://www.iesa.org/activities/gbk/scoreboards/index.asp?Year=2026&Class=8-3A"
-    },
     "6": {
       "teams": [
         "Teutopolis",
@@ -328,6 +328,20 @@ window.iesaBracketCache = {
       "sourceUrl": "https://www.iesa.org/activities/gbk/scoreboards/index.asp?Year=2026&Class=8-3A",
       "boxScoreUrl": "https://www.iesa.org/activities/gbk/scoreboards/contestDetails.asp?StateContestID=23237&StateID=3256&Year=2026&Class=8-3A&Position=3"
     },
+    "5": {
+      "teams": [
+        "El Paso-Gridley",
+        "Avon Abingdon Avon"
+      ],
+      "scores": [
+        36,
+        27
+      ],
+      "winner": "El Paso-Gridley",
+      "loser": "Avon Abingdon Avon",
+      "sourceUrl": "https://www.iesa.org/activities/gbk/scoreboards/index.asp?Year=2026&Class=8-3A",
+      "boxScoreUrl": "https://www.iesa.org/activities/gbk/scoreboards/contestDetails.asp?StateContestID=23236&StateID=3256&Year=2026&Class=8-3A&Position=4"
+    },
     "1": {
       "teams": [
         "El Paso-Gridley",
@@ -341,20 +355,6 @@ window.iesaBracketCache = {
       "loser": "Downs Tri-Valley",
       "sourceUrl": "https://www.iesa.org/activities/gbk/scoreboards/index.asp?Year=2026&Class=8-3A",
       "boxScoreUrl": "https://www.iesa.org/activities/gbk/scoreboards/contestDetails.asp?StateContestID=23232&StateID=3256&Year=2026&Class=8-3A&Position=8"
-    },
-    "4": {
-      "teams": [
-        "Virginia (Co-op)",
-        "Staunton"
-      ],
-      "scores": [
-        45,
-        31
-      ],
-      "winner": "Virginia (Co-op)",
-      "loser": "Staunton",
-      "sourceUrl": "https://www.iesa.org/activities/gbk/scoreboards/index.asp?Year=2026&Class=8-3A",
-      "boxScoreUrl": "https://www.iesa.org/activities/gbk/scoreboards/contestDetails.asp?StateContestID=23235&StateID=3256&Year=2026&Class=8-3A&Position=5"
     }
   }
 };
