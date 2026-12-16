@@ -175,6 +175,51 @@ for (const fixture of confirmedJerseys) {
     assert.equal(combine(entries).length, 2, `${fixture.name} confirmation is sport-specific`);
 }
 team.sport.sport = "girls";
+const identityStart = source.indexOf("        function applyConfirmedNameAlias(");
+const identityEnd = source.indexOf("\n        function renderPlayers()", identityStart);
+assert.ok(identityStart >= 0 && identityEnd > identityStart, "confirmed player alias helper exists");
+const applyConfirmedNameAlias = vm.runInNewContext("(" + source.slice(identityStart, identityEnd).trim() + ")", { team });
+const confirmedAliases = [
+    { name: "Madison Kassing", alias: "Madi Kassing", sourceNames: ["Madi Kassing", "Madison Kassing"], points: 28 },
+    { name: "Madison Ebbing", alias: "Maddie Ebbing", sourceNames: ["Maddie Ebbing", "Madison Ebbing"], points: 35 },
+    { name: "Aurie Lichtsinn", alias: "Aurie Lichstinn", sourceNames: ["Aurie Lichstinn", "Aurie Lichtsinn"], points: 83 }
+];
+for (const fixture of confirmedAliases) {
+    const sourcePlayers = new Map();
+    for (const year of [2024, 2025]) {
+        const data = JSON.parse(fs.readFileSync(path.join(__dirname, "..", `player-stats-${year}.json`), "utf8"));
+        for (const game of data.games) {
+            if (game.className !== "2A") { continue; }
+            const school = game.teams.find(t => t.name === "Mt. Sterling Brown County");
+            if (!school) { continue; }
+            for (const p of school.players) {
+                if (!fixture.sourceNames.includes(p.name)) { continue; }
+                const key = [year, game.grade, game.className, school.name, p.number, p.name].join("|");
+                if (!sourcePlayers.has(key)) {
+                    const item = player(year, game.grade, game.className, 0, school.name);
+                    item.name = p.name;
+                    item.number = p.number;
+                    applyConfirmedNameAlias(team, school, Object.assign({ year }, game), p, item);
+                    sourcePlayers.set(key, item);
+                }
+                sourcePlayers.get(key).points += p.points;
+            }
+        }
+    }
+    const entries = Array.from(sourcePlayers.values());
+    const career = combine(entries);
+    assert.ok(entries.length >= 2, `${fixture.name} source tournaments were found`);
+    assert.ok(entries.every(p => p.name === fixture.name && p.alias === fixture.alias),
+        `${fixture.name} source variants use the confirmed display name and searchable alias`);
+    assert.equal(career.length, 1, `${fixture.name} source records combine into one career`);
+    assert.equal(career[0].points, fixture.points, `${fixture.name} career preserves source points`);
+    assert.equal(career[0].yearLabel, "2024-2025");
+    assert.ok(career[0].alias.includes(fixture.alias), `${fixture.name} alias is retained for search`);
+}
+const unrelatedIdentity = { name: "Madi Kassing" };
+applyConfirmedNameAlias(team, { name: "Another school" }, { year: 2024, grade: "7th", className: "2A" },
+    { name: unrelatedIdentity.name, number: "2" }, unrelatedIdentity);
+assert.equal(unrelatedIdentity.name, "Madi Kassing", "confirmed aliases are scoped to Mt. Sterling Brown County");
 const aliasStart = source.indexOf('                            if (team.sport.sport === "girls" && school.name === "Ottawa Wallace"');
 const aliasEnd = source.indexOf("\n                            players.set(key, item);", aliasStart);
 assert.ok(aliasStart >= 0 && aliasEnd > aliasStart, "confirmed source-name alias exists");

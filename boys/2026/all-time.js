@@ -244,6 +244,17 @@
                 if (p.school === "Teutopolis" && p.name === "Katie Kremer" && p.division === "3A") {
                     return ["2017|7th|4", "2017|7th|40", "2018|8th|40"].indexOf(entry) >= 0;
                 }
+                if (p.school === "Mt. Sterling Brown County" && p.division === "2A") {
+                    if (p.name === "Madison Kassing") {
+                        return ["2024|7th|2", "2025|7th|24", "2025|8th|24"].indexOf(entry) >= 0;
+                    }
+                    if (p.name === "Madison Ebbing") {
+                        return ["2024|7th|4", "2025|7th|04", "2025|8th|04"].indexOf(entry) >= 0;
+                    }
+                    if (p.name === "Aurie Lichtsinn") {
+                        return ["2024|7th|20", "2025|7th|35", "2025|8th|35"].indexOf(entry) >= 0;
+                    }
+                }
                 return false;
             }
             entries.forEach(function (player) {
@@ -314,6 +325,21 @@
             });
             return careers;
         }
+        function applyConfirmedNameAlias(school, game, p, item) {
+            if (team.sport.sport !== "girls") { return; }
+            if (school.name !== "Mt. Sterling Brown County" || game.className !== "2A") { return; }
+            var entry = [game.year, game.grade, p.name, p.number].join("|");
+            if (["2024|7th|Madi Kassing|2", "2025|7th|Madison Kassing|24", "2025|8th|Madison Kassing|24"].indexOf(entry) >= 0) {
+                item.name = "Madison Kassing";
+                item.alias = "Madi Kassing";
+            } else if (["2024|7th|Maddie Ebbing|4", "2025|7th|Madison Ebbing|04", "2025|8th|Madison Ebbing|04"].indexOf(entry) >= 0) {
+                item.name = "Madison Ebbing";
+                item.alias = "Maddie Ebbing";
+            } else if (["2024|7th|Aurie Lichstinn|20", "2025|7th|Aurie Lichtsinn|35", "2025|8th|Aurie Lichtsinn|35"].indexOf(entry) >= 0) {
+                item.name = "Aurie Lichtsinn";
+                item.alias = "Aurie Lichstinn";
+            }
+        }
         function renderPlayers() {
             if (!playerData.games.length) {
                 messagePlayer("No state finals player stats are available yet.");
@@ -342,6 +368,7 @@
                                 item.name = "Kayjah Frolich";
                                 item.alias = "Kayjah Frohlich";
                             }
+                            applyConfirmedNameAlias(school, game, p, item);
                             players.set(key, item);
                         }
                         item.points += p.points;
