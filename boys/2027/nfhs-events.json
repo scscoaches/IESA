@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-16 21:10",
+  "updatedAt": "2026-12-17 03:23",
   "schools": {
     "abingdon-high-school-abingdon-il": [
       {
@@ -289,12 +289,6 @@
     ],
     "bluffs-junior-high-school-bluffs-il": [],
     "brimfield-high-school-brimfield-il": [
-      {
-        "key": "gam9ffd3c3daf",
-        "url": "https://www.nfhsnetwork.com/events/brimfield-high-school-brimfield-il/gam9ffd3c3daf",
-        "label": "Brimfield",
-        "start": "2026-11-02T23:00:00.000Z"
-      },
       {
         "key": "gam41e4e7992d",
         "url": "https://www.nfhsnetwork.com/events/brimfield-high-school-brimfield-il/gam41e4e7992d",
@@ -881,12 +875,6 @@
       }
     ],
     "cornerstone-christian-academy-bloomington-il": [
-      {
-        "key": "gam3692967507",
-        "url": "https://www.nfhsnetwork.com/events/cornerstone-christian-academy-bloomington-il/gam3692967507",
-        "label": "Cornerstone",
-        "start": "2026-11-03T22:15:00.000Z"
-      },
       {
         "key": "gam9f88be7544",
         "url": "https://www.nfhsnetwork.com/events/cornerstone-christian-academy-bloomington-il/gam9f88be7544",
@@ -2424,12 +2412,6 @@
     ],
     "mt-pulaski-high-school-mt-pulaski-il": [
       {
-        "key": "gamf74154795a",
-        "url": "https://www.nfhsnetwork.com/events/new-berlin-elementary-school-new-berlin-il/gamf74154795a",
-        "label": "Mt. Pulaski vs. New Berlin Elem",
-        "start": "2026-11-05T23:55:00.000Z"
-      },
-      {
         "key": "game8fc14fd3b",
         "url": "https://www.nfhsnetwork.com/events/mt-pulaski-high-school-mt-pulaski-il/game8fc14fd3b",
         "label": "Mt. Pulaski",
@@ -2482,6 +2464,12 @@
         "url": "https://www.nfhsnetwork.com/events/mt-pulaski-high-school-mt-pulaski-il/gam6b32d7c1e5",
         "label": "Warrensburg-Latham Middle School vs. Mt. Pulaski",
         "start": "2026-12-14T23:55:00.000Z"
+      },
+      {
+        "key": "gam43c1cfb4ce",
+        "url": "https://www.nfhsnetwork.com/events/clinton-high-school-clinton-il/gam43c1cfb4ce",
+        "label": "Mt. Pulaski vs. Clinton",
+        "start": "2026-12-16T23:30:00.000Z"
       },
       {
         "key": "gam3626ac06bf",
@@ -3810,18 +3798,6 @@
         "start": "2026-11-25T00:00:00.000Z"
       },
       {
-        "key": "gam64ae739a95",
-        "url": "https://www.nfhsnetwork.com/events/triopia-high-school-coop-w-meredosiachamb-concord-il/gam64ae739a95",
-        "label": "Triopia",
-        "start": "2026-12-04T00:00:00.000Z"
-      },
-      {
-        "key": "gam06cff5d694",
-        "url": "https://www.nfhsnetwork.com/events/triopia-high-school-coop-w-meredosiachamb-concord-il/gam06cff5d694",
-        "label": "Pleasant Hill vs. Triopia",
-        "start": "2026-12-15T00:00:00.000Z"
-      },
-      {
         "key": "gamce33e1c278",
         "url": "https://www.nfhsnetwork.com/events/triopia-high-school-coop-w-meredosiachamb-concord-il/gamce33e1c278",
         "label": "Beardstown vs. Triopia",
@@ -4091,18 +4067,6 @@
       }
     ],
     "williamsville-high-school-williamsville-il": [
-      {
-        "key": "gamc19f2d1fdb",
-        "url": "https://www.nfhsnetwork.com/events/williamsville-high-school-williamsville-il/gamc19f2d1fdb",
-        "label": "7th Grade Boys Basketball — Pleasant Plains Middle School vs. Williamsville Junior High",
-        "start": "2026-11-30T23:45:00.000Z"
-      },
-      {
-        "key": "gam14680449a2",
-        "url": "https://www.nfhsnetwork.com/events/williamsville-high-school-williamsville-il/gam14680449a2",
-        "label": "8th Grade Boys Basketball — Pleasant Plains Middle School vs. Williamsville Junior High",
-        "start": "2026-12-01T01:15:00.000Z"
-      },
       {
         "key": "gamc365c1bb66",
         "url": "https://www.nfhsnetwork.com/events/williamsville-high-school-williamsville-il/gamc365c1bb66",
