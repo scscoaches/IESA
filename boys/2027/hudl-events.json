@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-17 03:23",
+  "updatedAt": "2026-12-17 18:04",
   "schools": {
     "Arcola": [
       {
@@ -1196,6 +1196,14 @@
         "team": "Pawnee",
         "title": "Pawnee High School vs Trinity Lutheran Boys' JuniorVarsity Basketball",
         "start": "2026-12-15T00:00:00Z"
+      },
+      {
+        "key": "RmFuQnJvYWRjYXN0NTE0NDU2NQ==",
+        "url": "https://fan.hudl.com/usa/il/pawnee/organization/1154/pawnee-high-school/team/566465/boys-junior-varsity-basketball/watch?b=QnJvYWRjYXN0NTE0NDU2NQ%3D%3D",
+        "label": "Pawnee vs. Greenview High School",
+        "team": "Pawnee",
+        "title": "Pawnee High School vs Greenview High School Boys' JuniorVarsity Basketball",
+        "start": "2026-12-23T00:00:00Z"
       }
     ],
     "Peotone": [
@@ -1494,6 +1502,22 @@
         "team": "Vandalia",
         "title": "VJHS vs 7th Grade Tourney Part 2  Basketball",
         "start": "2026-12-12T18:00:00Z"
+      },
+      {
+        "key": "RmFuQnJvYWRjYXN0NTE0NDU5NA==",
+        "url": "https://fan.hudl.com/usa/il/vandalia/organization/6033/vandalia-high-school/team/911310/jh-basketball---boys-6th---8th/watch?b=QnJvYWRjYXN0NTE0NDU5NA%3D%3D",
+        "label": "Vandalia vs. Pana (7th)",
+        "team": "Vandalia",
+        "title": "VJHS (7th) vs Pana (7th) Boys Basketball",
+        "start": "2026-12-18T00:00:00Z"
+      },
+      {
+        "key": "RmFuQnJvYWRjYXN0NTE0NDYwMw==",
+        "url": "https://fan.hudl.com/usa/il/vandalia/organization/6033/vandalia-high-school/team/911310/jh-basketball---boys-6th---8th/watch?b=QnJvYWRjYXN0NTE0NDYwMw%3D%3D",
+        "label": "Vandalia vs. Pana (8th)",
+        "team": "Vandalia",
+        "title": "VJHS vs Pana (8th) Boys Basketball",
+        "start": "2026-12-18T01:00:00Z"
       }
     ],
     "Warrensburg-Latham": [

@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-17 03:23",
+  "updatedAt": "2026-12-17 18:04",
   "schools": {
     "abingdon-high-school-abingdon-il": [
       {
@@ -3323,14 +3323,7 @@
         "start": "2027-01-14T23:55:00.000Z"
       }
     ],
-    "southeastern-high-school-augusta-il": [
-      {
-        "key": "gam33218889e3",
-        "url": "https://www.nfhsnetwork.com/events/astoria-high-school-astoria-il/gam33218889e3",
-        "label": "Middle School Boys Basketball — Southeastern vs. South Fulton",
-        "start": "2027-01-05T23:30:00.000Z"
-      }
-    ],
+    "southeastern-high-school-augusta-il": [],
     "southwestern-middle-school-piasa-il": [
       {
         "key": "gam73fcec3d31",
@@ -4016,12 +4009,6 @@
         "url": "https://www.nfhsnetwork.com/events/central-high-school-camp-point-camp-point-il/gam0f86555994",
         "label": "West Prairie Middle School vs. Camp Point",
         "start": "2026-11-03T00:00:00.000Z"
-      },
-      {
-        "key": "gam612249952b",
-        "url": "https://www.nfhsnetwork.com/events/astoria-high-school-astoria-il/gam612249952b",
-        "label": "Middle School Boys Basketball — West Prairie Middle School vs. South Fulton",
-        "start": "2026-12-17T23:30:00.000Z"
       }
     ],
     "westville-junior-high-school-westville-il": [
