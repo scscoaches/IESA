@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-17 18:04",
+  "updatedAt": "2026-12-18 02:16",
   "schools": {
     "abingdon-high-school-abingdon-il": [
       {
@@ -255,12 +255,6 @@
     ],
     "beardstown-high-school-beardstown-il": [
       {
-        "key": "gamce33e1c278",
-        "url": "https://www.nfhsnetwork.com/events/triopia-high-school-coop-w-meredosiachamb-concord-il/gamce33e1c278",
-        "label": "Beardstown vs. Triopia",
-        "start": "2026-12-18T00:00:00.000Z"
-      },
-      {
         "key": "gam36bf53020a",
         "url": "https://www.nfhsnetwork.com/events/central-high-school-camp-point-camp-point-il/gam36bf53020a",
         "label": "Beardstown vs. Camp Point",
@@ -367,12 +361,6 @@
       }
     ],
     "bureau-valley-high-school-manlius-il": [
-      {
-        "key": "gamd6dabe7961",
-        "url": "https://www.nfhsnetwork.com/events/bureau-valley-high-school-manlius-il/gamd6dabe7961",
-        "label": "Bureau Valley",
-        "start": "2026-12-17T22:30:00.000Z"
-      },
       {
         "key": "gam30e7498c54",
         "url": "https://www.nfhsnetwork.com/events/bureau-valley-high-school-manlius-il/gam30e7498c54",
@@ -1706,6 +1694,18 @@
         "url": "https://www.nfhsnetwork.com/events/indian-creek-high-school-shabbona-il/gam633a7d5c69",
         "label": "Sandwich vs. Indian Creek",
         "start": "2026-12-14T22:25:00.000Z"
+      },
+      {
+        "key": "gam859052b6d9",
+        "url": "https://www.nfhsnetwork.com/events/indian-creek-high-school-shabbona-il/gam859052b6d9",
+        "label": "Somonauk vs. Indian Creek",
+        "start": "2026-12-17T22:30:00.000Z"
+      },
+      {
+        "key": "gam00141f06dd",
+        "url": "https://www.nfhsnetwork.com/events/indian-creek-high-school-shabbona-il/gam00141f06dd",
+        "label": "Plano vs. Indian Creek",
+        "start": "2026-12-18T22:30:00.000Z"
       }
     ],
     "international-prep-academy-champaign-il": [],
@@ -3050,12 +3050,6 @@
     ],
     "ridgeview-high-school-colfax-il": [
       {
-        "key": "gam244892246f",
-        "url": "https://www.nfhsnetwork.com/events/cornerstone-christian-academy-bloomington-il/gam244892246f",
-        "label": "Ridgeview vs. Cornerstone",
-        "start": "2026-11-12T00:00:00.000Z"
-      },
-      {
         "key": "gamfe068a846d",
         "url": "https://www.nfhsnetwork.com/events/ridgeview-high-school-colfax-il/gamfe068a846d",
         "label": "Ridgeview",
@@ -3735,10 +3729,10 @@
         "start": "2026-12-08T23:55:00.000Z"
       },
       {
-        "key": "gamdb5b2c0e4f",
-        "url": "https://www.nfhsnetwork.com/events/waverly-high-school-waverly-il/gamdb5b2c0e4f",
-        "label": "Tri-City vs. Waverly",
-        "start": "2026-12-17T23:55:00.000Z"
+        "key": "gam5e6bac4830",
+        "url": "https://www.nfhsnetwork.com/events/franklin-high-school-franklin-il/gam5e6bac4830",
+        "label": "Tri-City vs. Franklin",
+        "start": "2026-12-18T00:35:00.000Z"
       },
       {
         "key": "gam3b479e984a",
@@ -3789,12 +3783,6 @@
         "url": "https://www.nfhsnetwork.com/events/triopia-high-school-coop-w-meredosiachamb-concord-il/gam44d7250397",
         "label": "Triopia",
         "start": "2026-11-25T00:00:00.000Z"
-      },
-      {
-        "key": "gamce33e1c278",
-        "url": "https://www.nfhsnetwork.com/events/triopia-high-school-coop-w-meredosiachamb-concord-il/gamce33e1c278",
-        "label": "Beardstown vs. Triopia",
-        "start": "2026-12-18T00:00:00.000Z"
       },
       {
         "key": "gam9cb1e57906",
@@ -4054,12 +4042,6 @@
       }
     ],
     "williamsville-high-school-williamsville-il": [
-      {
-        "key": "gamc365c1bb66",
-        "url": "https://www.nfhsnetwork.com/events/williamsville-high-school-williamsville-il/gamc365c1bb66",
-        "label": "7th Grade Boys Basketball (B) — Jacksonville Middle School vs Williamsville Junior High",
-        "start": "2026-12-02T23:45:00.000Z"
-      },
       {
         "key": "gam513505816d",
         "url": "https://www.nfhsnetwork.com/events/williamsville-high-school-williamsville-il/gam513505816d",
