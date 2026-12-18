@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-18 02:17",
+  "updatedAt": "2026-12-18 17:35",
   "schools": {
     "Arcola": [
       {
@@ -359,6 +359,14 @@
         "team": "Dieterich",
         "title": "Dieterich JH High School vs Altamont Mens JH Basketball",
         "start": "2026-12-01T23:55:00Z"
+      },
+      {
+        "key": "RmFuQnJvYWRjYXN0NTE1MDkyMw==",
+        "url": "https://fan.hudl.com/usa/il/dieterich/organization/135164/dieterichschoo-high-school/team/784614/boys-junior-varsity-basketball/watch?b=QnJvYWRjYXN0NTE1MDkyMw%3D%3D",
+        "label": "Dieterich vs. Sigel Mens",
+        "team": "Dieterich",
+        "title": "Dieterich Jr. High School vs Sigel Mens JH Basketball",
+        "start": "2026-12-18T22:55:00Z"
       }
     ],
     "Effingham St. Anthony": [
@@ -439,14 +447,6 @@
     ],
     "Eureka": [],
     "Greenfield (Co-op)": [
-      {
-        "key": "RmFuQnJvYWRjYXN0NDc3MDUwMw==",
-        "url": "https://fan.hudl.com/usa/il/greenfield/organization/20029/greenfieldnorthwest-high-school/team/870915/gnw-jh-boys-basketball/watch?b=QnJvYWRjYXN0NDc3MDUwMw%3D%3D",
-        "label": "Greenfield vs. New Berlin",
-        "team": "Greenfield (Co-op)",
-        "title": "GNW vs. New Berlin",
-        "start": "2026-12-17T23:55:00Z"
-      },
       {
         "key": "RmFuQnJvYWRjYXN0NDcxMDEyNg==",
         "url": "https://fan.hudl.com/usa/il/greenfield/organization/20029/greenfieldnorthwest-high-school/team/870915/gnw-jh-boys-basketball/watch?b=QnJvYWRjYXN0NDcxMDEyNg%3D%3D",

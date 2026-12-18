@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-18 02:16",
+  "updatedAt": "2026-12-18 17:34",
   "schools": {
     "abingdon-high-school-abingdon-il": [
       {
@@ -379,12 +379,6 @@
     "calhoun-high-school-hardin-il": [],
     "calvary-academy-springfield-il": [
       {
-        "key": "gam88bfaec96e",
-        "url": "https://www.nfhsnetwork.com/events/calvary-academy-springfield-il/gam88bfaec96e",
-        "label": "Calvary",
-        "start": "2026-11-17T23:55:00.000Z"
-      },
-      {
         "key": "gam9e980091b4",
         "url": "https://www.nfhsnetwork.com/events/calvary-academy-springfield-il/gam9e980091b4",
         "label": "Calvary",
@@ -746,12 +740,6 @@
         "url": "https://www.nfhsnetwork.com/events/cerro-gordo-high-school-cerro-gordo-il/gam2d5226fb08",
         "label": "Cerro Gordo",
         "start": "2026-11-11T00:00:00.000Z"
-      },
-      {
-        "key": "gamadcff0a1f7",
-        "url": "https://www.nfhsnetwork.com/events/cerro-gordo-high-school-cerro-gordo-il/gamadcff0a1f7",
-        "label": "Okaw Valley vs. Cerro Gordo",
-        "start": "2026-11-18T00:00:00.000Z"
       },
       {
         "key": "gam2d650664ae",
@@ -1391,12 +1379,6 @@
     ],
     "greenview-high-school-greenview-il": [
       {
-        "key": "gam015b1a0347",
-        "url": "https://www.nfhsnetwork.com/events/greenview-high-school-greenview-il/gam015b1a0347",
-        "label": "PORTA vs. Greenview",
-        "start": "2026-11-10T22:30:00.000Z"
-      },
-      {
         "key": "gam7e8e89c21e",
         "url": "https://www.nfhsnetwork.com/events/greenview-high-school-greenview-il/gam7e8e89c21e",
         "label": "Away vs. Greenview",
@@ -1747,12 +1729,6 @@
     ],
     "knoxville-high-school-knoxville-il": [],
     "leroy-high-school-leroy-il": [
-      {
-        "key": "gambee560f9ee",
-        "url": "https://www.nfhsnetwork.com/events/leroy-high-school-leroy-il/gambee560f9ee",
-        "label": "LeRoy",
-        "start": "2026-11-16T21:50:00.000Z"
-      },
       {
         "key": "gamc906c0fde4",
         "url": "https://www.nfhsnetwork.com/events/leroy-high-school-leroy-il/gamc906c0fde4",
@@ -2264,12 +2240,6 @@
     ],
     "morrisonville-high-school-morrisonville-il": [
       {
-        "key": "gam695c913631",
-        "url": "https://www.nfhsnetwork.com/events/morrisonville-high-school-morrisonville-il/gam695c913631",
-        "label": "Morrisonville",
-        "start": "2026-11-11T23:55:00.000Z"
-      },
-      {
         "key": "gam3d620f18db",
         "url": "https://www.nfhsnetwork.com/events/morrisonville-high-school-morrisonville-il/gam3d620f18db",
         "label": "Middle School Boys Basketball",
@@ -2411,18 +2381,6 @@
       }
     ],
     "mt-pulaski-high-school-mt-pulaski-il": [
-      {
-        "key": "game8fc14fd3b",
-        "url": "https://www.nfhsnetwork.com/events/mt-pulaski-high-school-mt-pulaski-il/game8fc14fd3b",
-        "label": "Mt. Pulaski",
-        "start": "2026-11-11T23:55:00.000Z"
-      },
-      {
-        "key": "gamc3964d826b",
-        "url": "https://www.nfhsnetwork.com/events/mt-pulaski-high-school-mt-pulaski-il/gamc3964d826b",
-        "label": "Mt. Pulaski",
-        "start": "2026-11-14T15:55:00.000Z"
-      },
       {
         "key": "gamac30cf1d52",
         "url": "https://www.nfhsnetwork.com/events/hartsburgemden-high-school-hartsburg-il/gamac30cf1d52",
@@ -2715,6 +2673,18 @@
         "url": "https://www.nfhsnetwork.com/events/auburn-high-school-auburn-auburn-il/gam43aa40d777",
         "label": "North Mac Middle School vs. Auburn",
         "start": "2026-11-19T23:55:00.000Z"
+      },
+      {
+        "key": "gam03dc79bab7",
+        "url": "https://www.nfhsnetwork.com/events/auburn-high-school-auburn-auburn-il/gam03dc79bab7",
+        "label": "Sangamon Valley Middle School vs. North Mac Middle School",
+        "start": "2026-12-26T19:25:00.000Z"
+      },
+      {
+        "key": "gam6efa11c61b",
+        "url": "https://www.nfhsnetwork.com/events/auburn-high-school-auburn-auburn-il/gam6efa11c61b",
+        "label": "Sangamon Valley Middle School vs. North Mac Middle School",
+        "start": "2026-12-26T20:40:00.000Z"
       },
       {
         "key": "gamf21f5bbc92",
@@ -3186,6 +3156,18 @@
         "url": "https://www.nfhsnetwork.com/events/north-mac-high-school-virden-il/gam877fe3c1c4",
         "label": "Sangamon Valley Middle School vs. North Mac",
         "start": "2026-11-24T00:00:00.000Z"
+      },
+      {
+        "key": "gam03dc79bab7",
+        "url": "https://www.nfhsnetwork.com/events/auburn-high-school-auburn-auburn-il/gam03dc79bab7",
+        "label": "Sangamon Valley Middle School vs. North Mac Middle School",
+        "start": "2026-12-26T19:25:00.000Z"
+      },
+      {
+        "key": "gam6efa11c61b",
+        "url": "https://www.nfhsnetwork.com/events/auburn-high-school-auburn-auburn-il/gam6efa11c61b",
+        "label": "Sangamon Valley Middle School vs. North Mac Middle School",
+        "start": "2026-12-26T20:40:00.000Z"
       },
       {
         "key": "gam3673c3ff8b",
@@ -4042,12 +4024,6 @@
       }
     ],
     "williamsville-high-school-williamsville-il": [
-      {
-        "key": "gam513505816d",
-        "url": "https://www.nfhsnetwork.com/events/williamsville-high-school-williamsville-il/gam513505816d",
-        "label": "8th Grade Boys Basketball (B) — Jacksonville Middle School vs Williamsville Junior High",
-        "start": "2026-12-03T01:15:00.000Z"
-      },
       {
         "key": "gam51fe13ada9",
         "url": "https://www.nfhsnetwork.com/events/williamsville-high-school-williamsville-il/gam51fe13ada9",
