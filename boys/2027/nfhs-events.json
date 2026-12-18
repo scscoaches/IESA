@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-18 17:34",
+  "updatedAt": "2026-12-18 21:15",
   "schools": {
     "abingdon-high-school-abingdon-il": [
       {
@@ -1064,6 +1064,18 @@
         "url": "https://www.nfhsnetwork.com/events/mt-pulaski-high-school-mt-pulaski-il/gam7f25c96a6c",
         "label": "Delavan Junior High School vs. Mt. Pulaski",
         "start": "2026-12-01T23:55:00.000Z"
+      },
+      {
+        "key": "gam497c48cea9",
+        "url": "https://www.nfhsnetwork.com/events/hartsburgemden-high-school-hartsburg-il/gam497c48cea9",
+        "label": "Delavan Junior High School vs. Hartsburg-Emden",
+        "start": "2027-01-09T15:00:00.000Z"
+      },
+      {
+        "key": "gam69c1331377",
+        "url": "https://www.nfhsnetwork.com/events/hartsburgemden-high-school-hartsburg-il/gam69c1331377",
+        "label": "Delavan Junior High School vs. Hartsburg-Emden",
+        "start": "2027-01-09T18:00:00.000Z"
       }
     ],
     "dieterich-high-school-dieterich-il": [
@@ -1547,10 +1559,28 @@
         "start": "2027-01-06T00:00:00.000Z"
       },
       {
+        "key": "gam497c48cea9",
+        "url": "https://www.nfhsnetwork.com/events/hartsburgemden-high-school-hartsburg-il/gam497c48cea9",
+        "label": "Delavan Junior High School vs. Hartsburg-Emden",
+        "start": "2027-01-09T15:00:00.000Z"
+      },
+      {
+        "key": "gam69c1331377",
+        "url": "https://www.nfhsnetwork.com/events/hartsburgemden-high-school-hartsburg-il/gam69c1331377",
+        "label": "Delavan Junior High School vs. Hartsburg-Emden",
+        "start": "2027-01-09T18:00:00.000Z"
+      },
+      {
         "key": "game7aa7e3125",
         "url": "https://www.nfhsnetwork.com/events/hartsburgemden-high-school-hartsburg-il/game7aa7e3125",
         "label": "Christian Life vs. Hartsburg-Emden",
         "start": "2027-01-12T00:00:00.000Z"
+      },
+      {
+        "key": "gamfcea8f5b0b",
+        "url": "https://www.nfhsnetwork.com/events/hartsburgemden-high-school-hartsburg-il/gamfcea8f5b0b",
+        "label": "Hartsburg-Emden",
+        "start": "2027-01-15T00:00:00.000Z"
       }
     ],
     "havana-high-school-havana-il": [],
