@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-18 21:15",
+  "updatedAt": "2026-12-19 02:15",
   "schools": {
     "abingdon-high-school-abingdon-il": [
       {
@@ -3329,7 +3329,14 @@
         "start": "2027-01-14T23:55:00.000Z"
       }
     ],
-    "southeastern-high-school-augusta-il": [],
+    "southeastern-high-school-augusta-il": [
+      {
+        "key": "gam33218889e3",
+        "url": "https://www.nfhsnetwork.com/events/astoria-high-school-astoria-il/gam33218889e3",
+        "label": "Middle School Boys Basketball — Southeastern vs. South Fulton",
+        "start": "2027-01-05T23:30:00.000Z"
+      }
+    ],
     "southwestern-middle-school-piasa-il": [
       {
         "key": "gam73fcec3d31",
