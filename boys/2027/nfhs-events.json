@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-19 02:15",
+  "updatedAt": "2026-12-20 09:53",
   "schools": {
     "abingdon-high-school-abingdon-il": [
       {
@@ -2256,12 +2256,6 @@
         "start": "2026-12-05T17:15:00.000Z"
       },
       {
-        "key": "gama51f6f5160",
-        "url": "https://www.nfhsnetwork.com/events/trivalley-high-school-downs-il/gama51f6f5160",
-        "label": "Monticello vs. Tri-Valley",
-        "start": "2026-12-19T16:00:00.000Z"
-      },
-      {
         "key": "gam32776db5dc",
         "url": "https://www.nfhsnetwork.com/events/unity-high-school-tolono-tolono-il/gam32776db5dc",
         "label": "Monticello vs. Unity",
@@ -3050,12 +3044,6 @@
     ],
     "ridgeview-high-school-colfax-il": [
       {
-        "key": "gamfe068a846d",
-        "url": "https://www.nfhsnetwork.com/events/ridgeview-high-school-colfax-il/gamfe068a846d",
-        "label": "Ridgeview",
-        "start": "2026-11-16T23:25:00.000Z"
-      },
-      {
         "key": "gam3c599979f0",
         "url": "https://www.nfhsnetwork.com/events/ridgeview-high-school-colfax-il/gam3c599979f0",
         "label": "Ridgeview",
@@ -3718,12 +3706,6 @@
         "start": "2026-11-11T00:00:00.000Z"
       },
       {
-        "key": "gam430330fbb4",
-        "url": "https://www.nfhsnetwork.com/events/tricity-high-school-buffalo-il/gam430330fbb4",
-        "label": "Away vs. Tri-City",
-        "start": "2026-11-20T00:00:00.000Z"
-      },
-      {
         "key": "gameb64a5d7f0",
         "url": "https://www.nfhsnetwork.com/events/tricity-high-school-buffalo-il/gameb64a5d7f0",
         "label": "Mt. Pulaski vs. Tri-City",
@@ -3842,12 +3824,6 @@
         "url": "https://www.nfhsnetwork.com/events/leroy-high-school-leroy-il/gambd82d0e16c",
         "label": "Tri-Valley vs. LeRoy",
         "start": "2026-12-07T23:20:00.000Z"
-      },
-      {
-        "key": "gama51f6f5160",
-        "url": "https://www.nfhsnetwork.com/events/trivalley-high-school-downs-il/gama51f6f5160",
-        "label": "Monticello vs. Tri-Valley",
-        "start": "2026-12-19T16:00:00.000Z"
       },
       {
         "key": "gam57ad03e7ad",
