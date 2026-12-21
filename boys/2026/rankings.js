@@ -10,6 +10,7 @@
         ["7th", "8th"].indexOf(data.grade) < 0) { return; }
     var year = data.year || 2026;
     var iconUrl = new URL("rankings-icon.svg", document.currentScript.src).href;
+    var mapDataRoot = new URL("../../", document.currentScript.src).href;
     var classRoot = new URL("../", window.location.href).href;
     var files = {};
     var classRoots = null;
@@ -32,7 +33,17 @@
         { id: "quality", label: "QW", title: "Quality wins: wins over teams above .500", sort: [["qualityWins", true], ["pct", true]] },
         { id: "regional", label: "Reg.", title: "Regional", sort: [["regional", false], ["pct", true], ["wins", true]] }
     ];
-    var state = { className: null, grade: data.grade, sort: "power", reversed: false, remaining: true };
+    var state = {
+        className: null,
+        grade: data.grade,
+        sort: "power",
+        reversed: false,
+        remaining: true,
+        view: "table",
+        regionalColors: true,
+        sectionalOverlay: false,
+        selectedTeam: null
+    };
 
     function element(tag, className, text) {
         var node = document.createElement(tag);
@@ -170,7 +181,12 @@
     function average(value) { return value === null ? "\u2014" : value.toFixed(1); }
     function margin(value) { return value === null ? "\u2014" : (value > 0 ? "+" : "") + value.toFixed(1); }
 
-    var dialog, classPicker, gradePicker, remainingControl, remainingButton, remainingNote, table, scroll, body, headers = {};
+    var dialog, classPicker, gradePicker, viewPicker, remainingControl, remainingButton;
+    var remainingNote, table, scroll, body, headers = {};
+    var mapPanel, mapSvg, mapLegend, mapDetails, mapNote, regionalButton, sectionalButton;
+    var mapDataPromise = null;
+    var mapViewport = { x: 0, y: 0, width: 440, height: 660 };
+    var renderedMapKey = null;
 
     // Exclude only teams with published tournament losses. A semifinal loser
     // still plays for third place, so it remains until that game is decided.
@@ -259,9 +275,352 @@
         ["7th", "8th"].forEach(function (grade) {
             pickerButton(gradePicker, grade, grade === state.grade, function () {
                 state.grade = grade;
-                render();
+                if (state.view === "map") { state.selectedTeam = null; }
+                renderPreferredClass();
             });
         });
+        viewPicker.replaceChildren();
+        [["table", "Table"], ["map", "Map"]].forEach(function (entry) {
+            pickerButton(viewPicker, entry[1], state.view === entry[0], function () {
+                state.view = entry[0];
+                if (state.view === "map") { state.selectedTeam = null; }
+                renderPreferredClass();
+            });
+        });
+    }
+
+    function svgNode(tag, attributes, text) {
+        var node = document.createElementNS("http://www.w3.org/2000/svg", tag);
+        Object.keys(attributes || {}).forEach(function (name) { node.setAttribute(name, attributes[name]); });
+        if (text !== undefined) { node.textContent = text; }
+        return node;
+    }
+
+    function starPoints(x, y, radius) {
+        var points = [], angle;
+        for (var index = 0; index < 10; index++) {
+            angle = -Math.PI / 2 + index * Math.PI / 5;
+            var length = index % 2 ? radius * 0.42 : radius;
+            points.push((x + Math.cos(angle) * length).toFixed(1) + "," + (y + Math.sin(angle) * length).toFixed(1));
+        }
+        return points.join(" ");
+    }
+
+    function updateMapViewport() {
+        mapViewport.width = Math.max(110, Math.min(440, mapViewport.width));
+        mapViewport.height = mapViewport.width * 1.5;
+        mapViewport.x = Math.max(0, Math.min(440 - mapViewport.width, mapViewport.x));
+        mapViewport.y = Math.max(0, Math.min(660 - mapViewport.height, mapViewport.y));
+        mapSvg.setAttribute("viewBox", mapViewport.x + " " + mapViewport.y + " " +
+            mapViewport.width + " " + mapViewport.height);
+    }
+
+    function zoomMap(factor, x, y) {
+        var width = Math.max(110, Math.min(440, mapViewport.width * factor));
+        var changed = width / mapViewport.width;
+        var height = width * 1.5;
+        var anchorX = x === undefined ? mapViewport.x + mapViewport.width / 2 : x;
+        var anchorY = y === undefined ? mapViewport.y + mapViewport.height / 2 : y;
+        mapViewport.x = anchorX - (anchorX - mapViewport.x) * changed;
+        mapViewport.y = anchorY - (anchorY - mapViewport.y) * changed;
+        mapViewport.width = width;
+        mapViewport.height = height;
+        updateMapViewport();
+    }
+
+    function resetMapZoom() {
+        mapViewport = { x: 0, y: 0, width: 440, height: 660 };
+        updateMapViewport();
+    }
+
+    function regionalAssignments(seedCache, strength) {
+        var found = {};
+        Object.keys(seedCache.regionalBrackets || {}).forEach(function (regional) {
+            (seedCache.regionalBrackets[regional].seeds || []).forEach(function (seed) {
+                found[team.key(seed.team)] = Number(regional);
+            });
+        });
+        Object.keys((strength && strength.teams) || {}).forEach(function (name) {
+            var regional = strength.teams[name].regional;
+            if (regional) { found[team.key(name)] = Number(regional); }
+        });
+        return found;
+    }
+
+    function locationPrecision(location) {
+        if (!location) { return ""; }
+        if (location.level === "school") { return "School coordinates"; }
+        if (location.level === "place") { return "Mapped place"; }
+        return "City-level estimate";
+    }
+
+    function regionalColor(regional) {
+        var hue = ((Number(regional) * 137.508) + 205) % 360;
+        return "hsl(" + Math.round(hue) + " 65% 48%)";
+    }
+
+    function renderPreferredClass() {
+        if (state.view !== "map") { render(); return; }
+        team.classFor(year, state.grade).then(function (className) {
+            if (className && classRoots[className]) { state.className = className; }
+            render();
+        }).catch(function () { render(); });
+    }
+
+    function haversineMiles(a, b) {
+        var radians = Math.PI / 180;
+        var lat = (b.lat - a.lat) * radians;
+        var lon = (b.lon - a.lon) * radians;
+        var left = Math.sin(lat / 2) * Math.sin(lat / 2) +
+            Math.cos(a.lat * radians) * Math.cos(b.lat * radians) *
+            Math.sin(lon / 2) * Math.sin(lon / 2);
+        return 3958.8 * 2 * Math.atan2(Math.sqrt(left), Math.sqrt(1 - left));
+    }
+
+    function estimatedDriveTime(miles) {
+        var minutes = Math.round(miles / 45 * 60);
+        if (minutes < 60) { return minutes + " min"; }
+        var hours = Math.floor(minutes / 60);
+        var remainder = minutes % 60;
+        return hours + " hr" + (remainder ? " " + remainder + " min" : "");
+    }
+
+    function convexHull(points) {
+        var sorted = points.slice().sort(function (a, b) { return a.x === b.x ? a.y - b.y : a.x - b.x; });
+        if (sorted.length < 3) { return sorted; }
+        var cross = function (o, a, b) { return (a.x - o.x) * (b.y - o.y) - (a.y - o.y) * (b.x - o.x); };
+        var lower = [], upper = [], i;
+        for (i = 0; i < sorted.length; i++) {
+            while (lower.length >= 2 && cross(lower[lower.length - 2], lower[lower.length - 1], sorted[i]) <= 0) { lower.pop(); }
+            lower.push(sorted[i]);
+        }
+        for (i = sorted.length - 1; i >= 0; i--) {
+            while (upper.length >= 2 && cross(upper[upper.length - 2], upper[upper.length - 1], sorted[i]) <= 0) { upper.pop(); }
+            upper.push(sorted[i]);
+        }
+        lower.pop();
+        upper.pop();
+        return lower.concat(upper);
+    }
+
+    function markerRadius(power) {
+        return 4.1 + Math.max(0, Math.min(100, power || 0)) / 30;
+    }
+
+    function separateMarkers(plotted, project) {
+        var placed = [];
+        return plotted.map(function (point) {
+            var base = project(point.location);
+            var radius = markerRadius(point.entry.power);
+            if (team.matches(point.entry.team)) { radius = Math.max(radius, 8.5); }
+            var position = { x: base.x, y: base.y, base: base, radius: radius, point: point };
+            var collides = function (candidate) {
+                return placed.some(function (other) {
+                    var dx = candidate.x - other.x, dy = candidate.y - other.y;
+                    var minimum = radius + other.radius + 2;
+                    return dx * dx + dy * dy < minimum * minimum;
+                });
+            };
+            if (collides(position)) {
+                for (var attempt = 1; attempt <= 160; attempt++) {
+                    var angle = attempt * 2.399963;
+                    var spread = 5.5 * Math.sqrt(attempt);
+                    var candidate = {
+                        x: Math.max(8, Math.min(432, base.x + Math.cos(angle) * spread)),
+                        y: Math.max(8, Math.min(652, base.y + Math.sin(angle) * spread)),
+                        base: base, radius: radius, point: point
+                    };
+                    if (!collides(candidate)) { position = candidate; break; }
+                }
+            }
+            placed.push(position);
+            return position;
+        });
+    }
+
+    function mapData() {
+        if (!mapDataPromise) {
+            mapDataPromise = Promise.all([
+                json(mapDataRoot + "school-locations.json"),
+                json(mapDataRoot + "illinois-boundary.json")
+            ]);
+        }
+        return mapDataPromise;
+    }
+
+    function appendMapDetail(label, value) {
+        var row = element("div", "rankings-map-detail-row");
+        row.appendChild(element("span", "", label));
+        row.appendChild(element("strong", "", value));
+        mapDetails.appendChild(row);
+    }
+
+    function showMapSelection(selected, plotted) {
+        mapDetails.replaceChildren();
+        if (!selected) {
+            mapDetails.appendChild(element("p", "rankings-map-help", "Select a school to see its details."));
+            return;
+        }
+        state.selectedTeam = selected.entry.team;
+        var heading = element("h3", "", selected.entry.team);
+        mapDetails.appendChild(heading);
+        appendMapDetail("Power", average(selected.entry.power));
+        appendMapDetail("Regional", "Regional " + selected.regional);
+        appendMapDetail("Record", selected.entry.wins + "-" + selected.entry.losses);
+        var mySchool = plotted.filter(function (point) { return team.matches(point.entry.team); })[0];
+        if (mySchool) {
+            var drivingEstimate = Math.round(haversineMiles(mySchool.location, selected.location) * 1.2);
+            appendMapDetail("Approx. drive from my team", "\u2248 " + drivingEstimate + " mi · \u2248 " +
+                estimatedDriveTime(drivingEstimate));
+        }
+
+    }
+
+    function renderMap(list, seedCache, strength, locations, boundary) {
+        var mapKey = state.className + "|" + state.grade;
+        if (mapKey !== renderedMapKey) {
+            resetMapZoom();
+            renderedMapKey = mapKey;
+        } else {
+            updateMapViewport();
+        }
+        mapSvg.replaceChildren();
+        mapLegend.replaceChildren();
+        var ring = boundary.rings && boundary.rings[0] || [];
+        if (!ring.length) {
+            mapDetails.textContent = "The Illinois map is unavailable.";
+            return;
+        }
+        var pointsByRegional = {}, plotted = [], missing = [];
+        var regionalMap = regionalAssignments(seedCache, strength);
+        list.forEach(function (entry) {
+            var regional = regionalMap[team.key(entry.team)];
+            var location = locations[entry.team];
+            if (!regional) { return; }
+            if (!location || !Number.isFinite(location.lat) || !Number.isFinite(location.lon)) {
+                missing.push(entry.team);
+                return;
+            }
+            plotted.push({ entry: entry, regional: regional, location: location });
+            (pointsByRegional[regional] || (pointsByRegional[regional] = [])).push({ entry: entry, location: location });
+        });
+
+        var minLon = Math.min.apply(Math, ring.map(function (point) { return point[0]; }));
+        var maxLon = Math.max.apply(Math, ring.map(function (point) { return point[0]; }));
+        var minLat = Math.min.apply(Math, ring.map(function (point) { return point[1]; }));
+        var maxLat = Math.max.apply(Math, ring.map(function (point) { return point[1]; }));
+        var project = function (location) {
+            return {
+                x: 24 + (location.lon - minLon) / (maxLon - minLon) * 392,
+                y: 4 + (maxLat - location.lat) / (maxLat - minLat) * 638
+            };
+        };
+        var path = ring.map(function (point, index) {
+            var mapped = project({ lon: point[0], lat: point[1] });
+            return (index ? "L" : "M") + mapped.x.toFixed(1) + " " + mapped.y.toFixed(1);
+        }).join(" ") + " Z";
+        mapSvg.appendChild(svgNode("path", { d: path, "class": "rankings-illinois" }));
+
+        if (state.regionalColors) {
+            Object.keys(pointsByRegional).map(Number).sort(function (a, b) { return a - b; }).forEach(function (regional) {
+                var hull = convexHull(pointsByRegional[regional].map(function (point) { return project(point.location); }));
+                if (hull.length < 2) { return; }
+                mapSvg.appendChild(svgNode(hull.length === 2 ? "polyline" : "polygon", {
+                    points: hull.map(function (point) { return point.x.toFixed(1) + "," + point.y.toFixed(1); }).join(" "),
+                    "class": "rankings-regional",
+                    fill: regionalColor(regional),
+                    stroke: regionalColor(regional),
+                    "data-regional": regional,
+                    "aria-label": "Regional " + regional
+                }));
+            });
+        }
+
+        if (state.sectionalOverlay) {
+            Object.keys(pointsByRegional).sort(function (a, b) { return Number(a) - Number(b); }).forEach(function (regional) {
+                var sectionalRegional = Math.ceil(Number(regional) / 2);
+                if (Number(regional) % 2) { return; }
+                var regionalPoints = (pointsByRegional[Number(regional) - 1] || []).concat(pointsByRegional[Number(regional)] || []);
+                var hull = convexHull(regionalPoints.map(function (point) { return project(point.location); }));
+                if (hull.length < 2) { return; }
+                mapSvg.appendChild(svgNode(hull.length === 2 ? "polyline" : "polygon", {
+                    points: hull.map(function (point) { return point.x.toFixed(1) + "," + point.y.toFixed(1); }).join(" "),
+                    "class": "rankings-sectional",
+                    fill: regionalColor(regional),
+                    stroke: regionalColor(regional),
+                    "data-sectional": sectionalRegional,
+                    "aria-label": "Sectional " + sectionalRegional
+                }));
+            });
+        }
+
+        separateMarkers(plotted, project).forEach(function (position) {
+            var point = position.point;
+            var mapped = position.base;
+            var group = svgNode("g", {
+                "class": "rankings-map-school",
+                tabindex: "0",
+                role: "button",
+                "aria-label": point.entry.team + ", Regional " + point.regional + ", power " + average(point.entry.power)
+            });
+            if (state.selectedTeam && team.key(point.entry.team) === team.key(state.selectedTeam)) {
+                group.classList.add("selected");
+            }
+            var markerX = position.x;
+            var markerY = position.y;
+            var radius = position.radius;
+            var offsetX = markerX - mapped.x, offsetY = markerY - mapped.y;
+            if (offsetX * offsetX + offsetY * offsetY > 4) {
+                group.appendChild(svgNode("line", {
+                    x1: mapped.x.toFixed(1), y1: mapped.y.toFixed(1),
+                    x2: markerX.toFixed(1), y2: markerY.toFixed(1),
+                    "class": "rankings-marker-link"
+                }));
+            }
+            group.appendChild(svgNode("circle", {
+                cx: markerX.toFixed(1),
+                cy: markerY.toFixed(1),
+                r: radius.toFixed(1),
+                fill: state.regionalColors ? regionalColor(point.regional) : "var(--rankings-map-team)",
+                "data-precision": point.location.level
+            }));
+            if (team.matches(point.entry.team)) {
+                group.classList.add("my-school");
+                group.appendChild(svgNode("polygon", {
+                    points: starPoints(markerX, markerY, radius),
+                    "class": "rankings-my-school-star"
+                }));
+            }
+            group.appendChild(svgNode("title", {}, point.entry.team + " · Regional " + point.regional +
+                " · " + locationPrecision(point.location) + " · Power " + average(point.entry.power)));
+            var select = function () {
+                Array.prototype.forEach.call(mapSvg.querySelectorAll(".selected"), function (node) { node.classList.remove("selected"); });
+                group.classList.add("selected");
+                showMapSelection(point, plotted);
+            };
+            group.addEventListener("click", select);
+            group.addEventListener("keydown", function (event) {
+                if (event.key === "Enter" || event.key === " ") { event.preventDefault(); select(); }
+            });
+            mapSvg.appendChild(group);
+        });
+
+        Object.keys(pointsByRegional).map(Number).sort(function (a, b) { return a - b; }).forEach(function (regional) {
+            var item = element("span", "rankings-map-legend-item");
+            var swatch = element("i", "rankings-map-swatch");
+            swatch.style.background = regionalColor(regional);
+            item.appendChild(swatch);
+            item.appendChild(document.createTextNode("R" + regional));
+            mapLegend.appendChild(item);
+        });
+        mapNote.textContent = missing.length ? missing.length + " team" + (missing.length === 1 ? "" : "s") +
+            " could not be mapped." : "";
+        var initialSelection = plotted.filter(function (point) {
+                return state.selectedTeam && team.key(point.entry.team) === team.key(state.selectedTeam);
+            })[0] ||
+            plotted.filter(function (point) { return team.matches(point.entry.team); })[0] ||
+            plotted.slice().sort(function (a, b) { return compare(a.entry, b.entry, "power", true); })[0];
+        showMapSelection(initialSelection, plotted);
     }
 
     function renderHeaders() {
@@ -287,6 +646,14 @@
         renderPickers();
         renderHeaders();
         var root = classRoots[state.className];
+        dialog.classList.toggle("map-view", state.view === "map");
+        scroll.hidden = state.view !== "table";
+        mapPanel.hidden = state.view !== "map";
+        remainingControl.hidden = state.view === "map";
+        regionalButton.classList.toggle("active", state.regionalColors);
+        regionalButton.setAttribute("aria-pressed", String(state.regionalColors));
+        sectionalButton.classList.toggle("active", state.sectionalOverlay);
+        sectionalButton.setAttribute("aria-pressed", String(state.sectionalOverlay));
         message("Loading rankings\u2026");
         Promise.all([
             json(root + "scores-" + state.grade + ".json"),
@@ -297,7 +664,8 @@
             ]).catch(function (error) {
                 console.error("Unable to load tournament results for rankings:", error);
                 return null;
-            })
+            }),
+            state.view === "map" ? mapData() : Promise.resolve(null)
         ]).then(function (results) {
             if (current !== request) { return; }
             var list = sorted(rows(results[0], results[1]));
@@ -305,6 +673,14 @@
             var valid = tournament && tournament.every(function (cache) {
                 return cache.year === year && cache.grade === state.grade;
             });
+            if (state.view === "map") {
+                if (!valid || !results[3]) {
+                    mapDetails.textContent = "Map assignments are unavailable for this class and grade.";
+                    return;
+                }
+                renderMap(list, tournament[0], results[1], results[3][0].locations || {}, results[3][1]);
+                return;
+            }
             var status = valid ? tournamentStatus(tournament[0], tournament[1]) : null;
             remainingControl.hidden = !!(status && status.complete);
             remainingButton.classList.toggle("active", state.remaining);
@@ -353,7 +729,11 @@
         }).catch(function (error) {
             if (current !== request) { return; }
             console.error("Unable to load rankings:", error);
-            message("Rankings are unavailable for Class " + state.className + " " + state.grade + " grade.");
+            if (state.view === "map") {
+                mapDetails.textContent = "The map is unavailable for Class " + state.className + " " + state.grade + " grade.";
+            } else {
+                message("Rankings are unavailable for Class " + state.className + " " + state.grade + " grade.");
+            }
         });
     }
 
@@ -371,7 +751,9 @@
         var controls = element("div", "rankings-controls");
         classPicker = picker("Class");
         gradePicker = picker("Grade");
+        viewPicker = picker("Rankings view");
         controls.appendChild(classPicker);
+        controls.appendChild(viewPicker);
         var gradeControls = element("div", "rankings-grade-controls");
         remainingControl = element("div", "updates-window rankings-remaining");
         remainingButton = element("button", "", "Active");
@@ -420,6 +802,75 @@
         table.appendChild(body);
         scroll.appendChild(table);
         dialog.appendChild(scroll);
+        mapPanel = element("section", "rankings-map-panel");
+        mapPanel.hidden = true;
+        var mapTools = element("div", "rankings-map-tools");
+        regionalButton = element("button", "", "Regionals");
+        regionalButton.type = "button";
+        regionalButton.addEventListener("click", function () {
+            state.regionalColors = !state.regionalColors;
+            render();
+        });
+        sectionalButton = element("button", "", "Sectionals");
+        sectionalButton.type = "button";
+        sectionalButton.addEventListener("click", function () {
+            state.sectionalOverlay = !state.sectionalOverlay;
+            render();
+        });
+        mapTools.appendChild(regionalButton);
+        mapTools.appendChild(sectionalButton);
+        var mapLayout = element("div", "rankings-map-layout");
+        var mapFigure = element("div", "rankings-map-figure");
+        mapFigure.appendChild(mapTools);
+        mapSvg = svgNode("svg", {
+            viewBox: "0 0 440 660",
+            role: "img",
+            tabindex: "0",
+            "aria-label": "Illinois schools grouped by regional"
+        });
+        mapFigure.appendChild(mapSvg);
+        mapSvg.addEventListener("wheel", function (event) {
+            event.preventDefault();
+            var bounds = mapSvg.getBoundingClientRect();
+            var x = mapViewport.x + (event.clientX - bounds.left) / bounds.width * mapViewport.width;
+            var y = mapViewport.y + (event.clientY - bounds.top) / bounds.height * mapViewport.height;
+            zoomMap(event.deltaY < 0 ? 0.8 : 1.25, x, y);
+        }, { passive: false });
+        var drag = null;
+        mapSvg.addEventListener("pointerdown", function (event) {
+            if (event.button !== 0) { return; }
+            if (event.target.closest && event.target.closest(".rankings-map-school")) { return; }
+            drag = { x: event.clientX, y: event.clientY, left: mapViewport.x, top: mapViewport.y, moved: false };
+            mapSvg.setPointerCapture(event.pointerId);
+        });
+        mapSvg.addEventListener("pointermove", function (event) {
+            if (!drag) { return; }
+            var bounds = mapSvg.getBoundingClientRect();
+            var dx = event.clientX - drag.x, dy = event.clientY - drag.y;
+            if (Math.abs(dx) + Math.abs(dy) > 4) { drag.moved = true; }
+            mapViewport.x = drag.left - dx / bounds.width * mapViewport.width;
+            mapViewport.y = drag.top - dy / bounds.height * mapViewport.height;
+            updateMapViewport();
+        });
+        mapSvg.addEventListener("pointerup", function (event) {
+            if (drag && drag.moved) { event.preventDefault(); }
+            drag = null;
+            if (mapSvg.hasPointerCapture(event.pointerId)) { mapSvg.releasePointerCapture(event.pointerId); }
+        });
+        mapSvg.addEventListener("keydown", function (event) {
+            if (event.key === "+" || event.key === "=") { event.preventDefault(); zoomMap(0.8); }
+            if (event.key === "-") { event.preventDefault(); zoomMap(1.25); }
+            if (event.key === "0") { event.preventDefault(); resetMapZoom(); }
+        });
+        mapLegend = element("div", "rankings-map-legend");
+        mapFigure.appendChild(mapLegend);
+        mapNote = element("p", "rankings-map-note");
+        mapFigure.appendChild(mapNote);
+        mapLayout.appendChild(mapFigure);
+        mapDetails = element("aside", "rankings-map-details");
+        mapLayout.appendChild(mapDetails);
+        mapPanel.appendChild(mapLayout);
+        dialog.appendChild(mapPanel);
         document.body.appendChild(dialog);
     }
 
@@ -427,7 +878,8 @@
         loadClasses().then(function () {
             if (!dialog) { buildDialog(); }
             dialog.showModal();
-            render();
+            state.selectedTeam = null;
+            renderPreferredClass();
         }).catch(function (error) {
             console.error("Unable to open rankings:", error);
             window.alert("Team rankings are unavailable right now.");

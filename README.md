@@ -15,6 +15,15 @@ keeps the current bracket when the sports match, or opens the selected sport's
 home page when they differ. Each sport's home page links to the other.
 Settings shows the chosen team's Girls and Boys state finishes together, with
 links to the appropriate sport's bracket.
+The live Rankings dialog can switch from the table to separate 1A, 2A, 3A and
+4A Illinois maps. Teams use colored regional overlays and optional
+paired-regional sectional overlays. The visitor's My team is marked with a
+circle-sized star, and selected schools show approximate driving miles and
+time from My team. The map supports wheel and keyboard zoom, drag panning, and
+keyboard reset. The
+Coordinates are shared in
+`school-locations.json`; school-level locations and city-level estimates are
+plotted with the same solid marker so every team appears.
 Each sport folder is a complete site: its seasons,
 `seasons.json`, `live-season.json`, `placements.json`, `teams.json`, page
 templates, build scripts and the shared assets in `<sport>\2026\`. Paths in a

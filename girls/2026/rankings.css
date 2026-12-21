@@ -20,6 +20,11 @@
     max-height: calc(100dvh - 24px);
 }
 
+#rankings-dialog.map-view {
+    height: calc(100vh - 24px);
+    height: calc(100dvh - 24px);
+}
+
 /* Only the table scrolls; the title and class/grade buttons stay put. */
 #rankings-dialog[open] {
     display: flex;
@@ -37,6 +42,28 @@
     overflow: auto;
     overscroll-behavior: contain;
     -webkit-overflow-scrolling: touch;
+}
+
+.rankings-grade-controls > button {
+    min-height: 30px;
+    padding: 4px 8px;
+    border: 1px solid #b9c1d0;
+    border-radius: 4px;
+    background: #fff;
+    color: #2533ba;
+    font: inherit;
+    font-weight: bold;
+    cursor: pointer;
+}
+
+.rankings-grade-controls > button.active {
+    border-color: #2533ba;
+    background: #2533ba;
+    color: #fff;
+}
+
+#rankings-dialog .rankings-controls > .updates-window:nth-child(2) {
+    margin-left: auto;
 }
 
 .rankings-controls {
@@ -70,6 +97,251 @@
 
 .rankings-remaining-note:empty {
     display: none;
+}
+
+.rankings-map-panel[hidden],
+.rankings-map-note:empty {
+    display: none;
+}
+
+#rankings-dialog > .rankings-map-panel {
+    --rankings-map-team: #2533ba;
+    flex: 1 1 auto;
+    min-height: 0;
+    overflow: hidden;
+}
+
+.rankings-map-tools {
+    position: absolute;
+    top: 8px;
+    left: 8px;
+    z-index: 3;
+    display: flex;
+    flex-direction: column;
+    align-items: stretch;
+    gap: 4px;
+    margin: 0;
+}
+
+.rankings-map-tools button {
+    padding: 4px 6px;
+    border: 1px solid #b9c1d0;
+    border-radius: 4px;
+    background: #fff;
+    color: #2533ba;
+    font: inherit;
+    font-size: 10px;
+    font-weight: bold;
+    cursor: pointer;
+}
+
+.rankings-map-tools button.active {
+    border-color: #2533ba;
+    background: #2533ba;
+    color: #fff;
+}
+
+.rankings-map-layout {
+    display: grid;
+    grid-template-columns: minmax(0, 1.15fr) minmax(240px, .85fr);
+    gap: 12px;
+    min-width: 0;
+    height: 100%;
+    min-height: 0;
+}
+
+.rankings-map-figure {
+    position: relative;
+    display: flex;
+    flex-direction: column;
+    min-width: 0;
+    min-height: 0;
+    border: 1px solid #d8dce5;
+    border-radius: 8px;
+    background: #f7f8fb;
+    overflow: hidden;
+}
+
+.rankings-map-figure > svg {
+    position: static;
+    inset: auto;
+    z-index: auto;
+    display: block;
+    flex: 1 1 auto;
+    width: 100%;
+    height: 0;
+    min-height: 0;
+    pointer-events: auto;
+    cursor: grab;
+    touch-action: none;
+}
+
+.rankings-map-figure > svg:active {
+    cursor: grabbing;
+}
+
+.rankings-illinois {
+    fill: #e8ecf3;
+    stroke: #667087;
+    stroke-width: 2;
+    vector-effect: non-scaling-stroke;
+}
+
+.rankings-regional {
+    fill-opacity: .12;
+    stroke-opacity: .55;
+    stroke-width: 1.25;
+    vector-effect: non-scaling-stroke;
+}
+
+.rankings-sectional {
+    fill-opacity: .08;
+    stroke-width: 2;
+    stroke-dasharray: 6 4;
+    vector-effect: non-scaling-stroke;
+}
+
+.rankings-map-school {
+    cursor: pointer;
+    outline: none;
+}
+
+.rankings-marker-link {
+    stroke: #fff;
+    stroke-opacity: .65;
+    stroke-width: 1;
+    pointer-events: none;
+    vector-effect: non-scaling-stroke;
+}
+
+.rankings-map-school circle {
+    stroke: #fff;
+    stroke-width: 1.25;
+    opacity: .88;
+    vector-effect: non-scaling-stroke;
+}
+
+.rankings-map-school:hover circle,
+.rankings-map-school:focus circle {
+    stroke: #111827;
+    stroke-width: 3;
+    opacity: 1;
+}
+
+.rankings-my-school-star {
+    fill: #ffd447;
+    stroke: #241400;
+    stroke-width: 1.5;
+    pointer-events: none;
+    vector-effect: non-scaling-stroke;
+}
+
+.rankings-map-school.my-school:hover .rankings-my-school-star,
+.rankings-map-school.my-school:focus .rankings-my-school-star {
+    stroke-width: 2;
+}
+
+.rankings-map-legend {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 5px 9px;
+    padding: 7px 9px 2px;
+    color: #434b60;
+    font-size: 10px;
+}
+
+.rankings-map-legend-item {
+    display: inline-flex;
+    align-items: center;
+    gap: 4px;
+}
+
+.rankings-map-swatch {
+    width: 9px;
+    height: 9px;
+    border-radius: 50%;
+}
+
+.rankings-map-note {
+    margin: 0;
+    padding: 4px 9px 8px;
+    color: #68718a;
+    font-size: 10px;
+}
+
+.rankings-map-details {
+    min-height: 0;
+    overflow: auto;
+    padding: 12px;
+    border: 1px solid #d8dce5;
+    border-radius: 8px;
+    background: #fff;
+    font-size: 12px;
+}
+
+.rankings-map-details h3 {
+    margin: 0 0 10px;
+    font-size: 15px;
+}
+
+.rankings-map-details h4 {
+    margin: 14px 0 6px;
+}
+
+.rankings-map-help {
+    margin: 0;
+    color: #68718a;
+}
+
+.rankings-map-detail-row {
+    display: flex;
+    justify-content: space-between;
+    gap: 12px;
+    padding: 4px 0;
+    border-bottom: 1px solid #edf0f5;
+}
+
+.dark-theme .rankings-grade-controls > button,
+.dark-theme .rankings-map-tools button {
+    border-color: #56607e;
+    background: #18213d;
+    color: #cbd1ff;
+}
+
+.dark-theme .rankings-grade-controls > button.active,
+.dark-theme .rankings-map-tools button.active {
+    border-color: #8790ff;
+    background: #464feb;
+    color: #fff;
+}
+
+.dark-theme .rankings-map-panel {
+    --rankings-map-team: #8790ff;
+}
+
+.dark-theme .rankings-map-figure {
+    border-color: #536078;
+    background: #151e35;
+}
+
+.dark-theme .rankings-illinois {
+    fill: #27334a;
+    stroke: #9ba8bf;
+}
+
+.dark-theme .rankings-map-details {
+    border-color: #536078;
+    background: #18213d;
+}
+
+.dark-theme .rankings-map-note,
+.dark-theme .rankings-map-help,
+.dark-theme .rankings-map-legend {
+    color: #c3cde1;
+}
+
+.dark-theme .rankings-map-detail-row {
+    border-color: #35425a;
 }
 
 .dark-theme .rankings-remaining-note {
@@ -177,6 +449,42 @@
         padding: 10px;
     }
 
+    .rankings-controls {
+        display: grid;
+        grid-template-columns: max-content max-content max-content;
+        justify-content: space-between;
+        gap: 6px 10px;
+        align-items: start;
+    }
+
+    .rankings-controls > .updates-window:first-child {
+        grid-column: 1;
+        grid-row: 1;
+    }
+
+    #rankings-dialog .rankings-controls > .updates-window:nth-child(2) {
+        grid-column: 3;
+        grid-row: 1;
+        justify-self: end;
+        margin-left: 0;
+    }
+
+    .rankings-grade-controls {
+        display: contents;
+    }
+
+    .rankings-grade-controls > .rankings-remaining {
+        grid-column: 1 / -1;
+        grid-row: 2;
+        justify-self: center;
+    }
+
+    .rankings-grade-controls > .updates-window:not(.rankings-remaining) {
+        grid-column: 2;
+        grid-row: 1;
+        justify-self: end;
+    }
+
     #rankings-table {
         font-size: 10px;
     }
@@ -190,6 +498,25 @@
     #rankings-table td:nth-child(2) {
         min-width: 110px;
     }
+
+    #rankings-dialog > .rankings-map-panel {
+        overflow: auto;
+    }
+
+    .rankings-map-layout {
+        grid-template-columns: 1fr;
+        height: auto;
+    }
+
+    .rankings-map-figure > svg {
+        flex: none;
+        height: 58vh;
+        height: 58dvh;
+    }
+
+    .rankings-map-details {
+        overflow: visible;
+    }
 }
 
 @media (max-width: 455px) {
@@ -200,6 +527,16 @@
 }
 
 @media (max-width: 430px) {
+    .rankings-controls,
+    .rankings-controls .updates-window {
+        gap: 3px;
+    }
+
+    .rankings-controls .updates-window button {
+        padding: 4px 5px;
+        font-size: 10px;
+    }
+
     .tools button#rankings-button {
         width: 34px;
         min-width: 34px;

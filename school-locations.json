@@ -1,0 +1,4587 @@
+{
+  "generatedAt": "2026-12-21",
+  "source": "NCES CCD 2025-2026 public school directory; unmatched IESA entries use an OpenStreetMap place or the mean location of public schools in the named city.",
+  "locations": {
+    "Effingham Sacred Heart": {
+      "lat": 39.104834,
+      "lon": -88.547927,
+      "level": "city",
+      "sourceId": "",
+      "address": "",
+      "zip": "",
+      "name": "Effingham Sacred Heart"
+    },
+    "Palestine (Co-op)": {
+      "lat": 39.001122,
+      "lon": -87.62295,
+      "level": "school",
+      "sourceId": "173048003169",
+      "address": "205 S Washington St",
+      "zip": "62451",
+      "name": "Palestine (Co-op)"
+    },
+    "Royal Prairieview Ogden": {
+      "lat": 40.193801,
+      "lon": -87.968323,
+      "level": "school",
+      "sourceId": "170033005767",
+      "address": "106 N Vine St",
+      "zip": "61871",
+      "name": "Royal Prairieview Ogden"
+    },
+    "Roanoke-Benson": {
+      "lat": 40.801433,
+      "lon": -89.198885,
+      "level": "school",
+      "sourceId": "173414003501",
+      "address": "208 W High St",
+      "zip": "61561",
+      "name": "Roanoke-Benson"
+    },
+    "Potomac (Co-op)": {
+      "lat": 40.30496,
+      "lon": -87.790172,
+      "level": "school",
+      "sourceId": "173209003356",
+      "address": "7915 US Route 136",
+      "zip": "61865",
+      "name": "Potomac (Co-op)"
+    },
+    "Peoria Christian": {
+      "lat": 40.712491,
+      "lon": -89.631202,
+      "level": "city",
+      "sourceId": "",
+      "address": "",
+      "zip": "",
+      "name": "Peoria Christian"
+    },
+    "Peoria Pleasant Valley": {
+      "lat": 40.700803,
+      "lon": -89.666351,
+      "level": "school",
+      "sourceId": "173195003350",
+      "address": "4623 W Red Bud Dr",
+      "zip": "61604",
+      "name": "Peoria Pleasant Valley"
+    },
+    "Lostant (Co-op)": {
+      "lat": 41.141009,
+      "lon": -89.062475,
+      "level": "school",
+      "sourceId": "170012002584",
+      "address": "315 W 3rd St",
+      "zip": "61334",
+      "name": "Lostant (Co-op)"
+    },
+    "Bartonville Oak Grove": {
+      "lat": 40.636842,
+      "lon": -89.688211,
+      "level": "school",
+      "sourceId": "172910003045",
+      "address": "6018 W Lancaster Rd",
+      "zip": "61607",
+      "name": "Bartonville Oak Grove"
+    },
+    "Grand Ridge (Co-op)": {
+      "lat": 41.237844,
+      "lon": -88.835515,
+      "level": "school",
+      "sourceId": "171722002023",
+      "address": "400 W Main St",
+      "zip": "61325",
+      "name": "Grand Ridge (Co-op)"
+    },
+    "Woodhull AlWood": {
+      "lat": 41.181027,
+      "lon": -90.312252,
+      "level": "school",
+      "sourceId": "170366000058",
+      "address": "301 E 5th Ave",
+      "zip": "61490",
+      "name": "Woodhull AlWood"
+    },
+    "Oakland Lake Crest (Co-op)": {
+      "lat": 39.657748,
+      "lon": -88.02092,
+      "level": "school",
+      "sourceId": "172934003072",
+      "address": "310 Teeter St",
+      "zip": "61943",
+      "name": "Oakland Lake Crest (Co-op)"
+    },
+    "Carrollton St. John": {
+      "lat": 39.295146,
+      "lon": -90.404779,
+      "level": "city",
+      "sourceId": "",
+      "address": "",
+      "zip": "",
+      "name": "Carrollton St. John"
+    },
+    "Marseilles Milton Pope (Co-op)": {
+      "lat": 41.397695,
+      "lon": -88.633933,
+      "level": "school",
+      "sourceId": "172625002795",
+      "address": "3197 E 28th Rd",
+      "zip": "61341",
+      "name": "Marseilles Milton Pope (Co-op)"
+    },
+    "Elwood GS": {
+      "lat": 41.409233,
+      "lon": -88.112724,
+      "level": "city",
+      "sourceId": "",
+      "address": "",
+      "zip": "",
+      "name": "Elwood GS"
+    },
+    "Flanagan (Co-op)": {
+      "lat": 40.871765,
+      "lon": -88.857277,
+      "level": "school",
+      "sourceId": "170139001838",
+      "address": "202 E Falcon Hwy",
+      "zip": "61740",
+      "name": "Flanagan (Co-op)"
+    },
+    "Pana Sacred Heart": {
+      "lat": 39.381566,
+      "lon": -89.089098,
+      "level": "city",
+      "sourceId": "",
+      "address": "",
+      "zip": "",
+      "name": "Pana Sacred Heart"
+    },
+    "Rossville-Alvin": {
+      "lat": 40.381446,
+      "lon": -87.670867,
+      "level": "school",
+      "sourceId": "173487003662",
+      "address": "350 N Chicago St",
+      "zip": "60963",
+      "name": "Rossville-Alvin"
+    },
+    "Villa Grove": {
+      "lat": 39.868569,
+      "lon": -88.161597,
+      "level": "school",
+      "sourceId": "174032004051",
+      "address": "400 N Sycamore St",
+      "zip": "61956",
+      "name": "Villa Grove"
+    },
+    "Lockport Fairmont": {
+      "lat": 41.564198,
+      "lon": -88.063113,
+      "level": "school",
+      "sourceId": "171476004930",
+      "address": "735 Green Garden Pl",
+      "zip": "60441",
+      "name": "Lockport Fairmont"
+    },
+    "Champaign Next Generation": {
+      "lat": 40.112489,
+      "lon": -88.26162,
+      "level": "city",
+      "sourceId": "",
+      "address": "",
+      "zip": "",
+      "name": "Champaign Next Generation"
+    },
+    "Colfax Ridgeview": {
+      "lat": 40.5638,
+      "lon": -88.6136,
+      "level": "school",
+      "sourceId": "170010905366",
+      "address": "202 E Wood St",
+      "zip": "61728",
+      "name": "Colfax Ridgeview"
+    },
+    "Peoria Pleasant Hill": {
+      "lat": 40.67485,
+      "lon": -89.653174,
+      "level": "school",
+      "sourceId": "173186003344",
+      "address": "3717 W Malone St",
+      "zip": "61605",
+      "name": "Peoria Pleasant Hill"
+    },
+    "Cambridge JHS": {
+      "lat": 41.2977,
+      "lon": -90.19975,
+      "level": "city",
+      "sourceId": "",
+      "address": "",
+      "zip": "",
+      "name": "Cambridge JHS"
+    },
+    "Paw Paw": {
+      "lat": 41.69107,
+      "lon": -88.977708,
+      "level": "school",
+      "sourceId": "172235002503",
+      "address": "511 Chapman St",
+      "zip": "61353",
+      "name": "Paw Paw"
+    },
+    "Galva": {
+      "lat": 41.175133,
+      "lon": -90.044798,
+      "level": "school",
+      "sourceId": "171614005563",
+      "address": "224 Morgan Rd",
+      "zip": "61434",
+      "name": "Galva"
+    },
+    "Rantoul St. Malachy": {
+      "lat": 40.307946,
+      "lon": -88.148295,
+      "level": "city",
+      "sourceId": "",
+      "address": "",
+      "zip": "",
+      "name": "Rantoul St. Malachy"
+    },
+    "Kewanee Visitation": {
+      "lat": 41.240891,
+      "lon": -89.920673,
+      "level": "city",
+      "sourceId": "",
+      "address": "",
+      "zip": "",
+      "name": "Kewanee Visitation"
+    },
+    "Danville Schlarman": {
+      "lat": 40.12837,
+      "lon": -87.625206,
+      "level": "city",
+      "sourceId": "",
+      "address": "",
+      "zip": "",
+      "name": "Danville Schlarman"
+    },
+    "Martinsville": {
+      "lat": 39.339739,
+      "lon": -87.879812,
+      "level": "school",
+      "sourceId": "172490004727",
+      "address": "410 E Kendall St",
+      "zip": "62442",
+      "name": "Martinsville"
+    },
+    "La Harpe (Co-op)": {
+      "lat": 40.583791,
+      "lon": -90.974579,
+      "level": "school",
+      "sourceId": "170138105943",
+      "address": "404 W Main St",
+      "zip": "61450",
+      "name": "La Harpe (Co-op)"
+    },
+    "Lincoln West Lincoln-Broadwell": {
+      "lat": 40.1572,
+      "lon": -89.4049,
+      "level": "school",
+      "sourceId": "174160004169",
+      "address": "2695 Woodlawn Rd",
+      "zip": "62656",
+      "name": "Lincoln West Lincoln-Broadwell"
+    },
+    "Bloomington Trinity Lutheran": {
+      "lat": 40.471753,
+      "lon": -88.979867,
+      "level": "city",
+      "sourceId": "",
+      "address": "",
+      "zip": "",
+      "name": "Bloomington Trinity Lutheran"
+    },
+    "Cissna Park (Co-op)": {
+      "lat": 40.570627,
+      "lon": -87.892188,
+      "level": "school",
+      "sourceId": "171029004573",
+      "address": "511 N 2nd St",
+      "zip": "60924",
+      "name": "Cissna Park (Co-op)"
+    },
+    "Odell (Co-op)": {
+      "lat": 41.002967,
+      "lon": -88.520752,
+      "level": "school",
+      "sourceId": "172952003077",
+      "address": "203 N East St",
+      "zip": "60460",
+      "name": "Odell (Co-op)"
+    },
+    "Homer Heritage": {
+      "lat": 40.036672,
+      "lon": -87.965547,
+      "level": "school",
+      "sourceId": "170010605363",
+      "address": "512 W 1st St",
+      "zip": "61849",
+      "name": "Homer Heritage"
+    },
+    "Normal Calvary": {
+      "lat": 40.514987,
+      "lon": -88.984875,
+      "level": "city",
+      "sourceId": "",
+      "address": "",
+      "zip": "",
+      "name": "Normal Calvary"
+    },
+    "Philo St. Thomas": {
+      "lat": 40.02652,
+      "lon": -88.155131,
+      "level": "city",
+      "sourceId": "",
+      "address": "",
+      "zip": "",
+      "name": "Philo St. Thomas"
+    },
+    "Pawnee": {
+      "lat": 39.594233,
+      "lon": -89.576345,
+      "level": "school",
+      "sourceId": "173093004789",
+      "address": "810 4th St",
+      "zip": "62558",
+      "name": "Pawnee"
+    },
+    "Decatur Unity": {
+      "lat": 39.857653,
+      "lon": -88.940953,
+      "level": "city",
+      "sourceId": "",
+      "address": "",
+      "zip": "",
+      "name": "Decatur Unity"
+    },
+    "Rockdale": {
+      "lat": 41.507603,
+      "lon": -88.116897,
+      "level": "school",
+      "sourceId": "173447003552",
+      "address": "715 Meadow Ave",
+      "zip": "60436",
+      "name": "Rockdale"
+    },
+    "Chrisman Scottland": {
+      "lat": 39.809972,
+      "lon": -87.673557,
+      "level": "school",
+      "sourceId": "171337003896",
+      "address": "23231 IL Highway 1",
+      "zip": "61924",
+      "name": "Chrisman Scottland"
+    },
+    "Henry-Senachwine": {
+      "lat": 41.1158,
+      "lon": -89.3682,
+      "level": "school",
+      "sourceId": "170011505395",
+      "address": "1023 College St",
+      "zip": "61537",
+      "name": "Henry-Senachwine"
+    },
+    "Annawan": {
+      "lat": 41.393683,
+      "lon": -89.913018,
+      "level": "school",
+      "sourceId": "170381000068",
+      "address": "501 W South St",
+      "zip": "61234",
+      "name": "Annawan"
+    },
+    "Peoria Limestone Walters": {
+      "lat": 40.656913,
+      "lon": -89.724783,
+      "level": "school",
+      "sourceId": "172292002534",
+      "address": "8223 W Smithville Rd",
+      "zip": "61607",
+      "name": "Peoria Limestone Walters"
+    },
+    "Piper City Tri-Point": {
+      "lat": 40.753418,
+      "lon": -88.187352,
+      "level": "school",
+      "sourceId": "173948000171",
+      "address": "519 S Margaret Ave",
+      "zip": "60959",
+      "name": "Piper City Tri-Point"
+    },
+    "Ashland A-C Central": {
+      "lat": 39.892816,
+      "lon": -90.012787,
+      "level": "school",
+      "sourceId": "170010500245",
+      "address": "601 W Buchanan St",
+      "zip": "62612",
+      "name": "Ashland A-C Central"
+    },
+    "Ransom (Co-op)": {
+      "lat": 41.153443,
+      "lon": -88.654901,
+      "level": "school",
+      "sourceId": "170342000026",
+      "address": "400 S Lane St",
+      "zip": "60470",
+      "name": "Ransom (Co-op)"
+    },
+    "Kewanee Wethersfield": {
+      "lat": 41.227214,
+      "lon": -89.925193,
+      "level": "school",
+      "sourceId": "174206004204",
+      "address": "439 Willard St",
+      "zip": "61443",
+      "name": "Kewanee Wethersfield"
+    },
+    "Augusta Southeastern": {
+      "lat": 40.227569,
+      "lon": -90.9515,
+      "level": "school",
+      "sourceId": "173661003771",
+      "address": "90 W Green St",
+      "zip": "62311",
+      "name": "Augusta Southeastern"
+    },
+    "Findlay Okaw Valley": {
+      "lat": 39.522281,
+      "lon": -88.760475,
+      "level": "school",
+      "sourceId": "170022304224",
+      "address": "501 W Division St",
+      "zip": "62534",
+      "name": "Findlay Okaw Valley"
+    },
+    "Mendota Holy Cross": {
+      "lat": 41.556462,
+      "lon": -89.124806,
+      "level": "city",
+      "sourceId": "",
+      "address": "",
+      "zip": "",
+      "name": "Mendota Holy Cross"
+    },
+    "Monmouth ICS": {
+      "lat": 40.917473,
+      "lon": -90.666033,
+      "level": "city",
+      "sourceId": "",
+      "address": "",
+      "zip": "",
+      "name": "Monmouth ICS"
+    },
+    "Mazon-Verona-Kinsman": {
+      "lat": 41.2394,
+      "lon": -88.4287,
+      "level": "school",
+      "sourceId": "172519002749",
+      "address": "1013 North St",
+      "zip": "60444",
+      "name": "Mazon-Verona-Kinsman"
+    },
+    "Pocahontas": {
+      "lat": 38.8285,
+      "lon": -89.5399,
+      "level": "school",
+      "sourceId": "171773002069",
+      "address": "4 E State St",
+      "zip": "62275",
+      "name": "Pocahontas"
+    },
+    "Payson Seymour": {
+      "lat": 39.818224,
+      "lon": -91.248135,
+      "level": "school",
+      "sourceId": "173099003225",
+      "address": "404 W State St",
+      "zip": "62360",
+      "name": "Payson Seymour"
+    },
+    "Jerseyville St. Francis HG": {
+      "lat": 39.106147,
+      "lon": -90.318451,
+      "level": "city",
+      "sourceId": "",
+      "address": "",
+      "zip": "",
+      "name": "Jerseyville St. Francis HG"
+    },
+    "Grant Park": {
+      "lat": 41.241589,
+      "lon": -87.649855,
+      "level": "school",
+      "sourceId": "171737002051",
+      "address": "421 Esson Farm Rd",
+      "zip": "60940",
+      "name": "Grant Park"
+    },
+    "Peoria Hollis": {
+      "lat": 40.60986,
+      "lon": -89.681882,
+      "level": "school",
+      "sourceId": "171942002224",
+      "address": "5613 W Tuscarora Rd",
+      "zip": "61607",
+      "name": "Peoria Hollis"
+    },
+    "Mulberry Grove JHS": {
+      "lat": 38.9241,
+      "lon": -89.2786,
+      "level": "city",
+      "sourceId": "",
+      "address": "",
+      "zip": "",
+      "name": "Mulberry Grove JHS"
+    },
+    "Hume Shiloh": {
+      "lat": 39.787561,
+      "lon": -87.861895,
+      "level": "school",
+      "sourceId": "170012200702",
+      "address": "21751 N 575th St",
+      "zip": "61932",
+      "name": "Hume Shiloh"
+    },
+    "Morton Blessed Sacrament": {
+      "lat": 40.610304,
+      "lon": -89.457483,
+      "level": "city",
+      "sourceId": "",
+      "address": "",
+      "zip": "",
+      "name": "Morton Blessed Sacrament"
+    },
+    "Ford Heights Cottage Grove UGC": {
+      "lat": 41.505615,
+      "lon": -87.595973,
+      "level": "school",
+      "sourceId": "171095005419",
+      "address": "800 E 14th St",
+      "zip": "60411",
+      "name": "Ford Heights Cottage Grove UGC"
+    },
+    "Neoga": {
+      "lat": 39.319867,
+      "lon": -88.440444,
+      "level": "school",
+      "sourceId": "172784002953",
+      "address": "850 E 7th St",
+      "zip": "62447",
+      "name": "Neoga"
+    },
+    "Griggsville-Perry": {
+      "lat": 39.710443,
+      "lon": -90.724618,
+      "level": "school",
+      "sourceId": "171779002073",
+      "address": "202 N Stanford St",
+      "zip": "62340",
+      "name": "Griggsville-Perry"
+    },
+    "Ladd (Co-op)": {
+      "lat": 41.378213,
+      "lon": -89.216869,
+      "level": "school",
+      "sourceId": "172151002419",
+      "address": "232 E Cleveland St",
+      "zip": "61329",
+      "name": "Ladd (Co-op)"
+    },
+    "Ramsey (Co-op)": {
+      "lat": 39.140539,
+      "lon": -89.113905,
+      "level": "school",
+      "sourceId": "173309003434",
+      "address": "516 W 6th St",
+      "zip": "62080",
+      "name": "Ramsey (Co-op)"
+    },
+    "Washington St. Patrick": {
+      "lat": 40.703681,
+      "lon": -89.436278,
+      "level": "city",
+      "sourceId": "",
+      "address": "",
+      "zip": "",
+      "name": "Washington St. Patrick"
+    },
+    "Gardner (Co-op)": {
+      "lat": 41.193729,
+      "lon": -88.305811,
+      "level": "school",
+      "sourceId": "171623001941",
+      "address": "598 N Elm St",
+      "zip": "60424",
+      "name": "Gardner (Co-op)"
+    },
+    "Lockport Taft": {
+      "lat": 41.581,
+      "lon": -88.0586,
+      "level": "school",
+      "sourceId": "173852003927",
+      "address": "1605 S Washington St",
+      "zip": "60441",
+      "name": "Lockport Taft"
+    },
+    "Ottawa Marquette": {
+      "lat": 41.349612,
+      "lon": -88.843616,
+      "level": "city",
+      "sourceId": "",
+      "address": "",
+      "zip": "",
+      "name": "Ottawa Marquette"
+    },
+    "Lexington": {
+      "lat": 40.645053,
+      "lon": -88.780368,
+      "level": "school",
+      "sourceId": "172271002518",
+      "address": "100 E Wall St",
+      "zip": "61753",
+      "name": "Lexington"
+    },
+    "Peoria St. Jude": {
+      "lat": 40.712491,
+      "lon": -89.631202,
+      "level": "city",
+      "sourceId": "",
+      "address": "",
+      "zip": "",
+      "name": "Peoria St. Jude"
+    },
+    "Pekin Rankin": {
+      "lat": 40.517479,
+      "lon": -89.643997,
+      "level": "school",
+      "sourceId": "173312003436",
+      "address": "13716 5th St",
+      "zip": "61554",
+      "name": "Pekin Rankin"
+    },
+    "Kinderhook Western": {
+      "lat": 39.70304,
+      "lon": -91.147927,
+      "level": "school",
+      "sourceId": "170138705901",
+      "address": "300 Chaney St",
+      "zip": "62345",
+      "name": "Kinderhook Western"
+    },
+    "Champaign Judah Christian": {
+      "lat": 40.112489,
+      "lon": -88.26162,
+      "level": "city",
+      "sourceId": "",
+      "address": "",
+      "zip": "",
+      "name": "Champaign Judah Christian"
+    },
+    "Champaign Holy Cross": {
+      "lat": 40.112489,
+      "lon": -88.26162,
+      "level": "city",
+      "sourceId": "",
+      "address": "",
+      "zip": "",
+      "name": "Champaign Holy Cross"
+    },
+    "Pontiac St. Mary's (Co-op)": {
+      "lat": 40.882929,
+      "lon": -88.620664,
+      "level": "city",
+      "sourceId": "",
+      "address": "",
+      "zip": "",
+      "name": "Pontiac St. Mary's (Co-op)"
+    },
+    "Milford": {
+      "lat": 40.626284,
+      "lon": -87.698747,
+      "level": "school",
+      "sourceId": "170141602790",
+      "address": "200 S Chicago St",
+      "zip": "60953",
+      "name": "Milford"
+    },
+    "Bartonville Monroe": {
+      "lat": 40.6604,
+      "lon": -89.6747,
+      "level": "school",
+      "sourceId": "172649002840",
+      "address": "5137 W Cisna Rd",
+      "zip": "61607",
+      "name": "Bartonville Monroe"
+    },
+    "Hazel Crest Jesse White": {
+      "lat": 41.581633,
+      "lon": -87.675793,
+      "level": "school",
+      "sourceId": "171860002156",
+      "address": "16910 S Western Ave",
+      "zip": "60429",
+      "name": "Hazel Crest Jesse White"
+    },
+    "Utica Waltham": {
+      "lat": 41.354147,
+      "lon": -89.008807,
+      "level": "school",
+      "sourceId": "174062004085",
+      "address": "2902 N Il Route 178",
+      "zip": "61373",
+      "name": "Utica Waltham"
+    },
+    "Peoria Christ Lutheran": {
+      "lat": 40.712491,
+      "lon": -89.631202,
+      "level": "city",
+      "sourceId": "",
+      "address": "",
+      "zip": "",
+      "name": "Peoria Christ Lutheran"
+    },
+    "Streator Woodland": {
+      "lat": 41.06073,
+      "lon": -88.817875,
+      "level": "school",
+      "sourceId": "173807003900",
+      "address": "5800 E 3000 North Rd",
+      "zip": "61364",
+      "name": "Streator Woodland"
+    },
+    "Madison": {
+      "lat": 38.682207,
+      "lon": -90.143407,
+      "level": "school",
+      "sourceId": "172397006234",
+      "address": "600 Farrish St",
+      "zip": "62060",
+      "name": "Madison"
+    },
+    "Hamilton ES": {
+      "lat": 40.394167,
+      "lon": -91.33758,
+      "level": "city",
+      "sourceId": "",
+      "address": "",
+      "zip": "",
+      "name": "Hamilton ES"
+    },
+    "Jacksonville ISD (Co-op)": {
+      "lat": 39.73301,
+      "lon": -90.236754,
+      "level": "city",
+      "sourceId": "",
+      "address": "",
+      "zip": "",
+      "name": "Jacksonville ISD (Co-op)"
+    },
+    "Morris Nettle Creek": {
+      "lat": 41.411004,
+      "lon": -88.512184,
+      "level": "school",
+      "sourceId": "172793002957",
+      "address": "8820 Scott School Rd",
+      "zip": "60450",
+      "name": "Morris Nettle Creek"
+    },
+    "Bloomington St. Mary's": {
+      "lat": 40.471753,
+      "lon": -88.979867,
+      "level": "city",
+      "sourceId": "",
+      "address": "",
+      "zip": "",
+      "name": "Bloomington St. Mary's"
+    },
+    "South Pekin": {
+      "lat": 40.494,
+      "lon": -89.6533,
+      "level": "school",
+      "sourceId": "173678003784",
+      "address": "206 Main St",
+      "zip": "61564",
+      "name": "South Pekin"
+    },
+    "Kankakee Grace Christian": {
+      "lat": 41.111915,
+      "lon": -87.868192,
+      "level": "city",
+      "sourceId": "",
+      "address": "",
+      "zip": "",
+      "name": "Kankakee Grace Christian"
+    },
+    "Donovan": {
+      "lat": 40.885315,
+      "lon": -87.612927,
+      "level": "school",
+      "sourceId": "171251000818",
+      "address": "600 North St",
+      "zip": "60931",
+      "name": "Donovan"
+    },
+    "Earlville": {
+      "lat": 41.584476,
+      "lon": -88.925265,
+      "level": "school",
+      "sourceId": "171293004615",
+      "address": "415 W Union St",
+      "zip": "60518",
+      "name": "Earlville"
+    },
+    "Newark Lisbon": {
+      "lat": 41.478054,
+      "lon": -88.481662,
+      "level": "school",
+      "sourceId": "172316002552",
+      "address": "127 S Canal St",
+      "zip": "60541",
+      "name": "Newark Lisbon"
+    },
+    "Kincaid South Fork (Co-op)": {
+      "lat": 39.589748,
+      "lon": -89.414631,
+      "level": "school",
+      "sourceId": "173664005070",
+      "address": "550 Prairie Street",
+      "zip": "62540",
+      "name": "Kincaid South Fork (Co-op)"
+    },
+    "Jacksonville Our Saviour": {
+      "lat": 39.73301,
+      "lon": -90.236754,
+      "level": "city",
+      "sourceId": "",
+      "address": "",
+      "zip": "",
+      "name": "Jacksonville Our Saviour"
+    },
+    "Carrollton GS": {
+      "lat": 39.295146,
+      "lon": -90.404779,
+      "level": "city",
+      "sourceId": "",
+      "address": "",
+      "zip": "",
+      "name": "Carrollton GS"
+    },
+    "Louisville North Clay": {
+      "lat": 38.766181,
+      "lon": -88.508938,
+      "level": "school",
+      "sourceId": "172881003025",
+      "address": "500 Rte 45 N",
+      "zip": "62858",
+      "name": "Louisville North Clay"
+    },
+    "Bloomington Corpus Christi": {
+      "lat": 40.471753,
+      "lon": -88.979867,
+      "level": "city",
+      "sourceId": "",
+      "address": "",
+      "zip": "",
+      "name": "Bloomington Corpus Christi"
+    },
+    "Mendon Unity": {
+      "lat": 40.088695,
+      "lon": -91.290735,
+      "level": "school",
+      "sourceId": "172559002771",
+      "address": "453 W Collins St",
+      "zip": "62351",
+      "name": "Mendon Unity"
+    },
+    "Rushville Schuyler Industry": {
+      "lat": 40.128496,
+      "lon": -90.565376,
+      "level": "school",
+      "sourceId": "170033206548",
+      "address": "750 N Congress St",
+      "zip": "62681",
+      "name": "Rushville Schuyler Industry"
+    },
+    "Burr Ridge MS": {
+      "lat": 41.750397,
+      "lon": -87.919939,
+      "level": "city",
+      "sourceId": "",
+      "address": "",
+      "zip": "",
+      "name": "Burr Ridge MS"
+    },
+    "Joliet Laraway": {
+      "lat": 41.492932,
+      "lon": -88.062611,
+      "level": "school",
+      "sourceId": "172205002473",
+      "address": "1715 Rowell Ave",
+      "zip": "60433",
+      "name": "Joliet Laraway"
+    },
+    "Decatur Robertson": {
+      "lat": 39.858907,
+      "lon": -88.925198,
+      "level": "school",
+      "sourceId": "171185004424",
+      "address": "2240 E Geddes Ave",
+      "zip": "62526",
+      "name": "Decatur Robertson"
+    },
+    "Creve Coeur Parkview": {
+      "lat": 40.6403,
+      "lon": -89.5796,
+      "level": "school",
+      "sourceId": "171129001354",
+      "address": "800 Groveland St",
+      "zip": "61610",
+      "name": "Creve Coeur Parkview"
+    },
+    "Albion (Co-op)": {
+      "lat": 38.376245,
+      "lon": -88.067618,
+      "level": "school",
+      "sourceId": "171350001634",
+      "address": "361 W Main St",
+      "zip": "62806",
+      "name": "Albion (Co-op)"
+    },
+    "Petersburg PORTA JHS": {
+      "lat": 40.013512,
+      "lon": -89.862577,
+      "level": "school",
+      "sourceId": "173141003313",
+      "address": "17651 Bluejay Rd",
+      "zip": "62675",
+      "name": "Petersburg PORTA JHS"
+    },
+    "East Alton MS": {
+      "lat": 38.878173,
+      "lon": -90.09843,
+      "level": "city",
+      "sourceId": "",
+      "address": "",
+      "zip": "",
+      "name": "East Alton MS"
+    },
+    "Decatur Dansby": {
+      "lat": 39.857653,
+      "lon": -88.940953,
+      "level": "city",
+      "sourceId": "",
+      "address": "",
+      "zip": "",
+      "name": "Decatur Dansby"
+    },
+    "Wenona Fieldcrest": {
+      "lat": 41.057739,
+      "lon": -89.051416,
+      "level": "school",
+      "sourceId": "171510006543",
+      "address": "102 W Elm St",
+      "zip": "61377",
+      "name": "Wenona Fieldcrest"
+    },
+    "Stronghurst West Central": {
+      "lat": 40.741257,
+      "lon": -90.909801,
+      "level": "school",
+      "sourceId": "170031905598",
+      "address": "217 W South St",
+      "zip": "61480",
+      "name": "Stronghurst West Central"
+    },
+    "Assumption Central A & M": {
+      "lat": 39.513824,
+      "lon": -89.046116,
+      "level": "school",
+      "sourceId": "170910000129",
+      "address": "404 Colegrove St Ste A",
+      "zip": "62510",
+      "name": "Assumption Central A & M"
+    },
+    "Colchester West Prairie": {
+      "lat": 40.418946,
+      "lon": -90.79221,
+      "level": "school",
+      "sourceId": "170031405702",
+      "address": "600 S Hun St",
+      "zip": "62326",
+      "name": "Colchester West Prairie"
+    },
+    "London Mills Valley (Co-op)": {
+      "lat": 40.702725,
+      "lon": -90.156189,
+      "level": "school",
+      "sourceId": "173696003808",
+      "address": "35265 N IL Route 97",
+      "zip": "61544",
+      "name": "London Mills Valley (Co-op)"
+    },
+    "Oakwood GS": {
+      "lat": 40.111909,
+      "lon": -87.775657,
+      "level": "city",
+      "sourceId": "",
+      "address": "",
+      "zip": "",
+      "name": "Oakwood GS"
+    },
+    "Decatur Hope": {
+      "lat": 39.851247,
+      "lon": -88.943248,
+      "level": "school",
+      "sourceId": "171185005629",
+      "address": "955 N Illinois St",
+      "zip": "62521",
+      "name": "Decatur Hope"
+    },
+    "Georgetown Mary Miller": {
+      "lat": 39.975096,
+      "lon": -87.639765,
+      "level": "school",
+      "sourceId": "170009205256",
+      "address": "414 W West St",
+      "zip": "61846",
+      "name": "Georgetown Mary Miller"
+    },
+    "Bismarck-Henning": {
+      "lat": 40.263111,
+      "lon": -87.617354,
+      "level": "school",
+      "sourceId": "170639000308",
+      "address": "17302 E 2750 North Rd",
+      "zip": "61814",
+      "name": "Bismarck-Henning"
+    },
+    "Argenta-Oreana": {
+      "lat": 39.986478,
+      "lon": -88.819284,
+      "level": "school",
+      "sourceId": "170399000085",
+      "address": "500 N Main St",
+      "zip": "62501",
+      "name": "Argenta-Oreana"
+    },
+    "Bluffs (Co-op)": {
+      "lat": 39.754197,
+      "lon": -90.536285,
+      "level": "school",
+      "sourceId": "170660000348",
+      "address": "100 W Rockwood St",
+      "zip": "62621",
+      "name": "Bluffs (Co-op)"
+    },
+    "Ottawa Wallace": {
+      "lat": 41.412385,
+      "lon": -88.88034,
+      "level": "school",
+      "sourceId": "174053004082",
+      "address": "1463 N 33rd Rd",
+      "zip": "61350",
+      "name": "Ottawa Wallace"
+    },
+    "Fisher": {
+      "lat": 40.309127,
+      "lon": -88.354341,
+      "level": "school",
+      "sourceId": "171518001836",
+      "address": "801 S 5th St",
+      "zip": "61843",
+      "name": "Fisher"
+    },
+    "Momence JHS": {
+      "lat": 41.163299,
+      "lon": -87.67435,
+      "level": "city",
+      "sourceId": "",
+      "address": "",
+      "zip": "",
+      "name": "Momence JHS"
+    },
+    "Manlius Bureau Valley JHS": {
+      "lat": 41.454583,
+      "lon": -89.681677,
+      "level": "school",
+      "sourceId": "170012506750",
+      "address": "9080 2125 North Ave",
+      "zip": "61338",
+      "name": "Manlius Bureau Valley JHS"
+    },
+    "Greenfield (Co-op)": {
+      "lat": 39.350268,
+      "lon": -90.21457,
+      "level": "school",
+      "sourceId": "171767002063",
+      "address": "115 Prairie St",
+      "zip": "62044",
+      "name": "Greenfield (Co-op)"
+    },
+    "Decatur Montessori Academy for Peace": {
+      "lat": 39.833864,
+      "lon": -88.882068,
+      "level": "school",
+      "sourceId": "171185001398",
+      "address": "4735 E Cantrell St",
+      "zip": "62521",
+      "name": "Decatur Montessori Academy for Peace"
+    },
+    "Lewistown JHS": {
+      "lat": 40.396613,
+      "lon": -90.152957,
+      "level": "city",
+      "sourceId": "",
+      "address": "",
+      "zip": "",
+      "name": "Lewistown JHS"
+    },
+    "White Hall North Greene": {
+      "lat": 39.442957,
+      "lon": -90.401361,
+      "level": "school",
+      "sourceId": "174224004246",
+      "address": "546 N Main St",
+      "zip": "62092",
+      "name": "White Hall North Greene"
+    },
+    "Normal Epiphany": {
+      "lat": 40.514987,
+      "lon": -88.984875,
+      "level": "city",
+      "sourceId": "",
+      "address": "",
+      "zip": "",
+      "name": "Normal Epiphany"
+    },
+    "Marquette Heights Georgetowne": {
+      "lat": 40.6194,
+      "lon": -89.6018,
+      "level": "city",
+      "sourceId": "",
+      "address": "",
+      "zip": "",
+      "name": "Marquette Heights Georgetowne"
+    },
+    "Lincoln Chester-East Lincoln (Co-op)": {
+      "lat": 40.137357,
+      "lon": -89.346228,
+      "level": "school",
+      "sourceId": "170985000580",
+      "address": "1300 1500th St",
+      "zip": "62656",
+      "name": "Lincoln Chester-East Lincoln (Co-op)"
+    },
+    "Bloomington Cornerstone": {
+      "lat": 40.471753,
+      "lon": -88.979867,
+      "level": "city",
+      "sourceId": "",
+      "address": "",
+      "zip": "",
+      "name": "Bloomington Cornerstone"
+    },
+    "Bushnell-Prairie City": {
+      "lat": 40.5593,
+      "lon": -90.514,
+      "level": "school",
+      "sourceId": "170795000401",
+      "address": "845 Walnut St",
+      "zip": "61422",
+      "name": "Bushnell-Prairie City"
+    },
+    "Hardin Calhoun (Co-op)": {
+      "lat": 39.176972,
+      "lon": -90.613774,
+      "level": "school",
+      "sourceId": "171818002089",
+      "address": "101 Calhoun Ave",
+      "zip": "62047",
+      "name": "Hardin Calhoun (Co-op)"
+    },
+    "Decatur Our Lady of Lourdes (Co-op)": {
+      "lat": 39.857653,
+      "lon": -88.940953,
+      "level": "city",
+      "sourceId": "",
+      "address": "",
+      "zip": "",
+      "name": "Decatur Our Lady of Lourdes (Co-op)"
+    },
+    "Cerro Gordo (Co-op)": {
+      "lat": 39.889552,
+      "lon": -88.728778,
+      "level": "school",
+      "sourceId": "170933004570",
+      "address": "209 S Monroe St",
+      "zip": "61818",
+      "name": "Cerro Gordo (Co-op)"
+    },
+    "Wood River Lewis & Clark": {
+      "lat": 38.862274,
+      "lon": -90.088255,
+      "level": "school",
+      "sourceId": "174305004320",
+      "address": "501 E Lorena Ave",
+      "zip": "62095",
+      "name": "Wood River Lewis & Clark"
+    },
+    "Havana": {
+      "lat": 40.295399,
+      "lon": -90.054044,
+      "level": "school",
+      "sourceId": "171851002143",
+      "address": "501 S McKinley St",
+      "zip": "62644",
+      "name": "Havana"
+    },
+    "Oglesby Washington": {
+      "lat": 41.295429,
+      "lon": -89.063549,
+      "level": "school",
+      "sourceId": "172967003083",
+      "address": "212 W Walnut St",
+      "zip": "61348",
+      "name": "Oglesby Washington"
+    },
+    "Bunker Hill Wolf Ridge": {
+      "lat": 39.037234,
+      "lon": -89.956468,
+      "level": "school",
+      "sourceId": "170777000394",
+      "address": "700 W Orange St",
+      "zip": "62014",
+      "name": "Bunker Hill Wolf Ridge"
+    },
+    "Normal Metcalf": {
+      "lat": 40.509472,
+      "lon": -88.9939,
+      "level": "school",
+      "sourceId": "170009904504",
+      "address": "Isu Campus Box 7000",
+      "zip": "61790",
+      "name": "Normal Metcalf"
+    },
+    "Toulon Stark County": {
+      "lat": 41.089311,
+      "lon": -89.863544,
+      "level": "school",
+      "sourceId": "173749000012",
+      "address": "402 S Franklin St",
+      "zip": "61483",
+      "name": "Toulon Stark County"
+    },
+    "Camp Point Central": {
+      "lat": 40.064059,
+      "lon": -91.028747,
+      "level": "school",
+      "sourceId": "170822000431",
+      "address": "2110 Highway 94 N",
+      "zip": "62320",
+      "name": "Camp Point Central"
+    },
+    "Peoria St. Philomena": {
+      "lat": 40.712491,
+      "lon": -89.631202,
+      "level": "city",
+      "sourceId": "",
+      "address": "",
+      "zip": "",
+      "name": "Peoria St. Philomena"
+    },
+    "Elmwood": {
+      "lat": 40.782,
+      "lon": -89.9705,
+      "level": "school",
+      "sourceId": "171405001756",
+      "address": "501 N Morgan St",
+      "zip": "61529",
+      "name": "Elmwood"
+    },
+    "Riverdale Washington": {
+      "lat": 41.642346,
+      "lon": -87.629968,
+      "level": "school",
+      "sourceId": "171245001501",
+      "address": "13900 S School St",
+      "zip": "60827",
+      "name": "Riverdale Washington"
+    },
+    "Arcola": {
+      "lat": 39.683394,
+      "lon": -88.316728,
+      "level": "school",
+      "sourceId": "170396000082",
+      "address": "351 W Washington St",
+      "zip": "61910",
+      "name": "Arcola"
+    },
+    "Paris Crestwood": {
+      "lat": 39.606512,
+      "lon": -87.674118,
+      "level": "school",
+      "sourceId": "173078003200",
+      "address": "15601 US Highway 150",
+      "zip": "61944",
+      "name": "Paris Crestwood"
+    },
+    "Washington Beverly Manor": {
+      "lat": 40.6923,
+      "lon": -89.4748,
+      "level": "school",
+      "sourceId": "174101004878",
+      "address": "1014 School St",
+      "zip": "61571",
+      "name": "Washington Beverly Manor"
+    },
+    "Casey-Westfield": {
+      "lat": 39.304955,
+      "lon": -87.988365,
+      "level": "school",
+      "sourceId": "170000205087",
+      "address": "306 E Edgar Ave",
+      "zip": "62420",
+      "name": "Casey-Westfield"
+    },
+    "Somonauk": {
+      "lat": 41.631881,
+      "lon": -88.690889,
+      "level": "school",
+      "sourceId": "173657003764",
+      "address": "501 W Market St",
+      "zip": "60552",
+      "name": "Somonauk"
+    },
+    "Rockford Montessori": {
+      "lat": 42.290909,
+      "lon": -89.03385,
+      "level": "school",
+      "sourceId": "173451001589",
+      "address": "2021 Hawthorne Dr",
+      "zip": "61107",
+      "name": "Rockford Montessori"
+    },
+    "Markham Obama": {
+      "lat": 41.591147,
+      "lon": -87.654281,
+      "level": "school",
+      "sourceId": "171860002152",
+      "address": "16448 S Park Ave",
+      "zip": "60428",
+      "name": "Markham Obama"
+    },
+    "Marseilles ES": {
+      "lat": 41.360962,
+      "lon": -88.665609,
+      "level": "city",
+      "sourceId": "",
+      "address": "",
+      "zip": "",
+      "name": "Marseilles ES"
+    },
+    "Green Valley Midwest Central": {
+      "lat": 40.408766,
+      "lon": -89.643579,
+      "level": "school",
+      "sourceId": "174396201455",
+      "address": "121 N Church St",
+      "zip": "61534",
+      "name": "Green Valley Midwest Central"
+    },
+    "Bartonville GS (Co-op)": {
+      "lat": 40.64907,
+      "lon": -89.671456,
+      "level": "city",
+      "sourceId": "",
+      "address": "",
+      "zip": "",
+      "name": "Bartonville GS (Co-op)"
+    },
+    "Morrisonville JHS (Co-op)": {
+      "lat": 39.42314,
+      "lon": -89.457652,
+      "level": "city",
+      "sourceId": "",
+      "address": "",
+      "zip": "",
+      "name": "Morrisonville JHS (Co-op)"
+    },
+    "Peoria Heights GS": {
+      "lat": 40.745453,
+      "lon": -89.586578,
+      "level": "city",
+      "sourceId": "",
+      "address": "",
+      "zip": "",
+      "name": "Peoria Heights GS"
+    },
+    "Brimfield": {
+      "lat": 40.840853,
+      "lon": -89.882012,
+      "level": "school",
+      "sourceId": "170720000374",
+      "address": "216 E Clinton St",
+      "zip": "61517",
+      "name": "Brimfield"
+    },
+    "Brownstown (Co-op)": {
+      "lat": 38.9919,
+      "lon": -88.9573,
+      "level": "school",
+      "sourceId": "170744000382",
+      "address": "421 S College Ave",
+      "zip": "62418",
+      "name": "Brownstown (Co-op)"
+    },
+    "Sparland Midland": {
+      "lat": 41.0322,
+      "lon": -89.4609,
+      "level": "school",
+      "sourceId": "170012601482",
+      "address": "901 Hilltop Dr",
+      "zip": "61565",
+      "name": "Sparland Midland"
+    },
+    "Champaign St. Matthew": {
+      "lat": 40.112489,
+      "lon": -88.26162,
+      "level": "city",
+      "sourceId": "",
+      "address": "",
+      "zip": "",
+      "name": "Champaign St. Matthew"
+    },
+    "Seneca": {
+      "lat": 41.315441,
+      "lon": -88.602995,
+      "level": "school",
+      "sourceId": "173585003728",
+      "address": "307 E Scott St",
+      "zip": "61360",
+      "name": "Seneca"
+    },
+    "Waterman Indian Creek": {
+      "lat": 41.770926,
+      "lon": -88.770616,
+      "level": "school",
+      "sourceId": "173597000455",
+      "address": "335 E Garfield St",
+      "zip": "60556",
+      "name": "Waterman Indian Creek"
+    },
+    "Knoxville JHS": {
+      "lat": 40.904458,
+      "lon": -90.276164,
+      "level": "city",
+      "sourceId": "",
+      "address": "",
+      "zip": "",
+      "name": "Knoxville JHS"
+    },
+    "Mattoon St. John's": {
+      "lat": 39.476125,
+      "lon": -88.377893,
+      "level": "city",
+      "sourceId": "",
+      "address": "",
+      "zip": "",
+      "name": "Mattoon St. John's"
+    },
+    "Beecher City (Co-op)": {
+      "lat": 39.188531,
+      "lon": -88.784304,
+      "level": "school",
+      "sourceId": "170546000224",
+      "address": "304 E Vine",
+      "zip": "62414",
+      "name": "Beecher City (Co-op)"
+    },
+    "Dwight": {
+      "lat": 41.085845,
+      "lon": -88.426493,
+      "level": "school",
+      "sourceId": "171287001538",
+      "address": "801 S Franklin St",
+      "zip": "60420",
+      "name": "Dwight"
+    },
+    "Liberty": {
+      "lat": 39.8862,
+      "lon": -91.1081,
+      "level": "school",
+      "sourceId": "172277002523",
+      "address": "505 N Park St",
+      "zip": "62347",
+      "name": "Liberty"
+    },
+    "Dieterich": {
+      "lat": 39.057892,
+      "lon": -88.382312,
+      "level": "school",
+      "sourceId": "171224004604",
+      "address": "205 S Pine St",
+      "zip": "62424",
+      "name": "Dieterich"
+    },
+    "Kinmundy South Central (Co-op)": {
+      "lat": 38.767771,
+      "lon": -88.848958,
+      "level": "school",
+      "sourceId": "170011405392",
+      "address": "503 S Madison St",
+      "zip": "62854",
+      "name": "Kinmundy South Central (Co-op)"
+    },
+    "Glasford Illini Bluffs": {
+      "lat": 40.574613,
+      "lon": -89.807371,
+      "level": "school",
+      "sourceId": "171996002250",
+      "address": "9611 S Hanna City Glasford Rd",
+      "zip": "61533",
+      "name": "Glasford Illini Bluffs"
+    },
+    "Springfield Christ the King": {
+      "lat": 39.780667,
+      "lon": -89.647175,
+      "level": "city",
+      "sourceId": "",
+      "address": "",
+      "zip": "",
+      "name": "Springfield Christ the King"
+    },
+    "Gibson City GCMS": {
+      "lat": 40.4748,
+      "lon": -88.3746,
+      "level": "school",
+      "sourceId": "170004100254",
+      "address": "815 N Church St",
+      "zip": "60936",
+      "name": "Gibson City GCMS"
+    },
+    "Carthage": {
+      "lat": 40.415873,
+      "lon": -91.133288,
+      "level": "school",
+      "sourceId": "170138505937",
+      "address": "210 S Adams St",
+      "zip": "62321",
+      "name": "Carthage"
+    },
+    "Williamsfield (Co-op)": {
+      "lat": 40.927455,
+      "lon": -90.021711,
+      "level": "school",
+      "sourceId": "174245004267",
+      "address": "325 W Kentucky Ave",
+      "zip": "61489",
+      "name": "Williamsfield (Co-op)"
+    },
+    "Altamont (Co-op)": {
+      "lat": 39.055,
+      "lon": -88.7447,
+      "level": "school",
+      "sourceId": "170351000033",
+      "address": "407 S Edwards St",
+      "zip": "62411",
+      "name": "Altamont (Co-op)"
+    },
+    "Springfield Christian": {
+      "lat": 39.780667,
+      "lon": -89.647175,
+      "level": "city",
+      "sourceId": "",
+      "address": "",
+      "zip": "",
+      "name": "Springfield Christian"
+    },
+    "Princeville": {
+      "lat": 40.9346,
+      "lon": -89.7532,
+      "level": "school",
+      "sourceId": "173277003395",
+      "address": "602 N Town Ave",
+      "zip": "61559",
+      "name": "Princeville"
+    },
+    "Oblong": {
+      "lat": 39.000726,
+      "lon": -87.91508,
+      "level": "school",
+      "sourceId": "172942003074",
+      "address": "600 W Main St",
+      "zip": "62449",
+      "name": "Oblong"
+    },
+    "Springfield Blessed Sacrament": {
+      "lat": 39.780667,
+      "lon": -89.647175,
+      "level": "city",
+      "sourceId": "",
+      "address": "",
+      "zip": "",
+      "name": "Springfield Blessed Sacrament"
+    },
+    "Nauvoo-Colusa": {
+      "lat": 40.560513,
+      "lon": -91.304866,
+      "level": "city",
+      "sourceId": "",
+      "address": "",
+      "zip": "",
+      "name": "Nauvoo-Colusa"
+    },
+    "Effingham St. Anthony": {
+      "lat": 39.104834,
+      "lon": -88.547927,
+      "level": "city",
+      "sourceId": "",
+      "address": "",
+      "zip": "",
+      "name": "Effingham St. Anthony"
+    },
+    "Maryville Christian": {
+      "lat": 38.724762,
+      "lon": -89.967745,
+      "level": "city",
+      "sourceId": "",
+      "address": "",
+      "zip": "",
+      "name": "Maryville Christian"
+    },
+    "Peoria St. Vincent de Paul (Co-op)": {
+      "lat": 40.712491,
+      "lon": -89.631202,
+      "level": "city",
+      "sourceId": "",
+      "address": "",
+      "zip": "",
+      "name": "Peoria St. Vincent de Paul (Co-op)"
+    },
+    "Mansfield Blue Ridge IJHS (Co-op)": {
+      "lat": 40.210485,
+      "lon": -88.500697,
+      "level": "school",
+      "sourceId": "170000305123",
+      "address": "107 South McKinley Street",
+      "zip": "61854",
+      "name": "Mansfield Blue Ridge IJHS (Co-op)"
+    },
+    "Champaign International": {
+      "lat": 40.097807,
+      "lon": -88.272664,
+      "level": "school",
+      "sourceId": "170942006339",
+      "address": "1605 W Kirby Ave",
+      "zip": "61821",
+      "name": "Champaign International"
+    },
+    "Serena": {
+      "lat": 41.487718,
+      "lon": -88.730808,
+      "level": "school",
+      "sourceId": "171588001894",
+      "address": "2283 N 3812th Rd",
+      "zip": "60549",
+      "name": "Serena"
+    },
+    "Spring Valley Kennedy": {
+      "lat": 41.333353,
+      "lon": -89.207254,
+      "level": "school",
+      "sourceId": "173705003812",
+      "address": "999 N Strong Ave",
+      "zip": "61362",
+      "name": "Spring Valley Kennedy"
+    },
+    "Kankakee Bishop McNamara": {
+      "lat": 41.111915,
+      "lon": -87.868192,
+      "level": "city",
+      "sourceId": "",
+      "address": "",
+      "zip": "",
+      "name": "Kankakee Bishop McNamara"
+    },
+    "Macon Meridian": {
+      "lat": 39.702626,
+      "lon": -88.996848,
+      "level": "school",
+      "sourceId": "170012300873",
+      "address": "728 S Wall St",
+      "zip": "62544",
+      "name": "Macon Meridian"
+    },
+    "Warrensburg-Latham": {
+      "lat": 39.9325,
+      "lon": -89.0682,
+      "level": "school",
+      "sourceId": "174083004099",
+      "address": "427 W North St",
+      "zip": "62573",
+      "name": "Warrensburg-Latham"
+    },
+    "Lockport Kelvin Grove": {
+      "lat": 41.5878,
+      "lon": -88.0414,
+      "level": "school",
+      "sourceId": "170921000529",
+      "address": "808 Adams St",
+      "zip": "60441",
+      "name": "Lockport Kelvin Grove"
+    },
+    "Nokomis JHS (Co-op)": {
+      "lat": 39.304282,
+      "lon": -89.292563,
+      "level": "city",
+      "sourceId": "",
+      "address": "",
+      "zip": "",
+      "name": "Nokomis JHS (Co-op)"
+    },
+    "Lynwood Sandridge": {
+      "lat": 41.519143,
+      "lon": -87.545309,
+      "level": "school",
+      "sourceId": "173534003690",
+      "address": "2950 Glenwood Dyer Rd",
+      "zip": "60411",
+      "name": "Lynwood Sandridge"
+    },
+    "Decatur Dennis": {
+      "lat": 39.815982,
+      "lon": -88.957773,
+      "level": "school",
+      "sourceId": "171185001399",
+      "address": "300 Meadow Terrace Pl",
+      "zip": "62521",
+      "name": "Decatur Dennis"
+    },
+    "Table Grove VIT (Co-op)": {
+      "lat": 40.35806,
+      "lon": -90.418969,
+      "level": "city",
+      "sourceId": "",
+      "address": "",
+      "zip": "",
+      "name": "Table Grove VIT (Co-op)"
+    },
+    "Bourbonnais St. George": {
+      "lat": 41.191195,
+      "lon": -87.776391,
+      "level": "school",
+      "sourceId": "173732003865",
+      "address": "5200 E Center St",
+      "zip": "60914",
+      "name": "Bourbonnais St. George"
+    },
+    "Morton Grove MCC": {
+      "lat": 42.043382,
+      "lon": -87.786643,
+      "level": "city",
+      "sourceId": "",
+      "address": "",
+      "zip": "",
+      "name": "Morton Grove MCC"
+    },
+    "Rockford Barbour": {
+      "lat": 42.257265,
+      "lon": -89.114553,
+      "level": "school",
+      "sourceId": "173451003607",
+      "address": "1506 Clover Ave",
+      "zip": "61102",
+      "name": "Rockford Barbour"
+    },
+    "Sullivan": {
+      "lat": 39.6077,
+      "lon": -88.6103,
+      "level": "school",
+      "sourceId": "173813003905",
+      "address": "910 N Graham St",
+      "zip": "61951",
+      "name": "Sullivan"
+    },
+    "Hoopeston Area": {
+      "lat": 40.458216,
+      "lon": -87.662657,
+      "level": "school",
+      "sourceId": "171966002237",
+      "address": "615 E Orange St",
+      "zip": "60942",
+      "name": "Hoopeston Area"
+    },
+    "Farmington Central": {
+      "lat": 40.693128,
+      "lon": -89.98374,
+      "level": "school",
+      "sourceId": "170004405230",
+      "address": "310 N Lightfoot Rd",
+      "zip": "61531",
+      "name": "Farmington Central"
+    },
+    "Rochester": {
+      "lat": 39.75253,
+      "lon": -89.540107,
+      "level": "school",
+      "sourceId": "173432003518",
+      "address": "1 Rocket Dr",
+      "zip": "62563",
+      "name": "Rochester"
+    },
+    "Kewanee Central": {
+      "lat": 41.2418,
+      "lon": -89.9228,
+      "level": "school",
+      "sourceId": "172100002380",
+      "address": "215 E Central Blvd",
+      "zip": "61443",
+      "name": "Kewanee Central"
+    },
+    "Crest Hill Richland": {
+      "lat": 41.565368,
+      "lon": -88.128562,
+      "level": "school",
+      "sourceId": "173345003461",
+      "address": "1919 Caton Farm Rd",
+      "zip": "60403",
+      "name": "Crest Hill Richland"
+    },
+    "Metamora GS (Co-op)": {
+      "lat": 40.79428,
+      "lon": -89.358608,
+      "level": "city",
+      "sourceId": "",
+      "address": "",
+      "zip": "",
+      "name": "Metamora GS (Co-op)"
+    },
+    "Sherrard JHS": {
+      "lat": 41.335635,
+      "lon": -90.519612,
+      "level": "city",
+      "sourceId": "",
+      "address": "",
+      "zip": "",
+      "name": "Sherrard JHS"
+    },
+    "Girard North Mac": {
+      "lat": 39.45105,
+      "lon": -89.781253,
+      "level": "school",
+      "sourceId": "170140306527",
+      "address": "525 N 3rd St",
+      "zip": "62640",
+      "name": "Girard North Mac"
+    },
+    "Vandalia": {
+      "lat": 38.97296,
+      "lon": -89.100886,
+      "level": "school",
+      "sourceId": "174014004044",
+      "address": "1109 N 8th St",
+      "zip": "62471",
+      "name": "Vandalia"
+    },
+    "Shelbyville Moulton": {
+      "lat": 39.414002,
+      "lon": -88.80613,
+      "level": "school",
+      "sourceId": "173609003739",
+      "address": "1101 W North 6th St",
+      "zip": "62565",
+      "name": "Shelbyville Moulton"
+    },
+    "East St. Louis Lincoln": {
+      "lat": 38.619031,
+      "lon": -90.156174,
+      "level": "school",
+      "sourceId": "171332003243",
+      "address": "12 S 10th St",
+      "zip": "62201",
+      "name": "East St. Louis Lincoln"
+    },
+    "Tremont": {
+      "lat": 40.5271,
+      "lon": -89.496279,
+      "level": "school",
+      "sourceId": "173939003984",
+      "address": "400 W Pearl St",
+      "zip": "61568",
+      "name": "Tremont"
+    },
+    "Paris Mayo": {
+      "lat": 39.61198,
+      "lon": -87.690068,
+      "level": "school",
+      "sourceId": "173075005323",
+      "address": "300 E Wood St",
+      "zip": "61944",
+      "name": "Paris Mayo"
+    },
+    "Watseka JHS": {
+      "lat": 40.76985,
+      "lon": -87.72921,
+      "level": "city",
+      "sourceId": "",
+      "address": "",
+      "zip": "",
+      "name": "Watseka JHS"
+    },
+    "Pana JHS": {
+      "lat": 39.381566,
+      "lon": -89.089098,
+      "level": "city",
+      "sourceId": "",
+      "address": "",
+      "zip": "",
+      "name": "Pana JHS"
+    },
+    "New Berlin JHS (Co-op)": {
+      "lat": 39.72913,
+      "lon": -89.911235,
+      "level": "city",
+      "sourceId": "",
+      "address": "",
+      "zip": "",
+      "name": "New Berlin JHS (Co-op)"
+    },
+    "Athens": {
+      "lat": 39.961562,
+      "lon": -89.717452,
+      "level": "school",
+      "sourceId": "170447004530",
+      "address": "501 Warrior Way",
+      "zip": "62613",
+      "name": "Athens"
+    },
+    "Quincy St. Peter (Co-op)": {
+      "lat": 39.930391,
+      "lon": -91.371367,
+      "level": "city",
+      "sourceId": "",
+      "address": "",
+      "zip": "",
+      "name": "Quincy St. Peter (Co-op)"
+    },
+    "Bridgeport Red Hill": {
+      "lat": 38.7128,
+      "lon": -87.7575,
+      "level": "school",
+      "sourceId": "172213005283",
+      "address": "908 Church St",
+      "zip": "62417",
+      "name": "Bridgeport Red Hill"
+    },
+    "Illiopolis Sangamon Valley (Co-op)": {
+      "lat": 39.849788,
+      "lon": -89.245006,
+      "level": "school",
+      "sourceId": "170032405626",
+      "address": "341 Matilda St",
+      "zip": "62539",
+      "name": "Illiopolis Sangamon Valley (Co-op)"
+    },
+    "Downs Tri-Valley": {
+      "lat": 40.392696,
+      "lon": -88.864229,
+      "level": "school",
+      "sourceId": "171392001735",
+      "address": "505 E Washington St",
+      "zip": "61736",
+      "name": "Downs Tri-Valley"
+    },
+    "Sidell Salt Fork": {
+      "lat": 39.970075,
+      "lon": -87.822612,
+      "level": "school",
+      "sourceId": "170141806384",
+      "address": "7087 N 600 East Rd",
+      "zip": "61876",
+      "name": "Sidell Salt Fork"
+    },
+    "Piasa Southwestern": {
+      "lat": 39.118992,
+      "lon": -90.139992,
+      "level": "school",
+      "sourceId": "173150003320",
+      "address": "8226 Route 111",
+      "zip": "62079",
+      "name": "Piasa Southwestern"
+    },
+    "Carlinville": {
+      "lat": 39.279194,
+      "lon": -89.892957,
+      "level": "school",
+      "sourceId": "170843000461",
+      "address": "829 W Main St",
+      "zip": "62626",
+      "name": "Carlinville"
+    },
+    "Clifton Nash": {
+      "lat": 40.9596,
+      "lon": -87.9179,
+      "level": "school",
+      "sourceId": "171041001259",
+      "address": "1134 E 3100 North Rd",
+      "zip": "60927",
+      "name": "Clifton Nash"
+    },
+    "Monmouth United": {
+      "lat": 40.907409,
+      "lon": -90.591674,
+      "level": "school",
+      "sourceId": "170032105608",
+      "address": "1905 100th St",
+      "zip": "61462",
+      "name": "Monmouth United"
+    },
+    "South Holland McKinley": {
+      "lat": 41.586716,
+      "lon": -87.596655,
+      "level": "school",
+      "sourceId": "173672001600",
+      "address": "850 E 170th St",
+      "zip": "60473",
+      "name": "South Holland McKinley"
+    },
+    "Washington MS": {
+      "lat": 40.703681,
+      "lon": -89.436278,
+      "level": "city",
+      "sourceId": "",
+      "address": "",
+      "zip": "",
+      "name": "Washington MS"
+    },
+    "Pleasant Plains": {
+      "lat": 39.834952,
+      "lon": -89.809975,
+      "level": "school",
+      "sourceId": "173192003348",
+      "address": "2455 N Farmingdale Rd",
+      "zip": "62677",
+      "name": "Pleasant Plains"
+    },
+    "Clinton": {
+      "lat": 40.145809,
+      "lon": -88.977904,
+      "level": "school",
+      "sourceId": "171044001260",
+      "address": "1200 State Route 54 W",
+      "zip": "61727",
+      "name": "Clinton"
+    },
+    "Dixmoor Rosa Parks": {
+      "lat": 41.6233,
+      "lon": -87.6663,
+      "level": "school",
+      "sourceId": "171848005018",
+      "address": "14700 Robey Ave",
+      "zip": "60426",
+      "name": "Dixmoor Rosa Parks"
+    },
+    "Tolono Unity": {
+      "lat": 39.994171,
+      "lon": -88.250576,
+      "level": "school",
+      "sourceId": "173912003971",
+      "address": "1121 County Road 800 N",
+      "zip": "61880",
+      "name": "Tolono Unity"
+    },
+    "Burr Ridge Gower": {
+      "lat": 41.74409,
+      "lon": -87.933555,
+      "level": "school",
+      "sourceId": "171716002020",
+      "address": "7941 S Madison St",
+      "zip": "60527",
+      "name": "Burr Ridge Gower"
+    },
+    "Manteno": {
+      "lat": 41.2464,
+      "lon": -87.8445,
+      "level": "school",
+      "sourceId": "172439002646",
+      "address": "555 W Cook St",
+      "zip": "60950",
+      "name": "Manteno"
+    },
+    "Hillsboro": {
+      "lat": 39.1519,
+      "lon": -89.4875,
+      "level": "school",
+      "sourceId": "171920002206",
+      "address": "522 E Tremont St",
+      "zip": "62049",
+      "name": "Hillsboro"
+    },
+    "Marshall JHS": {
+      "lat": 39.392289,
+      "lon": -87.697088,
+      "level": "city",
+      "sourceId": "",
+      "address": "",
+      "zip": "",
+      "name": "Marshall JHS"
+    },
+    "Morris GS": {
+      "lat": 41.381286,
+      "lon": -88.437094,
+      "level": "city",
+      "sourceId": "",
+      "address": "",
+      "zip": "",
+      "name": "Morris GS"
+    },
+    "Crestwood Hale": {
+      "lat": 41.648375,
+      "lon": -87.74913,
+      "level": "school",
+      "sourceId": "170651000334",
+      "address": "5220 135th St",
+      "zip": "60445",
+      "name": "Crestwood Hale"
+    },
+    "Morris Saratoga": {
+      "lat": 41.400184,
+      "lon": -88.423584,
+      "level": "school",
+      "sourceId": "173540003696",
+      "address": "4040 N Division St",
+      "zip": "60450",
+      "name": "Morris Saratoga"
+    },
+    "Roxana": {
+      "lat": 38.851755,
+      "lon": -90.075834,
+      "level": "school",
+      "sourceId": "173501003671",
+      "address": "401 Chaffer Ave",
+      "zip": "62084",
+      "name": "Roxana"
+    },
+    "Onarga Iroquois West": {
+      "lat": 40.718543,
+      "lon": -88.01047,
+      "level": "school",
+      "sourceId": "172018004925",
+      "address": "303 N Evergreen St",
+      "zip": "60955",
+      "name": "Onarga Iroquois West"
+    },
+    "Robinson Nuttall": {
+      "lat": 39.0199,
+      "lon": -87.7432,
+      "level": "school",
+      "sourceId": "173423003507",
+      "address": "400 W Rustic St",
+      "zip": "62454",
+      "name": "Robinson Nuttall"
+    },
+    "Litchfield": {
+      "lat": 39.188358,
+      "lon": -89.65584,
+      "level": "school",
+      "sourceId": "172325002559",
+      "address": "1701 N State St",
+      "zip": "62056",
+      "name": "Litchfield"
+    },
+    "Dolton Roosevelt": {
+      "lat": 41.628881,
+      "lon": -87.625726,
+      "level": "school",
+      "sourceId": "171245001500",
+      "address": "111 W 146th St",
+      "zip": "60419",
+      "name": "Dolton Roosevelt"
+    },
+    "Lisle": {
+      "lat": 41.7933,
+      "lon": -88.0836,
+      "level": "school",
+      "sourceId": "172320002553",
+      "address": "1800 Short St",
+      "zip": "60532",
+      "name": "Lisle"
+    },
+    "Aledo Mercer County": {
+      "lat": 41.18952,
+      "lon": -90.750028,
+      "level": "school",
+      "sourceId": "170139500018",
+      "address": "1500 S College Ave",
+      "zip": "61231",
+      "name": "Aledo Mercer County"
+    },
+    "Tuscola East Prairie": {
+      "lat": 39.795926,
+      "lon": -88.271842,
+      "level": "school",
+      "sourceId": "173960003999",
+      "address": "409 S Prairie St",
+      "zip": "61953",
+      "name": "Tuscola East Prairie"
+    },
+    "Avon Abingdon Avon": {
+      "lat": 40.6648,
+      "lon": -90.43,
+      "level": "school",
+      "sourceId": "170141306247",
+      "address": "320 E Woods St",
+      "zip": "61415",
+      "name": "Avon Abingdon Avon"
+    },
+    "Calumet Park Calumet": {
+      "lat": 41.6605,
+      "lon": -87.6577,
+      "level": "school",
+      "sourceId": "170813000427",
+      "address": "1440 W Vermont Ave",
+      "zip": "60827",
+      "name": "Calumet Park Calumet"
+    },
+    "Mackinaw Dee-Mack": {
+      "lat": 40.534084,
+      "lon": -89.354194,
+      "level": "school",
+      "sourceId": "171188001434",
+      "address": "401 E Fifth St",
+      "zip": "61755",
+      "name": "Mackinaw Dee-Mack"
+    },
+    "Glenwood Brookwood": {
+      "lat": 41.542245,
+      "lon": -87.604088,
+      "level": "school",
+      "sourceId": "171695002005",
+      "address": "200 E Glenwood Lansing Rd",
+      "zip": "60425",
+      "name": "Glenwood Brookwood"
+    },
+    "Williamsville": {
+      "lat": 39.947095,
+      "lon": -89.548776,
+      "level": "school",
+      "sourceId": "174248004271",
+      "address": "900 S Walnut St",
+      "zip": "62693",
+      "name": "Williamsville"
+    },
+    "Monmouth-Roseville JHS": {
+      "lat": 40.910718,
+      "lon": -90.651465,
+      "level": "school",
+      "sourceId": "170032005601",
+      "address": "200 S B St",
+      "zip": "61462",
+      "name": "Monmouth-Roseville JHS"
+    },
+    "Maroa-Forsyth": {
+      "lat": 40.035337,
+      "lon": -88.961449,
+      "level": "school",
+      "sourceId": "172475002683",
+      "address": "101 S Cedar St",
+      "zip": "61756",
+      "name": "Maroa-Forsyth"
+    },
+    "Braidwood Reed-Custer": {
+      "lat": 41.26298,
+      "lon": -88.223572,
+      "level": "school",
+      "sourceId": "173338003453",
+      "address": "162 S School St",
+      "zip": "60408",
+      "name": "Braidwood Reed-Custer"
+    },
+    "Lansing Heritage": {
+      "lat": 41.546,
+      "lon": -87.5401,
+      "level": "school",
+      "sourceId": "173837005543",
+      "address": "19250 Burnham Ave",
+      "zip": "60438",
+      "name": "Lansing Heritage"
+    },
+    "Chillicothe (Co-op)": {
+      "lat": 40.9217,
+      "lon": -89.497,
+      "level": "school",
+      "sourceId": "171997005426",
+      "address": "914 W Truitt Ave",
+      "zip": "61523",
+      "name": "Chillicothe (Co-op)"
+    },
+    "Wilmington": {
+      "lat": 41.30267,
+      "lon": -88.139839,
+      "level": "school",
+      "sourceId": "174263004283",
+      "address": "715 S Joliet St",
+      "zip": "60481",
+      "name": "Wilmington"
+    },
+    "Peotone": {
+      "lat": 41.337526,
+      "lon": -87.797746,
+      "level": "school",
+      "sourceId": "173129003302",
+      "address": "426 N Conrad St",
+      "zip": "60468",
+      "name": "Peotone"
+    },
+    "Gillespie": {
+      "lat": 39.1282,
+      "lon": -89.8258,
+      "level": "school",
+      "sourceId": "171668000560",
+      "address": "412 Oregon St",
+      "zip": "62033",
+      "name": "Gillespie"
+    },
+    "Herscher Limestone": {
+      "lat": 41.055245,
+      "lon": -88.098956,
+      "level": "city",
+      "sourceId": "",
+      "address": "",
+      "zip": "",
+      "name": "Herscher Limestone"
+    },
+    "Lincoln JHS": {
+      "lat": 40.147861,
+      "lon": -89.365869,
+      "level": "city",
+      "sourceId": "",
+      "address": "",
+      "zip": "",
+      "name": "Lincoln JHS"
+    },
+    "Eureka": {
+      "lat": 40.718979,
+      "lon": -89.274456,
+      "level": "school",
+      "sourceId": "171443001781",
+      "address": "200 W Cruger Ave",
+      "zip": "61530",
+      "name": "Eureka"
+    },
+    "Teutopolis": {
+      "lat": 39.1342,
+      "lon": -88.4892,
+      "level": "school",
+      "sourceId": "173876001890",
+      "address": "904 W Water St",
+      "zip": "62467",
+      "name": "Teutopolis"
+    },
+    "Riverton": {
+      "lat": 39.84606,
+      "lon": -89.540021,
+      "level": "school",
+      "sourceId": "173410003497",
+      "address": "209 N 7th St",
+      "zip": "62561",
+      "name": "Riverton"
+    },
+    "Calumet City Schrum": {
+      "lat": 41.589175,
+      "lon": -87.538185,
+      "level": "school",
+      "sourceId": "171968000742",
+      "address": "485 165th St",
+      "zip": "60409",
+      "name": "Calumet City Schrum"
+    },
+    "Mason City Illini Central (Co-op)": {
+      "lat": 40.203307,
+      "lon": -89.707954,
+      "level": "school",
+      "sourceId": "170011305387",
+      "address": "208 N West Ave",
+      "zip": "62664",
+      "name": "Mason City Illini Central (Co-op)"
+    },
+    "Summit Heritage": {
+      "lat": 41.782749,
+      "lon": -87.804792,
+      "level": "school",
+      "sourceId": "170405000090",
+      "address": "6021 S 74th Ave",
+      "zip": "60501",
+      "name": "Summit Heritage"
+    },
+    "Peru Parkside": {
+      "lat": 41.337042,
+      "lon": -89.139878,
+      "level": "school",
+      "sourceId": "173138003309",
+      "address": "1800 Church St",
+      "zip": "61354",
+      "name": "Peru Parkside"
+    },
+    "Rockford Kennedy": {
+      "lat": 42.282951,
+      "lon": -89.137449,
+      "level": "school",
+      "sourceId": "173451003394",
+      "address": "520 N Pierpont Ave",
+      "zip": "61101",
+      "name": "Rockford Kennedy"
+    },
+    "Blue Island Kerr": {
+      "lat": 41.658467,
+      "lon": -87.684437,
+      "level": "school",
+      "sourceId": "170651000328",
+      "address": "12915 Maple Ave",
+      "zip": "60406",
+      "name": "Blue Island Kerr"
+    },
+    "Monticello": {
+      "lat": 40.019536,
+      "lon": -88.572052,
+      "level": "school",
+      "sourceId": "172655002843",
+      "address": "1 Sage Dr",
+      "zip": "61856",
+      "name": "Monticello"
+    },
+    "Orion": {
+      "lat": 41.353613,
+      "lon": -90.366211,
+      "level": "school",
+      "sourceId": "173020003120",
+      "address": "1100 13th St",
+      "zip": "61273",
+      "name": "Orion"
+    },
+    "Mendota Northbrook": {
+      "lat": 41.560435,
+      "lon": -89.118979,
+      "level": "school",
+      "sourceId": "172562002773",
+      "address": "1804 Guiles Ave",
+      "zip": "61342",
+      "name": "Mendota Northbrook"
+    },
+    "Lawrenceville Parkview": {
+      "lat": 38.7206,
+      "lon": -87.6919,
+      "level": "school",
+      "sourceId": "172215002492",
+      "address": "1802 Cedar St",
+      "zip": "62439",
+      "name": "Lawrenceville Parkview"
+    },
+    "Beecher": {
+      "lat": 41.343678,
+      "lon": -87.625734,
+      "level": "school",
+      "sourceId": "170543000222",
+      "address": "629 Penfield St",
+      "zip": "60401",
+      "name": "Beecher"
+    },
+    "Springfield Calvary (Co-op)": {
+      "lat": 39.780667,
+      "lon": -89.647175,
+      "level": "city",
+      "sourceId": "",
+      "address": "",
+      "zip": "",
+      "name": "Springfield Calvary (Co-op)"
+    },
+    "Beardstown MS": {
+      "lat": 40.0074,
+      "lon": -90.4235,
+      "level": "city",
+      "sourceId": "",
+      "address": "",
+      "zip": "",
+      "name": "Beardstown MS"
+    },
+    "Sandwich": {
+      "lat": 41.6396,
+      "lon": -88.6151,
+      "level": "school",
+      "sourceId": "173537003693",
+      "address": "515 Lions Rd",
+      "zip": "60548",
+      "name": "Sandwich"
+    },
+    "Virginia (Co-op)": {
+      "lat": 39.946547,
+      "lon": -90.218077,
+      "level": "school",
+      "sourceId": "174041004871",
+      "address": "651 S Morgan St",
+      "zip": "62691",
+      "name": "Virginia (Co-op)"
+    },
+    "Pontiac JHS": {
+      "lat": 40.882929,
+      "lon": -88.620664,
+      "level": "city",
+      "sourceId": "",
+      "address": "",
+      "zip": "",
+      "name": "Pontiac JHS"
+    },
+    "Germantown Hills": {
+      "lat": 40.76883,
+      "lon": -89.45033,
+      "level": "school",
+      "sourceId": "171656004398",
+      "address": "103 Warrior Way",
+      "zip": "61548",
+      "name": "Germantown Hills"
+    },
+    "Decatur Johns Hill": {
+      "lat": 39.837162,
+      "lon": -88.943219,
+      "level": "school",
+      "sourceId": "171185005156",
+      "address": "1025 E Johns Ave",
+      "zip": "62521",
+      "name": "Decatur Johns Hill"
+    },
+    "Princeton Logan": {
+      "lat": 41.37462,
+      "lon": -89.470072,
+      "level": "school",
+      "sourceId": "173267003390",
+      "address": "302 W Central Ave",
+      "zip": "61356",
+      "name": "Princeton Logan"
+    },
+    "Auburn JHS at Divernon": {
+      "lat": 39.596233,
+      "lon": -89.746933,
+      "level": "city",
+      "sourceId": "",
+      "address": "",
+      "zip": "",
+      "name": "Auburn JHS at Divernon"
+    },
+    "El Paso-Gridley": {
+      "lat": 40.7448,
+      "lon": -89.0184,
+      "level": "school",
+      "sourceId": "170032605634",
+      "address": "600 N Elm St",
+      "zip": "61738",
+      "name": "El Paso-Gridley"
+    },
+    "Newton Jasper County (Co-op)": {
+      "lat": 38.990104,
+      "lon": -88.175301,
+      "level": "school",
+      "sourceId": "172038002298",
+      "address": "1104 W Jourdan St",
+      "zip": "62448",
+      "name": "Newton Jasper County (Co-op)"
+    },
+    "Forrest Prairie Central": {
+      "lat": 40.757261,
+      "lon": -88.413361,
+      "level": "school",
+      "sourceId": "170000505127",
+      "address": "800 N Wood St",
+      "zip": "61741",
+      "name": "Forrest Prairie Central"
+    },
+    "Westville JHS": {
+      "lat": 40.046555,
+      "lon": -87.636622,
+      "level": "city",
+      "sourceId": "",
+      "address": "",
+      "zip": "",
+      "name": "Westville JHS"
+    },
+    "Toledo Cumberland": {
+      "lat": 39.257258,
+      "lon": -88.19359,
+      "level": "school",
+      "sourceId": "173909003965",
+      "address": "1496 Illinois Route 121",
+      "zip": "62468",
+      "name": "Toledo Cumberland"
+    },
+    "Taylor Ridge Rockridge": {
+      "lat": 41.386342,
+      "lon": -90.765462,
+      "level": "school",
+      "sourceId": "173444003549",
+      "address": "14110 134th Ave W",
+      "zip": "61284",
+      "name": "Taylor Ridge Rockridge"
+    },
+    "Arthur (Co-op)": {
+      "lat": 39.7142,
+      "lon": -88.471,
+      "level": "school",
+      "sourceId": "170426000120",
+      "address": "126 E Lincoln St",
+      "zip": "61911",
+      "name": "Arthur (Co-op)"
+    },
+    "Rockford Marshall": {
+      "lat": 42.327551,
+      "lon": -89.098664,
+      "level": "school",
+      "sourceId": "173451003605",
+      "address": "4704 N Rockton Ave",
+      "zip": "61103",
+      "name": "Rockford Marshall"
+    },
+    "Pekin Edison": {
+      "lat": 40.579278,
+      "lon": -89.633536,
+      "level": "school",
+      "sourceId": "173108003233",
+      "address": "1400 Earl St",
+      "zip": "61554",
+      "name": "Pekin Edison"
+    },
+    "Pittsfield Pikeland (Co-op)": {
+      "lat": 39.595953,
+      "lon": -90.803206,
+      "level": "school",
+      "sourceId": "173171005518",
+      "address": "601 Piper Ln",
+      "zip": "62363",
+      "name": "Pittsfield Pikeland (Co-op)"
+    },
+    "Staunton": {
+      "lat": 39.019172,
+      "lon": -89.795014,
+      "level": "school",
+      "sourceId": "173759003877",
+      "address": "801 N Deneen St",
+      "zip": "62088",
+      "name": "Staunton"
+    },
+    "Greenville": {
+      "lat": 38.899,
+      "lon": -89.3964,
+      "level": "school",
+      "sourceId": "171773002066",
+      "address": "800 N Dewey St",
+      "zip": "62246",
+      "name": "Greenville"
+    },
+    "Chicago Horizon Southwest": {
+      "lat": 41.795465,
+      "lon": -87.681895,
+      "level": "school",
+      "sourceId": "170993006331",
+      "address": "5401 S Western Ave",
+      "zip": "60609",
+      "name": "Chicago Horizon Southwest"
+    },
+    "Channahon": {
+      "lat": 41.443716,
+      "lon": -88.217002,
+      "level": "school",
+      "sourceId": "170954000562",
+      "address": "24917 W Sioux Dr",
+      "zip": "60410",
+      "name": "Channahon"
+    },
+    "Bradley Central": {
+      "lat": 41.1445,
+      "lon": -87.8652,
+      "level": "school",
+      "sourceId": "170693000853",
+      "address": "260 N Wabash Ave",
+      "zip": "60915",
+      "name": "Bradley Central"
+    },
+    "Paxton-Buckley-Loda": {
+      "lat": 40.461302,
+      "lon": -88.108574,
+      "level": "school",
+      "sourceId": "170765005478",
+      "address": "700 Panther Way",
+      "zip": "60957",
+      "name": "Paxton-Buckley-Loda"
+    },
+    "Blue Island Veterans Memorial": {
+      "lat": 41.66939,
+      "lon": -87.683572,
+      "level": "school",
+      "sourceId": "170651004244",
+      "address": "12320 Greenwood Ave",
+      "zip": "60406",
+      "name": "Blue Island Veterans Memorial"
+    },
+    "Heyworth": {
+      "lat": 40.314,
+      "lon": -88.9715,
+      "level": "school",
+      "sourceId": "171887002173",
+      "address": "100 S Joselyn St",
+      "zip": "61745",
+      "name": "Heyworth"
+    },
+    "Stanford Olympia": {
+      "lat": 40.395809,
+      "lon": -89.247412,
+      "level": "school",
+      "sourceId": "172989003096",
+      "address": "7832 N 100 East Rd",
+      "zip": "61774",
+      "name": "Stanford Olympia"
+    },
+    "Robbins Kellar": {
+      "lat": 41.6361,
+      "lon": -87.7042,
+      "level": "school",
+      "sourceId": "173237001286",
+      "address": "14123 S Lydia Ave",
+      "zip": "60472",
+      "name": "Robbins Kellar"
+    },
+    "Downers Grove Lakeview": {
+      "lat": 41.7373,
+      "lon": -88.0001,
+      "level": "school",
+      "sourceId": "170897000523",
+      "address": "701 Plainfield Rd",
+      "zip": "60516",
+      "name": "Downers Grove Lakeview"
+    },
+    "Calumet City Wentworth": {
+      "lat": 41.619861,
+      "lon": -87.545444,
+      "level": "school",
+      "sourceId": "174152003426",
+      "address": "560 Superior Ave",
+      "zip": "60409",
+      "name": "Calumet City Wentworth"
+    },
+    "Country Club Hills Southwood": {
+      "lat": 41.550229,
+      "lon": -87.728777,
+      "level": "school",
+      "sourceId": "171101001332",
+      "address": "18635 Lee St",
+      "zip": "60478",
+      "name": "Country Club Hills Southwood"
+    },
+    "Frankfort Summit Hill": {
+      "lat": 41.514637,
+      "lon": -87.79232,
+      "level": "school",
+      "sourceId": "173822003913",
+      "address": "7260 W North Ave",
+      "zip": "60423",
+      "name": "Frankfort Summit Hill"
+    },
+    "Bellwood Roosevelt": {
+      "lat": 41.885317,
+      "lon": -87.864579,
+      "level": "school",
+      "sourceId": "170576000253",
+      "address": "2500 Oak St",
+      "zip": "60104",
+      "name": "Bellwood Roosevelt"
+    },
+    "Vernon Hills Hawthorn North": {
+      "lat": 42.2422,
+      "lon": -87.971121,
+      "level": "school",
+      "sourceId": "171857002149",
+      "address": "201 W Hawthorn Pkwy",
+      "zip": "60061",
+      "name": "Vernon Hills Hawthorn North"
+    },
+    "Homer Glen Homer": {
+      "lat": 41.603892,
+      "lon": -87.928378,
+      "level": "school",
+      "sourceId": "171950002228",
+      "address": "15711 S Bell Rd",
+      "zip": "60491",
+      "name": "Homer Glen Homer"
+    },
+    "Collinsville": {
+      "lat": 38.647259,
+      "lon": -90.011002,
+      "level": "school",
+      "sourceId": "171065001278",
+      "address": "2201 S Morrison Ave",
+      "zip": "62234",
+      "name": "Collinsville"
+    },
+    "New Lenox Liberty": {
+      "lat": 41.534898,
+      "lon": -87.963575,
+      "level": "school",
+      "sourceId": "172814004933",
+      "address": "151 Lenox St",
+      "zip": "60451",
+      "name": "New Lenox Liberty"
+    },
+    "Plano": {
+      "lat": 41.666,
+      "lon": -88.5463,
+      "level": "school",
+      "sourceId": "173177003342",
+      "address": "704 W Abe St",
+      "zip": "60545",
+      "name": "Plano"
+    },
+    "Minooka": {
+      "lat": 41.454474,
+      "lon": -88.262569,
+      "level": "school",
+      "sourceId": "170018405892",
+      "address": "101 W Wapella St",
+      "zip": "60447",
+      "name": "Minooka"
+    },
+    "Normal Kingsley": {
+      "lat": 40.507929,
+      "lon": -88.997236,
+      "level": "school",
+      "sourceId": "172862005695",
+      "address": "303 Kingsley St",
+      "zip": "61761",
+      "name": "Normal Kingsley"
+    },
+    "Mascoutah": {
+      "lat": 38.4957,
+      "lon": -89.8191,
+      "level": "school",
+      "sourceId": "172494002701",
+      "address": "1313 W Main St",
+      "zip": "62258",
+      "name": "Mascoutah"
+    },
+    "Galesburg JHS": {
+      "lat": 40.954075,
+      "lon": -90.364866,
+      "level": "city",
+      "sourceId": "",
+      "address": "",
+      "zip": "",
+      "name": "Galesburg JHS"
+    },
+    "Rockford Flinn": {
+      "lat": 42.2398,
+      "lon": -89.048,
+      "level": "school",
+      "sourceId": "173451003583",
+      "address": "2525 Ohio Pkwy",
+      "zip": "61108",
+      "name": "Rockford Flinn"
+    },
+    "Joliet Gompers": {
+      "lat": 41.538253,
+      "lon": -88.044837,
+      "level": "school",
+      "sourceId": "172058002333",
+      "address": "1501 Copperfield Ave",
+      "zip": "60432",
+      "name": "Joliet Gompers"
+    },
+    "Morton JHS": {
+      "lat": 40.610304,
+      "lon": -89.457483,
+      "level": "city",
+      "sourceId": "",
+      "address": "",
+      "zip": "",
+      "name": "Morton JHS"
+    },
+    "Cicero Unity": {
+      "lat": 41.85298,
+      "lon": -87.757036,
+      "level": "school",
+      "sourceId": "171020005660",
+      "address": "2115 S 54th Ave",
+      "zip": "60804",
+      "name": "Cicero Unity"
+    },
+    "Alton": {
+      "lat": 38.935442,
+      "lon": -90.15843,
+      "level": "school",
+      "sourceId": "170360000035",
+      "address": "4200 Humbert Rd",
+      "zip": "62002",
+      "name": "Alton"
+    },
+    "Barrington Station": {
+      "lat": 42.151516,
+      "lon": -88.120062,
+      "level": "school",
+      "sourceId": "170505000192",
+      "address": "215 Eastern Ave",
+      "zip": "60010",
+      "name": "Barrington Station"
+    },
+    "Homewood Hart": {
+      "lat": 41.558759,
+      "lon": -87.642353,
+      "level": "school",
+      "sourceId": "171953002230",
+      "address": "18220 Morgan St",
+      "zip": "60430",
+      "name": "Homewood Hart"
+    },
+    "Evanston Nichols": {
+      "lat": 42.037216,
+      "lon": -87.682857,
+      "level": "school",
+      "sourceId": "171446001795",
+      "address": "800 Greenleaf St",
+      "zip": "60202",
+      "name": "Evanston Nichols"
+    },
+    "Taylorville JHS": {
+      "lat": 39.556115,
+      "lon": -89.295566,
+      "level": "city",
+      "sourceId": "",
+      "address": "",
+      "zip": "",
+      "name": "Taylorville JHS"
+    },
+    "Cahokia Wirth": {
+      "lat": 38.561792,
+      "lon": -90.129605,
+      "level": "school",
+      "sourceId": "170804006232",
+      "address": "1900 Mousette Ln",
+      "zip": "62206",
+      "name": "Cahokia Wirth"
+    },
+    "Urbana MS": {
+      "lat": 40.10792,
+      "lon": -88.198763,
+      "level": "city",
+      "sourceId": "",
+      "address": "",
+      "zip": "",
+      "name": "Urbana MS"
+    },
+    "Normal Parkside": {
+      "lat": 40.51223,
+      "lon": -89.022536,
+      "level": "school",
+      "sourceId": "172862003004",
+      "address": "101 N Parkside Rd",
+      "zip": "61761",
+      "name": "Normal Parkside"
+    },
+    "Rockford West": {
+      "lat": 42.2929,
+      "lon": -89.0977,
+      "level": "school",
+      "sourceId": "173451005448",
+      "address": "1900 N Rockton Ave",
+      "zip": "61103",
+      "name": "Rockford West"
+    },
+    "Rantoul Eater": {
+      "lat": 40.306098,
+      "lon": -88.153477,
+      "level": "school",
+      "sourceId": "173321003441",
+      "address": "400 E Wabash Ave",
+      "zip": "61866",
+      "name": "Rantoul Eater"
+    },
+    "Champaign Franklin (Co-op)": {
+      "lat": 40.124748,
+      "lon": -88.25388,
+      "level": "school",
+      "sourceId": "170942005407",
+      "address": "817 N Harris Ave",
+      "zip": "61820",
+      "name": "Champaign Franklin (Co-op)"
+    },
+    "Normal Chiddix": {
+      "lat": 40.508153,
+      "lon": -88.979283,
+      "level": "school",
+      "sourceId": "172862002996",
+      "address": "300 S Walnut St",
+      "zip": "61761",
+      "name": "Normal Chiddix"
+    },
+    "Highland MS": {
+      "lat": 38.760412,
+      "lon": -89.670507,
+      "level": "city",
+      "sourceId": "",
+      "address": "",
+      "zip": "",
+      "name": "Highland MS"
+    },
+    "Edwardsville Liberty": {
+      "lat": 38.782234,
+      "lon": -89.926812,
+      "level": "school",
+      "sourceId": "171353005717",
+      "address": "1 District Dr",
+      "zip": "62025",
+      "name": "Edwardsville Liberty"
+    },
+    "Frankfort Hickory Creek": {
+      "lat": 41.4862,
+      "lon": -87.8996,
+      "level": "school",
+      "sourceId": "171570001881",
+      "address": "22150 S Owens Rd",
+      "zip": "60423",
+      "name": "Frankfort Hickory Creek"
+    },
+    "Jerseyville Community": {
+      "lat": 39.106147,
+      "lon": -90.318451,
+      "level": "city",
+      "sourceId": "",
+      "address": "",
+      "zip": "",
+      "name": "Jerseyville Community"
+    },
+    "Evanston Chute": {
+      "lat": 42.026452,
+      "lon": -87.692422,
+      "level": "school",
+      "sourceId": "171446001786",
+      "address": "1400 Oakton St",
+      "zip": "60202",
+      "name": "Evanston Chute"
+    },
+    "Manhattan": {
+      "lat": 41.44091,
+      "lon": -87.988586,
+      "level": "school",
+      "sourceId": "172427001557",
+      "address": "15414 W Smith Rd",
+      "zip": "60442",
+      "name": "Manhattan"
+    },
+    "Springfield Washington (Co-op)": {
+      "lat": 39.796735,
+      "lon": -89.619951,
+      "level": "school",
+      "sourceId": "173708003844",
+      "address": "2300 E Jackson St",
+      "zip": "62703",
+      "name": "Springfield Washington (Co-op)"
+    },
+    "Springfield Franklin": {
+      "lat": 39.773254,
+      "lon": -89.671528,
+      "level": "school",
+      "sourceId": "173708003814",
+      "address": "1200 Outer Park Dr",
+      "zip": "62704",
+      "name": "Springfield Franklin"
+    },
+    "Calumet City Dolton 149": {
+      "lat": 41.609675,
+      "lon": -87.547837,
+      "level": "city",
+      "sourceId": "",
+      "address": "",
+      "zip": "",
+      "name": "Calumet City Dolton 149"
+    },
+    "Lake Zurich North": {
+      "lat": 42.189111,
+      "lon": -88.083437,
+      "level": "city",
+      "sourceId": "",
+      "address": "",
+      "zip": "",
+      "name": "Lake Zurich North"
+    },
+    "Vernon Hills Hawthorn South": {
+      "lat": 42.237691,
+      "lon": -87.97228,
+      "level": "school",
+      "sourceId": "171857002150",
+      "address": "600 N Aspen Dr",
+      "zip": "60061",
+      "name": "Vernon Hills Hawthorn South"
+    },
+    "Joliet Hufford": {
+      "lat": 41.542989,
+      "lon": -88.12696,
+      "level": "school",
+      "sourceId": "172058002334",
+      "address": "1125 N Larkin Ave",
+      "zip": "60435",
+      "name": "Joliet Hufford"
+    },
+    "Barrington Prairie": {
+      "lat": 42.130096,
+      "lon": -88.124136,
+      "level": "school",
+      "sourceId": "170505000044",
+      "address": "40 E Dundee Rd",
+      "zip": "60010",
+      "name": "Barrington Prairie"
+    },
+    "Decatur Stephen Decatur": {
+      "lat": 39.886143,
+      "lon": -88.94288,
+      "level": "school",
+      "sourceId": "171185004100",
+      "address": "1 Educational Park",
+      "zip": "62526",
+      "name": "Decatur Stephen Decatur"
+    },
+    "Macomb": {
+      "lat": 40.440726,
+      "lon": -90.67428,
+      "level": "school",
+      "sourceId": "172392001701",
+      "address": "1531 S Johnson St",
+      "zip": "61455",
+      "name": "Macomb"
+    },
+    "Lansing Memorial": {
+      "lat": 41.5631,
+      "lon": -87.5505,
+      "level": "school",
+      "sourceId": "172202002470",
+      "address": "2721 Ridge Rd",
+      "zip": "60438",
+      "name": "Lansing Memorial"
+    },
+    "Charleston": {
+      "lat": 39.485207,
+      "lon": -88.164508,
+      "level": "school",
+      "sourceId": "170960000567",
+      "address": "1615 Lincoln Ave",
+      "zip": "61920",
+      "name": "Charleston"
+    },
+    "East Peoria Central": {
+      "lat": 40.664716,
+      "lon": -89.571502,
+      "level": "school",
+      "sourceId": "171324001569",
+      "address": "601 Taylor St",
+      "zip": "61611",
+      "name": "East Peoria Central"
+    },
+    "Bethalto Trimpe": {
+      "lat": 38.9087,
+      "lon": -90.0535,
+      "level": "school",
+      "sourceId": "170612000302",
+      "address": "910 2nd St",
+      "zip": "62010",
+      "name": "Bethalto Trimpe"
+    },
+    "Downers Grove O'Neill": {
+      "lat": 41.779588,
+      "lon": -88.000288,
+      "level": "school",
+      "sourceId": "171254001514",
+      "address": "635 59th St",
+      "zip": "60516",
+      "name": "Downers Grove O'Neill"
+    },
+    "Ottawa Shepherd": {
+      "lat": 41.323697,
+      "lon": -88.828806,
+      "level": "school",
+      "sourceId": "173030003140",
+      "address": "701 E McKinley Rd",
+      "zip": "61350",
+      "name": "Ottawa Shepherd"
+    },
+    "Springfield Grant": {
+      "lat": 39.799205,
+      "lon": -89.683696,
+      "level": "school",
+      "sourceId": "173708003841",
+      "address": "1800 W Monroe St",
+      "zip": "62704",
+      "name": "Springfield Grant"
+    },
+    "Edwardsville Lincoln": {
+      "lat": 38.808426,
+      "lon": -89.965072,
+      "level": "school",
+      "sourceId": "171353001640",
+      "address": "145 West St",
+      "zip": "62025",
+      "name": "Edwardsville Lincoln"
+    },
+    "East St. Louis Clark (Co-op)": {
+      "lat": 38.619031,
+      "lon": -90.156174,
+      "level": "school",
+      "sourceId": "171332003243",
+      "address": "12 S 10th St",
+      "zip": "62201",
+      "name": "East St. Louis Clark (Co-op)"
+    },
+    "Champaign Edison": {
+      "lat": 40.110698,
+      "lon": -88.247674,
+      "level": "school",
+      "sourceId": "170942000549",
+      "address": "306 W Green St",
+      "zip": "61820",
+      "name": "Champaign Edison"
+    },
+    "Jacksonville MS": {
+      "lat": 39.73301,
+      "lon": -90.236754,
+      "level": "city",
+      "sourceId": "",
+      "address": "",
+      "zip": "",
+      "name": "Jacksonville MS"
+    },
+    "Springfield Lincoln (Co-op)": {
+      "lat": 39.798741,
+      "lon": -89.640095,
+      "level": "school",
+      "sourceId": "173708003830",
+      "address": "300 S 11th St",
+      "zip": "62703",
+      "name": "Springfield Lincoln (Co-op)"
+    },
+    "Lockport Oak Prairie": {
+      "lat": 41.587686,
+      "lon": -88.043142,
+      "level": "city",
+      "sourceId": "",
+      "address": "",
+      "zip": "",
+      "name": "Lockport Oak Prairie"
+    },
+    "Canton Ingersoll": {
+      "lat": 40.562079,
+      "lon": -90.009569,
+      "level": "school",
+      "sourceId": "170828000440",
+      "address": "1605 E Ash St",
+      "zip": "61520",
+      "name": "Canton Ingersoll"
+    },
+    "Mokena": {
+      "lat": 41.53287,
+      "lon": -87.891838,
+      "level": "school",
+      "sourceId": "172637002801",
+      "address": "11244 Willow Crest Ln",
+      "zip": "60448",
+      "name": "Mokena"
+    },
+    "Romeoville Lukancic": {
+      "lat": 41.652933,
+      "lon": -88.097973,
+      "level": "school",
+      "sourceId": "174007005863",
+      "address": "725 W Normantown Rd",
+      "zip": "60446",
+      "name": "Romeoville Lukancic"
+    },
+    "Pekin Broadmoor": {
+      "lat": 40.572341,
+      "lon": -89.61267,
+      "level": "school",
+      "sourceId": "173108003230",
+      "address": "501 Maywood Ave",
+      "zip": "61554",
+      "name": "Pekin Broadmoor"
+    },
+    "Phoenix Coolidge": {
+      "lat": 41.6076,
+      "lon": -87.6269,
+      "level": "school",
+      "sourceId": "173675003780",
+      "address": "15500 7th Ave",
+      "zip": "60426",
+      "name": "Phoenix Coolidge"
+    },
+    "University Park Crete Monee": {
+      "lat": 41.426286,
+      "lon": -87.679135,
+      "level": "school",
+      "sourceId": "171125001347",
+      "address": "635 Olmstead Ln",
+      "zip": "60484",
+      "name": "University Park Crete Monee"
+    },
+    "Dunlap MS": {
+      "lat": 40.847196,
+      "lon": -89.660416,
+      "level": "city",
+      "sourceId": "",
+      "address": "",
+      "zip": "",
+      "name": "Dunlap MS"
+    },
+    "Dunlap Valley MS": {
+      "lat": 40.847196,
+      "lon": -89.660416,
+      "level": "city",
+      "sourceId": "",
+      "address": "",
+      "zip": "",
+      "name": "Dunlap Valley MS"
+    },
+    "Bourbonnais UGC": {
+      "lat": 41.175476,
+      "lon": -87.857146,
+      "level": "city",
+      "sourceId": "",
+      "address": "",
+      "zip": "",
+      "name": "Bourbonnais UGC"
+    },
+    "Rockford Eisenhower": {
+      "lat": 42.2908,
+      "lon": -89.0402,
+      "level": "school",
+      "sourceId": "173451004426",
+      "address": "3525 Spring Creek Rd",
+      "zip": "61107",
+      "name": "Rockford Eisenhower"
+    },
+    "Markham Prairie-Hills": {
+      "lat": 41.592533,
+      "lon": -87.688303,
+      "level": "school",
+      "sourceId": "172472002673",
+      "address": "16315 Richmond",
+      "zip": "60428",
+      "name": "Markham Prairie-Hills"
+    },
+    "Washington Central": {
+      "lat": 40.707644,
+      "lon": -89.425827,
+      "level": "school",
+      "sourceId": "170915006096",
+      "address": "1400 Newcastle Rd",
+      "zip": "61571",
+      "name": "Washington Central"
+    },
+    "Joliet Washington": {
+      "lat": 41.515999,
+      "lon": -88.073372,
+      "level": "school",
+      "sourceId": "172058002348",
+      "address": "402 Richards St",
+      "zip": "60433",
+      "name": "Joliet Washington"
+    },
+    "Woodridge Jefferson": {
+      "lat": 41.7546,
+      "lon": -88.0418,
+      "level": "school",
+      "sourceId": "171704002014",
+      "address": "7200 Janes Ave",
+      "zip": "60517",
+      "name": "Woodridge Jefferson"
+    },
+    "Danville North Ridge": {
+      "lat": 40.155996,
+      "lon": -87.626128,
+      "level": "school",
+      "sourceId": "171179001392",
+      "address": "1619 N Jackson St",
+      "zip": "61832",
+      "name": "Danville North Ridge"
+    },
+    "Rockford RESA": {
+      "lat": 42.269747,
+      "lon": -89.073854,
+      "level": "city",
+      "sourceId": "",
+      "address": "",
+      "zip": "",
+      "name": "Rockford RESA"
+    },
+    "Chicago Heights MS": {
+      "lat": 41.510417,
+      "lon": -87.648475,
+      "level": "city",
+      "sourceId": "",
+      "address": "",
+      "zip": "",
+      "name": "Chicago Heights MS"
+    },
+    "Matteson Huth (Co-op)": {
+      "lat": 41.5021,
+      "lon": -87.7064,
+      "level": "school",
+      "sourceId": "172502002721",
+      "address": "3718 213th Pl",
+      "zip": "60443",
+      "name": "Matteson Huth (Co-op)"
+    },
+    "Evanston Haven": {
+      "lat": 42.061598,
+      "lon": -87.697772,
+      "level": "school",
+      "sourceId": "171446001790",
+      "address": "2417 Prairie Ave",
+      "zip": "60201",
+      "name": "Evanston Haven"
+    },
+    "Kankakee JHS": {
+      "lat": 41.111915,
+      "lon": -87.868192,
+      "level": "city",
+      "sourceId": "",
+      "address": "",
+      "zip": "",
+      "name": "Kankakee JHS"
+    },
+    "Joliet Dirksen": {
+      "lat": 41.518591,
+      "lon": -88.116717,
+      "level": "school",
+      "sourceId": "172058002326",
+      "address": "203 S Midland Ave",
+      "zip": "60436",
+      "name": "Joliet Dirksen"
+    },
+    "Steger Columbia": {
+      "lat": 41.459795,
+      "lon": -87.63875,
+      "level": "school",
+      "sourceId": "173768003880",
+      "address": "94 Richton Rd",
+      "zip": "60475",
+      "name": "Steger Columbia"
+    },
+    "Harvey Brooks": {
+      "lat": 41.621184,
+      "lon": -87.630388,
+      "level": "school",
+      "sourceId": "171845002129",
+      "address": "14741 Wallace St",
+      "zip": "60426",
+      "name": "Harvey Brooks"
+    },
+    "Park Forest Michelle Obama STA": {
+      "lat": 41.48575,
+      "lon": -87.696596,
+      "level": "school",
+      "sourceId": "173081003209",
+      "address": "530 Lakewood Blvd",
+      "zip": "60466",
+      "name": "Park Forest Michelle Obama STA"
+    },
+    "Romeoville Martinez": {
+      "lat": 41.640541,
+      "lon": -88.10095,
+      "level": "school",
+      "sourceId": "174007004037",
+      "address": "590 Belmont Dr",
+      "zip": "60446",
+      "name": "Romeoville Martinez"
+    },
+    "Arlington Heights South": {
+      "lat": 42.0766,
+      "lon": -87.9862,
+      "level": "school",
+      "sourceId": "170414000105",
+      "address": "400 S Highland Ave",
+      "zip": "60005",
+      "name": "Arlington Heights South"
+    },
+    "O'Fallon Carriel": {
+      "lat": 38.605,
+      "lon": -89.8936,
+      "level": "school",
+      "sourceId": "172976006079",
+      "address": "451 N 7 Hills Rd",
+      "zip": "62269",
+      "name": "O'Fallon Carriel"
+    },
+    "Willowbrook Westview Hills": {
+      "lat": 41.771193,
+      "lon": -87.972365,
+      "level": "school",
+      "sourceId": "172400002625",
+      "address": "630 65th St",
+      "zip": "60527",
+      "name": "Willowbrook Westview Hills"
+    },
+    "Coal City": {
+      "lat": 41.2912,
+      "lon": -88.2863,
+      "level": "school",
+      "sourceId": "171053001270",
+      "address": "300 N Broadway St",
+      "zip": "60416",
+      "name": "Coal City"
+    },
+    "Downers Grove Herrick": {
+      "lat": 41.806699,
+      "lon": -88.016677,
+      "level": "school",
+      "sourceId": "171254001508",
+      "address": "4335 Middaugh Ave",
+      "zip": "60515",
+      "name": "Downers Grove Herrick"
+    },
+    "Melrose Park Stevenson": {
+      "lat": 41.903619,
+      "lon": -87.858751,
+      "level": "school",
+      "sourceId": "172511006427",
+      "address": "1630 N 20th Ave",
+      "zip": "60160",
+      "name": "Melrose Park Stevenson"
+    },
+    "Arlington Heights Thomas": {
+      "lat": 42.1025,
+      "lon": -87.9789,
+      "level": "school",
+      "sourceId": "170414000106",
+      "address": "1430 N Belmont Ave",
+      "zip": "60004",
+      "name": "Arlington Heights Thomas"
+    },
+    "New Lenox Martino": {
+      "lat": 41.506219,
+      "lon": -87.947887,
+      "level": "school",
+      "sourceId": "172814002970",
+      "address": "731 E Joliet Hwy",
+      "zip": "60451",
+      "name": "New Lenox Martino"
+    },
+    "Chatham Glenwood": {
+      "lat": 39.6896,
+      "lon": -89.6893,
+      "level": "school",
+      "sourceId": "170492000184",
+      "address": "1501 E Plummer Blvd",
+      "zip": "62629",
+      "name": "Chatham Glenwood"
+    },
+    "Bolingbrook Jane Addams": {
+      "lat": 41.688224,
+      "lon": -88.107805,
+      "level": "school",
+      "sourceId": "174007004030",
+      "address": "905 Lily Cache Ln",
+      "zip": "60440",
+      "name": "Bolingbrook Jane Addams"
+    },
+    "Bloomington Evans": {
+      "lat": 40.435322,
+      "lon": -88.934653,
+      "level": "school",
+      "sourceId": "172862006180",
+      "address": "2901 Morrissey Dr",
+      "zip": "61704",
+      "name": "Bloomington Evans"
+    },
+    "Springfield Jefferson": {
+      "lat": 39.760784,
+      "lon": -89.633982,
+      "level": "school",
+      "sourceId": "173708004431",
+      "address": "3001 S Allis St",
+      "zip": "62703",
+      "name": "Springfield Jefferson"
+    },
+    "Lemont Old Quarry": {
+      "lat": 41.654768,
+      "lon": -88.013407,
+      "level": "school",
+      "sourceId": "170729001933",
+      "address": "16100 W 127th St",
+      "zip": "60439",
+      "name": "Lemont Old Quarry"
+    },
+    "Bloomington JHS": {
+      "lat": 40.471753,
+      "lon": -88.979867,
+      "level": "city",
+      "sourceId": "",
+      "address": "",
+      "zip": "",
+      "name": "Bloomington JHS"
+    },
+    "Lake Zurich South": {
+      "lat": 42.189111,
+      "lon": -88.083437,
+      "level": "city",
+      "sourceId": "",
+      "address": "",
+      "zip": "",
+      "name": "Lake Zurich South"
+    },
+    "Champaign Jefferson": {
+      "lat": 40.103653,
+      "lon": -88.282546,
+      "level": "school",
+      "sourceId": "170942000550",
+      "address": "1115 Crescent Dr",
+      "zip": "61821",
+      "name": "Champaign Jefferson"
+    },
+    "O'Fallon Fulton": {
+      "lat": 38.617,
+      "lon": -89.9217,
+      "level": "school",
+      "sourceId": "172976003241",
+      "address": "307 Kyle Rd",
+      "zip": "62269",
+      "name": "O'Fallon Fulton"
+    },
+    "Quincy": {
+      "lat": 39.931214,
+      "lon": -91.394412,
+      "level": "school",
+      "sourceId": "173300005054",
+      "address": "100 S 14th St",
+      "zip": "62301",
+      "name": "Quincy"
+    },
+    "Bolingbrook Brooks": {
+      "lat": 41.702403,
+      "lon": -88.081283,
+      "level": "school",
+      "sourceId": "174007004024",
+      "address": "350 Blair Ln",
+      "zip": "60440",
+      "name": "Bolingbrook Brooks"
+    },
+    "Shorewood Troy": {
+      "lat": 41.541208,
+      "lon": -88.212815,
+      "level": "school",
+      "sourceId": "173951006012",
+      "address": "910 Vertin Blvd",
+      "zip": "60404",
+      "name": "Shorewood Troy"
+    },
+    "Matteson Colin Powell": {
+      "lat": 41.515975,
+      "lon": -87.738992,
+      "level": "school",
+      "sourceId": "173630005774",
+      "address": "20600 Matteson Ave",
+      "zip": "60443",
+      "name": "Matteson Colin Powell"
+    },
+    "Mahomet-Seymour": {
+      "lat": 40.20212,
+      "lon": -88.410977,
+      "level": "school",
+      "sourceId": "172406002627",
+      "address": "302 W State St",
+      "zip": "61853",
+      "name": "Mahomet-Seymour"
+    },
+    "Flossmoor Parker": {
+      "lat": 41.544462,
+      "lon": -87.686028,
+      "level": "school",
+      "sourceId": "171542001849",
+      "address": "2810 School St",
+      "zip": "60422",
+      "name": "Flossmoor Parker"
+    },
+    "Maywood Irving": {
+      "lat": 41.879874,
+      "lon": -87.853506,
+      "level": "school",
+      "sourceId": "172511006426",
+      "address": "805 S 17th Ave",
+      "zip": "60153",
+      "name": "Maywood Irving"
+    },
+    "Bolingbrook Humphrey": {
+      "lat": 41.711726,
+      "lon": -88.043116,
+      "level": "school",
+      "sourceId": "174007004027",
+      "address": "777 Falcon Ridge Way",
+      "zip": "60440",
+      "name": "Bolingbrook Humphrey"
+    },
+    "Mattoon": {
+      "lat": 39.474625,
+      "lon": -88.386751,
+      "level": "school",
+      "sourceId": "172505002734",
+      "address": "2521 Walnut Ave",
+      "zip": "61938",
+      "name": "Mattoon"
+    },
+    "Effingham JHS": {
+      "lat": 39.104834,
+      "lon": -88.547927,
+      "level": "city",
+      "sourceId": "",
+      "address": "",
+      "zip": "",
+      "name": "Effingham JHS"
+    },
+    "Granite City Coolidge": {
+      "lat": 38.72051,
+      "lon": -90.123795,
+      "level": "school",
+      "sourceId": "171728002024",
+      "address": "3231 Nameoki Rd",
+      "zip": "62040",
+      "name": "Granite City Coolidge"
+    },
+    "Rockford Lincoln": {
+      "lat": 42.2644,
+      "lon": -89.071,
+      "level": "school",
+      "sourceId": "173451003558",
+      "address": "1500 Charles St",
+      "zip": "61104",
+      "name": "Rockford Lincoln"
+    },
+    "Bartonville GS": {
+      "lat": 40.64907,
+      "lon": -89.671456,
+      "level": "city",
+      "sourceId": "",
+      "address": "",
+      "zip": "",
+      "name": "Bartonville GS"
+    },
+    "Galesburg Costa": {
+      "lat": 40.954075,
+      "lon": -90.364866,
+      "level": "city",
+      "sourceId": "",
+      "address": "",
+      "zip": "",
+      "name": "Galesburg Costa"
+    },
+    "Gifford": {
+      "lat": 40.304023,
+      "lon": -88.021896,
+      "level": "school",
+      "sourceId": "171665001969",
+      "address": "406 S Main St",
+      "zip": "61847",
+      "name": "Gifford"
+    },
+    "Joliet Union": {
+      "lat": 41.4972,
+      "lon": -88.0239,
+      "level": "school",
+      "sourceId": "173966004004",
+      "address": "1661 Cherry Hill Rd",
+      "zip": "60433",
+      "name": "Joliet Union"
+    },
+    "Springfield Calvary": {
+      "lat": 39.780667,
+      "lon": -89.647175,
+      "level": "city",
+      "sourceId": "",
+      "address": "",
+      "zip": "",
+      "name": "Springfield Calvary"
+    },
+    "Peoria Heights St. Thomas": {
+      "lat": 40.745453,
+      "lon": -89.586578,
+      "level": "city",
+      "sourceId": "",
+      "address": "",
+      "zip": "",
+      "name": "Peoria Heights St. Thomas"
+    },
+    "Crete Illinois Lutheran": {
+      "lat": 41.437143,
+      "lon": -87.640301,
+      "level": "city",
+      "sourceId": "",
+      "address": "",
+      "zip": "",
+      "name": "Crete Illinois Lutheran"
+    },
+    "Hartsburg-Emden": {
+      "lat": 40.24908,
+      "lon": -89.443662,
+      "level": "school",
+      "sourceId": "171839002123",
+      "address": "400 W Front St",
+      "zip": "62643",
+      "name": "Hartsburg-Emden"
+    },
+    "Virginia": {
+      "lat": 39.946547,
+      "lon": -90.218077,
+      "level": "school",
+      "sourceId": "174041004871",
+      "address": "651 S Morgan St",
+      "zip": "62691",
+      "name": "Virginia"
+    },
+    "East Peoria Robein": {
+      "lat": 40.68765,
+      "lon": -89.508241,
+      "level": "school",
+      "sourceId": "173417003504",
+      "address": "200 Campus Ave",
+      "zip": "61611",
+      "name": "East Peoria Robein"
+    },
+    "Altamont Lutheran (Co-op)": {
+      "lat": 39.05705,
+      "lon": -88.7427,
+      "level": "city",
+      "sourceId": "",
+      "address": "",
+      "zip": "",
+      "name": "Altamont Lutheran (Co-op)"
+    },
+    "Windsor": {
+      "lat": 39.4435,
+      "lon": -88.5932,
+      "level": "school",
+      "sourceId": "174269004290",
+      "address": "808 Wisconsin Ave",
+      "zip": "61957",
+      "name": "Windsor"
+    },
+    "Delavan": {
+      "lat": 40.366048,
+      "lon": -89.548313,
+      "level": "school",
+      "sourceId": "171206001458",
+      "address": "907 Locust St",
+      "zip": "61734",
+      "name": "Delavan"
+    },
+    "Hutsonville (Co-op)": {
+      "lat": 39.10752,
+      "lon": -87.665648,
+      "level": "school",
+      "sourceId": "171992002249",
+      "address": "500 W Clover St",
+      "zip": "62433",
+      "name": "Hutsonville (Co-op)"
+    },
+    "Lincoln Chester-East Lincoln": {
+      "lat": 40.137357,
+      "lon": -89.346228,
+      "level": "school",
+      "sourceId": "170985000580",
+      "address": "1300 1500th St",
+      "zip": "62656",
+      "name": "Lincoln Chester-East Lincoln"
+    },
+    "Lincoln Carroll Catholic (Co-op)": {
+      "lat": 40.147861,
+      "lon": -89.365869,
+      "level": "city",
+      "sourceId": "",
+      "address": "",
+      "zip": "",
+      "name": "Lincoln Carroll Catholic (Co-op)"
+    },
+    "Pleasant Hill": {
+      "lat": 39.439491,
+      "lon": -90.870401,
+      "level": "school",
+      "sourceId": "173189003345",
+      "address": "501 E Quincy St",
+      "zip": "62366",
+      "name": "Pleasant Hill"
+    },
+    "Saunemin": {
+      "lat": 40.890625,
+      "lon": -88.409942,
+      "level": "school",
+      "sourceId": "170006505246",
+      "address": "39 Main St",
+      "zip": "61769",
+      "name": "Saunemin"
+    },
+    "Kansas (Co-op)": {
+      "lat": 39.550342,
+      "lon": -87.940619,
+      "level": "school",
+      "sourceId": "172079002370",
+      "address": "310 S Front",
+      "zip": "61933",
+      "name": "Kansas (Co-op)"
+    },
+    "Peoria Norwood": {
+      "lat": 40.699581,
+      "lon": -89.697533,
+      "level": "school",
+      "sourceId": "172904003218",
+      "address": "6521 W Farmington Rd",
+      "zip": "61604",
+      "name": "Peoria Norwood"
+    },
+    "Godfrey Evangelical": {
+      "lat": 38.950234,
+      "lon": -90.195628,
+      "level": "city",
+      "sourceId": "",
+      "address": "",
+      "zip": "",
+      "name": "Godfrey Evangelical"
+    },
+    "Godfrey St. Ambrose": {
+      "lat": 38.950234,
+      "lon": -90.195628,
+      "level": "city",
+      "sourceId": "",
+      "address": "",
+      "zip": "",
+      "name": "Godfrey St. Ambrose"
+    },
+    "Greenview": {
+      "lat": 40.078898,
+      "lon": -89.738192,
+      "level": "school",
+      "sourceId": "171770004649",
+      "address": "147 E Palmer St",
+      "zip": "62642",
+      "name": "Greenview"
+    },
+    "Newton St. Thomas": {
+      "lat": 38.988849,
+      "lon": -88.169932,
+      "level": "city",
+      "sourceId": "",
+      "address": "",
+      "zip": "",
+      "name": "Newton St. Thomas"
+    },
+    "Thomasboro": {
+      "lat": 40.2407,
+      "lon": -88.1866,
+      "level": "school",
+      "sourceId": "173879003945",
+      "address": "201 N Phillips St",
+      "zip": "61878",
+      "name": "Thomasboro"
+    },
+    "Malden": {
+      "lat": 41.427054,
+      "lon": -89.365081,
+      "level": "school",
+      "sourceId": "172412002635",
+      "address": "350 East St",
+      "zip": "61337",
+      "name": "Malden"
+    },
+    "Champaign Hidaya": {
+      "lat": 40.112489,
+      "lon": -88.26162,
+      "level": "city",
+      "sourceId": "",
+      "address": "",
+      "zip": "",
+      "name": "Champaign Hidaya"
+    },
+    "Urbana University": {
+      "lat": 40.113156,
+      "lon": -88.225256,
+      "level": "school",
+      "sourceId": "170010004505",
+      "address": "1212 W Springfield Ave",
+      "zip": "61801",
+      "name": "Urbana University"
+    },
+    "Chicago St. Helen": {
+      "lat": 41.816337,
+      "lon": -87.667425,
+      "level": "city",
+      "sourceId": "",
+      "address": "",
+      "zip": "",
+      "name": "Chicago St. Helen"
+    },
+    "Champaign Garden Hills": {
+      "lat": 40.136317,
+      "lon": -88.273602,
+      "level": "school",
+      "sourceId": "170942000548",
+      "address": "2001 Garden Hills Dr",
+      "zip": "61821",
+      "name": "Champaign Garden Hills"
+    },
+    "Moline Quad Cities": {
+      "lat": 41.489828,
+      "lon": -90.491886,
+      "level": "city",
+      "sourceId": "",
+      "address": "",
+      "zip": "",
+      "name": "Moline Quad Cities"
+    },
+    "Rockford Our Lady of Sacred Heart": {
+      "lat": 42.269747,
+      "lon": -89.073854,
+      "level": "city",
+      "sourceId": "",
+      "address": "",
+      "zip": "",
+      "name": "Rockford Our Lady of Sacred Heart"
+    },
+    "Peoria Academy": {
+      "lat": 40.712491,
+      "lon": -89.631202,
+      "level": "city",
+      "sourceId": "",
+      "address": "",
+      "zip": "",
+      "name": "Peoria Academy"
+    },
+    "Georgetown La Salette": {
+      "lat": 39.972749,
+      "lon": -87.635681,
+      "level": "city",
+      "sourceId": "",
+      "address": "",
+      "zip": "",
+      "name": "Georgetown La Salette"
+    },
+    "Springfield Little Flower (Co-op)": {
+      "lat": 39.780667,
+      "lon": -89.647175,
+      "level": "city",
+      "sourceId": "",
+      "address": "",
+      "zip": "",
+      "name": "Springfield Little Flower (Co-op)"
+    },
+    "Concord Triopia (Co-op)": {
+      "lat": 39.841031,
+      "lon": -90.371949,
+      "level": "school",
+      "sourceId": "171083001322",
+      "address": "2206 Concord Arenzville Rd",
+      "zip": "62631",
+      "name": "Concord Triopia (Co-op)"
+    },
+    "Winchester (Co-op)": {
+      "lat": 39.624809,
+      "lon": -90.461107,
+      "level": "school",
+      "sourceId": "174266004287",
+      "address": "283 S Elm St",
+      "zip": "62694",
+      "name": "Winchester (Co-op)"
+    },
+    "New Berlin JHS": {
+      "lat": 39.72913,
+      "lon": -89.911235,
+      "level": "city",
+      "sourceId": "",
+      "address": "",
+      "zip": "",
+      "name": "New Berlin JHS"
+    },
+    "Cowden-Herrick (Co-op)": {
+      "lat": 39.24284,
+      "lon": -88.862869,
+      "level": "school",
+      "sourceId": "170017602389",
+      "address": "633 County Highway 22",
+      "zip": "62422",
+      "name": "Cowden-Herrick (Co-op)"
+    },
+    "Aurora Christian": {
+      "lat": 41.757967,
+      "lon": -88.295974,
+      "level": "city",
+      "sourceId": "",
+      "address": "",
+      "zip": "",
+      "name": "Aurora Christian"
+    },
+    "Mason City Illini Central": {
+      "lat": 40.203307,
+      "lon": -89.707954,
+      "level": "school",
+      "sourceId": "170011305387",
+      "address": "208 N West Ave",
+      "zip": "62664",
+      "name": "Mason City Illini Central"
+    },
+    "Mansfield Blue Ridge IJHS": {
+      "lat": 40.210485,
+      "lon": -88.500697,
+      "level": "school",
+      "sourceId": "170000305123",
+      "address": "107 South McKinley Street",
+      "zip": "61854",
+      "name": "Mansfield Blue Ridge IJHS"
+    },
+    "Cuba (Co-op)": {
+      "lat": 40.479799,
+      "lon": -90.187586,
+      "level": "school",
+      "sourceId": "171140001369",
+      "address": "20325 N State Route 97",
+      "zip": "61427",
+      "name": "Cuba (Co-op)"
+    },
+    "Buffalo Tri-City": {
+      "lat": 39.849251,
+      "lon": -89.41346,
+      "level": "school",
+      "sourceId": "173945003991",
+      "address": "324 W Charles St",
+      "zip": "62515",
+      "name": "Buffalo Tri-City"
+    },
+    "Waverly JHS (Co-op)": {
+      "lat": 39.592016,
+      "lon": -89.961396,
+      "level": "city",
+      "sourceId": "",
+      "address": "",
+      "zip": "",
+      "name": "Waverly JHS (Co-op)"
+    },
+    "East St. Louis Younge": {
+      "lat": 38.619031,
+      "lon": -90.156174,
+      "level": "school",
+      "sourceId": "171332003243",
+      "address": "12 S 10th St",
+      "zip": "62201",
+      "name": "East St. Louis Younge"
+    },
+    "Altamont": {
+      "lat": 39.055,
+      "lon": -88.7447,
+      "level": "school",
+      "sourceId": "170351000033",
+      "address": "407 S Edwards St",
+      "zip": "62411",
+      "name": "Altamont"
+    },
+    "Mossville": {
+      "lat": 40.835939,
+      "lon": -89.564201,
+      "level": "school",
+      "sourceId": "171997006016",
+      "address": "12207 Old Galena Rd",
+      "zip": "61552",
+      "name": "Mossville"
+    },
+    "Illiopolis Sangamon Valley": {
+      "lat": 39.849788,
+      "lon": -89.245006,
+      "level": "school",
+      "sourceId": "170032405626",
+      "address": "341 Matilda St",
+      "zip": "62539",
+      "name": "Illiopolis Sangamon Valley"
+    },
+    "Great Lakes Learn 6": {
+      "lat": 42.306014,
+      "lon": -87.843014,
+      "level": "school",
+      "sourceId": "170011006217",
+      "address": "3131 Sheridan Rd",
+      "zip": "60088",
+      "name": "Great Lakes Learn 6"
+    },
+    "Orland Park St. Michael": {
+      "lat": 41.618824,
+      "lon": -87.852499,
+      "level": "city",
+      "sourceId": "",
+      "address": "",
+      "zip": "",
+      "name": "Orland Park St. Michael"
+    },
+    "Chicago Frances Xavier Warde": {
+      "lat": 41.816337,
+      "lon": -87.667425,
+      "level": "city",
+      "sourceId": "",
+      "address": "",
+      "zip": "",
+      "name": "Chicago Frances Xavier Warde"
+    },
+    "Streator Northlawn": {
+      "lat": 41.136996,
+      "lon": -88.834185,
+      "level": "school",
+      "sourceId": "170011205381",
+      "address": "202 E 1st St",
+      "zip": "61364",
+      "name": "Streator Northlawn"
+    },
+    "La Grange Highlands": {
+      "lat": 41.78241,
+      "lon": -87.892244,
+      "level": "city",
+      "sourceId": "",
+      "address": "",
+      "zip": "",
+      "name": "La Grange Highlands"
+    },
+    "Winfield Wheaton Christian": {
+      "lat": 41.876006,
+      "lon": -88.152342,
+      "level": "city",
+      "sourceId": "",
+      "address": "",
+      "zip": "",
+      "name": "Winfield Wheaton Christian"
+    },
+    "Dolton Lincoln": {
+      "lat": 41.638496,
+      "lon": -87.604934,
+      "level": "school",
+      "sourceId": "171245001498",
+      "address": "14151 Lincoln Ave",
+      "zip": "60419",
+      "name": "Dolton Lincoln"
+    },
+    "Newton Jasper County": {
+      "lat": 38.990104,
+      "lon": -88.175301,
+      "level": "school",
+      "sourceId": "172038002298",
+      "address": "1104 W Jourdan St",
+      "zip": "62448",
+      "name": "Newton Jasper County"
+    },
+    "Sauk Village Rickover": {
+      "lat": 41.487438,
+      "lon": -87.557139,
+      "level": "school",
+      "sourceId": "173546003698",
+      "address": "22151 Torrence Ave",
+      "zip": "60411",
+      "name": "Sauk Village Rickover"
+    },
+    "Metamora GS": {
+      "lat": 40.79428,
+      "lon": -89.358608,
+      "level": "city",
+      "sourceId": "",
+      "address": "",
+      "zip": "",
+      "name": "Metamora GS"
+    },
+    "Darien Eisenhower": {
+      "lat": 41.7527,
+      "lon": -87.9804,
+      "level": "school",
+      "sourceId": "172145002411",
+      "address": "1410 75th St",
+      "zip": "60561",
+      "name": "Darien Eisenhower"
+    },
+    "Pittsfield Pikeland": {
+      "lat": 39.595953,
+      "lon": -90.803206,
+      "level": "school",
+      "sourceId": "173171005518",
+      "address": "601 Piper Ln",
+      "zip": "62363",
+      "name": "Pittsfield Pikeland"
+    },
+    "Chillicothe": {
+      "lat": 40.9217,
+      "lon": -89.497,
+      "level": "school",
+      "sourceId": "171997005426",
+      "address": "914 W Truitt Ave",
+      "zip": "61523",
+      "name": "Chillicothe"
+    },
+    "East St. Louis Clark": {
+      "lat": 38.619031,
+      "lon": -90.156174,
+      "level": "school",
+      "sourceId": "171332003243",
+      "address": "12 S 10th St",
+      "zip": "62201",
+      "name": "East St. Louis Clark"
+    },
+    "Oneida ROWVA (Co-op)": {
+      "lat": 41.074355,
+      "lon": -90.221048,
+      "level": "city",
+      "sourceId": "",
+      "address": "",
+      "zip": "",
+      "name": "Oneida ROWVA (Co-op)"
+    },
+    "Champaign Franklin": {
+      "lat": 40.124748,
+      "lon": -88.25388,
+      "level": "school",
+      "sourceId": "170942005407",
+      "address": "817 N Harris Ave",
+      "zip": "61820",
+      "name": "Champaign Franklin"
+    },
+    "Yorkville": {
+      "lat": 41.649195,
+      "lon": -88.449144,
+      "level": "school",
+      "sourceId": "174396004359",
+      "address": "201 W Somonauk St",
+      "zip": "60560",
+      "name": "Yorkville"
+    },
+    "DeLand-Weldon": {
+      "name": "DeLand-Weldon",
+      "lat": 40.128924,
+      "lon": -88.687569,
+      "level": "place",
+      "sourceId": "",
+      "address": "Deland-Weldon High School, 304, 2400E, Piatt County",
+      "zip": ""
+    },
+    "LaSalle Lincoln": {
+      "name": "LaSalle Lincoln",
+      "lat": 41.333368,
+      "lon": -89.09175,
+      "level": "city",
+      "sourceId": "",
+      "address": "LaSalle city center",
+      "zip": ""
+    },
+    "LeRoy": {
+      "name": "LeRoy",
+      "lat": 40.3517,
+      "lon": -88.7642,
+      "level": "city",
+      "sourceId": "",
+      "address": "LeRoy city center",
+      "zip": ""
+    },
+    "Lowpoint-Washburn": {
+      "name": "Lowpoint-Washburn",
+      "lat": 40.919292,
+      "lon": -89.28105,
+      "level": "place",
+      "sourceId": "",
+      "address": "Lowpoint-Washburn Junior/Senior High School, East Walnut Street, Washburn, Woodford County",
+      "zip": ""
+    },
+    "McNabb Putnam County": {
+      "name": "McNabb Putnam County",
+      "lat": 41.17698,
+      "lon": -89.209252,
+      "level": "city",
+      "sourceId": "",
+      "address": "McNabb city center",
+      "zip": ""
+    },
+    "Millbrook": {
+      "name": "Millbrook",
+      "lat": 41.598363,
+      "lon": -88.552852,
+      "level": "city",
+      "sourceId": "",
+      "address": "Millbrook city center",
+      "zip": ""
+    },
+    "Mt. Olive": {
+      "name": "Mt. Olive",
+      "lat": 39.072221,
+      "lon": -89.727173,
+      "level": "city",
+      "sourceId": "",
+      "address": "Mt. Olive city center",
+      "zip": ""
+    },
+    "Mt. Pulaski (Co-op)": {
+      "name": "Mt. Pulaski (Co-op)",
+      "lat": 40.010877,
+      "lon": -89.282314,
+      "level": "city",
+      "sourceId": "",
+      "address": "Mt. Pulaski city center",
+      "zip": ""
+    },
+    "Mt. Sterling Brown County (Co-op)": {
+      "name": "Mt. Sterling Brown County (Co-op)",
+      "lat": 39.987271,
+      "lon": -90.763463,
+      "level": "city",
+      "sourceId": "",
+      "address": "Mt. Sterling city center",
+      "zip": ""
+    },
+    "Mt. Zion": {
+      "name": "Mt. Zion",
+      "lat": 39.771425,
+      "lon": -88.874241,
+      "level": "city",
+      "sourceId": "",
+      "address": "Mt. Zion city center",
+      "zip": ""
+    },
+    "Spring Bay Riverview": {
+      "name": "Spring Bay Riverview",
+      "lat": 40.824481,
+      "lon": -89.522315,
+      "level": "city",
+      "sourceId": "",
+      "address": "Spring Bay city center",
+      "zip": ""
+    },
+    "St. Anne": {
+      "name": "St. Anne",
+      "lat": 41.0252,
+      "lon": -87.71338,
+      "level": "city",
+      "sourceId": "",
+      "address": "St. Anne city center",
+      "zip": ""
+    },
+    "St. Elmo (Co-op)": {
+      "name": "St. Elmo (Co-op)",
+      "lat": 39.027266,
+      "lon": -88.848114,
+      "level": "city",
+      "sourceId": "",
+      "address": "St. Elmo city center",
+      "zip": ""
+    },
+    "St. Joseph": {
+      "name": "St. Joseph",
+      "lat": 40.111701,
+      "lon": -88.041705,
+      "level": "city",
+      "sourceId": "",
+      "address": "St. Joseph city center",
+      "zip": ""
+    },
+    "Buckley St. John's": {
+      "name": "Buckley St. John's",
+      "lat": 40.596979,
+      "lon": -88.038096,
+      "level": "city",
+      "sourceId": "",
+      "address": "Buckley city center",
+      "zip": ""
+    },
+    "Hopkins Park Lorenzo Smith": {
+      "name": "Hopkins Park Lorenzo Smith",
+      "lat": 41.063367,
+      "lon": -87.625035,
+      "level": "city",
+      "sourceId": "",
+      "address": "Hopkins Park city center",
+      "zip": ""
+    },
+    "Kickapoo St. Mary's": {
+      "name": "Kickapoo St. Mary's",
+      "lat": 40.789902,
+      "lon": -89.751165,
+      "level": "city",
+      "sourceId": "",
+      "address": "Kickapoo city center",
+      "zip": ""
+    },
+    "Kickapoo St. Mary's (Co-op)": {
+      "name": "Kickapoo St. Mary's (Co-op)",
+      "lat": 40.789902,
+      "lon": -89.751165,
+      "level": "city",
+      "sourceId": "",
+      "address": "Kickapoo city center",
+      "zip": ""
+    },
+    "LaSalle Dimmick": {
+      "name": "LaSalle Dimmick",
+      "lat": 41.333368,
+      "lon": -89.09175,
+      "level": "city",
+      "sourceId": "",
+      "address": "LaSalle city center",
+      "zip": ""
+    },
+    "LaSalle St. Acutis": {
+      "name": "LaSalle St. Acutis",
+      "lat": 41.333368,
+      "lon": -89.09175,
+      "level": "city",
+      "sourceId": "",
+      "address": "LaSalle city center",
+      "zip": ""
+    },
+    "Sigel St. Michael's": {
+      "name": "Sigel St. Michael's",
+      "lat": 39.22615,
+      "lon": -88.494226,
+      "level": "city",
+      "sourceId": "",
+      "address": "Sigel city center",
+      "zip": ""
+    },
+    "Spring Bay Riverview (Co-op)": {
+      "name": "Spring Bay Riverview (Co-op)",
+      "lat": 40.824481,
+      "lon": -89.522315,
+      "level": "city",
+      "sourceId": "",
+      "address": "Spring Bay city center",
+      "zip": ""
+    },
+    "St. Jacob Triad": {
+      "name": "St. Jacob Triad",
+      "lat": 38.720113,
+      "lon": -89.768996,
+      "level": "city",
+      "sourceId": "",
+      "address": "St. Jacob city center",
+      "zip": ""
+    },
+    "Stewardson-Strasburg (Co-op)": {
+      "name": "Stewardson-Strasburg (Co-op)",
+      "lat": 39.263096,
+      "lon": -88.629778,
+      "level": "city",
+      "sourceId": "",
+      "address": "Stewardson city center",
+      "zip": ""
+    },
+    "Venice ES (Co-op)": {
+      "name": "Venice ES (Co-op)",
+      "lat": 38.672273,
+      "lon": -90.169832,
+      "level": "city",
+      "sourceId": "",
+      "address": "Venice city center",
+      "zip": ""
+    }
+  }
+}

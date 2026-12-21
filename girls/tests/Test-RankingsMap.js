@@ -1,0 +1,45 @@
+"use strict";
+
+const assert = require("node:assert/strict");
+const fs = require("node:fs");
+const path = require("node:path");
+
+const root = path.join(__dirname, "..", "..");
+const read = file => JSON.parse(fs.readFileSync(file, "utf8").replace(/^\uFEFF/, ""));
+const locations = read(path.join(root, "school-locations.json")).locations;
+const boundary = read(path.join(root, "illinois-boundary.json"));
+assert.ok(boundary.rings[0].length > 100, "Illinois boundary contains detailed outline data");
+
+for (const sport of ["girls", "boys"]) {
+    const seasons = read(path.join(root, sport, "seasons.json"));
+    const season = seasons.slice().sort((a, b) => b.year - a.year)[0];
+    for (const className of season.classes) {
+        const folder = className === season.className
+            ? path.join(root, sport, String(season.year))
+            : path.join(root, sport, String(season.year), className);
+        for (const grade of ["7th", "8th"]) {
+            const scores = read(path.join(folder, "scores-" + grade + ".json"));
+            const seeds = read(path.join(folder, "regional-seeds-" + grade + ".json"));
+            const strength = read(path.join(folder, "strength-" + grade + ".json"));
+            const regionalTeams = new Set();
+            for (const regional of Object.keys(seeds.regionalBrackets || {})) {
+                for (const seed of seeds.regionalBrackets[regional].seeds || []) {
+                    regionalTeams.add(seed.team);
+                    assert.ok(locations[seed.team], `${sport} ${className} ${grade} ${seed.team} has map coordinates`);
+                }
+            }
+            for (const team of Object.keys(strength.teams || {})) {
+                if (strength.teams[team].regional) { regionalTeams.add(team); }
+            }
+            for (const team of Object.keys(scores.teams || {})) {
+                assert.ok(locations[team], `${sport} ${className} ${grade} ${team} has map coordinates`);
+                assert.ok(regionalTeams.has(team), `${sport} ${className} ${grade} ${team} has a regional assignment`);
+                const point = locations[team];
+                assert.ok(point.lat >= 36 && point.lat <= 43, `${team} latitude is in Illinois`);
+                assert.ok(point.lon >= -92 && point.lon <= -87, `${team} longitude is in Illinois`);
+            }
+        }
+    }
+}
+
+console.log("Rankings map data tests passed.");
