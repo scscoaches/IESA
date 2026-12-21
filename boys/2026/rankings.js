@@ -280,12 +280,10 @@
             });
         });
         viewPicker.replaceChildren();
-        [["table", "Table"], ["map", "Map"]].forEach(function (entry) {
-            pickerButton(viewPicker, entry[1], state.view === entry[0], function () {
-                state.view = entry[0];
-                if (state.view === "map") { state.selectedTeam = null; }
-                renderPreferredClass();
-            });
+        pickerButton(viewPicker, state.view === "table" ? "Map" : "Table", false, function () {
+            state.view = state.view === "table" ? "map" : "table";
+            if (state.view === "map") { state.selectedTeam = null; }
+            renderPreferredClass();
         });
     }
 

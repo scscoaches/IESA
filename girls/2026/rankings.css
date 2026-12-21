@@ -124,20 +124,18 @@
 }
 
 .rankings-map-tools button {
-    padding: 4px 6px;
-    border: 1px solid #b9c1d0;
+    padding: 4px 10px;
+    border: 1px solid #d8dce5;
     border-radius: 4px;
-    background: #fff;
-    color: #2533ba;
-    font: inherit;
-    font-size: 10px;
-    font-weight: bold;
+    background: #f2f4f8;
+    color: #182035;
+    font-size: 12px;
     cursor: pointer;
 }
 
 .rankings-map-tools button.active {
-    border-color: #2533ba;
-    background: #2533ba;
+    border-color: #464feb;
+    background: #464feb;
     color: #fff;
 }
 
@@ -304,14 +302,14 @@
 .dark-theme .rankings-grade-controls > button,
 .dark-theme .rankings-map-tools button {
     border-color: #56607e;
-    background: #18213d;
-    color: #cbd1ff;
+    background: #31415a;
+    color: #f0f3fa;
 }
 
 .dark-theme .rankings-grade-controls > button.active,
 .dark-theme .rankings-map-tools button.active {
-    border-color: #8790ff;
-    background: #464feb;
+    border-color: #5560ff;
+    background: #5560ff;
     color: #fff;
 }
 
@@ -453,7 +451,7 @@
         display: grid;
         grid-template-columns: max-content max-content max-content;
         justify-content: space-between;
-        gap: 6px 10px;
+        gap: 0;
         align-items: start;
     }
 
@@ -463,9 +461,9 @@
     }
 
     #rankings-dialog .rankings-controls > .updates-window:nth-child(2) {
-        grid-column: 3;
+        grid-column: 2;
         grid-row: 1;
-        justify-self: end;
+        justify-self: center;
         margin-left: 0;
     }
 
@@ -480,7 +478,7 @@
     }
 
     .rankings-grade-controls > .updates-window:not(.rankings-remaining) {
-        grid-column: 2;
+        grid-column: 3;
         grid-row: 1;
         justify-self: end;
     }
@@ -527,16 +525,6 @@
 }
 
 @media (max-width: 430px) {
-    .rankings-controls,
-    .rankings-controls .updates-window {
-        gap: 3px;
-    }
-
-    .rankings-controls .updates-window button {
-        padding: 4px;
-        font-size: 12px;
-    }
-
     .tools button#rankings-button {
         width: 34px;
         min-width: 34px;
