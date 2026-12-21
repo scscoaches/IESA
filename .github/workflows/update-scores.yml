@@ -139,7 +139,7 @@ jobs:
             "- Data: $($changed.Count) files changed" >> $env:GITHUB_STEP_SUMMARY
             if ($classes) { "- Grades/classes updated: $($classes -join ', ')" >> $env:GITHUB_STEP_SUMMARY }
             "`n<details><summary>Changed files</summary>`n`n" + (($changed | ForEach-Object { "- ``$_``" }) -join "`n") + "`n`n</details>" >> $env:GITHUB_STEP_SUMMARY
-            git commit -m "IESA score refresh"
+            git commit -m "IESA girls score refresh"
             # Someone may have pushed while the refresh ran.
             git pull --rebase --autostash
             git push
