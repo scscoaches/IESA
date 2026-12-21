@@ -533,8 +533,8 @@
     }
 
     .rankings-controls .updates-window button {
-        padding: 4px 5px;
-        font-size: 10px;
+        padding: 4px;
+        font-size: 12px;
     }
 
     .tools button#rankings-button {
