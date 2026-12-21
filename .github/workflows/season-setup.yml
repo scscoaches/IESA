@@ -40,6 +40,7 @@ jobs:
         run: ./Sync-IesaSeason.ps1
 
       - name: Commit and push the new season
+        id: publish
         if: steps.sync.outputs.created == 'true'
         shell: pwsh
         run: |
@@ -52,8 +53,15 @@ jobs:
           git push
 
       - name: Switch the score refresh back on
+        id: enable
         if: steps.sync.outputs.created == 'true'
         shell: pwsh
         env:
           GH_TOKEN: ${{ github.token }}
         run: gh workflow enable update-scores.yml --repo "${{ github.repository }}"
+
+      - name: Summarize workflow outcome
+        if: always()
+        shell: pwsh
+        run: |
+          "### Season setup workflow`n`n- Setup: ${{ steps.sync.outcome }}`n- Publish: ${{ steps.publish.outcome }}`n- Enable score refresh: ${{ steps.enable.outcome }}" >> $env:GITHUB_STEP_SUMMARY

@@ -46,10 +46,15 @@ workflow (`..\.github\workflows\update-scores-boys.yml`) refreshes scores on the
 same schedule as the girls' one, from `gamesFrom` to `endDate`. Set it to
 `false` and push to stop all requests to IESA, NFHS and Hudl, even for runs
 started by hand. The setting carries over when the next season is created.
+For 2027, `endDate` is February 17: scheduled score requests stop on
+February 18, unless all state finals are recorded sooner. The first scheduled
+run after the cutoff disables the score workflow.
 
 *Boys: Set up season* (`..\.github\workflows\season-setup-boys.yml`) runs
 each morning September–December, makes no request while 2027 is current, and
 creates the 2028 season once IESA publishes it.
+Both boys' and girls' season-setup Actions summaries report the target season,
+setup result, and whether publication and score-workflow enabling succeeded.
 
 ## Team watch links
 

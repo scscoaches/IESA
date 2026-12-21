@@ -37,8 +37,17 @@ $live = Get-Content -Raw -LiteralPath (Join-Path $SiteRoot 'live-season.json') |
 # A season starts in the fall; its entries close in August or September. Its
 # tournament year is that year for girls and the next for boys (yearOffset).
 $target = $(if ($now.Month -ge 8) { $now.Year } else { $now.Year - 1 }) + [int]$IesaSport.yearOffset
+function Write-SetupStatus([string]$message) {
+    Write-Output $message
+    if ($env:GITHUB_STEP_SUMMARY) {
+        Add-Content -LiteralPath $env:GITHUB_STEP_SUMMARY -Encoding UTF8 -Value $message
+    }
+}
+if ($env:GITHUB_STEP_SUMMARY) {
+    Add-Content -LiteralPath $env:GITHUB_STEP_SUMMARY -Encoding UTF8 -Value "### $($IesaSport.name) season setup`n`n- Current season: $($live.year)`n- Target season: $target`n"
+}
 if ([int]$live.year -ge $target) {
-    Write-Output "The $($live.year) season is already set up; nothing to do."
+    Write-SetupStatus "- The $($live.year) season is already set up; nothing to do."
     return
 }
 
@@ -46,7 +55,7 @@ $calendar = Get-IesaCalendar ([string](Invoke-IesaPage $IesaCalendarUrl).Content
 $dates = Get-IesaSeasonDates $calendar $target
 $opens = [datetime]::ParseExact($dates.createFrom, 'yyyy-MM-dd', [Globalization.CultureInfo]::InvariantCulture)
 if ($now -lt $opens) {
-    Write-Output "The $target season is created after IESA's Final Entry Deadline ($($opens.ToString('MMMM d, yyyy')))."
+    Write-SetupStatus "- The $target season is created after IESA's Final Entry Deadline ($($opens.ToString('MMMM d, yyyy')))."
     return
 }
 
@@ -64,11 +73,11 @@ if ([string](Invoke-IesaPage $scoreboardUrl).Content -notmatch "7th Grade Class 
     $missing += "the 7th grade Class $followed state scoreboard"
 }
 if ($missing.Count) {
-    Write-Output "Waiting for IESA to publish $($missing -join ' and ') for $target; will check again tomorrow."
+    Write-SetupStatus "- Waiting for IESA to publish $($missing -join ' and ') for $target; will check again tomorrow."
     return
 }
 
 Write-Output "Creating the $target season (replacing $($live.year))."
 & (Join-Path $PSScriptRoot 'Start-IesaSeason.ps1') -Year $target -SiteRoot $SiteRoot -SeasonDates $dates
 if ($env:GITHUB_OUTPUT) { Add-Content -LiteralPath $env:GITHUB_OUTPUT -Value 'created=true' }
-Write-Output "The $target season is live."
+Write-SetupStatus "- The $target season was created locally."

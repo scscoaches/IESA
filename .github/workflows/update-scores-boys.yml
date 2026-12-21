@@ -42,8 +42,7 @@ jobs:
         uses: actions/checkout@v5
 
       # Cron has no end date, so scheduled runs stop themselves after the live
-      # season's last day (endDate in live-season.json: the day before IESA's
-      # "Season must end" date, Central) and start on its "Games may begin"
+      # configured last day (endDate in live-season.json, Central) and start on its "Games may begin"
       # date (gamesFrom). Manual runs still work. The 9 PM weekday run only
       # runs during the postseason. "refreshEnabled": false in live-season.json
       # switches every run off, manual ones included (the season stays set up).

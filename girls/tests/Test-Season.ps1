@@ -30,11 +30,11 @@ Assert-Equal '2027-12-19' $dates.endDate 'refreshes stop on the Season must end 
 
 # A fake site: live-season.json, the real setup script and calendar reader, a
 # fake IESA client and a Start-IesaSeason stub that records how it was called.
-function New-SetupSite([string]$liveYear = '2026', [switch]$published) {
+function New-SetupSite([string]$liveYear = '2026', [switch]$published, [string]$sourceRoot = $script:RepoRoot) {
     $root = Join-Path ([IO.Path]::GetTempPath()) ('iesa-setup-' + [guid]::NewGuid().ToString('N'))
     New-Item -ItemType Directory -Force -Path (Join-Path $root '2026') | Out-Null
     "{`"year`":$liveYear,`"followedClass`":`"2A`"}" | Set-Content -Encoding UTF8 (Join-Path $root 'live-season.json')
-    Copy-Item (Join-Path $script:RepoRoot 'Sync-IesaSeason.ps1'), (Join-Path $script:RepoRoot 'IesaCalendar.ps1') $root
+    Copy-Item (Join-Path $sourceRoot 'Sync-IesaSeason.ps1'), (Join-Path $sourceRoot 'IesaCalendar.ps1') $root
     # No sport.json in the fake site: the sport settings fall back to girls.
     Copy-Item (Join-Path $script:RepoRoot '2026\IesaSport.ps1') (Join-Path $root '2026')
     Copy-Item $fixture (Join-Path $root 'calendar.html')
@@ -62,15 +62,18 @@ Add-Content -LiteralPath (Join-Path $SiteRoot 'start.log') ("$Year|" + $SeasonDa
 
 function Invoke-Setup([string]$root, [string]$today) {
     $outputFile = Join-Path $root 'github-output.txt'
+    $summaryFile = Join-Path $root 'summary.md'
     $env:GITHUB_OUTPUT = $outputFile
+    $env:GITHUB_STEP_SUMMARY = $summaryFile
     try {
         $output = & powershell -NoProfile -ExecutionPolicy Bypass -Command "try { & '$root\Sync-IesaSeason.ps1' -SiteRoot '$root' -Today '$today' *>&1 | Out-String } catch { `$_ | Out-String }"
-    } finally { Remove-Item Env:\GITHUB_OUTPUT }
+    } finally { Remove-Item Env:\GITHUB_OUTPUT; Remove-Item Env:\GITHUB_STEP_SUMMARY }
     [pscustomobject]@{
         Output = ($output -join "`n")
         Requests = @(Get-Content -LiteralPath (Join-Path $root 'requests.log') -ErrorAction SilentlyContinue)
         Started = @(Get-Content -LiteralPath (Join-Path $root 'start.log') -ErrorAction SilentlyContinue)
         Created = (Test-Path $outputFile) -and (Get-Content -Raw $outputFile) -match 'created=true'
+        Summary = if (Test-Path $summaryFile) { Get-Content -Raw $summaryFile } else { '' }
     }
 }
 
@@ -90,6 +93,7 @@ try {
     Assert-Equal 4 $run.Requests.Count 'calendar, two assignment pages and the scoreboard'
     Assert-Equal 0 $run.Started.Count 'no season created yet'
     Assert-True (!$run.Created) 'no created=true for the workflow'
+    Assert-True ($run.Summary -match 'Target season: 2027' -and $run.Summary -match 'Waiting for IESA to publish') 'summary explains what is missing'
 
     Write-Host 'Once published, the next season is created with the calendar''s dates'
     $sites += $root = New-SetupSite -published
@@ -97,12 +101,21 @@ try {
     Assert-Equal 1 $run.Started.Count 'Start-IesaSeason run once'
     Assert-Equal '2027|2027-09-25|2027-12-19' ($run.Started | Select-Object -First 1) 'for 2027, games from Sept. 25, refreshes through Dec. 19'
     Assert-True $run.Created 'created=true written for the workflow'
+    Assert-True ($run.Summary -match '2027 season was created locally') 'summary reports creation without claiming publication'
 
     Write-Host 'A season already created is left alone'
     $sites += $root = New-SetupSite -liveYear 2027 -published
     $run = Invoke-Setup $root '2027-10-15'
     Assert-True ($run.Output -match 'already set up') 'nothing to do'
     Assert-Equal 0 $run.Requests.Count 'no IESA requests'
+    Assert-True ($run.Summary -match '2027 season is already set up') 'summary reports no-op'
+
+    Write-Host 'Boys setup also writes a summary'
+    $boysRoot = Join-Path (Split-Path -Parent $script:RepoRoot) 'boys'
+    $sites += $root = New-SetupSite -liveYear 2027 -sourceRoot $boysRoot
+    $run = Invoke-Setup $root '2027-10-15'
+    Assert-True ($run.Summary -match '2027 season is already set up') 'boys summary reports no-op'
+    Assert-Equal 0 $run.Requests.Count 'boys no-op makes no IESA requests'
 } finally {
     foreach ($site in $sites) { Remove-Item -Recurse -Force -LiteralPath $site -ErrorAction SilentlyContinue }
 }
