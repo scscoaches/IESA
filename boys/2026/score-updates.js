@@ -60,10 +60,11 @@
     }
 
     function inWindow(change, option) {
-        if (!option.since) { return within(change, option.hours); }
         var seen = changeTime(change);
-        if (!seen) { return true; }
-        return seen.getTime() > option.since;
+        if (!option.since) { return within(change, option.hours); }
+        if (!seen) { return false; }
+        var maximumAgeHours = (cache.retainedDays || 7) * 24;
+        return seen.getTime() > option.since && within(change, maximumAgeHours);
     }
 
     // A game between two teams in the field is reported under each of them. Show it once.

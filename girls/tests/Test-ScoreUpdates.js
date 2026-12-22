@@ -98,4 +98,8 @@ firstVisit.elements["updates-button"].listeners.click();
 firstVisit.elements["close-updates"].listeners.click();
 assert.ok(Number(firstVisit.getStored()) > 0, "save the first read receipt");
 
+const oldReturning = load(now - 30 * 24 * 60 * 60 * 1000, now - 10 * 24 * 60 * 60 * 1000);
+assert.doesNotMatch(oldReturning.elements["updates-button"].attributes["aria-label"],
+    /[1-9]\d* new since your last visit/, "old retained scores do not create a new-for-you badge");
+
 console.log("Score update read-receipt tests passed.");
