@@ -42,6 +42,9 @@
         view: "table",
         regionalColors: true,
         sectionalOverlay: false,
+        playedTeam: null,
+        schoolMap: false,
+        otherClasses: { "1A": false, "2A": false, "3A": false, "4A": false },
         selectedTeam: null
     };
 
@@ -183,11 +186,13 @@
     function average(value) { return value === null ? "\u2014" : value.toFixed(1); }
     function margin(value) { return value === null ? "\u2014" : (value > 0 ? "+" : "") + value.toFixed(1); }
 
-    var dialog, classPicker, gradePicker, viewPicker, remainingControl, remainingButton;
+    var dialog, rankingsTitle, rankingsControls, classPicker, gradePicker, viewPicker, remainingControl, remainingButton;
     var remainingNote, table, scroll, body, headers = {};
-    var mapPanel, mapSvg, mapLegend, mapDetails, mapNote, regionalButton, sectionalButton;
+    var mapPanel, mapSvg, mapLegend, mapDetails, mapNote, mapTools, regionalButton, sectionalButton;
+    var otherClassButtons = {};
     var mapDataPromise = null;
     var mapEnrollmentById = {};
+    var mapPlayedOpponents = new Set();
     var mapViewport = { x: 0, y: 0, width: 440, height: 660 };
     var renderedMapKey = null;
 
@@ -265,9 +270,18 @@
         group.appendChild(button);
     }
 
+    function closeDialog() {
+        var returnToSchedule = state.schoolMap;
+        dialog.close();
+        if (returnToSchedule) {
+            var recordDialog = document.getElementById("record-dialog");
+            if (recordDialog && !recordDialog.open) { recordDialog.showModal(); }
+        }
+    }
+
     function renderPickers() {
         classPicker.replaceChildren();
-        Object.keys(classRoots).forEach(function (className) {
+        ["All"].concat(Object.keys(classRoots)).forEach(function (className) {
             pickerButton(classPicker, className, className === state.className, function () {
                 state.className = className;
                 render();
@@ -348,16 +362,92 @@
         return found;
     }
 
-    function locationPrecision(location) {
-        if (!location) { return ""; }
-        if (location.level === "school") { return "School coordinates"; }
-        if (location.level === "place") { return "Mapped place"; }
-        return "City-level estimate";
+    function playedOpponents(scores, sourceTeam) {
+        var played = new Set();
+        played.names = {};
+        var mine = Object.keys((scores && scores.teams) || {}).filter(function (name) {
+            return sourceTeam ? team.key(name) === team.key(sourceTeam) : team.matches(name);
+        })[0];
+        if (!mine) { return played; }
+        (scores.teams[mine].games || []).forEach(function (game) {
+            var score = /^(\d+)-(\d+)$/.exec(game.score || "");
+            var result = /^(.*) def\. (.*)$/.exec(game.opponent || "") ||
+                /^(.*) vs\. (.*)$/.exec(game.opponent || "");
+            if (!score || !result) { return; }
+            if (team.key(result[1]) === team.key(mine)) {
+                played.add(team.key(result[2]));
+                played.names[team.key(result[2])] = result[2];
+            }
+            if (team.key(result[2]) === team.key(mine)) {
+                played.add(team.key(result[1]));
+                played.names[team.key(result[1])] = result[1];
+            }
+        });
+        return played;
+    }
+
+    function mergeScoreCaches(caches) {
+        var merged = { teams: {} };
+        caches.forEach(function (cache) {
+            if (!cache) { return; }
+            Object.keys(cache.teams || {}).forEach(function (name) { merged.teams[name] = cache.teams[name]; });
+        });
+        return merged;
+    }
+
+    function mergeStrengthCaches(caches) {
+        var merged = { teams: {} }, found = false;
+        caches.forEach(function (cache) {
+            if (!cache) { return; }
+            found = true;
+            Object.keys(cache.teams || {}).forEach(function (name) { merged.teams[name] = cache.teams[name]; });
+        });
+        return found ? merged : null;
+    }
+
+    function mergeRegionalCaches(groups) {
+        var regionals = {};
+        groups.forEach(function (group) {
+            if (!group || !group[0]) { return; }
+            Object.keys(group[0].regionalBrackets || {}).forEach(function (regional) {
+                if (!regionals[regional]) { regionals[regional] = { seeds: [] }; }
+                (group[0].regionalBrackets[regional].seeds || []).forEach(function (seed) {
+                    if (!regionals[regional].seeds.some(function (item) { return team.key(item.team) === team.key(seed.team); })) {
+                        regionals[regional].seeds.push(seed);
+                    }
+                });
+            });
+        });
+        return { year: year, grade: state.grade, regionalBrackets: regionals };
+    }
+
+    function combinedTournamentStatus(groups) {
+        var statuses = groups.map(function (group) {
+            return group ? tournamentStatus(group[0], group[1]) : null;
+        });
+        if (statuses.some(function (status) { return !status; })) { return null; }
+        var eliminated = new Set();
+        statuses.forEach(function (status) {
+            status.eliminated.forEach(function (name) { eliminated.add(name); });
+        });
+        return {
+            eliminated: eliminated,
+            complete: statuses.every(function (status) { return status.complete; })
+        };
     }
 
     function regionalColor(regional) {
         var hue = ((Number(regional) * 137.508) + 205) % 360;
         return "hsl(" + Math.round(hue) + " 65% 48%)";
+    }
+
+    function classColor(className) {
+        return {
+            "1A": "#22c55e",
+            "2A": "#3b82f6",
+            "3A": "#f59e0b",
+            "4A": "#ec4899"
+        }[className] || "#94a3b8";
     }
 
     function renderPreferredClass() {
@@ -408,12 +498,16 @@
         return 4.1 + Math.max(0, Math.min(100, power || 0)) / 30;
     }
 
+    function isFocalSchool(name) {
+        return state.playedTeam ? team.key(name) === team.key(state.playedTeam) : team.matches(name);
+    }
+
     function separateMarkers(plotted, project) {
         var placed = [];
         return plotted.map(function (point) {
             var base = project(point.location);
             var radius = markerRadius(point.entry.power);
-            if (team.matches(point.entry.team)) { radius = Math.max(radius, 8.5); }
+            if (isFocalSchool(point.entry.team)) { radius = Math.max(radius, 8.5); }
             var position = { x: base.x, y: base.y, base: base, radius: radius, point: point };
             var collides = function (candidate) {
                 return placed.some(function (other) {
@@ -480,8 +574,16 @@
         var heading = element("h3", "", selected.entry.team);
         mapDetails.appendChild(heading);
         appendMapDetail("Power", average(selected.entry.power));
-        appendMapDetail("Regional", "Regional " + selected.regional);
-        appendMapDetail("Record", selected.entry.wins + "-" + selected.entry.losses);
+        if (selected.className) { appendMapDetail("Class", "Class " + selected.className); }
+        if (selected.regional !== null) {
+            appendMapDetail("Regional", "Regional " + selected.regional);
+        }
+        if (Number.isInteger(selected.entry.wins) && Number.isInteger(selected.entry.losses)) {
+            appendMapDetail("Record", selected.entry.wins + "-" + selected.entry.losses);
+        }
+        if (mapPlayedOpponents.has(team.key(selected.entry.team))) {
+            appendMapDetail("Schedule", "Played");
+        }
         var member = mapEnrollmentById[selected.entry.schoolId];
         if (member) {
             appendMapDetail("7th-8th enrollment", String(member.enrollment));
@@ -504,7 +606,15 @@
 
     }
 
-    function renderMap(list, seedCache, strength, locations, boundary, enrollmentData) {
+    function renderMap(list, seedCache, strength, locations, boundary, scoresData, enrollmentData,
+        playedScores, playedStrength, classByKey) {
+        classByKey = classByKey || {};
+        mapPlayedOpponents = state.playedTeam ? playedOpponents(playedScores || scoresData, state.playedTeam) :
+            new Set();
+        var allRowsByKey = {};
+        rows(playedScores || scoresData, playedStrength || strength).forEach(function (entry) {
+            allRowsByKey[team.key(entry.team)] = entry;
+        });
         mapEnrollmentById = {};
         if (enrollmentData && enrollmentData.years) {
             var years = Object.keys(enrollmentData.years).sort().reverse();
@@ -527,6 +637,8 @@
         }
         var pointsByRegional = {}, plotted = [], missing = [];
         var regionalMap = regionalAssignments(seedCache, strength);
+        var locationsByKey = {};
+        Object.keys(locations).forEach(function (name) { locationsByKey[team.key(name)] = { name: name, location: locations[name] }; });
         list.forEach(function (entry) {
             var regional = regionalMap[team.key(entry.team)];
             var location = locations[entry.team];
@@ -535,9 +647,40 @@
                 missing.push(entry.team);
                 return;
             }
-            plotted.push({ entry: entry, regional: regional, location: location });
-            (pointsByRegional[regional] || (pointsByRegional[regional] = [])).push({ entry: entry, location: location });
+            plotted.push({
+                entry: entry, regional: regional, location: location,
+                className: classByKey[team.key(entry.team)] || null
+            });
+            var regionalKey = (classByKey[team.key(entry.team)] || state.className) + "|" + regional;
+            (pointsByRegional[regionalKey] || (pointsByRegional[regionalKey] = [])).push({
+                entry: entry, location: location
+            });
         });
+        if (state.playedTeam) {
+            var plottedKeys = new Set(plotted.map(function (point) { return team.key(point.entry.team); }));
+            mapPlayedOpponents.forEach(function (key) {
+                var found = locationsByKey[key];
+                if (plottedKeys.has(key) || !found) { return; }
+                var ranked = allRowsByKey[key] || {
+                    team: mapPlayedOpponents.names[key], power: null, schoolId: null,
+                    wins: null, losses: null, regional: null
+                };
+                plotted.push({
+                    entry: Object.assign({ outsideClass: true }, ranked),
+                    regional: ranked.regional === undefined ? null : ranked.regional,
+                    location: found.location,
+                    className: classByKey[key] || null
+                });
+                plottedKeys.add(key);
+            });
+        }
+        if (state.schoolMap) {
+            plotted = plotted.filter(function (point) {
+                return isFocalSchool(point.entry.team) ||
+                    mapPlayedOpponents.has(team.key(point.entry.team)) ||
+                    !!state.otherClasses[point.className];
+            });
+        }
 
         var minLon = Math.min.apply(Math, ring.map(function (point) { return point[0]; }));
         var maxLon = Math.max.apply(Math, ring.map(function (point) { return point[0]; }));
@@ -555,9 +698,13 @@
         }).join(" ") + " Z";
         mapSvg.appendChild(svgNode("path", { d: path, "class": "rankings-illinois" }));
 
-        if (state.regionalColors) {
-            Object.keys(pointsByRegional).map(Number).sort(function (a, b) { return a - b; }).forEach(function (regional) {
-                var hull = convexHull(pointsByRegional[regional].map(function (point) { return project(point.location); }));
+        if (!state.schoolMap && state.regionalColors) {
+            Object.keys(pointsByRegional).sort(function (a, b) {
+                var aParts = a.split("|"), bParts = b.split("|");
+                return aParts[0].localeCompare(bParts[0]) || Number(aParts[1]) - Number(bParts[1]);
+            }).forEach(function (key) {
+                var parts = key.split("|"), className = parts[0], regional = Number(parts[1]);
+                var hull = convexHull(pointsByRegional[key].map(function (point) { return project(point.location); }));
                 if (hull.length < 2) { return; }
                 mapSvg.appendChild(svgNode(hull.length === 2 ? "polyline" : "polygon", {
                     points: hull.map(function (point) { return point.x.toFixed(1) + "," + point.y.toFixed(1); }).join(" "),
@@ -565,16 +712,21 @@
                     fill: regionalColor(regional),
                     stroke: regionalColor(regional),
                     "data-regional": regional,
-                    "aria-label": "Regional " + regional
+                    "aria-label": "Class " + className + " Regional " + regional
                 }));
             });
         }
 
-        if (state.sectionalOverlay) {
-            Object.keys(pointsByRegional).sort(function (a, b) { return Number(a) - Number(b); }).forEach(function (regional) {
+        if (!state.schoolMap && state.sectionalOverlay) {
+            Object.keys(pointsByRegional).sort(function (a, b) {
+                var aParts = a.split("|"), bParts = b.split("|");
+                return aParts[0].localeCompare(bParts[0]) || Number(aParts[1]) - Number(bParts[1]);
+            }).forEach(function (key) {
+                var parts = key.split("|"), className = parts[0], regional = Number(parts[1]);
                 var sectionalRegional = Math.ceil(Number(regional) / 2);
                 if (Number(regional) % 2) { return; }
-                var regionalPoints = (pointsByRegional[Number(regional) - 1] || []).concat(pointsByRegional[Number(regional)] || []);
+                var previousKey = className + "|" + (Number(regional) - 1);
+                var regionalPoints = (pointsByRegional[previousKey] || []).concat(pointsByRegional[key] || []);
                 var hull = convexHull(regionalPoints.map(function (point) { return project(point.location); }));
                 if (hull.length < 2) { return; }
                 mapSvg.appendChild(svgNode(hull.length === 2 ? "polyline" : "polygon", {
@@ -583,7 +735,7 @@
                     fill: regionalColor(regional),
                     stroke: regionalColor(regional),
                     "data-sectional": sectionalRegional,
-                    "aria-label": "Sectional " + sectionalRegional
+                    "aria-label": "Class " + className + " Sectional " + sectionalRegional
                 }));
             });
         }
@@ -595,16 +747,30 @@
                 "class": "rankings-map-school",
                 tabindex: "0",
                 role: "button",
-                "aria-label": point.entry.team + ", Regional " + point.regional + ", power " + average(point.entry.power)
+                "aria-label": point.entry.outsideClass ?
+                    point.entry.team + ", Class " + (point.className || "unknown") +
+                        ", played My team, power " + average(point.entry.power) :
+                    point.entry.team + ", Class " + (point.className || "unknown") +
+                        ", Regional " + point.regional + ", power " + average(point.entry.power)
             });
             if (state.selectedTeam && team.key(point.entry.team) === team.key(state.selectedTeam)) {
                 group.classList.add("selected");
+            }
+            group.style.setProperty("--marker-class-color", classColor(point.className));
+            if (state.schoolMap && state.otherClasses[point.className] &&
+                !isFocalSchool(point.entry.team) &&
+                !mapPlayedOpponents.has(team.key(point.entry.team))) {
+                group.classList.add("unplayed-opponent");
+            }
+            if (mapPlayedOpponents.has(team.key(point.entry.team))) {
+                group.classList.add("played-opponent");
             }
             var markerX = position.x;
             var markerY = position.y;
             var radius = position.radius;
             var offsetX = markerX - mapped.x, offsetY = markerY - mapped.y;
-            if (offsetX * offsetX + offsetY * offsetY > 4) {
+            if (!state.schoolMap && (state.regionalColors || state.sectionalOverlay) &&
+                offsetX * offsetX + offsetY * offsetY > 4) {
                 group.appendChild(svgNode("line", {
                     x1: mapped.x.toFixed(1), y1: mapped.y.toFixed(1),
                     x2: markerX.toFixed(1), y2: markerY.toFixed(1),
@@ -615,18 +781,29 @@
                 cx: markerX.toFixed(1),
                 cy: markerY.toFixed(1),
                 r: radius.toFixed(1),
-                fill: state.regionalColors ? regionalColor(point.regional) : "var(--rankings-map-team)",
+                fill: state.playedTeam ? classColor(point.className) : regionalColor(point.regional),
                 "data-precision": point.location.level
             }));
-            if (team.matches(point.entry.team)) {
+            if (mapPlayedOpponents.has(team.key(point.entry.team))) {
+                group.appendChild(svgNode("circle", {
+                    cx: markerX.toFixed(1),
+                    cy: markerY.toFixed(1),
+                    r: Math.max(1.6, radius * 0.28).toFixed(1),
+                    "class": "rankings-played-dot"
+                }));
+            }
+            if (isFocalSchool(point.entry.team)) {
                 group.classList.add("my-school");
                 group.appendChild(svgNode("polygon", {
                     points: starPoints(markerX, markerY, radius),
                     "class": "rankings-my-school-star"
                 }));
             }
-            group.appendChild(svgNode("title", {}, point.entry.team + " · Regional " + point.regional +
-                " · " + locationPrecision(point.location) + " · Power " + average(point.entry.power)));
+            group.appendChild(svgNode("title", {}, point.entry.outsideClass ?
+                point.entry.team + " · Class " + (point.className || "unknown") +
+                    " · Power " + average(point.entry.power) :
+                point.entry.team + " · Class " + (point.className || "unknown") +
+                    " · Regional " + point.regional + " · Power " + average(point.entry.power)));
             var select = function () {
                 Array.prototype.forEach.call(mapSvg.querySelectorAll(".selected"), function (node) { node.classList.remove("selected"); });
                 group.classList.add("selected");
@@ -639,14 +816,26 @@
             mapSvg.appendChild(group);
         });
 
-        Object.keys(pointsByRegional).map(Number).sort(function (a, b) { return a - b; }).forEach(function (regional) {
-            var item = element("span", "rankings-map-legend-item");
-            var swatch = element("i", "rankings-map-swatch");
-            swatch.style.background = regionalColor(regional);
-            item.appendChild(swatch);
-            item.appendChild(document.createTextNode("R" + regional));
-            mapLegend.appendChild(item);
-        });
+        if (state.playedTeam) {
+            ["1A", "2A", "3A", "4A"].forEach(function (className) {
+                var item = element("span", "rankings-map-legend-item");
+                var swatch = element("i", "rankings-map-swatch");
+                swatch.style.background = classColor(className);
+                item.appendChild(swatch);
+                item.appendChild(document.createTextNode(className));
+                mapLegend.appendChild(item);
+            });
+        }
+        if (!state.schoolMap) {
+            for (var regional = 1; regional <= 16; regional++) {
+                var regionalItem = element("span", "rankings-map-legend-item");
+                var regionalSwatch = element("i", "rankings-map-swatch");
+                regionalSwatch.style.background = regionalColor(regional);
+                regionalItem.appendChild(regionalSwatch);
+                regionalItem.appendChild(document.createTextNode("R" + regional));
+                mapLegend.appendChild(regionalItem);
+            }
+        }
         mapNote.textContent = missing.length ? missing.length + " team" + (missing.length === 1 ? "" : "s") +
             " could not be mapped." : "";
         var initialSelection = plotted.filter(function (point) {
@@ -679,8 +868,24 @@
         var current = ++request;
         renderPickers();
         renderHeaders();
-        var root = classRoots[state.className];
+        rankingsTitle.textContent = state.schoolMap ?
+            (state.playedTeam ? state.playedTeam + " map" : "School map") : "Team rankings";
+        rankingsControls.hidden = state.schoolMap;
+        remainingNote.hidden = state.schoolMap;
+        mapTools.hidden = false;
+        regionalButton.hidden = state.schoolMap;
+        sectionalButton.hidden = state.schoolMap;
+        ["1A", "2A", "3A", "4A"].forEach(function (className) {
+            var button = otherClassButtons[className];
+            button.hidden = !state.schoolMap;
+            button.classList.toggle("active", state.otherClasses[className]);
+            button.setAttribute("aria-pressed", String(state.otherClasses[className]));
+        });
+        var selectedRoots = state.className === "All" ?
+            Object.keys(classRoots).map(function (className) { return classRoots[className]; }) :
+            [classRoots[state.className]];
         dialog.classList.toggle("map-view", state.view === "map");
+        dialog.classList.toggle("school-map-view", state.schoolMap);
         scroll.hidden = state.view !== "table";
         mapPanel.hidden = state.view !== "map";
         remainingControl.hidden = state.view === "map";
@@ -690,33 +895,67 @@
         sectionalButton.setAttribute("aria-pressed", String(state.sectionalOverlay));
         message("Loading rankings\u2026");
         Promise.all([
-            json(root + "scores-" + state.grade + ".json"),
-            json(root + "strength-" + state.grade + ".json").catch(function () { return null; }),
-            Promise.all([
-                json(root + "regional-seeds-" + state.grade + ".json"),
-                json(root + "bracket-" + state.grade + ".json")
-            ]).catch(function (error) {
-                console.error("Unable to load tournament results for rankings:", error);
-                return null;
-            }),
+            Promise.all(selectedRoots.map(function (root) {
+                return json(root + "scores-" + state.grade + ".json");
+            })),
+            Promise.all(selectedRoots.map(function (root) {
+                return json(root + "strength-" + state.grade + ".json").catch(function () { return null; });
+            })),
+            Promise.all(selectedRoots.map(function (root) {
+                return Promise.all([
+                    json(root + "regional-seeds-" + state.grade + ".json"),
+                    json(root + "bracket-" + state.grade + ".json")
+                ]).catch(function (error) {
+                    console.error("Unable to load tournament results for rankings:", error);
+                    return null;
+                });
+            })),
             state.view === "map" ? mapData() : Promise.resolve(null)
+            ,
+            state.view === "map" ?
+                Promise.all(Object.keys(classRoots).map(function (className) {
+                    var root = classRoots[className];
+                    return Promise.all([
+                        json(root + "scores-" + state.grade + ".json"),
+                        json(root + "strength-" + state.grade + ".json").catch(function () { return null; })
+                    ]);
+                })) : Promise.resolve(null)
         ]).then(function (results) {
             if (current !== request) { return; }
-            var list = sorted(rows(results[0], results[1]));
-            var tournament = results[2];
-            var valid = tournament && tournament.every(function (cache) {
-                return cache.year === year && cache.grade === state.grade;
+            var scores = mergeScoreCaches(results[0]);
+            var strength = mergeStrengthCaches(results[1]);
+            var tournamentGroups = results[2];
+            var list = sorted(rows(scores, strength));
+            var valid = tournamentGroups.length === selectedRoots.length &&
+                tournamentGroups.every(function (tournament) {
+                return tournament && tournament.every(function (cache) {
+                    return cache.year === year && cache.grade === state.grade;
+                });
             });
             if (state.view === "map") {
                 if (!valid || !results[3]) {
                     mapDetails.textContent = "Map assignments are unavailable for this class and grade.";
                     return;
                 }
-                renderMap(list, tournament[0], results[1], results[3][0].locations || {}, results[3][1],
-                    results[3][2]);
+                var playedScores = scores, playedStrength = strength;
+                var classByKey = {};
+                if (results[4]) {
+                    Object.keys(classRoots).forEach(function (className, index) {
+                        Object.keys(results[4][index][0].teams || {}).forEach(function (name) {
+                            classByKey[team.key(name)] = className;
+                        });
+                    });
+                }
+                if (results[4]) {
+                    playedScores = mergeScoreCaches(results[4].map(function (cache) { return cache[0]; }));
+                    playedStrength = mergeStrengthCaches(results[4].map(function (cache) { return cache[1]; }));
+                }
+                renderMap(list, mergeRegionalCaches(tournamentGroups), strength,
+                    results[3][0].locations || {}, results[3][1], scores, results[3][2],
+                    playedScores, playedStrength, classByKey);
                 return;
             }
-            var status = valid ? tournamentStatus(tournament[0], tournament[1]) : null;
+            var status = valid ? combinedTournamentStatus(tournamentGroups) : null;
             remainingControl.hidden = !!(status && status.complete);
             remainingButton.classList.toggle("active", state.remaining);
             remainingButton.setAttribute("aria-pressed", String(state.remaining));
@@ -776,19 +1015,20 @@
         dialog = element("dialog");
         dialog.id = "rankings-dialog";
         var head = element("div", "dialog-head");
-        head.appendChild(element("strong", "", "Team rankings"));
+        rankingsTitle = element("strong", "", "Team rankings");
+        head.appendChild(rankingsTitle);
         var close = element("button", "", "\u00d7");
         close.type = "button";
         close.setAttribute("aria-label", "Close");
-        close.addEventListener("click", function () { dialog.close(); });
+        close.addEventListener("click", closeDialog);
         head.appendChild(close);
         dialog.appendChild(head);
-        var controls = element("div", "rankings-controls");
+        rankingsControls = element("div", "rankings-controls");
         classPicker = picker("Class");
         gradePicker = picker("Grade");
         viewPicker = picker("Rankings view");
-        controls.appendChild(classPicker);
-        controls.appendChild(viewPicker);
+        rankingsControls.appendChild(classPicker);
+        rankingsControls.appendChild(viewPicker);
         var gradeControls = element("div", "rankings-grade-controls");
         remainingControl = element("div", "updates-window rankings-remaining");
         remainingButton = element("button", "", "Active");
@@ -801,8 +1041,8 @@
         remainingControl.appendChild(remainingButton);
         gradeControls.appendChild(remainingControl);
         gradeControls.appendChild(gradePicker);
-        controls.appendChild(gradeControls);
-        dialog.appendChild(controls);
+        rankingsControls.appendChild(gradeControls);
+        dialog.appendChild(rankingsControls);
         remainingNote = element("p", "rankings-remaining-note");
         remainingNote.setAttribute("role", "status");
         dialog.appendChild(remainingNote);
@@ -839,7 +1079,7 @@
         dialog.appendChild(scroll);
         mapPanel = element("section", "rankings-map-panel");
         mapPanel.hidden = true;
-        var mapTools = element("div", "rankings-map-tools");
+        mapTools = element("div", "rankings-map-tools");
         regionalButton = element("button", "", "Regionals");
         regionalButton.type = "button";
         regionalButton.addEventListener("click", function () {
@@ -851,6 +1091,17 @@
         sectionalButton.addEventListener("click", function () {
             state.sectionalOverlay = !state.sectionalOverlay;
             render();
+        });
+        ["1A", "2A", "3A", "4A"].forEach(function (className) {
+            var button = element("button", "", className);
+            button.type = "button";
+            button.hidden = true;
+            button.addEventListener("click", function () {
+                state.otherClasses[className] = !state.otherClasses[className];
+                render();
+            });
+            otherClassButtons[className] = button;
+            mapTools.appendChild(button);
         });
         mapTools.appendChild(regionalButton);
         mapTools.appendChild(sectionalButton);
@@ -906,6 +1157,10 @@
         mapLayout.appendChild(mapDetails);
         mapPanel.appendChild(mapLayout);
         dialog.appendChild(mapPanel);
+        dialog.addEventListener("cancel", function (event) {
+            event.preventDefault();
+            closeDialog();
+        });
         document.body.appendChild(dialog);
     }
 
@@ -913,7 +1168,11 @@
         loadClasses().then(function () {
             if (!dialog) { buildDialog(); }
             dialog.showModal();
+            state.schoolMap = false;
+            state.otherClasses = { "1A": false, "2A": false, "3A": false, "4A": false };
+            state.view = "table";
             state.selectedTeam = null;
+            state.playedTeam = null;
             renderPreferredClass();
         }).catch(function (error) {
             console.error("Unable to open rankings:", error);
@@ -934,4 +1193,25 @@
     button.addEventListener("click", open);
     var find = document.getElementById("find-button");
     tools.insertBefore(button, find ? find.nextSibling : tools.firstChild);
+
+    window.iesaOpenTeamMap = function (school) {
+        loadClasses().then(function () {
+            if (!dialog) { buildDialog(); }
+            var recordDialog = document.getElementById("record-dialog");
+            if (recordDialog && recordDialog.open) { recordDialog.close(); }
+            if (dialog.open) { dialog.close(); }
+            state.view = "map";
+            state.className = "All";
+            state.schoolMap = true;
+            state.otherClasses = { "1A": false, "2A": false, "3A": false, "4A": false };
+            state.selectedTeam = school;
+            state.playedTeam = school;
+            dialog.classList.add("map-view");
+            dialog.showModal();
+            render();
+        }).catch(function (error) {
+            console.error("Unable to open team map:", error);
+            window.alert("The team map is unavailable right now.");
+        });
+    };
 }());

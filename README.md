@@ -19,8 +19,19 @@ The live Rankings dialog can switch from the table to separate 1A, 2A, 3A and
 4A Illinois maps. Teams use colored regional overlays and optional
 paired-regional sectional overlays. The visitor's My team is marked with a
 circle-sized star, and selected schools show approximate driving miles and
-time from My team. The map supports wheel and keyboard zoom, drag panning, and
-keyboard reset. The
+time from My team. An All class view combines all four classes. From a team's
+score dialog, Map opens a school-specific box in All view and highlights its
+completed opponents regardless of their class assignment. That box has class
+colors but no rankings controls, regional/sectional toggles, overlays or
+regional legend. Its 1A-4A toggles add unplayed schools from each selected
+class as hollow class-colored markers.
+Completed opponents missing from the current ranking caches are shown as neutral
+played markers when a school location is available. Team Rankings uses regional
+marker colors; the school-specific Map uses 1A-4A marker colors for cross-class
+comparison, with regional and sectional colors remaining on overlays.
+Marker leader lines appear only
+while Regional or Sectional overlays are enabled. The map supports wheel and
+keyboard zoom, drag panning, and keyboard reset. The
 Coordinates are shared in
 `school-locations.json`; school-level locations and city-level estimates are
 plotted with the same solid marker so every team appears.

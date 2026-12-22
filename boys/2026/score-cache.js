@@ -42,6 +42,15 @@
         if (selected && window.iesaMyTeam) { window.iesaMyTeam.openHistory(selected); }
     });
     recordLine.appendChild(allTime);
+    var teamMap = document.createElement("button");
+    teamMap.type = "button";
+    teamMap.className = "team-all-time team-map";
+    teamMap.textContent = "Map";
+    teamMap.hidden = true;
+    teamMap.addEventListener("click", function () {
+        if (selected && window.iesaOpenTeamMap) { window.iesaOpenTeamMap(selected); }
+    });
+    recordLine.appendChild(teamMap);
     recordLine.insertAdjacentElement("afterend", strengthNote);
     // Only the schedule scrolls; the team name, strength card, close button and Update stay visible.
     var scrollArea = document.createElement("div");
@@ -451,6 +460,7 @@
     // The link to the school's history; my-team.js owns that dialog.
     function showAllTime() {
         allTime.hidden = !(window.iesaMyTeam && window.iesaMyTeam.openHistory && selected);
+        teamMap.hidden = !(window.iesaOpenTeamMap && selected);
     }
 
     function showSelectedTeam() {
