@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-22 04:00",
+  "updatedAt": "2026-12-22 18:51",
   "schools": {
     "abingdon-high-school-abingdon-il": [
       {
@@ -1010,12 +1010,6 @@
         "start": "2026-11-17T23:30:00.000Z"
       },
       {
-        "key": "gam4c1d0a7289",
-        "url": "https://www.nfhsnetwork.com/events/delandweldon-high-school-deland-il/gam4c1d0a7289",
-        "label": "Ridgeview vs. DeLand-Weldon",
-        "start": "2026-11-21T16:00:00.000Z"
-      },
-      {
         "key": "gamf4caf5f7a6",
         "url": "https://www.nfhsnetwork.com/events/delandweldon-high-school-deland-il/gamf4caf5f7a6",
         "label": "DeLand-Weldon",
@@ -1638,7 +1632,7 @@
       {
         "key": "gam5a0a7ca50c",
         "url": "https://www.nfhsnetwork.com/events/illini-bluffs-high-school-glasford-il/gam5a0a7ca50c",
-        "label": "Away vs. Illini Bluffs",
+        "label": "Monroe Middle School vs. Illini Bluffs",
         "start": "2027-01-11T23:00:00.000Z"
       },
       {
@@ -2627,7 +2621,7 @@
       {
         "key": "gamae2c986c3b",
         "url": "https://www.nfhsnetwork.com/events/north-greene-high-school-white-hall-il/gamae2c986c3b",
-        "label": "Away vs. North Greene",
+        "label": "New Berlin Elem vs. North Greene",
         "start": "2027-01-20T00:00:00.000Z"
       },
       {
@@ -3044,16 +3038,16 @@
     ],
     "ridgeview-high-school-colfax-il": [
       {
+        "key": "gamfe068a846d",
+        "url": "https://www.nfhsnetwork.com/events/ridgeview-high-school-colfax-il/gamfe068a846d",
+        "label": "Ridgeview",
+        "start": "2026-11-16T23:25:00.000Z"
+      },
+      {
         "key": "gam3c599979f0",
         "url": "https://www.nfhsnetwork.com/events/ridgeview-high-school-colfax-il/gam3c599979f0",
         "label": "Ridgeview",
         "start": "2026-11-17T23:25:00.000Z"
-      },
-      {
-        "key": "gam4c1d0a7289",
-        "url": "https://www.nfhsnetwork.com/events/delandweldon-high-school-deland-il/gam4c1d0a7289",
-        "label": "Ridgeview vs. DeLand-Weldon",
-        "start": "2026-11-21T16:00:00.000Z"
       },
       {
         "key": "game161481d02",
