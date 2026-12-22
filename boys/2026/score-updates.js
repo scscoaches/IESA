@@ -140,6 +140,7 @@
     var newWindow = lastSeen
         ? { id: "new", label: "New for you", phrase: "since your last visit", since: lastSeen }
         : null;
+    var badgeDismissed = false;
     var newCount = newWindow ? countIn(newWindow) : 0;
     if (newWindow) {
         WINDOWS.unshift(newWindow);
@@ -194,8 +195,9 @@
     }
 
     function updateButton() {
-        var badgeCount = newWindow ? countIn(newWindow) : countIn(WINDOWS[0]);
-        var badgeScope = newWindow ? "new since your last visit" : "in the last 24 hours";
+        var badgeCount = badgeDismissed ? 0 : (newWindow ? countIn(newWindow) : countIn(WINDOWS[0]));
+        var badgeScope = badgeDismissed ? "no unread score updates" :
+            newWindow ? "new since your last visit" : "in the last 24 hours";
         button.replaceChildren(label("score-label-full", "Scores (" + badgeCount + ")"),
             label("score-label-short", "Scores(" + badgeCount + ")"));
         button.setAttribute("aria-label", "Score updates, " + badgeCount + " " + badgeScope);
@@ -223,6 +225,7 @@
 
     function clearReadChanges() {
         if (!newWindow) { return; }
+        badgeDismissed = true;
         WINDOWS = WINDOWS.filter(function (option) { return option !== newWindow; });
         if (activeWindow === newWindow) { activeWindow = WINDOWS[0]; }
         newWindow = null;

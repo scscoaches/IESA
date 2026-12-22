@@ -88,7 +88,8 @@ assert.ok(controls.children.some(option => option.textContent === "New for you")
 returning.elements["close-updates"].listeners.click();
 assert.ok(!controls.children.some(option => option.textContent === "New for you"),
     "remove the read list when the dialog closes");
-assert.match(returning.elements["updates-button"].attributes["aria-label"], /in the last 24 hours/);
+assert.match(returning.elements["updates-button"].attributes["aria-label"], /no unread score updates/);
+assert.match(returning.elements["updates-button"].textContent, /Scores \(0\)/);
 assert.ok(Number(returning.getStored()) > priorSeen, "persist the read receipt");
 
 const firstVisit = load(null, changeAt);
