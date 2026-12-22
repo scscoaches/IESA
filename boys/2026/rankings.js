@@ -130,8 +130,10 @@
             var completed = record.completed || 0;
             var rating = ratings[name];
             var scoring = points(name, entry.games);
+            var source = entry.sourceUrl && /[?&]SchoolID=(\d+)/.exec(entry.sourceUrl);
             var row = {
                 team: name,
+                schoolId: source ? Number(source[1]) : null,
                 wins: record.wins || 0,
                 losses: record.losses || 0,
                 pct: completed ? (record.wins || 0) / completed : null,
@@ -185,6 +187,7 @@
     var remainingNote, table, scroll, body, headers = {};
     var mapPanel, mapSvg, mapLegend, mapDetails, mapNote, regionalButton, sectionalButton;
     var mapDataPromise = null;
+    var mapEnrollmentById = {};
     var mapViewport = { x: 0, y: 0, width: 440, height: 660 };
     var renderedMapKey = null;
 
@@ -440,16 +443,30 @@
         if (!mapDataPromise) {
             mapDataPromise = Promise.all([
                 json(mapDataRoot + "school-locations.json"),
-                json(mapDataRoot + "illinois-boundary.json")
+                json(mapDataRoot + "illinois-boundary.json"),
+                json(mapDataRoot + "school-enrollments.json").catch(function () { return null; })
             ]);
         }
         return mapDataPromise;
     }
 
-    function appendMapDetail(label, value) {
+    function appendMapDetail(label, value, optional) {
         var row = element("div", "rankings-map-detail-row");
+        if (optional) { row.classList.add("rankings-map-detail-optional"); }
         row.appendChild(element("span", "", label));
         row.appendChild(element("strong", "", value));
+        mapDetails.appendChild(row);
+    }
+
+    function appendMapLink(label, text, url) {
+        if (!url) { return; }
+        var row = element("div", "rankings-map-detail-row");
+        row.appendChild(element("span", "", label));
+        var link = element("a", "", text);
+        link.href = url;
+        link.target = "_blank";
+        link.rel = "noopener noreferrer";
+        row.appendChild(link);
         mapDetails.appendChild(row);
     }
 
@@ -465,16 +482,35 @@
         appendMapDetail("Power", average(selected.entry.power));
         appendMapDetail("Regional", "Regional " + selected.regional);
         appendMapDetail("Record", selected.entry.wins + "-" + selected.entry.losses);
+        var member = mapEnrollmentById[selected.entry.schoolId];
+        if (member) {
+            appendMapDetail("7th-8th enrollment", String(member.enrollment));
+            if (member.nickname) { appendMapDetail("Nickname", member.nickname, true); }
+            if (member.colors) { appendMapDetail("Colors", member.colors, true); }
+            if (member.conference) { appendMapDetail("Conference", member.conference, true); }
+            if (member.county) { appendMapDetail("County", member.county, true); }
+            if (member.website) { appendMapLink("Website", "School site", member.website); }
+            var coach = member[state.grade === "7th" ? "coach7th" : "coach8th"];
+            if (coach && /\/girls(?:\/|$)/i.test(window.location.pathname)) {
+                appendMapDetail(state.grade + " coach", coach, true);
+            }
+        }
         var mySchool = plotted.filter(function (point) { return team.matches(point.entry.team); })[0];
         if (mySchool) {
             var drivingEstimate = Math.round(haversineMiles(mySchool.location, selected.location) * 1.2);
-            appendMapDetail("Approx. drive from my team", "\u2248 " + drivingEstimate + " mi · \u2248 " +
+            appendMapDetail("Approx. drive", "\u2248 " + drivingEstimate + " mi · \u2248 " +
                 estimatedDriveTime(drivingEstimate));
         }
 
     }
 
-    function renderMap(list, seedCache, strength, locations, boundary) {
+    function renderMap(list, seedCache, strength, locations, boundary, enrollmentData) {
+        mapEnrollmentById = {};
+        if (enrollmentData && enrollmentData.years) {
+            var years = Object.keys(enrollmentData.years).sort().reverse();
+            var schools = years.length ? enrollmentData.years[years[0]].schools || [] : [];
+            schools.forEach(function (school) { mapEnrollmentById[school.schoolId] = school; });
+        }
         var mapKey = state.className + "|" + state.grade;
         if (mapKey !== renderedMapKey) {
             resetMapZoom();
@@ -676,7 +712,8 @@
                     mapDetails.textContent = "Map assignments are unavailable for this class and grade.";
                     return;
                 }
-                renderMap(list, tournament[0], results[1], results[3][0].locations || {}, results[3][1]);
+                renderMap(list, tournament[0], results[1], results[3][0].locations || {}, results[3][1],
+                    results[3][2]);
                 return;
             }
             var status = valid ? tournamentStatus(tournament[0], tournament[1]) : null;

@@ -94,5 +94,11 @@ Write-IesaText $configPath (($config | ConvertTo-Json -Depth 5) + "`n")
 & (Join-Path $PSScriptRoot 'Update-IesaPageShells.ps1') -SiteRoot $SiteRoot
 & (Join-Path $PSScriptRoot 'Build-IesaTeamIndex.ps1') -SiteRoot $SiteRoot
 & (Join-Path $PSScriptRoot 'Build-IesaAllTime.ps1') -SiteRoot $SiteRoot
+$schoolYear = $Year - [int]$IesaSport.yearOffset
+& (Join-Path $PSScriptRoot 'Build-IesaEnrollments.ps1') `
+    -SchoolYear "$schoolYear-$($schoolYear + 1)" -Details -SiteRoot $SiteRoot -TournamentYear $Year
+& powershell -NoProfile -ExecutionPolicy Bypass -File (Join-Path $PSScriptRoot 'Build-IesaEnrollments.ps1') `
+    -SchoolYear "$schoolYear-$($schoolYear + 1)" -Participation -SiteRoot $SiteRoot -TournamentYear $Year
+if ($LASTEXITCODE) { throw "IESA participation coach capture failed with exit code $LASTEXITCODE." }
 Write-Host "Live season is now $Year (Class $FollowedClass every run; others daily). Commit and push to publish."
 Write-Host "Last season's final run disabled its score-refresh workflow: re-enable it in the Actions tab (or: gh workflow enable $($IesaSport.scoreWorkflow))."

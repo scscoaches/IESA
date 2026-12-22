@@ -515,6 +515,10 @@
     .rankings-map-details {
         overflow: visible;
     }
+
+    .rankings-map-detail-optional {
+        display: none;
+    }
 }
 
 @media (max-width: 455px) {

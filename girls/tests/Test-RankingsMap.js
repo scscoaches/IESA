@@ -8,6 +8,11 @@ const root = path.join(__dirname, "..", "..");
 const read = file => JSON.parse(fs.readFileSync(file, "utf8").replace(/^\uFEFF/, ""));
 const locations = read(path.join(root, "school-locations.json")).locations;
 const boundary = read(path.join(root, "illinois-boundary.json"));
+const enrollment = read(path.join(root, "school-enrollments.json"));
+const enrollmentYears = Object.keys(enrollment.years || {}).sort();
+assert.ok(enrollmentYears.length > 0, "school enrollment has at least one annual snapshot");
+const currentEnrollment = enrollment.years[enrollmentYears[enrollmentYears.length - 1]];
+const enrollmentById = new Map(currentEnrollment.schools.map(school => [Number(school.schoolId), school]));
 assert.ok(boundary.rings[0].length > 100, "Illinois boundary contains detailed outline data");
 
 for (const sport of ["girls", "boys"]) {
@@ -34,6 +39,10 @@ for (const sport of ["girls", "boys"]) {
             for (const team of Object.keys(scores.teams || {})) {
                 assert.ok(locations[team], `${sport} ${className} ${grade} ${team} has map coordinates`);
                 assert.ok(regionalTeams.has(team), `${sport} ${className} ${grade} ${team} has a regional assignment`);
+                const id = Number(((scores.teams[team].sourceUrl || "").match(/[?&]SchoolID=(\d+)/) || [])[1]);
+                assert.ok(enrollmentById.get(id)?.enrollment > 0, `${sport} ${className} ${grade} ${team} has annual enrollment`);
+                assert.ok(enrollmentById.get(id)?.detailCapturedAt, `${sport} ${className} ${grade} ${team} has school details`);
+                assert.ok(enrollmentById.get(id)?.participationCapturedAt, `${sport} ${className} ${grade} ${team} has coach participation`);
                 const point = locations[team];
                 assert.ok(point.lat >= 36 && point.lat <= 43, `${team} latitude is in Illinois`);
                 assert.ok(point.lon >= -92 && point.lon <= -87, `${team} longitude is in Illinois`);

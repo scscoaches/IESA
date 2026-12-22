@@ -24,6 +24,11 @@ keyboard reset. The
 Coordinates are shared in
 `school-locations.json`; school-level locations and city-level estimates are
 plotted with the same solid marker so every team appears.
+At the start of each season, `Build-IesaEnrollments.ps1` saves a school-year
+snapshot of each IESA member's 7th-8th enrollment. It also captures conference,
+nickname, colors, county, school website and the girls' basketball coach for
+each grade from the matching member and participation pages. The map displays
+the selected team's captured values for that school year.
 Each sport folder is a complete site: its seasons,
 `seasons.json`, `live-season.json`, `placements.json`, `teams.json`, page
 templates, build scripts and the shared assets in `<sport>\2026\`. Paths in a
