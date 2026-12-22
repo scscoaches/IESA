@@ -1122,14 +1122,43 @@
             var y = mapViewport.y + (event.clientY - bounds.top) / bounds.height * mapViewport.height;
             zoomMap(event.deltaY < 0 ? 0.8 : 1.25, x, y);
         }, { passive: false });
-        var drag = null;
+        var drag = null, pointers = {}, pinch = null;
         mapSvg.addEventListener("pointerdown", function (event) {
             if (event.button !== 0) { return; }
             if (event.target.closest && event.target.closest(".rankings-map-school")) { return; }
-            drag = { x: event.clientX, y: event.clientY, left: mapViewport.x, top: mapViewport.y, moved: false };
             mapSvg.setPointerCapture(event.pointerId);
+            pointers[event.pointerId] = { x: event.clientX, y: event.clientY };
+            var active = Object.keys(pointers);
+            if (active.length === 2) {
+                var first = pointers[active[0]], second = pointers[active[1]];
+                pinch = {
+                    distance: Math.hypot(second.x - first.x, second.y - first.y),
+                    width: mapViewport.width,
+                    x: mapViewport.x + mapViewport.width / 2,
+                    y: mapViewport.y + mapViewport.height / 2
+                };
+                drag = null;
+            } else {
+                drag = { x: event.clientX, y: event.clientY, left: mapViewport.x, top: mapViewport.y, moved: false };
+            }
         });
         mapSvg.addEventListener("pointermove", function (event) {
+            if (pointers[event.pointerId]) {
+                pointers[event.pointerId] = { x: event.clientX, y: event.clientY };
+            }
+            var active = Object.keys(pointers);
+            if (pinch && active.length === 2) {
+                var first = pointers[active[0]], second = pointers[active[1]];
+                var distance = Math.hypot(second.x - first.x, second.y - first.y);
+                var nextWidth = pinch.width * pinch.distance / Math.max(1, distance);
+                mapViewport.width = Math.max(110, Math.min(440, nextWidth));
+                mapViewport.height = mapViewport.width * 1.5;
+                mapViewport.x = pinch.x - mapViewport.width / 2;
+                mapViewport.y = pinch.y - mapViewport.height / 2;
+                updateMapViewport();
+                event.preventDefault();
+                return;
+            }
             if (!drag) { return; }
             var bounds = mapSvg.getBoundingClientRect();
             var dx = event.clientX - drag.x, dy = event.clientY - drag.y;
@@ -1140,8 +1169,21 @@
         });
         mapSvg.addEventListener("pointerup", function (event) {
             if (drag && drag.moved) { event.preventDefault(); }
-            drag = null;
+            delete pointers[event.pointerId];
+            var remaining = Object.keys(pointers);
+            pinch = null;
+            if (remaining.length === 1) {
+                var point = pointers[remaining[0]];
+                drag = { x: point.x, y: point.y, left: mapViewport.x, top: mapViewport.y, moved: true };
+            } else {
+                drag = null;
+            }
             if (mapSvg.hasPointerCapture(event.pointerId)) { mapSvg.releasePointerCapture(event.pointerId); }
+        });
+        mapSvg.addEventListener("pointercancel", function (event) {
+            delete pointers[event.pointerId];
+            pinch = null;
+            drag = null;
         });
         mapSvg.addEventListener("keydown", function (event) {
             if (event.key === "+" || event.key === "=") { event.preventDefault(); zoomMap(0.8); }
@@ -1160,6 +1202,14 @@
         dialog.addEventListener("cancel", function (event) {
             event.preventDefault();
             closeDialog();
+        });
+        dialog.addEventListener("click", function (event) {
+            if (event.target !== dialog) { return; }
+            var bounds = dialog.getBoundingClientRect();
+            if (event.clientX < bounds.left || event.clientX > bounds.right ||
+                event.clientY < bounds.top || event.clientY > bounds.bottom) {
+                closeDialog();
+            }
         });
         document.body.appendChild(dialog);
     }

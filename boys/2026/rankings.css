@@ -294,6 +294,7 @@
 }
 
 .rankings-map-details {
+    align-self: start;
     min-height: 0;
     overflow: auto;
     padding: 12px;
@@ -475,6 +476,17 @@
 
     #rankings-dialog.school-map-view {
         height: auto;
+        max-height: calc(100vh - 20px);
+        max-height: calc(100dvh - 20px);
+    }
+
+    #rankings-dialog.school-map-view > .rankings-map-panel {
+        flex: 0 1 auto;
+    }
+
+    #rankings-dialog.school-map-view .rankings-map-layout,
+    #rankings-dialog.school-map-view .rankings-map-details {
+        height: auto;
     }
 
     .rankings-controls {
@@ -545,6 +557,7 @@
     }
 
     .rankings-map-details {
+        align-self: start;
         overflow: visible;
     }
 

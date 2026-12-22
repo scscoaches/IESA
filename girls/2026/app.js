@@ -856,6 +856,14 @@
     document.querySelector("#close-dialog").onclick = function() {
         dialog.close()
     };
+    dialog.addEventListener("click", function(event) {
+        if (event.target !== dialog) { return; }
+        var bounds = dialog.getBoundingClientRect();
+        if (event.clientX < bounds.left || event.clientX > bounds.right ||
+            event.clientY < bounds.top || event.clientY > bounds.bottom) {
+            dialog.close()
+        }
+    });
     official.onclick = function() {
         window.open(
             "https://www.iesa.org/activities/memberStats.asp?SchoolID=417&ActivityCode=" +
