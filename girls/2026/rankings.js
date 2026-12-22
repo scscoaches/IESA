@@ -571,8 +571,9 @@
             return;
         }
         state.selectedTeam = selected.entry.team;
-        var heading = element("h3", "", selected.entry.team);
-        mapDetails.appendChild(heading);
+        if (!state.schoolMap) {
+            mapDetails.appendChild(element("h3", "", selected.entry.team));
+        }
         appendMapDetail("Power", average(selected.entry.power));
         if (selected.className) { appendMapDetail("Class", "Class " + selected.className); }
         if (selected.regional !== null) {
@@ -583,6 +584,12 @@
         }
         if (mapPlayedOpponents.has(team.key(selected.entry.team))) {
             appendMapDetail("Schedule", "Played");
+        }
+        if (state.schoolMap && isFocalSchool(selected.entry.team)) {
+            var playedPoints = plotted.filter(function (point) {
+                return mapPlayedOpponents.has(team.key(point.entry.team));
+            });
+            appendMapDetail("Played opponents", String(playedPoints.length));
         }
         var member = mapEnrollmentById[selected.entry.schoolId];
         if (member) {
