@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-21 21:02",
+  "updatedAt": "2026-12-22 04:00",
   "schools": {
     "abingdon-high-school-abingdon-il": [
       {
@@ -253,7 +253,14 @@
         "start": "2027-01-05T23:00:00.000Z"
       }
     ],
-    "beardstown-high-school-beardstown-il": [],
+    "beardstown-high-school-beardstown-il": [
+      {
+        "key": "gam36bf53020a",
+        "url": "https://www.nfhsnetwork.com/events/central-high-school-camp-point-camp-point-il/gam36bf53020a",
+        "label": "Beardstown vs. Camp Point",
+        "start": "2026-12-23T00:00:00.000Z"
+      }
+    ],
     "bismarckhenning-junior-high-school-bismarck-il": [
       {
         "key": "gamadd5587e41",
@@ -675,6 +682,24 @@
         "url": "https://www.nfhsnetwork.com/events/central-high-school-camp-point-camp-point-il/gam732b24c0c9",
         "label": "Carthage Middle School vs. Camp Point",
         "start": "2026-12-11T00:00:00.000Z"
+      },
+      {
+        "key": "gam36bf53020a",
+        "url": "https://www.nfhsnetwork.com/events/central-high-school-camp-point-camp-point-il/gam36bf53020a",
+        "label": "Beardstown vs. Camp Point",
+        "start": "2026-12-23T00:00:00.000Z"
+      },
+      {
+        "key": "gam10855ed136",
+        "url": "https://www.nfhsnetwork.com/events/central-high-school-camp-point-camp-point-il/gam10855ed136",
+        "label": "Pittsfield vs. Camp Point",
+        "start": "2027-01-05T00:00:00.000Z"
+      },
+      {
+        "key": "gam5db6143004",
+        "url": "https://www.nfhsnetwork.com/events/central-high-school-camp-point-camp-point-il/gam5db6143004",
+        "label": "Liberty vs. Camp Point",
+        "start": "2027-01-15T00:00:00.000Z"
       }
     ],
     "central-junior-high-school-kewanee-il": [
@@ -1841,7 +1866,14 @@
         "start": "2027-01-14T21:55:00.000Z"
       }
     ],
-    "liberty-high-school-liberty-il": [],
+    "liberty-high-school-liberty-il": [
+      {
+        "key": "gam5db6143004",
+        "url": "https://www.nfhsnetwork.com/events/central-high-school-camp-point-camp-point-il/gam5db6143004",
+        "label": "Liberty vs. Camp Point",
+        "start": "2027-01-15T00:00:00.000Z"
+      }
+    ],
     "lincoln-junior-high-school-lincoln-il": [
       {
         "key": "gama21e064116",
@@ -3754,12 +3786,6 @@
         "start": "2026-11-25T00:00:00.000Z"
       },
       {
-        "key": "gam9cb1e57906",
-        "url": "https://www.nfhsnetwork.com/events/triopia-high-school-coop-w-meredosiachamb-concord-il/gam9cb1e57906",
-        "label": "Unity vs. Triopia",
-        "start": "2026-12-22T00:00:00.000Z"
-      },
-      {
         "key": "gamad79ef8dff",
         "url": "https://www.nfhsnetwork.com/events/triopia-high-school-coop-w-meredosiachamb-concord-il/gamad79ef8dff",
         "label": "New Berlin vs. Triopia",
@@ -3820,14 +3846,7 @@
         "start": "2026-12-03T23:30:00.000Z"
       }
     ],
-    "unity-high-school-mendon-mendon-il": [
-      {
-        "key": "gam9cb1e57906",
-        "url": "https://www.nfhsnetwork.com/events/triopia-high-school-coop-w-meredosiachamb-concord-il/gam9cb1e57906",
-        "label": "Unity vs. Triopia",
-        "start": "2026-12-22T00:00:00.000Z"
-      }
-    ],
+    "unity-high-school-mendon-mendon-il": [],
     "unity-high-school-tolono-tolono-il": [
       {
         "key": "gam0199179e5a",
