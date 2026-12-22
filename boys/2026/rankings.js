@@ -869,7 +869,7 @@
         renderPickers();
         renderHeaders();
         rankingsTitle.textContent = state.schoolMap ?
-            (state.playedTeam ? state.playedTeam + " map" : "School map") : "Team rankings";
+            (state.playedTeam || "School") : "Team rankings";
         rankingsControls.hidden = state.schoolMap;
         remainingNote.hidden = state.schoolMap;
         mapTools.hidden = false;
