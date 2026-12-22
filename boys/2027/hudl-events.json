@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-21 21:02",
+  "updatedAt": "2026-12-22 04:01",
   "schools": {
     "Arcola": [
       {
@@ -455,14 +455,6 @@
     ],
     "Eureka": [],
     "Greenfield (Co-op)": [
-      {
-        "key": "RmFuQnJvYWRjYXN0NDcxMDEyNg==",
-        "url": "https://fan.hudl.com/usa/il/greenfield/organization/20029/greenfieldnorthwest-high-school/team/870915/gnw-jh-boys-basketball/watch?b=QnJvYWRjYXN0NDcxMDEyNg%3D%3D",
-        "label": "Greenfield vs. Bunker Hill",
-        "team": "Greenfield (Co-op)",
-        "title": "GNW vs. Bunker Hill JH BBB",
-        "start": "2026-12-21T23:55:00Z"
-      },
       {
         "key": "RmFuQnJvYWRjYXN0NDcxMDE0Nw==",
         "url": "https://fan.hudl.com/usa/il/greenfield/organization/20029/greenfieldnorthwest-high-school/team/870915/gnw-jh-boys-basketball/watch?b=QnJvYWRjYXN0NDcxMDE0Nw%3D%3D",
@@ -1146,6 +1138,14 @@
         "team": "Oneida ROWVA (Co-op)",
         "title": "ROWVA/Galva/Williams vs Putnam County  Boys' JuniorVarsity Basketball",
         "start": "2026-12-19T18:24:33Z"
+      },
+      {
+        "key": "RmFuQnJvYWRjYXN0NTE2ODA2Ng==",
+        "url": "https://fan.hudl.com/usa/il/oneida/organization/29965/rowvagalvawilliams-high-school/team/854831/boys-junior-varsity-basketball/watch?b=QnJvYWRjYXN0NTE2ODA2Ng%3D%3D",
+        "label": "Oneida ROWVA vs. West Prairie Jv",
+        "team": "Oneida ROWVA (Co-op)",
+        "title": "ROWVA/Galva/Williams vs West Prairie Jv Boys' JuniorVarsity Basketball",
+        "start": "2026-12-21T22:36:09Z"
       }
     ],
     "Pawnee": [
@@ -1386,6 +1386,14 @@
         "team": "Sherrard JHS",
         "title": "Gym 1 Recording",
         "start": "2026-11-30T23:30:00Z"
+      },
+      {
+        "key": "RmFuQnJvYWRjYXN0NTE2ODA5NQ==",
+        "url": "https://fan.hudl.com/usa/il/sherrard/organization/6366/sherrard-high-school/team/462039/boys-varsity-basketball/watch?b=QnJvYWRjYXN0NTE2ODA5NQ%3D%3D",
+        "label": "Gym 1 Recording",
+        "team": "Sherrard JHS",
+        "title": "Gym 1 Recording",
+        "start": "2026-12-21T22:40:00Z"
       }
     ],
     "University Park Crete Monee": [
