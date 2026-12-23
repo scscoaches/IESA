@@ -395,6 +395,23 @@
         return merged;
     }
 
+    function mergeScheduleCaches(caches) {
+        var merged = { teams: {} };
+        caches.forEach(function (cache) {
+            if (!cache) { return; }
+            Object.keys(cache.teams || {}).forEach(function (name) {
+                if (!merged.teams[name]) {
+                    merged.teams[name] = Object.assign({}, cache.teams[name], {
+                        games: (cache.teams[name].games || []).slice()
+                    });
+                    return;
+                }
+                merged.teams[name].games = merged.teams[name].games.concat(cache.teams[name].games || []);
+            });
+        });
+        return merged;
+    }
+
     function mergeStrengthCaches(caches) {
         var merged = { teams: {} }, found = false;
         caches.forEach(function (cache) {
@@ -571,7 +588,7 @@
             return;
         }
         state.selectedTeam = selected.entry.team;
-        if (!state.schoolMap) {
+        if (!state.schoolMap || !isFocalSchool(selected.entry.team)) {
             mapDetails.appendChild(element("h3", "", selected.entry.team));
         }
         appendMapDetail("Power", average(selected.entry.power));
@@ -614,9 +631,9 @@
     }
 
     function renderMap(list, seedCache, strength, locations, boundary, scoresData, enrollmentData,
-        playedScores, playedStrength, classByKey) {
+        playedScores, playedStrength, classByKey, scheduleScores) {
         classByKey = classByKey || {};
-        mapPlayedOpponents = state.playedTeam ? playedOpponents(playedScores || scoresData, state.playedTeam) :
+        mapPlayedOpponents = state.playedTeam ? playedOpponents(scheduleScores || playedScores || scoresData, state.playedTeam) :
             new Set();
         var allRowsByKey = {};
         rows(playedScores || scoresData, playedStrength || strength).forEach(function (entry) {
@@ -924,7 +941,10 @@
                     var root = classRoots[className];
                     return Promise.all([
                         json(root + "scores-" + state.grade + ".json"),
-                        json(root + "strength-" + state.grade + ".json").catch(function () { return null; })
+                        json(root + "strength-" + state.grade + ".json").catch(function () { return null; }),
+                        state.schoolMap ? Promise.all(["7th", "8th"].map(function (scheduleGrade) {
+                            return json(root + "scores-" + scheduleGrade + ".json");
+                        })) : Promise.resolve(null)
                     ]);
                 })) : Promise.resolve(null)
         ]).then(function (results) {
@@ -957,9 +977,12 @@
                     playedScores = mergeScoreCaches(results[4].map(function (cache) { return cache[0]; }));
                     playedStrength = mergeStrengthCaches(results[4].map(function (cache) { return cache[1]; }));
                 }
+                var scheduleScores = state.schoolMap && results[4] ?
+                    mergeScheduleCaches([].concat.apply([], results[4].map(function (cache) { return cache[2]; }))) :
+                    playedScores;
                 renderMap(list, mergeRegionalCaches(tournamentGroups), strength,
                     results[3][0].locations || {}, results[3][1], scores, results[3][2],
-                    playedScores, playedStrength, classByKey);
+                    playedScores, playedStrength, classByKey, scheduleScores);
                 return;
             }
             var status = valid ? combinedTournamentStatus(tournamentGroups) : null;

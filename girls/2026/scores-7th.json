@@ -7261,16 +7261,16 @@
           "score": "20-17"
         },
         {
-          "opponent": "Springfield Blessed Sacrament vs. Springfield Christian",
-          "score": "PENDING"
+          "opponent": "Springfield Blessed Sacrament def. Springfield Christian",
+          "score": "38-15"
         },
         {
           "opponent": "Springfield Christian def. New Berlin JHS",
           "score": "15-3"
         },
         {
-          "opponent": "Springfield Franklin vs. Springfield Christian",
-          "score": "PENDING"
+          "opponent": "Springfield Christian def. Springfield Franklin",
+          "score": "20-16"
         },
         {
           "opponent": "Auburn JHS at Divernon def. Springfield Christian",
@@ -7289,8 +7289,8 @@
           "score": "33-10"
         },
         {
-          "opponent": "Springfield Grant vs. Springfield Christian",
-          "score": "PENDING"
+          "opponent": "Springfield Grant def. Springfield Christian",
+          "score": "39-17"
         },
         {
           "opponent": "Springfield Christian def. Jacksonville MS",
@@ -7309,8 +7309,8 @@
           "score": "28-9"
         },
         {
-          "opponent": "Springfield Christian vs. Kincaid South Fork",
-          "score": "PENDING"
+          "opponent": "Springfield Christian def. Kincaid South Fork",
+          "score": "16-12"
         },
         {
           "opponent": "Springfield Christian vs. Springfield Jefferson",
@@ -7322,9 +7322,9 @@
         }
       ],
       "record": {
-        "wins": 5,
-        "losses": 10,
-        "completed": 15
+        "wins": 7,
+        "losses": 12,
+        "completed": 19
       }
     },
     "Princeville": {
@@ -7555,8 +7555,8 @@
           "score": "18-12"
         },
         {
-          "opponent": "Springfield Blessed Sacrament vs. Springfield Christian",
-          "score": "PENDING"
+          "opponent": "Springfield Blessed Sacrament def. Springfield Christian",
+          "score": "38-15"
         },
         {
           "opponent": "Springfield Blessed Sacrament vs. Decatur Montessori Academy for Peace",
@@ -7580,9 +7580,9 @@
         }
       ],
       "record": {
-        "wins": 11,
+        "wins": 12,
         "losses": 6,
-        "completed": 17
+        "completed": 18
       }
     },
     "Nauvoo-Colusa": {

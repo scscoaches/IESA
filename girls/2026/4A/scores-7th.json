@@ -3043,8 +3043,8 @@
           "score": "PENDING"
         },
         {
-          "opponent": "Springfield Franklin vs. Springfield Christian",
-          "score": "PENDING"
+          "opponent": "Springfield Christian def. Springfield Franklin",
+          "score": "20-16"
         },
         {
           "opponent": "Springfield Franklin def. Springfield Washington",
@@ -3057,8 +3057,8 @@
       ],
       "record": {
         "wins": 6,
-        "losses": 10,
-        "completed": 16
+        "losses": 11,
+        "completed": 17
       }
     },
     "Calumet City Dolton 149": {
@@ -4175,8 +4175,8 @@
           "score": "PENDING"
         },
         {
-          "opponent": "Springfield Grant vs. Springfield Christian",
-          "score": "PENDING"
+          "opponent": "Springfield Grant def. Springfield Christian",
+          "score": "39-17"
         },
         {
           "opponent": "Springfield Grant vs. Chatham Glenwood",
@@ -4204,9 +4204,9 @@
         }
       ],
       "record": {
-        "wins": 9,
+        "wins": 10,
         "losses": 5,
-        "completed": 14
+        "completed": 15
       }
     },
     "Edwardsville Lincoln": {
