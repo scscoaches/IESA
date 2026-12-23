@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-23 03:26",
+  "updatedAt": "2026-12-23 18:43",
   "schools": {
     "abingdon-high-school-abingdon-il": [
       {
@@ -340,7 +340,7 @@
       {
         "key": "gamea1c2c6838",
         "url": "https://www.nfhsnetwork.com/events/brimfield-high-school-brimfield-il/gamea1c2c6838",
-        "label": "Mossville Junior High School vs. Brimfield",
+        "label": "Mossville JH vs. Brimfield",
         "start": "2026-12-16T23:00:00.000Z"
       }
     ],
@@ -364,13 +364,13 @@
       {
         "key": "gam30e7498c54",
         "url": "https://www.nfhsnetwork.com/events/bureau-valley-high-school-manlius-il/gam30e7498c54",
-        "label": "Central Junior High School vs. Bureau Valley",
+        "label": "Central JH vs. Bureau Valley",
         "start": "2027-01-05T22:30:00.000Z"
       },
       {
         "key": "gam35b8f7b681",
         "url": "https://www.nfhsnetwork.com/events/bureau-valley-high-school-manlius-il/gam35b8f7b681",
-        "label": "Wallace School vs. Bureau Valley",
+        "label": "Wallace vs. Bureau Valley",
         "start": "2027-01-07T22:30:00.000Z"
       }
     ],
@@ -561,19 +561,19 @@
       {
         "key": "gam0b6430f5d2",
         "url": "https://www.nfhsnetwork.com/events/north-mac-high-school-virden-il/gam0b6430f5d2",
-        "label": "Carlinville Middle School vs. North Mac",
+        "label": "Carlinville Middle vs. North Mac",
         "start": "2026-11-25T00:00:00.000Z"
       },
       {
         "key": "gamdc0aeba696",
         "url": "https://www.nfhsnetwork.com/events/franklin-high-school-franklin-il/gamdc0aeba696",
-        "label": "Carlinville Middle School vs. Franklin",
+        "label": "Carlinville Middle vs. Franklin",
         "start": "2027-01-15T00:00:00.000Z"
       },
       {
         "key": "gam4983368bdc",
         "url": "https://www.nfhsnetwork.com/events/auburn-high-school-auburn-auburn-il/gam4983368bdc",
-        "label": "Carlinville Middle School vs. Auburn Junior High School",
+        "label": "Carlinville Middle vs. Auburn JH",
         "start": "2027-01-19T23:55:00.000Z"
       }
     ],
@@ -644,7 +644,7 @@
       {
         "key": "gam78ba32f171",
         "url": "https://www.nfhsnetwork.com/events/central-high-school-camp-point-camp-point-il/gam78ba32f171",
-        "label": "Havana Junior High School vs. Camp Point",
+        "label": "Havana JH vs. Camp Point",
         "start": "2026-11-07T15:30:00.000Z"
       },
       {
@@ -706,19 +706,19 @@
       {
         "key": "gamf9156a157a",
         "url": "https://www.nfhsnetwork.com/events/rockridge-high-school-taylor-ridge-il/gamf9156a157a",
-        "label": "Central Junior High School vs. Rockridge",
+        "label": "Central JH vs. Rockridge",
         "start": "2026-11-30T23:30:00.000Z"
       },
       {
         "key": "gam71af1d799a",
         "url": "https://www.nfhsnetwork.com/events/orion-high-school-orion-il/gam71af1d799a",
-        "label": "Central Junior High School vs. Orion",
+        "label": "Central JH vs. Orion",
         "start": "2026-12-10T23:30:00.000Z"
       },
       {
         "key": "gam30e7498c54",
         "url": "https://www.nfhsnetwork.com/events/bureau-valley-high-school-manlius-il/gam30e7498c54",
-        "label": "Central Junior High School vs. Bureau Valley",
+        "label": "Central JH vs. Bureau Valley",
         "start": "2027-01-05T22:30:00.000Z"
       }
     ],
@@ -752,7 +752,7 @@
       {
         "key": "gamf3879caf2d",
         "url": "https://www.nfhsnetwork.com/events/unity-high-school-tolono-tolono-il/gamf3879caf2d",
-        "label": "Charleston Middle School vs. Unity",
+        "label": "Charleston Middle vs. Unity",
         "start": "2027-01-12T23:55:00.000Z"
       }
     ],
@@ -768,13 +768,13 @@
       {
         "key": "gam14df01f90f",
         "url": "https://www.nfhsnetwork.com/events/tremont-high-school-tremont-il/gam14df01f90f",
-        "label": "Chillicothe Junior High School vs. Tremont",
+        "label": "Chillicothe JH vs. Tremont",
         "start": "2026-10-31T13:55:00.000Z"
       },
       {
         "key": "gam8511537967",
         "url": "https://www.nfhsnetwork.com/events/elmwood-high-school-elmwood-il/gam8511537967",
-        "label": "Chillicothe Junior High School vs. Elmwood",
+        "label": "Chillicothe JH vs. Elmwood",
         "start": "2027-01-14T23:00:00.000Z"
       }
     ],
@@ -800,7 +800,7 @@
       {
         "key": "gamc1c8171768",
         "url": "https://www.nfhsnetwork.com/events/st-thomas-catholic-school-philo-il/gamc1c8171768",
-        "label": "Chrisman-Scottland Junior High School vs. St Thomas",
+        "label": "Chrisman-Scottland JH vs. St Thomas",
         "start": "2026-12-03T23:25:00.000Z"
       }
     ],
@@ -1050,25 +1050,25 @@
       {
         "key": "gam808de29ea4",
         "url": "https://www.nfhsnetwork.com/events/midwest-central-middle-school-green-valley-il/gam808de29ea4",
-        "label": "Delavan Junior High School vs. MCMS",
+        "label": "Delavan JH vs. MCMS",
         "start": "2026-11-03T23:15:00.000Z"
       },
       {
         "key": "gam7f25c96a6c",
         "url": "https://www.nfhsnetwork.com/events/mt-pulaski-high-school-mt-pulaski-il/gam7f25c96a6c",
-        "label": "Delavan Junior High School vs. Mt. Pulaski",
+        "label": "Delavan JH vs. Mt. Pulaski",
         "start": "2026-12-01T23:55:00.000Z"
       },
       {
         "key": "gam497c48cea9",
         "url": "https://www.nfhsnetwork.com/events/hartsburgemden-high-school-hartsburg-il/gam497c48cea9",
-        "label": "Delavan Junior High School vs. Hartsburg-Emden",
+        "label": "Delavan JH vs. Hartsburg-Emden",
         "start": "2027-01-09T15:00:00.000Z"
       },
       {
         "key": "gam69c1331377",
         "url": "https://www.nfhsnetwork.com/events/hartsburgemden-high-school-hartsburg-il/gam69c1331377",
-        "label": "Delavan Junior High School vs. Hartsburg-Emden",
+        "label": "Delavan JH vs. Hartsburg-Emden",
         "start": "2027-01-09T18:00:00.000Z"
       }
     ],
@@ -1192,7 +1192,7 @@
       {
         "key": "gam5846f2a13d",
         "url": "https://www.nfhsnetwork.com/events/elmwood-high-school-elmwood-il/gam5846f2a13d",
-        "label": "Illini Bluffs Middle School vs. Elmwood",
+        "label": "Illini Bluffs Middle vs. Elmwood",
         "start": "2026-12-17T23:00:00.000Z"
       },
       {
@@ -1210,7 +1210,7 @@
       {
         "key": "gam8511537967",
         "url": "https://www.nfhsnetwork.com/events/elmwood-high-school-elmwood-il/gam8511537967",
-        "label": "Chillicothe Junior High School vs. Elmwood",
+        "label": "Chillicothe JH vs. Elmwood",
         "start": "2027-01-14T23:00:00.000Z"
       }
     ],
@@ -1299,7 +1299,7 @@
       {
         "key": "gamcd1bf652c4",
         "url": "https://www.nfhsnetwork.com/events/north-mac-high-school-virden-il/gamcd1bf652c4",
-        "label": "Gillespie Middle School vs. North Mac",
+        "label": "Gillespie Middle vs. North Mac",
         "start": "2026-11-03T00:00:00.000Z"
       }
     ],
@@ -1555,13 +1555,13 @@
       {
         "key": "gam497c48cea9",
         "url": "https://www.nfhsnetwork.com/events/hartsburgemden-high-school-hartsburg-il/gam497c48cea9",
-        "label": "Delavan Junior High School vs. Hartsburg-Emden",
+        "label": "Delavan JH vs. Hartsburg-Emden",
         "start": "2027-01-09T15:00:00.000Z"
       },
       {
         "key": "gam69c1331377",
         "url": "https://www.nfhsnetwork.com/events/hartsburgemden-high-school-hartsburg-il/gam69c1331377",
-        "label": "Delavan Junior High School vs. Hartsburg-Emden",
+        "label": "Delavan JH vs. Hartsburg-Emden",
         "start": "2027-01-09T18:00:00.000Z"
       },
       {
@@ -1632,7 +1632,7 @@
       {
         "key": "gam5a0a7ca50c",
         "url": "https://www.nfhsnetwork.com/events/illini-bluffs-high-school-glasford-il/gam5a0a7ca50c",
-        "label": "Monroe Middle School vs. Illini Bluffs",
+        "label": "Monroe Middle vs. Illini Bluffs",
         "start": "2027-01-11T23:00:00.000Z"
       },
       {
@@ -1646,13 +1646,13 @@
       {
         "key": "game7d8944954",
         "url": "https://www.nfhsnetwork.com/events/mt-pulaski-high-school-mt-pulaski-il/game7d8944954",
-        "label": "Illini Central Middle School vs. Mt. Pulaski",
+        "label": "Illini Central Middle vs. Mt. Pulaski",
         "start": "2026-12-03T23:55:00.000Z"
       },
       {
         "key": "gam254550a9d5",
         "url": "https://www.nfhsnetwork.com/events/mt-pulaski-high-school-mt-pulaski-il/gam254550a9d5",
-        "label": "Illini Central Middle School vs. Mt. Pulaski",
+        "label": "Illini Central Middle vs. Mt. Pulaski",
         "start": "2027-02-10T23:55:00.000Z"
       }
     ],
@@ -1733,7 +1733,7 @@
       {
         "key": "gam0fa3f96d1e",
         "url": "https://www.nfhsnetwork.com/events/martinsville-high-school-martinsville-il/gam0fa3f96d1e",
-        "label": "Jasper County Junior High School vs. Martinsville",
+        "label": "Jasper County JH vs. Martinsville",
         "start": "2027-01-14T00:00:00.000Z"
       }
     ],
@@ -1872,7 +1872,7 @@
       {
         "key": "gama21e064116",
         "url": "https://www.nfhsnetwork.com/events/midwest-central-middle-school-green-valley-il/gama21e064116",
-        "label": "Lincoln Junior High School vs. MCMS",
+        "label": "Lincoln JH vs. MCMS",
         "start": "2026-11-07T19:45:00.000Z"
       }
     ],
@@ -1942,31 +1942,31 @@
       {
         "key": "gam395c143299",
         "url": "https://www.nfhsnetwork.com/events/auburn-high-school-auburn-auburn-il/gam395c143299",
-        "label": "Maroa-Forsyth Middle School vs. Auburn Junior High School",
+        "label": "Maroa-Forsyth Middle vs. Auburn JH",
         "start": "2026-11-14T16:55:00.000Z"
       },
       {
         "key": "gamb9b981e4a6",
         "url": "https://www.nfhsnetwork.com/events/auburn-high-school-auburn-auburn-il/gamb9b981e4a6",
-        "label": "Maroa-Forsyth Middle School vs. Auburn Junior High School",
+        "label": "Maroa-Forsyth Middle vs. Auburn JH",
         "start": "2026-11-14T18:10:00.000Z"
       },
       {
         "key": "gamc3b98988c2",
         "url": "https://www.nfhsnetwork.com/events/auburn-high-school-auburn-auburn-il/gamc3b98988c2",
-        "label": "Maroa-Forsyth Middle School vs. North Mac Middle School",
+        "label": "Maroa-Forsyth Middle vs. North Mac Middle",
         "start": "2026-11-14T19:25:00.000Z"
       },
       {
         "key": "gam87ff8ab853",
         "url": "https://www.nfhsnetwork.com/events/auburn-high-school-auburn-auburn-il/gam87ff8ab853",
-        "label": "Maroa-Forsyth Middle School vs. North Mac Middle School",
+        "label": "Maroa-Forsyth Middle vs. North Mac Middle",
         "start": "2026-11-14T20:40:00.000Z"
       },
       {
         "key": "gama56fe58cd0",
         "url": "https://www.nfhsnetwork.com/events/unity-high-school-tolono-tolono-il/gama56fe58cd0",
-        "label": "Maroa-Forsyth Middle School vs. Unity",
+        "label": "Maroa-Forsyth Middle vs. Unity",
         "start": "2026-11-24T23:55:00.000Z"
       }
     ],
@@ -1974,13 +1974,13 @@
       {
         "key": "gam8ee8be4756",
         "url": "https://www.nfhsnetwork.com/events/martinsville-high-school-martinsville-il/gam8ee8be4756",
-        "label": "Marshall Junior High School vs. Martinsville",
+        "label": "Marshall JH vs. Martinsville",
         "start": "2026-11-17T00:00:00.000Z"
       },
       {
         "key": "gam7f016d8f3f",
         "url": "https://www.nfhsnetwork.com/events/palestine-high-school-palestine-il/gam7f016d8f3f",
-        "label": "Marshall Junior High School vs. Palestine",
+        "label": "Marshall JH vs. Palestine",
         "start": "2027-01-29T00:00:00.000Z"
       }
     ],
@@ -2006,7 +2006,7 @@
       {
         "key": "gam8ee8be4756",
         "url": "https://www.nfhsnetwork.com/events/martinsville-high-school-martinsville-il/gam8ee8be4756",
-        "label": "Marshall Junior High School vs. Martinsville",
+        "label": "Marshall JH vs. Martinsville",
         "start": "2026-11-17T00:00:00.000Z"
       },
       {
@@ -2036,7 +2036,7 @@
       {
         "key": "gam0fa3f96d1e",
         "url": "https://www.nfhsnetwork.com/events/martinsville-high-school-martinsville-il/gam0fa3f96d1e",
-        "label": "Jasper County Junior High School vs. Martinsville",
+        "label": "Jasper County JH vs. Martinsville",
         "start": "2027-01-14T00:00:00.000Z"
       },
       {
@@ -2194,13 +2194,13 @@
       {
         "key": "gam008d54f2a4",
         "url": "https://www.nfhsnetwork.com/events/milford-high-school-milford-il/gam008d54f2a4",
-        "label": "Westville Junior High School vs. Milford",
+        "label": "Westville JH vs. Milford",
         "start": "2026-12-10T23:30:00.000Z"
       },
       {
         "key": "gam25199d4603",
         "url": "https://www.nfhsnetwork.com/events/milford-high-school-milford-il/gam25199d4603",
-        "label": "Rossville-Alvin High School vs. Milford",
+        "label": "Rossville-Alvin vs. Milford",
         "start": "2026-12-14T23:30:00.000Z"
       },
       {
@@ -2214,19 +2214,19 @@
       {
         "key": "gam20f140d5fc",
         "url": "https://www.nfhsnetwork.com/events/sherrard-high-school-sherrard-il/gam20f140d5fc",
-        "label": "Monmouth-Roseville Junior High School vs. Sherrard",
+        "label": "Monmouth-Roseville JH vs. Sherrard",
         "start": "2026-11-30T23:30:00.000Z"
       },
       {
         "key": "gam8d37048e7e",
         "url": "https://www.nfhsnetwork.com/events/rockridge-high-school-taylor-ridge-il/gam8d37048e7e",
-        "label": "Monmouth-Roseville Junior High School vs. Rockridge",
+        "label": "Monmouth-Roseville JH vs. Rockridge",
         "start": "2026-12-16T23:30:00.000Z"
       },
       {
         "key": "gam0f2457ae60",
         "url": "https://www.nfhsnetwork.com/events/orion-high-school-orion-il/gam0f2457ae60",
-        "label": "Monmouth-Roseville Junior High School vs. Orion",
+        "label": "Monmouth-Roseville JH vs. Orion",
         "start": "2027-01-14T23:30:00.000Z"
       }
     ],
@@ -2386,7 +2386,7 @@
       {
         "key": "gamea1c2c6838",
         "url": "https://www.nfhsnetwork.com/events/brimfield-high-school-brimfield-il/gamea1c2c6838",
-        "label": "Mossville Junior High School vs. Brimfield",
+        "label": "Mossville JH vs. Brimfield",
         "start": "2026-12-16T23:00:00.000Z"
       }
     ],
@@ -2414,13 +2414,13 @@
       {
         "key": "gam7f25c96a6c",
         "url": "https://www.nfhsnetwork.com/events/mt-pulaski-high-school-mt-pulaski-il/gam7f25c96a6c",
-        "label": "Delavan Junior High School vs. Mt. Pulaski",
+        "label": "Delavan JH vs. Mt. Pulaski",
         "start": "2026-12-01T23:55:00.000Z"
       },
       {
         "key": "game7d8944954",
         "url": "https://www.nfhsnetwork.com/events/mt-pulaski-high-school-mt-pulaski-il/game7d8944954",
-        "label": "Illini Central Middle School vs. Mt. Pulaski",
+        "label": "Illini Central Middle vs. Mt. Pulaski",
         "start": "2026-12-03T23:55:00.000Z"
       },
       {
@@ -2498,7 +2498,7 @@
       {
         "key": "gam254550a9d5",
         "url": "https://www.nfhsnetwork.com/events/mt-pulaski-high-school-mt-pulaski-il/gam254550a9d5",
-        "label": "Illini Central Middle School vs. Mt. Pulaski",
+        "label": "Illini Central Middle vs. Mt. Pulaski",
         "start": "2027-02-10T23:55:00.000Z"
       }
     ],
@@ -2547,7 +2547,7 @@
       {
         "key": "gamc41f9b9004",
         "url": "https://www.nfhsnetwork.com/events/auburn-high-school-auburn-auburn-il/gamc41f9b9004",
-        "label": "New Berlin Junior High School vs. Auburn Junior High School",
+        "label": "New Berlin JH vs. Auburn JH",
         "start": "2027-01-14T23:55:00.000Z"
       }
     ],
@@ -2578,7 +2578,7 @@
         "key": "gam8180b447ee",
         "url": "https://www.nfhsnetwork.com/events/windsor-high-school-windsor-il/gam8180b447ee",
         "label": "North Clay vs. Windsor",
-        "start": "2026-11-19T23:55:00.000Z"
+        "start": "2026-11-19T23:55:00Z"
       }
     ],
     "north-greene-high-school-white-hall-il": [
@@ -2665,49 +2665,49 @@
       {
         "key": "gam91366bf5f3",
         "url": "https://www.nfhsnetwork.com/events/auburn-high-school-auburn-auburn-il/gam91366bf5f3",
-        "label": "Olympia Middle School vs. North Mac Middle School",
+        "label": "Olympia Middle vs. North Mac Middle",
         "start": "2026-11-14T16:55:00.000Z"
       },
       {
         "key": "gamadb6cf4e3c",
         "url": "https://www.nfhsnetwork.com/events/auburn-high-school-auburn-auburn-il/gamadb6cf4e3c",
-        "label": "Olympia Middle School vs. North Mac Middle School",
+        "label": "Olympia Middle vs. North Mac Middle",
         "start": "2026-11-14T18:10:00.000Z"
       },
       {
         "key": "gamc3b98988c2",
         "url": "https://www.nfhsnetwork.com/events/auburn-high-school-auburn-auburn-il/gamc3b98988c2",
-        "label": "Maroa-Forsyth Middle School vs. North Mac Middle School",
+        "label": "Maroa-Forsyth Middle vs. North Mac Middle",
         "start": "2026-11-14T19:25:00.000Z"
       },
       {
         "key": "gam87ff8ab853",
         "url": "https://www.nfhsnetwork.com/events/auburn-high-school-auburn-auburn-il/gam87ff8ab853",
-        "label": "Maroa-Forsyth Middle School vs. North Mac Middle School",
+        "label": "Maroa-Forsyth Middle vs. North Mac Middle",
         "start": "2026-11-14T20:40:00.000Z"
       },
       {
         "key": "gam43aa40d777",
         "url": "https://www.nfhsnetwork.com/events/auburn-high-school-auburn-auburn-il/gam43aa40d777",
-        "label": "North Mac Middle School vs. Auburn",
+        "label": "North Mac Middle vs. Auburn",
         "start": "2026-11-19T23:55:00.000Z"
       },
       {
         "key": "gam03dc79bab7",
         "url": "https://www.nfhsnetwork.com/events/auburn-high-school-auburn-auburn-il/gam03dc79bab7",
-        "label": "Sangamon Valley Middle School vs. North Mac Middle School",
+        "label": "Sangamon Valley Middle vs. North Mac Middle",
         "start": "2026-12-26T19:25:00.000Z"
       },
       {
         "key": "gam6efa11c61b",
         "url": "https://www.nfhsnetwork.com/events/auburn-high-school-auburn-auburn-il/gam6efa11c61b",
-        "label": "Sangamon Valley Middle School vs. North Mac Middle School",
+        "label": "Sangamon Valley Middle vs. North Mac Middle",
         "start": "2026-12-26T20:40:00.000Z"
       },
       {
         "key": "gamf21f5bbc92",
         "url": "https://www.nfhsnetwork.com/events/auburn-high-school-auburn-auburn-il/gamf21f5bbc92",
-        "label": "North Mac Middle School vs. Auburn",
+        "label": "North Mac Middle vs. Auburn",
         "start": "2027-02-04T23:55:00.000Z"
       }
     ],
@@ -2744,25 +2744,25 @@
       {
         "key": "gam91366bf5f3",
         "url": "https://www.nfhsnetwork.com/events/auburn-high-school-auburn-auburn-il/gam91366bf5f3",
-        "label": "Olympia Middle School vs. North Mac Middle School",
+        "label": "Olympia Middle vs. North Mac Middle",
         "start": "2026-11-14T16:55:00.000Z"
       },
       {
         "key": "gamadb6cf4e3c",
         "url": "https://www.nfhsnetwork.com/events/auburn-high-school-auburn-auburn-il/gamadb6cf4e3c",
-        "label": "Olympia Middle School vs. North Mac Middle School",
+        "label": "Olympia Middle vs. North Mac Middle",
         "start": "2026-11-14T18:10:00.000Z"
       },
       {
         "key": "gam40586cdb07",
         "url": "https://www.nfhsnetwork.com/events/auburn-high-school-auburn-auburn-il/gam40586cdb07",
-        "label": "Olympia Middle School vs. Auburn Junior High School",
+        "label": "Olympia Middle vs. Auburn JH",
         "start": "2026-11-14T19:25:00.000Z"
       },
       {
         "key": "gam594880e2b7",
         "url": "https://www.nfhsnetwork.com/events/auburn-high-school-auburn-auburn-il/gam594880e2b7",
-        "label": "Olympia Middle School vs. Auburn Junior High School",
+        "label": "Olympia Middle vs. Auburn JH",
         "start": "2026-11-14T20:40:00.000Z"
       }
     ],
@@ -2913,7 +2913,7 @@
       {
         "key": "gamfad940894a",
         "url": "https://www.nfhsnetwork.com/events/auburn-high-school-auburn-auburn-il/gamfad940894a",
-        "label": "Pleasant Plains Middle School vs. Auburn Junior High School",
+        "label": "Pleasant Plains Middle vs. Auburn JH",
         "start": "2027-02-23T23:55:00.000Z"
       }
     ],
@@ -3136,7 +3136,7 @@
       {
         "key": "gam6df9278a9e",
         "url": "https://www.nfhsnetwork.com/events/orion-high-school-orion-il/gam6df9278a9e",
-        "label": "Rockridge Junior High School vs. Orion",
+        "label": "Rockridge JH vs. Orion",
         "start": "2026-12-14T23:30:00.000Z"
       }
     ],
@@ -3166,31 +3166,31 @@
       {
         "key": "gam877fe3c1c4",
         "url": "https://www.nfhsnetwork.com/events/north-mac-high-school-virden-il/gam877fe3c1c4",
-        "label": "Sangamon Valley Middle School vs. North Mac",
+        "label": "Sangamon Valley Middle vs. North Mac",
         "start": "2026-11-24T00:00:00.000Z"
       },
       {
         "key": "gam03dc79bab7",
         "url": "https://www.nfhsnetwork.com/events/auburn-high-school-auburn-auburn-il/gam03dc79bab7",
-        "label": "Sangamon Valley Middle School vs. North Mac Middle School",
+        "label": "Sangamon Valley Middle vs. North Mac Middle",
         "start": "2026-12-26T19:25:00.000Z"
       },
       {
         "key": "gam6efa11c61b",
         "url": "https://www.nfhsnetwork.com/events/auburn-high-school-auburn-auburn-il/gam6efa11c61b",
-        "label": "Sangamon Valley Middle School vs. North Mac Middle School",
+        "label": "Sangamon Valley Middle vs. North Mac Middle",
         "start": "2026-12-26T20:40:00.000Z"
       },
       {
         "key": "gam3673c3ff8b",
         "url": "https://www.nfhsnetwork.com/events/new-berlin-high-school-new-berlin-il/gam3673c3ff8b",
-        "label": "Sangamon Valley Middle School vs. New Berlin",
+        "label": "Sangamon Valley Middle vs. New Berlin",
         "start": "2027-01-04T23:55:00.000Z"
       },
       {
         "key": "gam057b10644a",
         "url": "https://www.nfhsnetwork.com/events/auburn-high-school-auburn-auburn-il/gam057b10644a",
-        "label": "Sangamon Valley Middle School vs. Auburn",
+        "label": "Sangamon Valley Middle vs. Auburn",
         "start": "2027-01-05T23:55:00.000Z"
       }
     ],
@@ -3240,7 +3240,7 @@
       {
         "key": "gam80edef0f20",
         "url": "https://www.nfhsnetwork.com/events/orion-high-school-orion-il/gam80edef0f20",
-        "label": "Sherrard Junior High School vs. Orion",
+        "label": "Sherrard JH vs. Orion",
         "start": "2026-12-16T23:30:00.000Z"
       }
     ],
@@ -3323,7 +3323,7 @@
       {
         "key": "gam73fcec3d31",
         "url": "https://www.nfhsnetwork.com/events/north-mac-high-school-virden-il/gam73fcec3d31",
-        "label": "Southwestern Middle School vs. North Mac",
+        "label": "Southwestern Middle vs. North Mac",
         "start": "2027-01-08T00:00:00.000Z"
       }
     ],
@@ -3344,7 +3344,7 @@
       {
         "key": "gam750e1fe3e7",
         "url": "https://www.nfhsnetwork.com/events/spoon-river-valley-high-school-coop-w-cuba-london-mills-il/gam750e1fe3e7",
-        "label": "Farmington Central Junior High School vs. SRV",
+        "label": "Farmington Central JH vs. SRV",
         "start": "2027-01-12T00:00:00.000Z"
       },
       {
@@ -3356,7 +3356,7 @@
       {
         "key": "gamd4038c166d",
         "url": "https://www.nfhsnetwork.com/events/spoon-river-valley-high-school-coop-w-cuba-london-mills-il/gamd4038c166d",
-        "label": "Ingersoll Middle School vs. SRV",
+        "label": "Ingersoll Middle vs. SRV",
         "start": "2027-02-26T00:00:00.000Z"
       }
     ],
@@ -3468,7 +3468,7 @@
       {
         "key": "gamc1c8171768",
         "url": "https://www.nfhsnetwork.com/events/st-thomas-catholic-school-philo-il/gamc1c8171768",
-        "label": "Chrisman-Scottland Junior High School vs. St Thomas",
+        "label": "Chrisman-Scottland JH vs. St Thomas",
         "start": "2026-12-03T23:25:00.000Z"
       },
       {
@@ -3556,7 +3556,7 @@
       {
         "key": "game06f8f967c",
         "url": "https://www.nfhsnetwork.com/events/stark-county-high-school-toulon-il/game06f8f967c",
-        "label": "Midland Middle School vs. Stark County",
+        "label": "Midland Middle vs. Stark County",
         "start": "2026-12-10T23:30:00.000Z"
       },
       {
@@ -3604,7 +3604,7 @@
       {
         "key": "gam9c4e85d582",
         "url": "https://www.nfhsnetwork.com/events/auburn-high-school-auburn-auburn-il/gam9c4e85d582",
-        "label": "Taylorville Junior High School vs. Auburn",
+        "label": "Taylorville JH vs. Auburn",
         "start": "2027-01-21T23:55:00.000Z"
       }
     ],
@@ -3628,7 +3628,7 @@
       {
         "key": "gam14df01f90f",
         "url": "https://www.nfhsnetwork.com/events/tremont-high-school-tremont-il/gam14df01f90f",
-        "label": "Chillicothe Junior High School vs. Tremont",
+        "label": "Chillicothe JH vs. Tremont",
         "start": "2026-10-31T13:55:00.000Z"
       },
       {
@@ -3836,7 +3836,7 @@
       {
         "key": "gam30be041829",
         "url": "https://www.nfhsnetwork.com/events/rockridge-high-school-taylor-ridge-il/gam30be041829",
-        "label": "United Junior High School vs. Rockridge",
+        "label": "United JH vs. Rockridge",
         "start": "2026-12-03T23:30:00.000Z"
       }
     ],
@@ -3851,7 +3851,7 @@
       {
         "key": "gama56fe58cd0",
         "url": "https://www.nfhsnetwork.com/events/unity-high-school-tolono-tolono-il/gama56fe58cd0",
-        "label": "Maroa-Forsyth Middle School vs. Unity",
+        "label": "Maroa-Forsyth Middle vs. Unity",
         "start": "2026-11-24T23:55:00.000Z"
       },
       {
@@ -3887,7 +3887,7 @@
       {
         "key": "gamf3879caf2d",
         "url": "https://www.nfhsnetwork.com/events/unity-high-school-tolono-tolono-il/gamf3879caf2d",
-        "label": "Charleston Middle School vs. Unity",
+        "label": "Charleston Middle vs. Unity",
         "start": "2027-01-12T23:55:00.000Z"
       },
       {
@@ -3931,7 +3931,7 @@
       {
         "key": "gam35b8f7b681",
         "url": "https://www.nfhsnetwork.com/events/bureau-valley-high-school-manlius-il/gam35b8f7b681",
-        "label": "Wallace School vs. Bureau Valley",
+        "label": "Wallace vs. Bureau Valley",
         "start": "2027-01-07T22:30:00.000Z"
       }
     ],
@@ -3997,7 +3997,7 @@
       {
         "key": "gam008d54f2a4",
         "url": "https://www.nfhsnetwork.com/events/milford-high-school-milford-il/gam008d54f2a4",
-        "label": "Westville Junior High School vs. Milford",
+        "label": "Westville JH vs. Milford",
         "start": "2026-12-10T23:30:00.000Z"
       }
     ],
