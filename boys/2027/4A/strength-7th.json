@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-16 16:03",
+  "updatedAt": "2026-12-25 13:21",
   "teamList": [
     "Alton",
     "Arlington Heights South",
@@ -127,58 +127,16 @@
       "regional": 1,
       "rank": 1,
       "of": 8,
-      "rating": 0.7636,
-      "opponentsWinPct": 0.691,
-      "ratedGames": 5,
-      "classAverage": 4.0,
-      "mix": {
-        "1A": 0,
-        "2A": 0,
-        "3A": 0,
-        "4A": 7,
-        "other": 6
-      },
-      "vsBigger": {
-        "wins": 0,
-        "losses": 0
-      },
-      "qualityWins": 1
-    },
-    "Vernon Hills Hawthorn South": {
-      "regional": 1,
-      "rank": 2,
-      "of": 8,
-      "rating": 0.7546,
-      "opponentsWinPct": 0.643,
+      "rating": 0.7838,
+      "opponentsWinPct": 0.719,
       "ratedGames": 7,
       "classAverage": 4.0,
       "mix": {
         "1A": 0,
         "2A": 0,
         "3A": 0,
-        "4A": 9,
-        "other": 0
-      },
-      "vsBigger": {
-        "wins": 0,
-        "losses": 0
-      },
-      "qualityWins": 2
-    },
-    "Vernon Hills Hawthorn North": {
-      "regional": 1,
-      "rank": 3,
-      "of": 8,
-      "rating": 0.7485,
-      "opponentsWinPct": 0.635,
-      "ratedGames": 6,
-      "classAverage": 4.0,
-      "mix": {
-        "1A": 0,
-        "2A": 0,
-        "3A": 0,
-        "4A": 9,
-        "other": 0
+        "4A": 7,
+        "other": 7
       },
       "vsBigger": {
         "wins": 0,
@@ -188,10 +146,10 @@
     },
     "Lake Zurich South": {
       "regional": 1,
-      "rank": 4,
+      "rank": 2,
       "of": 8,
-      "rating": 0.7466,
-      "opponentsWinPct": 0.622,
+      "rating": 0.7421,
+      "opponentsWinPct": 0.61,
       "ratedGames": 7,
       "classAverage": 4.0,
       "mix": {
@@ -207,13 +165,55 @@
       },
       "qualityWins": 0
     },
+    "Vernon Hills Hawthorn North": {
+      "regional": 1,
+      "rank": 3,
+      "of": 8,
+      "rating": 0.7393,
+      "opponentsWinPct": 0.603,
+      "ratedGames": 7,
+      "classAverage": 4.0,
+      "mix": {
+        "1A": 0,
+        "2A": 0,
+        "3A": 0,
+        "4A": 9,
+        "other": 0
+      },
+      "vsBigger": {
+        "wins": 0,
+        "losses": 0
+      },
+      "qualityWins": 1
+    },
+    "Vernon Hills Hawthorn South": {
+      "regional": 1,
+      "rank": 4,
+      "of": 8,
+      "rating": 0.7275,
+      "opponentsWinPct": 0.569,
+      "ratedGames": 8,
+      "classAverage": 4.0,
+      "mix": {
+        "1A": 0,
+        "2A": 0,
+        "3A": 0,
+        "4A": 9,
+        "other": 0
+      },
+      "vsBigger": {
+        "wins": 0,
+        "losses": 0
+      },
+      "qualityWins": 1
+    },
     "Barrington Prairie": {
       "regional": 1,
       "rank": 5,
       "of": 8,
-      "rating": 0.7382,
-      "opponentsWinPct": 0.595,
-      "ratedGames": 8,
+      "rating": 0.7233,
+      "opponentsWinPct": 0.554,
+      "ratedGames": 10,
       "classAverage": 4.0,
       "mix": {
         "1A": 0,
@@ -226,15 +226,15 @@
         "wins": 0,
         "losses": 0
       },
-      "qualityWins": 6
+      "qualityWins": 5
     },
     "Arlington Heights South": {
       "regional": 1,
       "rank": 6,
       "of": 8,
-      "rating": 0.72,
-      "opponentsWinPct": 0.567,
-      "ratedGames": 4,
+      "rating": 0.717,
+      "opponentsWinPct": 0.551,
+      "ratedGames": 5,
       "classAverage": 4.0,
       "mix": {
         "1A": 0,
@@ -253,9 +253,9 @@
       "regional": 1,
       "rank": 7,
       "of": 8,
-      "rating": 0.7191,
-      "opponentsWinPct": 0.548,
-      "ratedGames": 8,
+      "rating": 0.7163,
+      "opponentsWinPct": 0.539,
+      "ratedGames": 9,
       "classAverage": 4.0,
       "mix": {
         "1A": 0,
@@ -268,15 +268,15 @@
         "wins": 0,
         "losses": 0
       },
-      "qualityWins": 4
+      "qualityWins": 2
     },
     "Barrington Station": {
       "regional": 1,
       "rank": 8,
       "of": 8,
-      "rating": 0.6908,
-      "opponentsWinPct": 0.477,
-      "ratedGames": 8,
+      "rating": 0.7114,
+      "opponentsWinPct": 0.527,
+      "ratedGames": 10,
       "classAverage": 4.0,
       "mix": {
         "1A": 0,
@@ -295,15 +295,15 @@
       "regional": 2,
       "rank": 1,
       "of": 8,
-      "rating": 0.7133,
-      "opponentsWinPct": 0.693,
-      "ratedGames": 4,
-      "classAverage": 3.67,
+      "rating": 0.7345,
+      "opponentsWinPct": 0.718,
+      "ratedGames": 5,
+      "classAverage": 3.71,
       "mix": {
         "1A": 0,
         "2A": 0,
         "3A": 2,
-        "4A": 4,
+        "4A": 5,
         "other": 0
       },
       "vsBigger": {
@@ -316,8 +316,8 @@
       "regional": 2,
       "rank": 2,
       "of": 8,
-      "rating": 0.7079,
-      "opponentsWinPct": 0.615,
+      "rating": 0.7123,
+      "opponentsWinPct": 0.63,
       "ratedGames": 4,
       "classAverage": 3.8,
       "mix": {
@@ -337,14 +337,14 @@
       "regional": 2,
       "rank": 3,
       "of": 8,
-      "rating": 0.6901,
-      "opponentsWinPct": 0.615,
+      "rating": 0.7123,
+      "opponentsWinPct": 0.63,
       "ratedGames": 4,
-      "classAverage": 3.67,
+      "classAverage": 3.8,
       "mix": {
         "1A": 0,
         "2A": 0,
-        "3A": 2,
+        "3A": 1,
         "4A": 4,
         "other": 11
       },
@@ -354,12 +354,54 @@
       },
       "qualityWins": 0
     },
-    "Sandwich": {
+    "Rockford Eisenhower": {
       "regional": 2,
       "rank": 4,
       "of": 8,
-      "rating": 0.6313,
-      "opponentsWinPct": 0.692,
+      "rating": 0.649,
+      "opponentsWinPct": 0.494,
+      "ratedGames": 11,
+      "classAverage": 3.64,
+      "mix": {
+        "1A": 0,
+        "2A": 1,
+        "3A": 2,
+        "4A": 8,
+        "other": 7
+      },
+      "vsBigger": {
+        "wins": 0,
+        "losses": 0
+      },
+      "qualityWins": 4
+    },
+    "Rockford Marshall": {
+      "regional": 2,
+      "rank": 5,
+      "of": 8,
+      "rating": 0.6451,
+      "opponentsWinPct": 0.485,
+      "ratedGames": 9,
+      "classAverage": 3.64,
+      "mix": {
+        "1A": 0,
+        "2A": 1,
+        "3A": 2,
+        "4A": 8,
+        "other": 0
+      },
+      "vsBigger": {
+        "wins": 0,
+        "losses": 0
+      },
+      "qualityWins": 0
+    },
+    "Sandwich": {
+      "regional": 2,
+      "rank": 6,
+      "of": 8,
+      "rating": 0.6286,
+      "opponentsWinPct": 0.686,
       "ratedGames": 10,
       "classAverage": 2.87,
       "mix": {
@@ -375,55 +417,13 @@
       },
       "qualityWins": 0
     },
-    "Rockford Eisenhower": {
-      "regional": 2,
-      "rank": 5,
-      "of": 8,
-      "rating": 0.6308,
-      "opponentsWinPct": 0.476,
-      "ratedGames": 9,
-      "classAverage": 3.56,
-      "mix": {
-        "1A": 0,
-        "2A": 1,
-        "3A": 2,
-        "4A": 6,
-        "other": 7
-      },
-      "vsBigger": {
-        "wins": 0,
-        "losses": 0
-      },
-      "qualityWins": 3
-    },
-    "Rockford Marshall": {
-      "regional": 2,
-      "rank": 6,
-      "of": 8,
-      "rating": 0.6252,
-      "opponentsWinPct": 0.446,
-      "ratedGames": 8,
-      "classAverage": 3.6,
-      "mix": {
-        "1A": 0,
-        "2A": 1,
-        "3A": 2,
-        "4A": 7,
-        "other": 0
-      },
-      "vsBigger": {
-        "wins": 0,
-        "losses": 0
-      },
-      "qualityWins": 0
-    },
     "Rockford RESA": {
       "regional": 2,
       "rank": 7,
       "of": 8,
-      "rating": 0.5801,
-      "opponentsWinPct": 0.38,
-      "ratedGames": 7,
+      "rating": 0.5521,
+      "opponentsWinPct": 0.315,
+      "ratedGames": 8,
       "classAverage": 3.44,
       "mix": {
         "1A": 0,
@@ -442,9 +442,9 @@
       "regional": 2,
       "rank": 8,
       "of": 8,
-      "rating": 0.4643,
-      "opponentsWinPct": 0.412,
-      "ratedGames": 11,
+      "rating": 0.4972,
+      "opponentsWinPct": 0.487,
+      "ratedGames": 14,
       "classAverage": 2.52,
       "mix": {
         "1A": 4,
@@ -457,7 +457,7 @@
         "wins": 0,
         "losses": 0
       },
-      "qualityWins": 3
+      "qualityWins": 5
     },
     "Evanston Nichols": {
       "regional": 3,
@@ -526,8 +526,8 @@
       "regional": 3,
       "rank": 4,
       "of": 8,
-      "rating": 0.6735,
-      "opponentsWinPct": 0.412,
+      "rating": 0.6808,
+      "opponentsWinPct": 0.436,
       "ratedGames": 4,
       "classAverage": 4.0,
       "mix": {
@@ -547,8 +547,8 @@
       "regional": 3,
       "rank": 5,
       "of": 8,
-      "rating": 0.6628,
-      "opponentsWinPct": 0.376,
+      "rating": 0.6725,
+      "opponentsWinPct": 0.408,
       "ratedGames": 4,
       "classAverage": 4.0,
       "mix": {
@@ -568,8 +568,8 @@
       "regional": 3,
       "rank": 6,
       "of": 8,
-      "rating": 0.6614,
-      "opponentsWinPct": 0.371,
+      "rating": 0.6638,
+      "opponentsWinPct": 0.379,
       "ratedGames": 4,
       "classAverage": 4.0,
       "mix": {
@@ -583,14 +583,14 @@
         "wins": 0,
         "losses": 0
       },
-      "qualityWins": 0
+      "qualityWins": 1
     },
     "Summit Heritage": {
       "regional": 3,
       "rank": 7,
       "of": 8,
-      "rating": 0.6561,
-      "opponentsWinPct": 0.354,
+      "rating": 0.6551,
+      "opponentsWinPct": 0.35,
       "ratedGames": 4,
       "classAverage": 4.0,
       "mix": {
@@ -610,8 +610,8 @@
       "regional": 3,
       "rank": 8,
       "of": 8,
-      "rating": 0.6194,
-      "opponentsWinPct": 0.338,
+      "rating": 0.6182,
+      "opponentsWinPct": 0.334,
       "ratedGames": 5,
       "classAverage": 3.8,
       "mix": {
@@ -625,35 +625,35 @@
         "wins": 0,
         "losses": 0
       },
-      "qualityWins": 1
+      "qualityWins": 2
     },
     "Bolingbrook Jane Addams": {
       "regional": 4,
       "rank": 1,
       "of": 7,
-      "rating": 0.7623,
-      "opponentsWinPct": 0.663,
-      "ratedGames": 7,
+      "rating": 0.7544,
+      "opponentsWinPct": 0.615,
+      "ratedGames": 15,
       "classAverage": 4.0,
       "mix": {
         "1A": 0,
         "2A": 0,
         "3A": 0,
-        "4A": 13,
+        "4A": 17,
         "other": 0
       },
       "vsBigger": {
         "wins": 0,
         "losses": 0
       },
-      "qualityWins": 3
+      "qualityWins": 8
     },
     "Woodridge Jefferson": {
       "regional": 4,
       "rank": 2,
       "of": 7,
-      "rating": 0.7031,
-      "opponentsWinPct": 0.549,
+      "rating": 0.7176,
+      "opponentsWinPct": 0.583,
       "ratedGames": 10,
       "classAverage": 3.87,
       "mix": {
@@ -669,34 +669,13 @@
       },
       "qualityWins": 1
     },
-    "Bolingbrook Brooks": {
+    "Bolingbrook Humphrey": {
       "regional": 4,
       "rank": 3,
       "of": 7,
-      "rating": 0.6934,
-      "opponentsWinPct": 0.486,
-      "ratedGames": 15,
-      "classAverage": 4.0,
-      "mix": {
-        "1A": 0,
-        "2A": 0,
-        "3A": 0,
-        "4A": 19,
-        "other": 0
-      },
-      "vsBigger": {
-        "wins": 0,
-        "losses": 0
-      },
-      "qualityWins": 1
-    },
-    "Bolingbrook Humphrey": {
-      "regional": 4,
-      "rank": 4,
-      "of": 7,
-      "rating": 0.68,
-      "opponentsWinPct": 0.445,
-      "ratedGames": 6,
+      "rating": 0.7141,
+      "opponentsWinPct": 0.533,
+      "ratedGames": 10,
       "classAverage": 4.0,
       "mix": {
         "1A": 0,
@@ -709,15 +688,36 @@
         "wins": 0,
         "losses": 0
       },
-      "qualityWins": 1
+      "qualityWins": 2
+    },
+    "Bolingbrook Brooks": {
+      "regional": 4,
+      "rank": 4,
+      "of": 7,
+      "rating": 0.7026,
+      "opponentsWinPct": 0.506,
+      "ratedGames": 15,
+      "classAverage": 4.0,
+      "mix": {
+        "1A": 0,
+        "2A": 0,
+        "3A": 0,
+        "4A": 20,
+        "other": 0
+      },
+      "vsBigger": {
+        "wins": 0,
+        "losses": 0
+      },
+      "qualityWins": 2
     },
     "Downers Grove O'Neill": {
       "regional": 4,
       "rank": 5,
       "of": 7,
-      "rating": 0.6597,
-      "opponentsWinPct": 0.512,
-      "ratedGames": 5,
+      "rating": 0.6509,
+      "opponentsWinPct": 0.487,
+      "ratedGames": 6,
       "classAverage": 3.67,
       "mix": {
         "1A": 0,
@@ -736,8 +736,8 @@
       "regional": 4,
       "rank": 6,
       "of": 7,
-      "rating": 0.6275,
-      "opponentsWinPct": 0.41,
+      "rating": 0.6403,
+      "opponentsWinPct": 0.445,
       "ratedGames": 6,
       "classAverage": 3.7,
       "mix": {
@@ -757,8 +757,8 @@
       "regional": 4,
       "rank": 7,
       "of": 7,
-      "rating": 0.6222,
-      "opponentsWinPct": 0.387,
+      "rating": 0.6341,
+      "opponentsWinPct": 0.422,
       "ratedGames": 5,
       "classAverage": 3.7,
       "mix": {
@@ -778,8 +778,8 @@
       "regional": 5,
       "rank": 1,
       "of": 8,
-      "rating": 0.7755,
-      "opponentsWinPct": 0.794,
+      "rating": 0.7777,
+      "opponentsWinPct": 0.802,
       "ratedGames": 3,
       "classAverage": 4.0,
       "mix": {
@@ -799,9 +799,9 @@
       "regional": 5,
       "rank": 2,
       "of": 8,
-      "rating": 0.728,
-      "opponentsWinPct": 0.609,
-      "ratedGames": 12,
+      "rating": 0.7461,
+      "opponentsWinPct": 0.646,
+      "ratedGames": 13,
       "classAverage": 3.84,
       "mix": {
         "1A": 0,
@@ -820,8 +820,8 @@
       "regional": 5,
       "rank": 3,
       "of": 8,
-      "rating": 0.7114,
-      "opponentsWinPct": 0.554,
+      "rating": 0.7127,
+      "opponentsWinPct": 0.557,
       "ratedGames": 9,
       "classAverage": 3.92,
       "mix": {
@@ -841,9 +841,9 @@
       "regional": 5,
       "rank": 4,
       "of": 8,
-      "rating": 0.679,
-      "opponentsWinPct": 0.488,
-      "ratedGames": 12,
+      "rating": 0.6867,
+      "opponentsWinPct": 0.505,
+      "ratedGames": 13,
       "classAverage": 3.88,
       "mix": {
         "1A": 0,
@@ -858,12 +858,33 @@
       },
       "qualityWins": 1
     },
-    "Lansing Memorial": {
+    "Markham Prairie-Hills": {
       "regional": 5,
       "rank": 5,
       "of": 8,
-      "rating": 0.6656,
-      "opponentsWinPct": 0.475,
+      "rating": 0.6828,
+      "opponentsWinPct": 0.562,
+      "ratedGames": 7,
+      "classAverage": 3.69,
+      "mix": {
+        "1A": 0,
+        "2A": 0,
+        "3A": 4,
+        "4A": 9,
+        "other": 2
+      },
+      "vsBigger": {
+        "wins": 0,
+        "losses": 0
+      },
+      "qualityWins": 3
+    },
+    "Lansing Memorial": {
+      "regional": 5,
+      "rank": 6,
+      "of": 8,
+      "rating": 0.6617,
+      "opponentsWinPct": 0.465,
       "ratedGames": 8,
       "classAverage": 3.82,
       "mix": {
@@ -878,27 +899,6 @@
         "losses": 0
       },
       "qualityWins": 0
-    },
-    "Markham Prairie-Hills": {
-      "regional": 5,
-      "rank": 6,
-      "of": 8,
-      "rating": 0.6617,
-      "opponentsWinPct": 0.507,
-      "ratedGames": 7,
-      "classAverage": 3.69,
-      "mix": {
-        "1A": 0,
-        "2A": 0,
-        "3A": 4,
-        "4A": 9,
-        "other": 2
-      },
-      "vsBigger": {
-        "wins": 0,
-        "losses": 0
-      },
-      "qualityWins": 1
     },
     "Phoenix Coolidge": {
       "regional": 5,
@@ -946,9 +946,9 @@
       "regional": 6,
       "rank": 1,
       "of": 7,
-      "rating": 0.7947,
-      "opponentsWinPct": 0.748,
-      "ratedGames": 9,
+      "rating": 0.8067,
+      "opponentsWinPct": 0.762,
+      "ratedGames": 11,
       "classAverage": 3.94,
       "mix": {
         "1A": 0,
@@ -967,9 +967,9 @@
       "regional": 6,
       "rank": 2,
       "of": 7,
-      "rating": 0.736,
-      "opponentsWinPct": 0.615,
-      "ratedGames": 11,
+      "rating": 0.7529,
+      "opponentsWinPct": 0.645,
+      "ratedGames": 14,
       "classAverage": 3.89,
       "mix": {
         "1A": 0,
@@ -988,9 +988,9 @@
       "regional": 6,
       "rank": 3,
       "of": 7,
-      "rating": 0.7239,
-      "opponentsWinPct": 0.607,
-      "ratedGames": 13,
+      "rating": 0.7181,
+      "opponentsWinPct": 0.592,
+      "ratedGames": 14,
       "classAverage": 3.81,
       "mix": {
         "1A": 0,
@@ -1009,9 +1009,9 @@
       "regional": 6,
       "rank": 4,
       "of": 7,
-      "rating": 0.7238,
-      "opponentsWinPct": 0.565,
-      "ratedGames": 15,
+      "rating": 0.712,
+      "opponentsWinPct": 0.54,
+      "ratedGames": 16,
       "classAverage": 3.95,
       "mix": {
         "1A": 0,
@@ -1026,13 +1026,34 @@
       },
       "qualityWins": 4
     },
-    "Mokena": {
+    "Frankfort Summit Hill": {
       "regional": 6,
       "rank": 5,
       "of": 7,
-      "rating": 0.6857,
-      "opponentsWinPct": 0.499,
-      "ratedGames": 14,
+      "rating": 0.6762,
+      "opponentsWinPct": 0.479,
+      "ratedGames": 13,
+      "classAverage": 3.89,
+      "mix": {
+        "1A": 0,
+        "2A": 1,
+        "3A": 0,
+        "4A": 18,
+        "other": 0
+      },
+      "vsBigger": {
+        "wins": 0,
+        "losses": 0
+      },
+      "qualityWins": 5
+    },
+    "Mokena": {
+      "regional": 6,
+      "rank": 6,
+      "of": 7,
+      "rating": 0.6709,
+      "opponentsWinPct": 0.468,
+      "ratedGames": 15,
       "classAverage": 3.89,
       "mix": {
         "1A": 0,
@@ -1047,34 +1068,13 @@
       },
       "qualityWins": 5
     },
-    "Frankfort Summit Hill": {
-      "regional": 6,
-      "rank": 6,
-      "of": 7,
-      "rating": 0.6731,
-      "opponentsWinPct": 0.472,
-      "ratedGames": 13,
-      "classAverage": 3.89,
-      "mix": {
-        "1A": 0,
-        "2A": 1,
-        "3A": 0,
-        "4A": 18,
-        "other": 0
-      },
-      "vsBigger": {
-        "wins": 0,
-        "losses": 0
-      },
-      "qualityWins": 4
-    },
     "Flossmoor Parker": {
       "regional": 6,
       "rank": 7,
       "of": 7,
-      "rating": 0.6185,
-      "opponentsWinPct": 0.372,
-      "ratedGames": 11,
+      "rating": 0.6239,
+      "opponentsWinPct": 0.387,
+      "ratedGames": 12,
       "classAverage": 3.81,
       "mix": {
         "1A": 0,
@@ -1087,15 +1087,15 @@
         "wins": 0,
         "losses": 0
       },
-      "qualityWins": 3
+      "qualityWins": 2
     },
     "New Lenox Martino": {
       "regional": 7,
       "rank": 1,
       "of": 8,
-      "rating": 0.7912,
-      "opponentsWinPct": 0.739,
-      "ratedGames": 7,
+      "rating": 0.794,
+      "opponentsWinPct": 0.735,
+      "ratedGames": 8,
       "classAverage": 4.0,
       "mix": {
         "1A": 0,
@@ -1114,9 +1114,9 @@
       "regional": 7,
       "rank": 2,
       "of": 8,
-      "rating": 0.7474,
-      "opponentsWinPct": 0.601,
-      "ratedGames": 14,
+      "rating": 0.7273,
+      "opponentsWinPct": 0.558,
+      "ratedGames": 15,
       "classAverage": 4.0,
       "mix": {
         "1A": 0,
@@ -1129,21 +1129,21 @@
         "wins": 0,
         "losses": 0
       },
-      "qualityWins": 4
+      "qualityWins": 5
     },
     "Romeoville Martinez": {
       "regional": 7,
       "rank": 3,
       "of": 8,
-      "rating": 0.7099,
-      "opponentsWinPct": 0.547,
-      "ratedGames": 8,
-      "classAverage": 3.93,
+      "rating": 0.7189,
+      "opponentsWinPct": 0.558,
+      "ratedGames": 13,
+      "classAverage": 3.94,
       "mix": {
         "1A": 0,
         "2A": 0,
         "3A": 1,
-        "4A": 14,
+        "4A": 16,
         "other": 0
       },
       "vsBigger": {
@@ -1156,9 +1156,9 @@
       "regional": 7,
       "rank": 4,
       "of": 8,
-      "rating": 0.6874,
-      "opponentsWinPct": 0.562,
-      "ratedGames": 10,
+      "rating": 0.6913,
+      "opponentsWinPct": 0.567,
+      "ratedGames": 13,
       "classAverage": 3.71,
       "mix": {
         "1A": 1,
@@ -1171,15 +1171,15 @@
         "wins": 0,
         "losses": 0
       },
-      "qualityWins": 2
+      "qualityWins": 4
     },
     "Lockport Oak Prairie": {
       "regional": 7,
       "rank": 5,
       "of": 8,
-      "rating": 0.6856,
-      "opponentsWinPct": 0.549,
-      "ratedGames": 17,
+      "rating": 0.6879,
+      "opponentsWinPct": 0.553,
+      "ratedGames": 18,
       "classAverage": 3.71,
       "mix": {
         "1A": 0,
@@ -1198,9 +1198,9 @@
       "regional": 7,
       "rank": 6,
       "of": 8,
-      "rating": 0.6732,
-      "opponentsWinPct": 0.553,
-      "ratedGames": 11,
+      "rating": 0.6402,
+      "opponentsWinPct": 0.479,
+      "ratedGames": 14,
       "classAverage": 3.62,
       "mix": {
         "1A": 1,
@@ -1213,15 +1213,15 @@
         "wins": 0,
         "losses": 0
       },
-      "qualityWins": 4
+      "qualityWins": 3
     },
     "Lemont Old Quarry": {
       "regional": 7,
       "rank": 7,
       "of": 8,
-      "rating": 0.6302,
-      "opponentsWinPct": 0.418,
-      "ratedGames": 9,
+      "rating": 0.6398,
+      "opponentsWinPct": 0.442,
+      "ratedGames": 10,
       "classAverage": 3.73,
       "mix": {
         "1A": 0,
@@ -1240,9 +1240,9 @@
       "regional": 7,
       "rank": 8,
       "of": 8,
-      "rating": 0.5461,
-      "opponentsWinPct": 0.453,
-      "ratedGames": 11,
+      "rating": 0.5497,
+      "opponentsWinPct": 0.462,
+      "ratedGames": 12,
       "classAverage": 3.0,
       "mix": {
         "1A": 4,
@@ -1257,13 +1257,34 @@
       },
       "qualityWins": 2
     },
-    "Shorewood Troy": {
+    "Yorkville": {
       "regional": 8,
       "rank": 1,
       "of": 7,
-      "rating": 0.7358,
-      "opponentsWinPct": 0.608,
-      "ratedGames": 17,
+      "rating": 0.7225,
+      "opponentsWinPct": 0.688,
+      "ratedGames": 1,
+      "classAverage": 4.0,
+      "mix": {
+        "1A": 0,
+        "2A": 0,
+        "3A": 0,
+        "4A": 3,
+        "other": 19
+      },
+      "vsBigger": {
+        "wins": 0,
+        "losses": 0
+      },
+      "qualityWins": 1
+    },
+    "Shorewood Troy": {
+      "regional": 8,
+      "rank": 2,
+      "of": 7,
+      "rating": 0.717,
+      "opponentsWinPct": 0.568,
+      "ratedGames": 19,
       "classAverage": 3.88,
       "mix": {
         "1A": 0,
@@ -1276,22 +1297,22 @@
         "wins": 0,
         "losses": 0
       },
-      "qualityWins": 8
+      "qualityWins": 9
     },
-    "Yorkville": {
+    "Joliet Dirksen": {
       "regional": 8,
-      "rank": 2,
+      "rank": 3,
       "of": 7,
-      "rating": 0.7225,
-      "opponentsWinPct": 0.688,
-      "ratedGames": 1,
-      "classAverage": 4.0,
+      "rating": 0.7001,
+      "opponentsWinPct": 0.531,
+      "ratedGames": 8,
+      "classAverage": 3.91,
       "mix": {
         "1A": 0,
         "2A": 0,
-        "3A": 0,
-        "4A": 3,
-        "other": 18
+        "3A": 1,
+        "4A": 10,
+        "other": 0
       },
       "vsBigger": {
         "wins": 0,
@@ -1301,10 +1322,10 @@
     },
     "Minooka": {
       "regional": 8,
-      "rank": 3,
+      "rank": 4,
       "of": 7,
-      "rating": 0.6892,
-      "opponentsWinPct": 0.505,
+      "rating": 0.6968,
+      "opponentsWinPct": 0.522,
       "ratedGames": 14,
       "classAverage": 3.9,
       "mix": {
@@ -1318,56 +1339,35 @@
         "wins": 0,
         "losses": 0
       },
-      "qualityWins": 2
-    },
-    "Joliet Dirksen": {
-      "regional": 8,
-      "rank": 4,
-      "of": 7,
-      "rating": 0.6826,
-      "opponentsWinPct": 0.486,
-      "ratedGames": 4,
-      "classAverage": 3.9,
-      "mix": {
-        "1A": 0,
-        "2A": 0,
-        "3A": 1,
-        "4A": 9,
-        "other": 0
-      },
-      "vsBigger": {
-        "wins": 0,
-        "losses": 0
-      },
-      "qualityWins": 1
+      "qualityWins": 4
     },
     "Joliet Hufford": {
       "regional": 8,
       "rank": 5,
       "of": 7,
-      "rating": 0.6751,
-      "opponentsWinPct": 0.532,
-      "ratedGames": 6,
-      "classAverage": 3.73,
+      "rating": 0.6908,
+      "opponentsWinPct": 0.55,
+      "ratedGames": 10,
+      "classAverage": 3.77,
       "mix": {
         "1A": 1,
         "2A": 0,
         "3A": 0,
-        "4A": 10,
+        "4A": 12,
         "other": 0
       },
       "vsBigger": {
         "wins": 0,
         "losses": 0
       },
-      "qualityWins": 1
+      "qualityWins": 2
     },
     "Channahon": {
       "regional": 8,
       "rank": 6,
       "of": 7,
-      "rating": 0.5991,
-      "opponentsWinPct": 0.509,
+      "rating": 0.6002,
+      "opponentsWinPct": 0.511,
       "ratedGames": 10,
       "classAverage": 3.21,
       "mix": {
@@ -1387,9 +1387,9 @@
       "regional": 8,
       "rank": 7,
       "of": 7,
-      "rating": 0.5648,
-      "opponentsWinPct": 0.496,
-      "ratedGames": 16,
+      "rating": 0.568,
+      "opponentsWinPct": 0.503,
+      "ratedGames": 18,
       "classAverage": 3.0,
       "mix": {
         "1A": 1,
@@ -1402,36 +1402,15 @@
         "wins": 0,
         "losses": 0
       },
-      "qualityWins": 5
-    },
-    "University Park Crete Monee": {
-      "regional": 9,
-      "rank": 1,
-      "of": 7,
-      "rating": 0.7657,
-      "opponentsWinPct": 0.697,
-      "ratedGames": 5,
-      "classAverage": 4.0,
-      "mix": {
-        "1A": 0,
-        "2A": 0,
-        "3A": 0,
-        "4A": 8,
-        "other": 0
-      },
-      "vsBigger": {
-        "wins": 0,
-        "losses": 0
-      },
-      "qualityWins": 2
+      "qualityWins": 3
     },
     "Manhattan": {
       "regional": 9,
-      "rank": 2,
+      "rank": 1,
       "of": 7,
-      "rating": 0.7141,
-      "opponentsWinPct": 0.628,
-      "ratedGames": 10,
+      "rating": 0.7299,
+      "opponentsWinPct": 0.66,
+      "ratedGames": 11,
       "classAverage": 3.7,
       "mix": {
         "1A": 0,
@@ -1444,35 +1423,56 @@
         "wins": 0,
         "losses": 0
       },
-      "qualityWins": 0
+      "qualityWins": 1
     },
-    "Kankakee JHS": {
+    "University Park Crete Monee": {
       "regional": 9,
-      "rank": 3,
+      "rank": 2,
       "of": 7,
-      "rating": 0.7111,
-      "opponentsWinPct": 0.636,
-      "ratedGames": 10,
-      "classAverage": 3.65,
+      "rating": 0.7291,
+      "opponentsWinPct": 0.576,
+      "ratedGames": 7,
+      "classAverage": 4.0,
       "mix": {
-        "1A": 1,
+        "1A": 0,
         "2A": 0,
-        "3A": 3,
-        "4A": 13,
+        "3A": 0,
+        "4A": 8,
         "other": 0
       },
       "vsBigger": {
         "wins": 0,
         "losses": 0
       },
-      "qualityWins": 2
+      "qualityWins": 3
+    },
+    "Kankakee JHS": {
+      "regional": 9,
+      "rank": 3,
+      "of": 7,
+      "rating": 0.6956,
+      "opponentsWinPct": 0.605,
+      "ratedGames": 14,
+      "classAverage": 3.6,
+      "mix": {
+        "1A": 1,
+        "2A": 1,
+        "3A": 3,
+        "4A": 15,
+        "other": 0
+      },
+      "vsBigger": {
+        "wins": 0,
+        "losses": 0
+      },
+      "qualityWins": 3
     },
     "Park Forest Michelle Obama STA": {
       "regional": 9,
       "rank": 4,
       "of": 7,
-      "rating": 0.6207,
-      "opponentsWinPct": 0.337,
+      "rating": 0.6159,
+      "opponentsWinPct": 0.323,
       "ratedGames": 6,
       "classAverage": 3.85,
       "mix": {
@@ -1486,42 +1486,21 @@
         "wins": 0,
         "losses": 0
       },
-      "qualityWins": 2
+      "qualityWins": 1
     },
     "Bourbonnais UGC": {
       "regional": 9,
       "rank": 5,
       "of": 7,
-      "rating": 0.6203,
-      "opponentsWinPct": 0.53,
-      "ratedGames": 9,
-      "classAverage": 3.31,
+      "rating": 0.6115,
+      "opponentsWinPct": 0.538,
+      "ratedGames": 10,
+      "classAverage": 3.21,
       "mix": {
         "1A": 0,
-        "2A": 2,
+        "2A": 3,
         "3A": 5,
         "4A": 6,
-        "other": 0
-      },
-      "vsBigger": {
-        "wins": 0,
-        "losses": 0
-      },
-      "qualityWins": 0
-    },
-    "Coal City": {
-      "regional": 9,
-      "rank": 6,
-      "of": 7,
-      "rating": 0.5852,
-      "opponentsWinPct": 0.483,
-      "ratedGames": 5,
-      "classAverage": 3.18,
-      "mix": {
-        "1A": 0,
-        "2A": 2,
-        "3A": 5,
-        "4A": 4,
         "other": 0
       },
       "vsBigger": {
@@ -1532,59 +1511,17 @@
     },
     "Manteno": {
       "regional": 9,
-      "rank": 7,
+      "rank": 6,
       "of": 7,
-      "rating": 0.5692,
-      "opponentsWinPct": 0.548,
-      "ratedGames": 14,
-      "classAverage": 2.85,
+      "rating": 0.5781,
+      "opponentsWinPct": 0.564,
+      "ratedGames": 15,
+      "classAverage": 2.86,
       "mix": {
         "1A": 3,
         "2A": 3,
-        "3A": 8,
+        "3A": 9,
         "4A": 6,
-        "other": 0
-      },
-      "vsBigger": {
-        "wins": 0,
-        "losses": 0
-      },
-      "qualityWins": 7
-    },
-    "Danville North Ridge": {
-      "regional": 10,
-      "rank": 1,
-      "of": 8,
-      "rating": 0.7584,
-      "opponentsWinPct": 0.871,
-      "ratedGames": 2,
-      "classAverage": 3.88,
-      "mix": {
-        "1A": 0,
-        "2A": 0,
-        "3A": 2,
-        "4A": 15,
-        "other": 0
-      },
-      "vsBigger": {
-        "wins": 0,
-        "losses": 0
-      },
-      "qualityWins": 0
-    },
-    "Mahomet-Seymour": {
-      "regional": 10,
-      "rank": 2,
-      "of": 8,
-      "rating": 0.7043,
-      "opponentsWinPct": 0.608,
-      "ratedGames": 15,
-      "classAverage": 3.65,
-      "mix": {
-        "1A": 0,
-        "2A": 1,
-        "3A": 5,
-        "4A": 14,
         "other": 0
       },
       "vsBigger": {
@@ -1593,19 +1530,61 @@
       },
       "qualityWins": 8
     },
-    "Urbana MS": {
+    "Coal City": {
+      "regional": 9,
+      "rank": 7,
+      "of": 7,
+      "rating": 0.565,
+      "opponentsWinPct": 0.469,
+      "ratedGames": 7,
+      "classAverage": 3.08,
+      "mix": {
+        "1A": 1,
+        "2A": 2,
+        "3A": 5,
+        "4A": 5,
+        "other": 0
+      },
+      "vsBigger": {
+        "wins": 0,
+        "losses": 0
+      },
+      "qualityWins": 0
+    },
+    "Danville North Ridge": {
       "regional": 10,
-      "rank": 3,
+      "rank": 1,
       "of": 8,
-      "rating": 0.6951,
-      "opponentsWinPct": 0.629,
-      "ratedGames": 3,
-      "classAverage": 3.71,
+      "rating": 0.7583,
+      "opponentsWinPct": 0.875,
+      "ratedGames": 2,
+      "classAverage": 3.88,
       "mix": {
         "1A": 0,
-        "2A": 1,
-        "3A": 0,
-        "4A": 6,
+        "2A": 0,
+        "3A": 2,
+        "4A": 14,
+        "other": 0
+      },
+      "vsBigger": {
+        "wins": 0,
+        "losses": 0
+      },
+      "qualityWins": 0
+    },
+    "Champaign Edison": {
+      "regional": 10,
+      "rank": 2,
+      "of": 8,
+      "rating": 0.7451,
+      "opponentsWinPct": 0.708,
+      "ratedGames": 5,
+      "classAverage": 3.82,
+      "mix": {
+        "1A": 0,
+        "2A": 0,
+        "3A": 2,
+        "4A": 9,
         "other": 0
       },
       "vsBigger": {
@@ -1614,18 +1593,18 @@
       },
       "qualityWins": 1
     },
-    "Champaign Edison": {
+    "Urbana MS": {
       "regional": 10,
-      "rank": 4,
+      "rank": 3,
       "of": 8,
-      "rating": 0.6847,
-      "opponentsWinPct": 0.571,
-      "ratedGames": 2,
-      "classAverage": 3.78,
+      "rating": 0.7187,
+      "opponentsWinPct": 0.673,
+      "ratedGames": 4,
+      "classAverage": 3.75,
       "mix": {
         "1A": 0,
-        "2A": 0,
-        "3A": 2,
+        "2A": 1,
+        "3A": 0,
         "4A": 7,
         "other": 0
       },
@@ -1633,15 +1612,36 @@
         "wins": 0,
         "losses": 0
       },
-      "qualityWins": 1
+      "qualityWins": 2
+    },
+    "Mahomet-Seymour": {
+      "regional": 10,
+      "rank": 4,
+      "of": 8,
+      "rating": 0.7185,
+      "opponentsWinPct": 0.63,
+      "ratedGames": 17,
+      "classAverage": 3.67,
+      "mix": {
+        "1A": 0,
+        "2A": 1,
+        "3A": 5,
+        "4A": 15,
+        "other": 0
+      },
+      "vsBigger": {
+        "wins": 0,
+        "losses": 0
+      },
+      "qualityWins": 10
     },
     "Champaign Jefferson": {
       "regional": 10,
       "rank": 5,
       "of": 8,
-      "rating": 0.6669,
-      "opponentsWinPct": 0.334,
-      "ratedGames": 2,
+      "rating": 0.6617,
+      "opponentsWinPct": 0.351,
+      "ratedGames": 3,
       "classAverage": 4.0,
       "mix": {
         "1A": 0,
@@ -1660,9 +1660,9 @@
       "regional": 10,
       "rank": 6,
       "of": 8,
-      "rating": 0.6641,
-      "opponentsWinPct": 0.632,
-      "ratedGames": 5,
+      "rating": 0.6448,
+      "opponentsWinPct": 0.565,
+      "ratedGames": 7,
       "classAverage": 3.4,
       "mix": {
         "1A": 2,
@@ -1681,8 +1681,8 @@
       "regional": 10,
       "rank": 7,
       "of": 8,
-      "rating": 0.6096,
-      "opponentsWinPct": 0.628,
+      "rating": 0.6155,
+      "opponentsWinPct": 0.64,
       "ratedGames": 17,
       "classAverage": 2.86,
       "mix": {
@@ -1702,8 +1702,8 @@
       "regional": 10,
       "rank": 8,
       "of": 8,
-      "rating": 0.5818,
-      "opponentsWinPct": 0.205,
+      "rating": 0.6078,
+      "opponentsWinPct": 0.335,
       "ratedGames": 2,
       "classAverage": 3.56,
       "mix": {
@@ -1723,9 +1723,9 @@
       "regional": 11,
       "rank": 1,
       "of": 7,
-      "rating": 0.7453,
-      "opponentsWinPct": 0.672,
-      "ratedGames": 11,
+      "rating": 0.7333,
+      "opponentsWinPct": 0.639,
+      "ratedGames": 13,
       "classAverage": 3.77,
       "mix": {
         "1A": 0,
@@ -1738,15 +1738,15 @@
         "wins": 0,
         "losses": 0
       },
-      "qualityWins": 2
+      "qualityWins": 3
     },
     "Normal Chiddix": {
       "regional": 11,
       "rank": 2,
       "of": 7,
-      "rating": 0.7107,
-      "opponentsWinPct": 0.608,
-      "ratedGames": 18,
+      "rating": 0.7118,
+      "opponentsWinPct": 0.609,
+      "ratedGames": 19,
       "classAverage": 3.68,
       "mix": {
         "1A": 0,
@@ -1761,97 +1761,55 @@
       },
       "qualityWins": 1
     },
-    "Morton JHS": {
+    "Normal Parkside": {
       "regional": 11,
       "rank": 3,
       "of": 7,
-      "rating": 0.6969,
-      "opponentsWinPct": 0.631,
-      "ratedGames": 10,
-      "classAverage": 3.56,
+      "rating": 0.6892,
+      "opponentsWinPct": 0.539,
+      "ratedGames": 21,
+      "classAverage": 3.77,
+      "mix": {
+        "1A": 0,
+        "2A": 0,
+        "3A": 5,
+        "4A": 17,
+        "other": 0
+      },
+      "vsBigger": {
+        "wins": 0,
+        "losses": 0
+      },
+      "qualityWins": 2
+    },
+    "Morton JHS": {
+      "regional": 11,
+      "rank": 4,
+      "of": 7,
+      "rating": 0.6863,
+      "opponentsWinPct": 0.609,
+      "ratedGames": 13,
+      "classAverage": 3.52,
       "mix": {
         "1A": 1,
         "2A": 0,
-        "3A": 5,
-        "4A": 12,
+        "3A": 7,
+        "4A": 13,
         "other": 2
       },
       "vsBigger": {
         "wins": 0,
         "losses": 0
       },
-      "qualityWins": 5
-    },
-    "Normal Parkside": {
-      "regional": 11,
-      "rank": 4,
-      "of": 7,
-      "rating": 0.6837,
-      "opponentsWinPct": 0.531,
-      "ratedGames": 19,
-      "classAverage": 3.76,
-      "mix": {
-        "1A": 0,
-        "2A": 0,
-        "3A": 5,
-        "4A": 16,
-        "other": 0
-      },
-      "vsBigger": {
-        "wins": 0,
-        "losses": 0
-      },
-      "qualityWins": 2
-    },
-    "Washington Central": {
-      "regional": 11,
-      "rank": 5,
-      "of": 7,
-      "rating": 0.6714,
-      "opponentsWinPct": 0.687,
-      "ratedGames": 7,
-      "classAverage": 3.25,
-      "mix": {
-        "1A": 1,
-        "2A": 3,
-        "3A": 6,
-        "4A": 10,
-        "other": 1
-      },
-      "vsBigger": {
-        "wins": 0,
-        "losses": 0
-      },
-      "qualityWins": 2
-    },
-    "Normal Kingsley": {
-      "regional": 11,
-      "rank": 6,
-      "of": 7,
-      "rating": 0.6573,
-      "opponentsWinPct": 0.511,
-      "ratedGames": 8,
-      "classAverage": 3.65,
-      "mix": {
-        "1A": 0,
-        "2A": 2,
-        "3A": 2,
-        "4A": 13,
-        "other": 0
-      },
-      "vsBigger": {
-        "wins": 0,
-        "losses": 0
-      },
-      "qualityWins": 3
+      "qualityWins": 6
     },
     "Bloomington JHS": {
       "regional": 11,
-      "rank": 7,
+      "rank": 5,
       "of": 7,
-      "rating": 0.6571,
-      "opponentsWinPct": 0.381,
-      "ratedGames": 6,
+      "rating": 0.6817,
+      "opponentsWinPct": 0.454,
+      "ratedGames": 8,
       "classAverage": 4.0,
       "mix": {
         "1A": 0,
@@ -1866,34 +1824,55 @@
       },
       "qualityWins": 0
     },
-    "Dunlap Valley MS": {
-      "regional": 12,
-      "rank": 1,
-      "of": 8,
-      "rating": 0.6688,
-      "opponentsWinPct": 0.612,
-      "ratedGames": 13,
-      "classAverage": 3.38,
+    "Normal Kingsley": {
+      "regional": 11,
+      "rank": 6,
+      "of": 7,
+      "rating": 0.6656,
+      "opponentsWinPct": 0.53,
+      "ratedGames": 9,
+      "classAverage": 3.65,
       "mix": {
         "1A": 0,
+        "2A": 2,
+        "3A": 2,
+        "4A": 13,
+        "other": 0
+      },
+      "vsBigger": {
+        "wins": 0,
+        "losses": 0
+      },
+      "qualityWins": 4
+    },
+    "Washington Central": {
+      "regional": 11,
+      "rank": 7,
+      "of": 7,
+      "rating": 0.6544,
+      "opponentsWinPct": 0.615,
+      "ratedGames": 15,
+      "classAverage": 3.25,
+      "mix": {
+        "1A": 1,
         "2A": 3,
-        "3A": 7,
-        "4A": 11,
+        "3A": 6,
+        "4A": 10,
         "other": 1
       },
       "vsBigger": {
         "wins": 0,
         "losses": 0
       },
-      "qualityWins": 2
+      "qualityWins": 5
     },
     "Dunlap MS": {
       "regional": 12,
-      "rank": 2,
+      "rank": 1,
       "of": 8,
-      "rating": 0.6654,
-      "opponentsWinPct": 0.613,
-      "ratedGames": 9,
+      "rating": 0.6692,
+      "opponentsWinPct": 0.615,
+      "ratedGames": 11,
       "classAverage": 3.39,
       "mix": {
         "1A": 0,
@@ -1908,13 +1887,34 @@
       },
       "qualityWins": 0
     },
+    "Dunlap Valley MS": {
+      "regional": 12,
+      "rank": 2,
+      "of": 8,
+      "rating": 0.668,
+      "opponentsWinPct": 0.605,
+      "ratedGames": 16,
+      "classAverage": 3.38,
+      "mix": {
+        "1A": 0,
+        "2A": 3,
+        "3A": 7,
+        "4A": 11,
+        "other": 1
+      },
+      "vsBigger": {
+        "wins": 0,
+        "losses": 0
+      },
+      "qualityWins": 2
+    },
     "Galesburg JHS": {
       "regional": 12,
       "rank": 3,
       "of": 8,
-      "rating": 0.6332,
-      "opponentsWinPct": 0.589,
-      "ratedGames": 8,
+      "rating": 0.6384,
+      "opponentsWinPct": 0.599,
+      "ratedGames": 9,
       "classAverage": 3.23,
       "mix": {
         "1A": 1,
@@ -1929,76 +1929,13 @@
       },
       "qualityWins": 2
     },
-    "East Peoria Central": {
+    "Pekin Edison": {
       "regional": 12,
       "rank": 4,
       "of": 8,
-      "rating": 0.6204,
-      "opponentsWinPct": 0.501,
+      "rating": 0.6203,
+      "opponentsWinPct": 0.543,
       "ratedGames": 10,
-      "classAverage": 3.4,
-      "mix": {
-        "1A": 0,
-        "2A": 3,
-        "3A": 6,
-        "4A": 11,
-        "other": 0
-      },
-      "vsBigger": {
-        "wins": 0,
-        "losses": 0
-      },
-      "qualityWins": 0
-    },
-    "Canton Ingersoll": {
-      "regional": 12,
-      "rank": 5,
-      "of": 8,
-      "rating": 0.6002,
-      "opponentsWinPct": 0.557,
-      "ratedGames": 17,
-      "classAverage": 3.04,
-      "mix": {
-        "1A": 1,
-        "2A": 6,
-        "3A": 7,
-        "4A": 9,
-        "other": 0
-      },
-      "vsBigger": {
-        "wins": 0,
-        "losses": 0
-      },
-      "qualityWins": 5
-    },
-    "Pekin Broadmoor": {
-      "regional": 12,
-      "rank": 6,
-      "of": 8,
-      "rating": 0.5988,
-      "opponentsWinPct": 0.49,
-      "ratedGames": 9,
-      "classAverage": 3.27,
-      "mix": {
-        "1A": 1,
-        "2A": 4,
-        "3A": 5,
-        "4A": 12,
-        "other": 0
-      },
-      "vsBigger": {
-        "wins": 0,
-        "losses": 0
-      },
-      "qualityWins": 2
-    },
-    "Pekin Edison": {
-      "regional": 12,
-      "rank": 7,
-      "of": 8,
-      "rating": 0.5856,
-      "opponentsWinPct": 0.458,
-      "ratedGames": 7,
       "classAverage": 3.26,
       "mix": {
         "1A": 2,
@@ -2013,13 +1950,76 @@
       },
       "qualityWins": 0
     },
+    "Pekin Broadmoor": {
+      "regional": 12,
+      "rank": 5,
+      "of": 8,
+      "rating": 0.6179,
+      "opponentsWinPct": 0.534,
+      "ratedGames": 11,
+      "classAverage": 3.27,
+      "mix": {
+        "1A": 1,
+        "2A": 4,
+        "3A": 5,
+        "4A": 12,
+        "other": 0
+      },
+      "vsBigger": {
+        "wins": 0,
+        "losses": 0
+      },
+      "qualityWins": 2
+    },
+    "East Peoria Central": {
+      "regional": 12,
+      "rank": 6,
+      "of": 8,
+      "rating": 0.6057,
+      "opponentsWinPct": 0.469,
+      "ratedGames": 14,
+      "classAverage": 3.4,
+      "mix": {
+        "1A": 0,
+        "2A": 3,
+        "3A": 6,
+        "4A": 11,
+        "other": 0
+      },
+      "vsBigger": {
+        "wins": 0,
+        "losses": 0
+      },
+      "qualityWins": 1
+    },
+    "Canton Ingersoll": {
+      "regional": 12,
+      "rank": 7,
+      "of": 8,
+      "rating": 0.6031,
+      "opponentsWinPct": 0.552,
+      "ratedGames": 18,
+      "classAverage": 3.08,
+      "mix": {
+        "1A": 1,
+        "2A": 6,
+        "3A": 7,
+        "4A": 10,
+        "other": 0
+      },
+      "vsBigger": {
+        "wins": 0,
+        "losses": 0
+      },
+      "qualityWins": 3
+    },
     "Macomb": {
       "regional": 12,
       "rank": 8,
       "of": 8,
-      "rating": 0.5356,
-      "opponentsWinPct": 0.493,
-      "ratedGames": 12,
+      "rating": 0.5455,
+      "opponentsWinPct": 0.515,
+      "ratedGames": 13,
       "classAverage": 2.79,
       "mix": {
         "1A": 0,
@@ -2032,14 +2032,14 @@
         "wins": 0,
         "losses": 0
       },
-      "qualityWins": 5
+      "qualityWins": 6
     },
     "Mattoon": {
       "regional": 13,
       "rank": 1,
       "of": 7,
-      "rating": 0.696,
-      "opponentsWinPct": 0.699,
+      "rating": 0.687,
+      "opponentsWinPct": 0.68,
       "ratedGames": 15,
       "classAverage": 3.26,
       "mix": {
@@ -2055,33 +2055,12 @@
       },
       "qualityWins": 2
     },
-    "Mt. Zion": {
+    "Charleston": {
       "regional": 13,
       "rank": 2,
       "of": 7,
-      "rating": 0.6635,
-      "opponentsWinPct": 0.568,
-      "ratedGames": 17,
-      "classAverage": 3.48,
-      "mix": {
-        "1A": 1,
-        "2A": 2,
-        "3A": 5,
-        "4A": 15,
-        "other": 0
-      },
-      "vsBigger": {
-        "wins": 0,
-        "losses": 0
-      },
-      "qualityWins": 7
-    },
-    "Charleston": {
-      "regional": 13,
-      "rank": 3,
-      "of": 7,
-      "rating": 0.6532,
-      "opponentsWinPct": 0.603,
+      "rating": 0.6711,
+      "opponentsWinPct": 0.643,
       "ratedGames": 12,
       "classAverage": 3.3,
       "mix": {
@@ -2097,12 +2076,54 @@
       },
       "qualityWins": 3
     },
-    "Effingham JHS": {
+    "Mt. Zion": {
+      "regional": 13,
+      "rank": 3,
+      "of": 7,
+      "rating": 0.6634,
+      "opponentsWinPct": 0.568,
+      "ratedGames": 17,
+      "classAverage": 3.48,
+      "mix": {
+        "1A": 1,
+        "2A": 2,
+        "3A": 5,
+        "4A": 15,
+        "other": 0
+      },
+      "vsBigger": {
+        "wins": 0,
+        "losses": 0
+      },
+      "qualityWins": 8
+    },
+    "Rochester": {
       "regional": 13,
       "rank": 4,
       "of": 7,
-      "rating": 0.6314,
-      "opponentsWinPct": 0.613,
+      "rating": 0.6451,
+      "opponentsWinPct": 0.65,
+      "ratedGames": 12,
+      "classAverage": 3.08,
+      "mix": {
+        "1A": 3,
+        "2A": 3,
+        "3A": 7,
+        "4A": 11,
+        "other": 0
+      },
+      "vsBigger": {
+        "wins": 0,
+        "losses": 0
+      },
+      "qualityWins": 1
+    },
+    "Effingham JHS": {
+      "regional": 13,
+      "rank": 5,
+      "of": 7,
+      "rating": 0.6306,
+      "opponentsWinPct": 0.611,
       "ratedGames": 9,
       "classAverage": 3.13,
       "mix": {
@@ -2118,40 +2139,19 @@
       },
       "qualityWins": 1
     },
-    "Rochester": {
-      "regional": 13,
-      "rank": 5,
-      "of": 7,
-      "rating": 0.6295,
-      "opponentsWinPct": 0.624,
-      "ratedGames": 9,
-      "classAverage": 3.08,
-      "mix": {
-        "1A": 3,
-        "2A": 3,
-        "3A": 7,
-        "4A": 11,
-        "other": 0
-      },
-      "vsBigger": {
-        "wins": 0,
-        "losses": 0
-      },
-      "qualityWins": 1
-    },
     "Decatur Stephen Decatur": {
       "regional": 13,
       "rank": 6,
       "of": 7,
-      "rating": 0.619,
-      "opponentsWinPct": 0.491,
-      "ratedGames": 9,
-      "classAverage": 3.42,
+      "rating": 0.6117,
+      "opponentsWinPct": 0.467,
+      "ratedGames": 14,
+      "classAverage": 3.45,
       "mix": {
         "1A": 0,
         "2A": 4,
-        "3A": 3,
-        "4A": 12,
+        "3A": 4,
+        "4A": 14,
         "other": 0
       },
       "vsBigger": {
@@ -2164,8 +2164,8 @@
       "regional": 13,
       "rank": 7,
       "of": 7,
-      "rating": 0.5854,
-      "opponentsWinPct": 0.478,
+      "rating": 0.5899,
+      "opponentsWinPct": 0.488,
       "ratedGames": 14,
       "classAverage": 3.22,
       "mix": {
@@ -2185,15 +2185,15 @@
       "regional": 14,
       "rank": 1,
       "of": 8,
-      "rating": 0.7146,
-      "opponentsWinPct": 0.868,
-      "ratedGames": 3,
-      "classAverage": 3.4,
+      "rating": 0.7236,
+      "opponentsWinPct": 0.875,
+      "ratedGames": 4,
+      "classAverage": 3.33,
       "mix": {
         "1A": 1,
         "2A": 1,
         "3A": 1,
-        "4A": 7,
+        "4A": 6,
         "other": 0
       },
       "vsBigger": {
@@ -2206,9 +2206,9 @@
       "regional": 14,
       "rank": 2,
       "of": 8,
-      "rating": 0.6987,
-      "opponentsWinPct": 0.572,
-      "ratedGames": 14,
+      "rating": 0.6907,
+      "opponentsWinPct": 0.554,
+      "ratedGames": 15,
       "classAverage": 3.74,
       "mix": {
         "1A": 0,
@@ -2227,9 +2227,9 @@
       "regional": 14,
       "rank": 3,
       "of": 8,
-      "rating": 0.6969,
-      "opponentsWinPct": 0.617,
-      "ratedGames": 7,
+      "rating": 0.6866,
+      "opponentsWinPct": 0.58,
+      "ratedGames": 10,
       "classAverage": 3.64,
       "mix": {
         "1A": 0,
@@ -2244,18 +2244,39 @@
       },
       "qualityWins": 3
     },
-    "Springfield Lincoln (Co-op)": {
+    "Springfield Washington (Co-op)": {
       "regional": 14,
       "rank": 4,
       "of": 8,
-      "rating": 0.6909,
-      "opponentsWinPct": 0.697,
+      "rating": 0.6821,
+      "opponentsWinPct": 0.599,
       "ratedGames": 7,
-      "classAverage": 3.37,
+      "classAverage": 3.58,
+      "mix": {
+        "1A": 0,
+        "2A": 1,
+        "3A": 3,
+        "4A": 8,
+        "other": 0
+      },
+      "vsBigger": {
+        "wins": 0,
+        "losses": 0
+      },
+      "qualityWins": 0
+    },
+    "Springfield Lincoln (Co-op)": {
+      "regional": 14,
+      "rank": 5,
+      "of": 8,
+      "rating": 0.6606,
+      "opponentsWinPct": 0.61,
+      "ratedGames": 10,
+      "classAverage": 3.35,
       "mix": {
         "1A": 1,
         "2A": 2,
-        "3A": 5,
+        "3A": 6,
         "4A": 11,
         "other": 0
       },
@@ -2267,11 +2288,11 @@
     },
     "Springfield Jefferson": {
       "regional": 14,
-      "rank": 5,
+      "rank": 6,
       "of": 8,
-      "rating": 0.6761,
-      "opponentsWinPct": 0.721,
-      "ratedGames": 7,
+      "rating": 0.6563,
+      "opponentsWinPct": 0.644,
+      "ratedGames": 12,
       "classAverage": 3.19,
       "mix": {
         "1A": 2,
@@ -2286,19 +2307,40 @@
       },
       "qualityWins": 0
     },
+    "Springfield Franklin": {
+      "regional": 14,
+      "rank": 7,
+      "of": 8,
+      "rating": 0.6325,
+      "opponentsWinPct": 0.526,
+      "ratedGames": 16,
+      "classAverage": 3.4,
+      "mix": {
+        "1A": 1,
+        "2A": 3,
+        "3A": 3,
+        "4A": 13,
+        "other": 0
+      },
+      "vsBigger": {
+        "wins": 0,
+        "losses": 0
+      },
+      "qualityWins": 9
+    },
     "Jacksonville MS": {
       "regional": 14,
-      "rank": 6,
+      "rank": 8,
       "of": 8,
-      "rating": 0.6356,
-      "opponentsWinPct": 0.599,
-      "ratedGames": 13,
-      "classAverage": 3.18,
+      "rating": 0.625,
+      "opponentsWinPct": 0.567,
+      "ratedGames": 15,
+      "classAverage": 3.2,
       "mix": {
         "1A": 2,
-        "2A": 2,
+        "2A": 3,
         "3A": 4,
-        "4A": 9,
+        "4A": 11,
         "other": 1
       },
       "vsBigger": {
@@ -2307,55 +2349,34 @@
       },
       "qualityWins": 5
     },
-    "Springfield Washington (Co-op)": {
-      "regional": 14,
-      "rank": 7,
-      "of": 8,
-      "rating": 0.6302,
-      "opponentsWinPct": 0.49,
-      "ratedGames": 4,
-      "classAverage": 3.5,
+    "Edwardsville Liberty": {
+      "regional": 15,
+      "rank": 1,
+      "of": 7,
+      "rating": 0.7046,
+      "opponentsWinPct": 0.597,
+      "ratedGames": 9,
+      "classAverage": 3.73,
       "mix": {
         "1A": 0,
         "2A": 1,
         "3A": 2,
-        "4A": 5,
-        "other": 0
+        "4A": 12,
+        "other": 3
       },
       "vsBigger": {
         "wins": 0,
         "losses": 0
       },
-      "qualityWins": 0
-    },
-    "Springfield Franklin": {
-      "regional": 14,
-      "rank": 8,
-      "of": 8,
-      "rating": 0.5666,
-      "opponentsWinPct": 0.361,
-      "ratedGames": 4,
-      "classAverage": 3.31,
-      "mix": {
-        "1A": 1,
-        "2A": 3,
-        "3A": 2,
-        "4A": 10,
-        "other": 0
-      },
-      "vsBigger": {
-        "wins": 0,
-        "losses": 0
-      },
-      "qualityWins": 1
+      "qualityWins": 2
     },
     "Edwardsville Lincoln": {
       "regional": 15,
-      "rank": 1,
+      "rank": 2,
       "of": 7,
-      "rating": 0.7192,
-      "opponentsWinPct": 0.631,
-      "ratedGames": 8,
+      "rating": 0.7038,
+      "opponentsWinPct": 0.587,
+      "ratedGames": 10,
       "classAverage": 3.75,
       "mix": {
         "1A": 0,
@@ -2370,54 +2391,12 @@
       },
       "qualityWins": 3
     },
-    "Edwardsville Liberty": {
-      "regional": 15,
-      "rank": 2,
-      "of": 7,
-      "rating": 0.6999,
-      "opponentsWinPct": 0.589,
-      "ratedGames": 8,
-      "classAverage": 3.73,
-      "mix": {
-        "1A": 0,
-        "2A": 1,
-        "3A": 2,
-        "4A": 12,
-        "other": 3
-      },
-      "vsBigger": {
-        "wins": 0,
-        "losses": 0
-      },
-      "qualityWins": 3
-    },
-    "Alton": {
+    "Granite City Coolidge": {
       "regional": 15,
       "rank": 3,
       "of": 7,
-      "rating": 0.688,
-      "opponentsWinPct": 0.6,
-      "ratedGames": 12,
-      "classAverage": 3.57,
-      "mix": {
-        "1A": 1,
-        "2A": 1,
-        "3A": 1,
-        "4A": 11,
-        "other": 2
-      },
-      "vsBigger": {
-        "wins": 0,
-        "losses": 0
-      },
-      "qualityWins": 6
-    },
-    "Granite City Coolidge": {
-      "regional": 15,
-      "rank": 4,
-      "of": 7,
-      "rating": 0.6776,
-      "opponentsWinPct": 0.544,
+      "rating": 0.6898,
+      "opponentsWinPct": 0.572,
       "ratedGames": 10,
       "classAverage": 3.69,
       "mix": {
@@ -2431,20 +2410,20 @@
         "wins": 0,
         "losses": 0
       },
-      "qualityWins": 1
+      "qualityWins": 2
     },
-    "Bethalto Trimpe": {
+    "Alton": {
       "regional": 15,
-      "rank": 5,
+      "rank": 4,
       "of": 7,
-      "rating": 0.6046,
-      "opponentsWinPct": 0.51,
-      "ratedGames": 15,
-      "classAverage": 3.25,
+      "rating": 0.681,
+      "opponentsWinPct": 0.596,
+      "ratedGames": 12,
+      "classAverage": 3.53,
       "mix": {
         "1A": 1,
-        "2A": 4,
-        "3A": 4,
+        "2A": 1,
+        "3A": 2,
         "4A": 11,
         "other": 2
       },
@@ -2452,15 +2431,36 @@
         "wins": 0,
         "losses": 0
       },
-      "qualityWins": 5
+      "qualityWins": 6
+    },
+    "Bethalto Trimpe": {
+      "regional": 15,
+      "rank": 5,
+      "of": 7,
+      "rating": 0.6079,
+      "opponentsWinPct": 0.52,
+      "ratedGames": 15,
+      "classAverage": 3.24,
+      "mix": {
+        "1A": 1,
+        "2A": 4,
+        "3A": 5,
+        "4A": 11,
+        "other": 2
+      },
+      "vsBigger": {
+        "wins": 0,
+        "losses": 0
+      },
+      "qualityWins": 6
     },
     "Jerseyville Community": {
       "regional": 15,
       "rank": 6,
       "of": 7,
-      "rating": 0.5509,
-      "opponentsWinPct": 0.534,
-      "ratedGames": 14,
+      "rating": 0.544,
+      "opponentsWinPct": 0.519,
+      "ratedGames": 16,
       "classAverage": 2.76,
       "mix": {
         "1A": 3,
@@ -2479,9 +2479,9 @@
       "regional": 15,
       "rank": 7,
       "of": 7,
-      "rating": 0.537,
-      "opponentsWinPct": 0.517,
-      "ratedGames": 11,
+      "rating": 0.5331,
+      "opponentsWinPct": 0.508,
+      "ratedGames": 12,
       "classAverage": 2.72,
       "mix": {
         "1A": 3,
@@ -2496,34 +2496,13 @@
       },
       "qualityWins": 0
     },
-    "Collinsville": {
+    "St. Jacob Triad": {
       "regional": 16,
       "rank": 1,
       "of": 7,
-      "rating": 0.755,
-      "opponentsWinPct": 0.653,
-      "ratedGames": 6,
-      "classAverage": 4.0,
-      "mix": {
-        "1A": 0,
-        "2A": 0,
-        "3A": 0,
-        "4A": 9,
-        "other": 0
-      },
-      "vsBigger": {
-        "wins": 0,
-        "losses": 0
-      },
-      "qualityWins": 2
-    },
-    "St. Jacob Triad": {
-      "regional": 16,
-      "rank": 2,
-      "of": 7,
-      "rating": 0.7503,
-      "opponentsWinPct": 0.653,
-      "ratedGames": 14,
+      "rating": 0.7465,
+      "opponentsWinPct": 0.643,
+      "ratedGames": 15,
       "classAverage": 3.84,
       "mix": {
         "1A": 0,
@@ -2538,13 +2517,55 @@
       },
       "qualityWins": 4
     },
-    "Highland MS": {
+    "Collinsville": {
+      "regional": 16,
+      "rank": 2,
+      "of": 7,
+      "rating": 0.7379,
+      "opponentsWinPct": 0.599,
+      "ratedGames": 7,
+      "classAverage": 4.0,
+      "mix": {
+        "1A": 0,
+        "2A": 0,
+        "3A": 0,
+        "4A": 9,
+        "other": 0
+      },
+      "vsBigger": {
+        "wins": 0,
+        "losses": 0
+      },
+      "qualityWins": 2
+    },
+    "Mascoutah": {
       "regional": 16,
       "rank": 3,
       "of": 7,
-      "rating": 0.7308,
-      "opponentsWinPct": 0.624,
-      "ratedGames": 12,
+      "rating": 0.7373,
+      "opponentsWinPct": 0.625,
+      "ratedGames": 9,
+      "classAverage": 3.89,
+      "mix": {
+        "1A": 0,
+        "2A": 0,
+        "3A": 1,
+        "4A": 8,
+        "other": 0
+      },
+      "vsBigger": {
+        "wins": 0,
+        "losses": 0
+      },
+      "qualityWins": 3
+    },
+    "Highland MS": {
+      "regional": 16,
+      "rank": 4,
+      "of": 7,
+      "rating": 0.7253,
+      "opponentsWinPct": 0.608,
+      "ratedGames": 14,
       "classAverage": 3.81,
       "mix": {
         "1A": 0,
@@ -2561,11 +2582,11 @@
     },
     "O'Fallon Carriel": {
       "regional": 16,
-      "rank": 4,
+      "rank": 5,
       "of": 7,
-      "rating": 0.7256,
-      "opponentsWinPct": 0.655,
-      "ratedGames": 10,
+      "rating": 0.7214,
+      "opponentsWinPct": 0.642,
+      "ratedGames": 11,
       "classAverage": 3.69,
       "mix": {
         "1A": 0,
@@ -2580,34 +2601,13 @@
       },
       "qualityWins": 2
     },
-    "Mascoutah": {
-      "regional": 16,
-      "rank": 5,
-      "of": 7,
-      "rating": 0.7172,
-      "opponentsWinPct": 0.584,
-      "ratedGames": 7,
-      "classAverage": 3.89,
-      "mix": {
-        "1A": 0,
-        "2A": 0,
-        "3A": 1,
-        "4A": 8,
-        "other": 0
-      },
-      "vsBigger": {
-        "wins": 0,
-        "losses": 0
-      },
-      "qualityWins": 2
-    },
     "O'Fallon Fulton": {
       "regional": 16,
       "rank": 6,
       "of": 7,
-      "rating": 0.6738,
-      "opponentsWinPct": 0.569,
-      "ratedGames": 12,
+      "rating": 0.6659,
+      "opponentsWinPct": 0.549,
+      "ratedGames": 14,
       "classAverage": 3.57,
       "mix": {
         "1A": 0,
@@ -2620,15 +2620,15 @@
         "wins": 0,
         "losses": 0
       },
-      "qualityWins": 5
+      "qualityWins": 6
     },
     "Cahokia Wirth": {
       "regional": 16,
       "rank": 7,
       "of": 7,
-      "rating": 0.6038,
-      "opponentsWinPct": 0.875,
-      "ratedGames": 1,
+      "rating": 0.5137,
+      "opponentsWinPct": 0.391,
+      "ratedGames": 9,
       "classAverage": 2.94,
       "mix": {
         "1A": 2,
@@ -2641,13 +2641,13 @@
         "wins": 0,
         "losses": 0
       },
-      "qualityWins": 0
+      "qualityWins": 1
     }
   },
   "opponents": {
     "alton": {
       "class": "4A",
-      "wins": 10,
+      "wins": 11,
       "losses": 2,
       "results": [
         {
@@ -2695,7 +2695,7 @@
     "argenta-oreana": {
       "class": "2A",
       "wins": 3,
-      "losses": 6,
+      "losses": 7,
       "results": [
         {
           "o": "monticello",
@@ -2705,12 +2705,16 @@
     },
     "arlington heights south": {
       "class": "4A",
-      "wins": 9,
+      "wins": 10,
       "losses": 3,
       "results": [
         {
           "o": "barrington prairie",
           "w": 0
+        },
+        {
+          "o": "arlington heights thomas",
+          "w": 1
         },
         {
           "o": "arlington heights thomas",
@@ -2728,11 +2732,15 @@
     },
     "arlington heights thomas": {
       "class": "4A",
-      "wins": 3,
-      "losses": 8,
+      "wins": 4,
+      "losses": 9,
       "results": [
         {
           "o": "lake zurich north",
+          "w": 1
+        },
+        {
+          "o": "barrington prairie",
           "w": 1
         },
         {
@@ -2750,13 +2758,17 @@
         {
           "o": "barrington station",
           "w": 0
+        },
+        {
+          "o": "arlington heights south",
+          "w": 0
         }
       ]
     },
     "assumption central a & m": {
       "class": "2A",
-      "wins": 1,
-      "losses": 7,
+      "wins": 4,
+      "losses": 14,
       "results": [
         {
           "o": "monticello",
@@ -2766,7 +2778,7 @@
     },
     "auburn jhs at divernon": {
       "class": "3A",
-      "wins": 15,
+      "wins": 16,
       "losses": 1,
       "results": [
         {
@@ -2789,7 +2801,7 @@
     },
     "avon abingdon avon": {
       "class": "3A",
-      "wins": 2,
+      "wins": 3,
       "losses": 7,
       "results": [
         {
@@ -2803,8 +2815,8 @@
     },
     "barrington prairie": {
       "class": "4A",
-      "wins": 8,
-      "losses": 0,
+      "wins": 9,
+      "losses": 1,
       "results": [
         {
           "o": "lake zurich north",
@@ -2837,13 +2849,21 @@
         {
           "o": "vernon hills hawthorn north",
           "w": 1
+        },
+        {
+          "o": "arlington heights thomas",
+          "w": 0
+        },
+        {
+          "o": "barrington station",
+          "w": 1
         }
       ]
     },
     "barrington station": {
       "class": "4A",
       "wins": 6,
-      "losses": 6,
+      "losses": 8,
       "results": [
         {
           "o": "lake zurich north",
@@ -2851,6 +2871,10 @@
         },
         {
           "o": "lake zurich north",
+          "w": 0
+        },
+        {
+          "o": "barrington prairie",
           "w": 0
         },
         {
@@ -2876,6 +2900,10 @@
         {
           "o": "vernon hills hawthorn north",
           "w": 0
+        },
+        {
+          "o": "vernon hills hawthorn south",
+          "w": 0
         }
       ]
     },
@@ -2883,7 +2911,15 @@
       "class": "1A"
     },
     "beardstown ms": {
-      "class": "3A"
+      "class": "3A",
+      "wins": 8,
+      "losses": 4,
+      "results": [
+        {
+          "o": "macomb",
+          "w": 0
+        }
+      ]
     },
     "beasley": {
       "class": null
@@ -2891,7 +2927,7 @@
     "beecher": {
       "class": "3A",
       "wins": 12,
-      "losses": 3,
+      "losses": 4,
       "results": [
         {
           "o": "manteno",
@@ -2998,7 +3034,7 @@
     },
     "bismarck-henning": {
       "class": "2A",
-      "wins": 7,
+      "wins": 9,
       "losses": 4,
       "results": [
         {
@@ -3024,7 +3060,7 @@
     },
     "bloomington evans": {
       "class": "4A",
-      "wins": 6,
+      "wins": 8,
       "losses": 5,
       "results": [
         {
@@ -3048,6 +3084,10 @@
           "w": 0
         },
         {
+          "o": "washington central",
+          "w": 1
+        },
+        {
           "o": "morton jhs",
           "w": 0
         },
@@ -3059,8 +3099,8 @@
     },
     "bloomington jhs": {
       "class": "4A",
-      "wins": 3,
-      "losses": 3,
+      "wins": 4,
+      "losses": 4,
       "results": [
         {
           "o": "normal chiddix",
@@ -3071,11 +3111,19 @@
           "w": 0
         },
         {
+          "o": "springfield jefferson",
+          "w": 1
+        },
+        {
           "o": "normal parkside",
           "w": 1
         },
         {
           "o": "normal parkside",
+          "w": 0
+        },
+        {
+          "o": "springfield franklin",
           "w": 0
         },
         {
@@ -3091,7 +3139,7 @@
     "blue island kerr": {
       "class": "3A",
       "wins": 0,
-      "losses": 6,
+      "losses": 7,
       "results": [
         {
           "o": "phoenix coolidge",
@@ -3199,16 +3247,20 @@
     },
     "bolingbrook humphrey": {
       "class": "4A",
-      "wins": 4,
-      "losses": 2,
+      "wins": 7,
+      "losses": 3,
       "results": [
         {
           "o": "romeoville martinez",
           "w": 1
         },
         {
-          "o": "romeoville lukancic",
+          "o": "bolingbrook jane addams",
           "w": 0
+        },
+        {
+          "o": "romeoville lukancic",
+          "w": 1
         },
         {
           "o": "woodridge jefferson",
@@ -3225,14 +3277,34 @@
         {
           "o": "minooka",
           "w": 0
+        },
+        {
+          "o": "bolingbrook jane addams",
+          "w": 0
+        },
+        {
+          "o": "romeoville martinez",
+          "w": 1
+        },
+        {
+          "o": "joliet washington",
+          "w": 1
         }
       ]
     },
     "bolingbrook jane addams": {
       "class": "4A",
-      "wins": 6,
+      "wins": 14,
       "losses": 1,
       "results": [
+        {
+          "o": "bolingbrook humphrey",
+          "w": 1
+        },
+        {
+          "o": "bolingbrook humphrey",
+          "w": 1
+        },
         {
           "o": "romeoville lukancic",
           "w": 1
@@ -3254,11 +3326,35 @@
           "w": 1
         },
         {
+          "o": "joliet gompers",
+          "w": 1
+        },
+        {
+          "o": "romeoville martinez",
+          "w": 1
+        },
+        {
           "o": "shorewood troy",
           "w": 0
         },
         {
+          "o": "joliet dirksen",
+          "w": 1
+        },
+        {
           "o": "bolingbrook brooks",
+          "w": 1
+        },
+        {
+          "o": "joliet dirksen",
+          "w": 1
+        },
+        {
+          "o": "joliet hufford",
+          "w": 1
+        },
+        {
+          "o": "joliet hufford",
           "w": 1
         }
       ]
@@ -3274,7 +3370,7 @@
     },
     "bourbonnais ugc": {
       "class": "4A",
-      "wins": 3,
+      "wins": 4,
       "losses": 7,
       "results": [
         {
@@ -3306,8 +3402,12 @@
     "bradley central": {
       "class": "3A",
       "wins": 13,
-      "losses": 2,
+      "losses": 4,
       "results": [
+        {
+          "o": "manteno",
+          "w": 0
+        },
         {
           "o": "manteno",
           "w": 0
@@ -3339,8 +3439,8 @@
     },
     "brimfield": {
       "class": "2A",
-      "wins": 6,
-      "losses": 12,
+      "wins": 7,
+      "losses": 13,
       "results": [
         {
           "o": "dunlap ms",
@@ -3362,7 +3462,7 @@
     },
     "burr ridge gower": {
       "class": "3A",
-      "wins": 4,
+      "wins": 6,
       "losses": 2,
       "results": [
         {
@@ -3373,8 +3473,8 @@
     },
     "burr ridge ms": {
       "class": "2A",
-      "wins": 0,
-      "losses": 2,
+      "wins": 2,
+      "losses": 5,
       "results": [
         {
           "o": "flossmoor parker",
@@ -3384,8 +3484,8 @@
     },
     "bushnell-prairie city": {
       "class": "2A",
-      "wins": 1,
-      "losses": 9,
+      "wins": 2,
+      "losses": 12,
       "results": [
         {
           "o": "macomb",
@@ -3395,11 +3495,19 @@
     },
     "cahokia wirth": {
       "class": "4A",
-      "wins": 0,
-      "losses": 1,
+      "wins": 4,
+      "losses": 11,
       "results": [
         {
           "o": "o'fallon fulton",
+          "w": 0
+        },
+        {
+          "o": "collinsville",
+          "w": 0
+        },
+        {
+          "o": "edwardsville lincoln",
           "w": 0
         }
       ]
@@ -3431,7 +3539,7 @@
     },
     "canton ingersoll": {
       "class": "4A",
-      "wins": 11,
+      "wins": 12,
       "losses": 6,
       "results": [
         {
@@ -3457,7 +3565,7 @@
     },
     "carrollton st. john": {
       "class": "1A",
-      "wins": 9,
+      "wins": 10,
       "losses": 3,
       "results": [
         {
@@ -3483,7 +3591,7 @@
     },
     "casey-westfield": {
       "class": "2A",
-      "wins": 15,
+      "wins": 16,
       "losses": 2,
       "results": [
         {
@@ -3501,12 +3609,24 @@
     },
     "champaign edison": {
       "class": "4A",
-      "wins": 2,
-      "losses": 0,
+      "wins": 3,
+      "losses": 2,
       "results": [
         {
           "o": "mattoon",
           "w": 1
+        },
+        {
+          "o": "mahomet-seymour",
+          "w": 0
+        },
+        {
+          "o": "normal parkside",
+          "w": 1
+        },
+        {
+          "o": "springfield franklin",
+          "w": 0
         }
       ]
     },
@@ -3538,12 +3658,16 @@
     },
     "champaign jefferson": {
       "class": "4A",
-      "wins": 1,
+      "wins": 2,
       "losses": 1,
       "results": [
         {
           "o": "mattoon",
           "w": 0
+        },
+        {
+          "o": "decatur stephen decatur",
+          "w": 1
         },
         {
           "o": "charleston",
@@ -3553,7 +3677,7 @@
     },
     "champaign next generation": {
       "class": "1A",
-      "wins": 8,
+      "wins": 10,
       "losses": 3,
       "results": [
         {
@@ -3564,8 +3688,8 @@
     },
     "champaign st. matthew": {
       "class": "2A",
-      "wins": 9,
-      "losses": 4,
+      "wins": 10,
+      "losses": 5,
       "results": [
         {
           "o": "rantoul eater",
@@ -3640,12 +3764,16 @@
     },
     "chatham glenwood": {
       "class": "4A",
-      "wins": 7,
+      "wins": 8,
       "losses": 7,
       "results": [
         {
           "o": "mt. zion",
           "w": 0
+        },
+        {
+          "o": "normal chiddix",
+          "w": 1
         },
         {
           "o": "bloomington evans",
@@ -3688,7 +3816,7 @@
     "chicago heights ms": {
       "class": "4A",
       "wins": 3,
-      "losses": 9,
+      "losses": 10,
       "results": [
         {
           "o": "flossmoor parker",
@@ -3727,6 +3855,10 @@
           "w": 0
         },
         {
+          "o": "matteson colin powell",
+          "w": 0
+        },
+        {
           "o": "homewood hart",
           "w": 0
         }
@@ -3738,8 +3870,12 @@
     "chillicothe": {
       "class": "3A",
       "wins": 3,
-      "losses": 10,
+      "losses": 11,
       "results": [
+        {
+          "o": "east peoria central",
+          "w": 0
+        },
         {
           "o": "pekin edison",
           "w": 1
@@ -3759,7 +3895,7 @@
     "cicero unity": {
       "class": "4A",
       "wins": 2,
-      "losses": 6,
+      "losses": 8,
       "results": [
         {
           "o": "melrose park stevenson",
@@ -3781,7 +3917,7 @@
     },
     "clinton": {
       "class": "3A",
-      "wins": 11,
+      "wins": 12,
       "losses": 6,
       "results": [
         {
@@ -3801,17 +3937,21 @@
     "coal city": {
       "class": "4A",
       "wins": 2,
-      "losses": 3,
+      "losses": 5,
       "results": [
         {
           "o": "ottawa shepherd",
+          "w": 0
+        },
+        {
+          "o": "kankakee jhs",
           "w": 0
         }
       ]
     },
     "colchester west prairie": {
       "class": "2A",
-      "wins": 5,
+      "wins": 7,
       "losses": 7,
       "results": [
         {
@@ -3825,7 +3965,7 @@
     },
     "collinsville": {
       "class": "4A",
-      "wins": 3,
+      "wins": 4,
       "losses": 3,
       "results": [
         {
@@ -3845,6 +3985,10 @@
           "w": 1
         },
         {
+          "o": "cahokia wirth",
+          "w": 1
+        },
+        {
           "o": "edwardsville liberty",
           "w": 0
         },
@@ -3859,6 +4003,17 @@
     },
     "columbia middle school": {
       "class": null
+    },
+    "concord triopia": {
+      "class": "2A",
+      "wins": 4,
+      "losses": 13,
+      "results": [
+        {
+          "o": "jacksonville ms",
+          "w": 0
+        }
+      ]
     },
     "crest hill richland": {
       "class": "3A",
@@ -3933,8 +4088,8 @@
     },
     "cuba": {
       "class": "2A",
-      "wins": 7,
-      "losses": 6,
+      "wins": 9,
+      "losses": 8,
       "results": [
         {
           "o": "canton ingersoll",
@@ -3959,11 +4114,19 @@
     },
     "darien eisenhower": {
       "class": "3A",
-      "wins": 1,
-      "losses": 3,
+      "wins": 2,
+      "losses": 5,
       "results": [
         {
+          "o": "downers grove o'neill",
+          "w": 0
+        },
+        {
           "o": "downers grove herrick",
+          "w": 0
+        },
+        {
+          "o": "lemont old quarry",
           "w": 0
         },
         {
@@ -3976,12 +4139,24 @@
       "class": null
     },
     "decatur dansby": {
-      "class": "2A"
+      "class": "2A",
+      "wins": 2,
+      "losses": 1,
+      "results": [
+        {
+          "o": "springfield jefferson",
+          "w": 1
+        },
+        {
+          "o": "decatur stephen decatur",
+          "w": 0
+        }
+      ]
     },
     "decatur dennis": {
       "class": "3A",
-      "wins": 1,
-      "losses": 1,
+      "wins": 2,
+      "losses": 3,
       "results": [
         {
           "o": "decatur stephen decatur",
@@ -3994,7 +4169,7 @@
     },
     "decatur johns hill": {
       "class": "3A",
-      "wins": 1,
+      "wins": 2,
       "losses": 2,
       "results": [
         {
@@ -4004,11 +4179,23 @@
       ]
     },
     "decatur montessori academy for peace": {
-      "class": "2A"
+      "class": "2A",
+      "wins": 2,
+      "losses": 5,
+      "results": [
+        {
+          "o": "springfield franklin",
+          "w": 0
+        },
+        {
+          "o": "decatur stephen decatur",
+          "w": 0
+        }
+      ]
     },
     "decatur our lady of lourdes": {
       "class": "2A",
-      "wins": 7,
+      "wins": 8,
       "losses": 6,
       "results": [
         {
@@ -4030,8 +4217,8 @@
     },
     "decatur stephen decatur": {
       "class": "4A",
-      "wins": 1,
-      "losses": 8,
+      "wins": 5,
+      "losses": 9,
       "results": [
         {
           "o": "mattoon",
@@ -4056,11 +4243,27 @@
         {
           "o": "bloomington jhs",
           "w": 0
+        },
+        {
+          "o": "champaign jefferson",
+          "w": 0
+        },
+        {
+          "o": "springfield jefferson",
+          "w": 1
         }
       ]
     },
     "decatur unity": {
-      "class": "1A"
+      "class": "1A",
+      "wins": 6,
+      "losses": 3,
+      "results": [
+        {
+          "o": "morton jhs",
+          "w": 0
+        }
+      ]
     },
     "dekalb clinton rosette": {
       "class": null,
@@ -4070,7 +4273,7 @@
     },
     "dieterich": {
       "class": "2A",
-      "wins": 9,
+      "wins": 10,
       "losses": 7,
       "results": [
         {
@@ -4120,7 +4323,7 @@
     "downers grove lakeview": {
       "class": "3A",
       "wins": 0,
-      "losses": 3,
+      "losses": 4,
       "results": [
         {
           "o": "woodridge jefferson",
@@ -4134,7 +4337,7 @@
     },
     "downers grove o'neill": {
       "class": "4A",
-      "wins": 1,
+      "wins": 2,
       "losses": 4,
       "results": [
         {
@@ -4161,7 +4364,7 @@
     },
     "downs tri-valley": {
       "class": "3A",
-      "wins": 14,
+      "wins": 15,
       "losses": 0,
       "results": [
         {
@@ -4183,11 +4386,19 @@
     },
     "dunlap ms": {
       "class": "4A",
-      "wins": 3,
-      "losses": 6,
+      "wins": 4,
+      "losses": 7,
       "results": [
         {
+          "o": "east peoria central",
+          "w": 1
+        },
+        {
           "o": "mt. zion",
+          "w": 0
+        },
+        {
+          "o": "morton jhs",
           "w": 0
         },
         {
@@ -4202,9 +4413,13 @@
     },
     "dunlap valley ms": {
       "class": "4A",
-      "wins": 7,
-      "losses": 6,
+      "wins": 8,
+      "losses": 8,
       "results": [
+        {
+          "o": "east peoria central",
+          "w": 1
+        },
         {
           "o": "galesburg jhs",
           "w": 1
@@ -4228,11 +4443,23 @@
         {
           "o": "dunlap ms",
           "w": 1
+        },
+        {
+          "o": "washington central",
+          "w": 0
         }
       ]
     },
     "dwight": {
-      "class": "2A"
+      "class": "2A",
+      "wins": 5,
+      "losses": 8,
+      "results": [
+        {
+          "o": "ottawa shepherd",
+          "w": 0
+        }
+      ]
     },
     "earlville": {
       "class": "1A",
@@ -4273,8 +4500,8 @@
     },
     "east peoria central": {
       "class": "4A",
-      "wins": 4,
-      "losses": 6,
+      "wins": 5,
+      "losses": 9,
       "results": [
         {
           "o": "normal kingsley",
@@ -4289,6 +4516,18 @@
           "w": 1
         },
         {
+          "o": "dunlap valley ms",
+          "w": 0
+        },
+        {
+          "o": "dunlap ms",
+          "w": 0
+        },
+        {
+          "o": "normal parkside",
+          "w": 0
+        },
+        {
           "o": "normal chiddix",
           "w": 0
         }
@@ -4296,25 +4535,53 @@
     },
     "east st. louis clark": {
       "class": "3A",
-      "wins": 0,
-      "losses": 1,
+      "wins": 3,
+      "losses": 2,
       "results": [
         {
           "o": "o'fallon fulton",
+          "w": 0
+        },
+        {
+          "o": "cahokia wirth",
+          "w": 1
+        },
+        {
+          "o": "cahokia wirth",
+          "w": 1
+        },
+        {
+          "o": "springfield franklin",
           "w": 0
         }
       ]
     },
     "east st. louis lincoln": {
-      "class": "3A"
+      "class": "3A",
+      "wins": 2,
+      "losses": 0,
+      "results": [
+        {
+          "o": "cahokia wirth",
+          "w": 1
+        },
+        {
+          "o": "cahokia wirth",
+          "w": 1
+        }
+      ]
     },
     "east st. louis younge": {
       "class": "2A",
       "wins": 2,
-      "losses": 1,
+      "losses": 2,
       "results": [
         {
           "o": "alton",
+          "w": 0
+        },
+        {
+          "o": "cahokia wirth",
           "w": 0
         }
       ]
@@ -4322,7 +4589,7 @@
     "edwardsville liberty": {
       "class": "4A",
       "wins": 8,
-      "losses": 2,
+      "losses": 3,
       "results": [
         {
           "o": "highland ms",
@@ -4351,13 +4618,17 @@
         {
           "o": "granite city coolidge",
           "w": 1
+        },
+        {
+          "o": "mascoutah",
+          "w": 0
         }
       ]
     },
     "edwardsville lincoln": {
       "class": "4A",
-      "wins": 5,
-      "losses": 3,
+      "wins": 6,
+      "losses": 4,
       "results": [
         {
           "o": "highland ms",
@@ -4376,6 +4647,10 @@
           "w": 1
         },
         {
+          "o": "cahokia wirth",
+          "w": 1
+        },
+        {
           "o": "st. jacob triad",
           "w": 0
         },
@@ -4389,6 +4664,10 @@
         },
         {
           "o": "granite city coolidge",
+          "w": 0
+        },
+        {
+          "o": "mascoutah",
           "w": 0
         }
       ]
@@ -4440,7 +4719,7 @@
     "elmwood": {
       "class": "2A",
       "wins": 8,
-      "losses": 8,
+      "losses": 9,
       "results": [
         {
           "o": "canton ingersoll",
@@ -4460,7 +4739,7 @@
     },
     "eureka": {
       "class": "3A",
-      "wins": 15,
+      "wins": 16,
       "losses": 0,
       "results": [
         {
@@ -4551,7 +4830,7 @@
     "farmington central": {
       "class": "3A",
       "wins": 8,
-      "losses": 7,
+      "losses": 8,
       "results": [
         {
           "o": "dunlap valley ms",
@@ -4582,9 +4861,13 @@
     },
     "flossmoor parker": {
       "class": "4A",
-      "wins": 10,
+      "wins": 11,
       "losses": 1,
       "results": [
+        {
+          "o": "matteson huth",
+          "w": 1
+        },
         {
           "o": "matteson huth",
           "w": 1
@@ -4629,7 +4912,7 @@
     },
     "forrest prairie central": {
       "class": "3A",
-      "wins": 13,
+      "wins": 14,
       "losses": 6,
       "results": [
         {
@@ -4648,9 +4931,13 @@
     },
     "frankfort hickory creek": {
       "class": "4A",
-      "wins": 10,
+      "wins": 11,
       "losses": 5,
       "results": [
+        {
+          "o": "matteson huth",
+          "w": 1
+        },
         {
           "o": "lockport oak prairie",
           "w": 0
@@ -4779,7 +5066,7 @@
     "galesburg costa": {
       "class": "1A",
       "wins": 0,
-      "losses": 10,
+      "losses": 12,
       "results": [
         {
           "o": "galesburg jhs",
@@ -4789,16 +5076,31 @@
     },
     "galesburg jhs": {
       "class": "4A",
-      "wins": 3,
-      "losses": 5,
+      "wins": 4,
+      "losses": 6,
       "results": [
         {
           "o": "dunlap valley ms",
           "w": 0
         },
         {
+          "o": "quincy",
+          "w": 0
+        },
+        {
           "o": "canton ingersoll",
           "w": 0
+        }
+      ]
+    },
+    "gardner": {
+      "class": "1A",
+      "wins": 7,
+      "losses": 11,
+      "results": [
+        {
+          "o": "coal city",
+          "w": 1
         }
       ]
     },
@@ -4827,7 +5129,7 @@
     },
     "gillespie": {
       "class": "3A",
-      "wins": 1,
+      "wins": 2,
       "losses": 13,
       "results": [
         {
@@ -4838,7 +5140,7 @@
     },
     "glasford illini bluffs": {
       "class": "2A",
-      "wins": 5,
+      "wins": 6,
       "losses": 9,
       "results": [
         {
@@ -4949,7 +5251,7 @@
     },
     "greenfield": {
       "class": "2A",
-      "wins": 11,
+      "wins": 14,
       "losses": 2,
       "results": [
         {
@@ -4960,7 +5262,7 @@
     },
     "hamilton es": {
       "class": "2A",
-      "wins": 6,
+      "wins": 7,
       "losses": 9,
       "results": [
         {
@@ -5036,8 +5338,8 @@
     },
     "highland ms": {
       "class": "4A",
-      "wins": 7,
-      "losses": 9,
+      "wins": 8,
+      "losses": 10,
       "results": [
         {
           "o": "quincy",
@@ -5080,6 +5382,14 @@
           "w": 0
         },
         {
+          "o": "o'fallon carriel",
+          "w": 0
+        },
+        {
+          "o": "st. jacob triad",
+          "w": 1
+        },
+        {
           "o": "chatham glenwood",
           "w": 1
         }
@@ -5087,7 +5397,7 @@
     },
     "hillsboro": {
       "class": "3A",
-      "wins": 12,
+      "wins": 15,
       "losses": 0,
       "results": [
         {
@@ -5099,7 +5409,7 @@
     "homer glen homer": {
       "class": "4A",
       "wins": 1,
-      "losses": 8,
+      "losses": 10,
       "results": [
         {
           "o": "lockport oak prairie",
@@ -5115,6 +5425,14 @@
         },
         {
           "o": "mokena",
+          "w": 0
+        },
+        {
+          "o": "mokena",
+          "w": 0
+        },
+        {
+          "o": "shorewood troy",
           "w": 0
         },
         {
@@ -5149,7 +5467,7 @@
     "homewood hart": {
       "class": "4A",
       "wins": 6,
-      "losses": 6,
+      "losses": 7,
       "results": [
         {
           "o": "matteson huth",
@@ -5192,6 +5510,10 @@
           "w": 0
         },
         {
+          "o": "university park crete monee",
+          "w": 0
+        },
+        {
           "o": "chicago heights ms",
           "w": 1
         }
@@ -5208,6 +5530,9 @@
         }
       ]
     },
+    "immanuel lutheran": {
+      "class": null
+    },
     "indian trail": {
       "class": null
     },
@@ -5222,8 +5547,8 @@
     },
     "jacksonville ms": {
       "class": "4A",
-      "wins": 11,
-      "losses": 3,
+      "wins": 12,
+      "losses": 4,
       "results": [
         {
           "o": "springfield lincoln",
@@ -5252,13 +5577,17 @@
         {
           "o": "springfield grant",
           "w": 0
+        },
+        {
+          "o": "springfield franklin",
+          "w": 0
         }
       ]
     },
     "jacksonville our saviour": {
       "class": "1A",
       "wins": 0,
-      "losses": 16,
+      "losses": 17,
       "results": [
         {
           "o": "jacksonville ms",
@@ -5268,8 +5597,8 @@
     },
     "jerseyville community": {
       "class": "4A",
-      "wins": 7,
-      "losses": 7,
+      "wins": 8,
+      "losses": 8,
       "results": [
         {
           "o": "st. jacob triad",
@@ -5294,16 +5623,28 @@
       ]
     },
     "jerseyville st. francis hg": {
-      "class": "1A"
+      "class": "1A",
+      "wins": 4,
+      "losses": 8,
+      "results": [
+        {
+          "o": "jerseyville community",
+          "w": 0
+        }
+      ]
     },
     "jfk": {
       "class": null
     },
     "joliet dirksen": {
       "class": "4A",
-      "wins": 2,
-      "losses": 2,
+      "wins": 3,
+      "losses": 5,
       "results": [
+        {
+          "o": "romeoville lukancic",
+          "w": 0
+        },
         {
           "o": "joliet washington",
           "w": 1
@@ -5313,15 +5654,27 @@
           "w": 0
         },
         {
+          "o": "romeoville martinez",
+          "w": 1
+        },
+        {
+          "o": "bolingbrook jane addams",
+          "w": 0
+        },
+        {
           "o": "bolingbrook brooks",
+          "w": 0
+        },
+        {
+          "o": "bolingbrook jane addams",
           "w": 0
         }
       ]
     },
     "joliet gompers": {
       "class": "4A",
-      "wins": 5,
-      "losses": 6,
+      "wins": 8,
+      "losses": 7,
       "results": [
         {
           "o": "romeoville lukancic",
@@ -5344,12 +5697,20 @@
           "w": 1
         },
         {
+          "o": "bolingbrook jane addams",
+          "w": 0
+        },
+        {
           "o": "joliet dirksen",
           "w": 1
         },
         {
           "o": "joliet hufford",
           "w": 0
+        },
+        {
+          "o": "romeoville martinez",
+          "w": 1
         },
         {
           "o": "shorewood troy",
@@ -5363,9 +5724,13 @@
     },
     "joliet hufford": {
       "class": "4A",
-      "wins": 4,
-      "losses": 2,
+      "wins": 5,
+      "losses": 5,
       "results": [
+        {
+          "o": "romeoville lukancic",
+          "w": 0
+        },
         {
           "o": "new lenox liberty",
           "w": 0
@@ -5379,18 +5744,30 @@
           "w": 1
         },
         {
+          "o": "romeoville martinez",
+          "w": 1
+        },
+        {
           "o": "shorewood troy",
           "w": 0
         },
         {
           "o": "bolingbrook brooks",
           "w": 1
+        },
+        {
+          "o": "bolingbrook jane addams",
+          "w": 0
+        },
+        {
+          "o": "bolingbrook jane addams",
+          "w": 0
         }
       ]
     },
     "joliet laraway": {
       "class": "2A",
-      "wins": 9,
+      "wins": 10,
       "losses": 1,
       "results": [
         {
@@ -5402,8 +5779,12 @@
     "joliet washington": {
       "class": "4A",
       "wins": 7,
-      "losses": 4,
+      "losses": 5,
       "results": [
+        {
+          "o": "bolingbrook humphrey",
+          "w": 0
+        },
         {
           "o": "romeoville lukancic",
           "w": 1
@@ -5447,8 +5828,8 @@
     },
     "kankakee bishop mcnamara": {
       "class": "2A",
-      "wins": 5,
-      "losses": 7,
+      "wins": 7,
+      "losses": 11,
       "results": [
         {
           "o": "manteno",
@@ -5469,16 +5850,28 @@
         {
           "o": "manhattan",
           "w": 0
+        },
+        {
+          "o": "kankakee jhs",
+          "w": 0
+        },
+        {
+          "o": "bourbonnais ugc",
+          "w": 0
         }
       ]
     },
     "kankakee jhs": {
       "class": "4A",
-      "wins": 4,
-      "losses": 6,
+      "wins": 7,
+      "losses": 7,
       "results": [
         {
           "o": "ottawa shepherd",
+          "w": 1
+        },
+        {
+          "o": "rantoul eater",
           "w": 1
         },
         {
@@ -5512,6 +5905,14 @@
         {
           "o": "bourbonnais ugc",
           "w": 1
+        },
+        {
+          "o": "coal city",
+          "w": 1
+        },
+        {
+          "o": "urbana ms",
+          "w": 0
         }
       ]
     },
@@ -5535,7 +5936,7 @@
     "lake zurich north": {
       "class": "4A",
       "wins": 8,
-      "losses": 3,
+      "losses": 4,
       "results": [
         {
           "o": "vernon hills hawthorn south",
@@ -5564,6 +5965,10 @@
         {
           "o": "barrington station",
           "w": 1
+        },
+        {
+          "o": "vernon hills hawthorn north",
+          "w": 0
         },
         {
           "o": "arlington heights thomas",
@@ -5666,7 +6071,7 @@
     },
     "lemont old quarry": {
       "class": "4A",
-      "wins": 7,
+      "wins": 8,
       "losses": 2,
       "results": [
         {
@@ -5731,8 +6136,8 @@
     },
     "lincoln chester-east lincoln": {
       "class": "1A",
-      "wins": 6,
-      "losses": 8,
+      "wins": 8,
+      "losses": 9,
       "results": [
         {
           "o": "springfield jefferson",
@@ -5742,12 +6147,32 @@
     },
     "lincoln jhs": {
       "class": "3A",
-      "wins": 4,
-      "losses": 5,
+      "wins": 5,
+      "losses": 12,
       "results": [
+        {
+          "o": "rantoul eater",
+          "w": 0
+        },
+        {
+          "o": "rochester",
+          "w": 0
+        },
         {
           "o": "decatur stephen decatur",
           "w": 1
+        },
+        {
+          "o": "decatur stephen decatur",
+          "w": 0
+        },
+        {
+          "o": "springfield washington",
+          "w": 1
+        },
+        {
+          "o": "springfield lincoln",
+          "w": 0
         }
       ]
     },
@@ -5774,9 +6199,13 @@
     },
     "lisle": {
       "class": "3A",
-      "wins": 0,
-      "losses": 2,
+      "wins": 4,
+      "losses": 5,
       "results": [
+        {
+          "o": "lockport oak prairie",
+          "w": 0
+        },
         {
           "o": "plano",
           "w": 0
@@ -5786,7 +6215,7 @@
     "litchfield": {
       "class": "3A",
       "wins": 6,
-      "losses": 5,
+      "losses": 6,
       "results": [
         {
           "o": "bethalto trimpe",
@@ -5842,7 +6271,7 @@
     },
     "lockport oak prairie": {
       "class": "4A",
-      "wins": 13,
+      "wins": 14,
       "losses": 5,
       "results": [
         {
@@ -5914,8 +6343,12 @@
     "lockport taft": {
       "class": "1A",
       "wins": 9,
-      "losses": 3,
+      "losses": 4,
       "results": [
+        {
+          "o": "romeoville lukancic",
+          "w": 0
+        },
         {
           "o": "joliet washington",
           "w": 0
@@ -5942,12 +6375,16 @@
     },
     "mackinaw dee-mack": {
       "class": "3A",
-      "wins": 8,
+      "wins": 9,
       "losses": 9,
       "results": [
         {
           "o": "east peoria central",
           "w": 0
+        },
+        {
+          "o": "washington central",
+          "w": 1
         },
         {
           "o": "pekin broadmoor",
@@ -5957,7 +6394,7 @@
     },
     "macomb": {
       "class": "4A",
-      "wins": 10,
+      "wins": 11,
       "losses": 2,
       "results": [
         {
@@ -5968,7 +6405,7 @@
     },
     "macon meridian": {
       "class": "2A",
-      "wins": 13,
+      "wins": 14,
       "losses": 2,
       "results": [
         {
@@ -5980,10 +6417,14 @@
     "madison": {
       "class": "2A",
       "wins": 1,
-      "losses": 2,
+      "losses": 4,
       "results": [
         {
           "o": "o'fallon fulton",
+          "w": 0
+        },
+        {
+          "o": "cahokia wirth",
           "w": 0
         },
         {
@@ -5994,7 +6435,7 @@
     },
     "mahomet-seymour": {
       "class": "4A",
-      "wins": 14,
+      "wins": 16,
       "losses": 1,
       "results": [
         {
@@ -6044,13 +6485,17 @@
         {
           "o": "urbana ms",
           "w": 1
+        },
+        {
+          "o": "champaign edison",
+          "w": 1
         }
       ]
     },
     "manhattan": {
       "class": "4A",
       "wins": 4,
-      "losses": 6,
+      "losses": 7,
       "results": [
         {
           "o": "lockport oak prairie",
@@ -6062,6 +6507,10 @@
         },
         {
           "o": "mokena",
+          "w": 0
+        },
+        {
+          "o": "shorewood troy",
           "w": 0
         },
         {
@@ -6099,7 +6548,7 @@
     },
     "manteno": {
       "class": "4A",
-      "wins": 13,
+      "wins": 15,
       "losses": 1,
       "results": [
         {
@@ -6142,7 +6591,7 @@
     "maroa-forsyth": {
       "class": "3A",
       "wins": 9,
-      "losses": 7,
+      "losses": 9,
       "results": [
         {
           "o": "monticello",
@@ -6177,7 +6626,7 @@
     },
     "marshall jhs": {
       "class": "3A",
-      "wins": 13,
+      "wins": 14,
       "losses": 0,
       "results": [
         {
@@ -6188,12 +6637,16 @@
     },
     "maryville christian": {
       "class": "2A",
-      "wins": 4,
+      "wins": 5,
       "losses": 6,
       "results": [
         {
           "o": "o'fallon fulton",
           "w": 0
+        },
+        {
+          "o": "jerseyville community",
+          "w": 1
         },
         {
           "o": "jerseyville community",
@@ -6219,7 +6672,7 @@
     },
     "mascoutah": {
       "class": "4A",
-      "wins": 3,
+      "wins": 5,
       "losses": 4,
       "results": [
         {
@@ -6243,8 +6696,16 @@
           "w": 1
         },
         {
+          "o": "edwardsville liberty",
+          "w": 1
+        },
+        {
           "o": "granite city coolidge",
           "w": 0
+        },
+        {
+          "o": "edwardsville lincoln",
+          "w": 1
         }
       ]
     },
@@ -6253,7 +6714,7 @@
     },
     "matteson colin powell": {
       "class": "4A",
-      "wins": 9,
+      "wins": 10,
       "losses": 4,
       "results": [
         {
@@ -6263,6 +6724,10 @@
         {
           "o": "flossmoor parker",
           "w": 0
+        },
+        {
+          "o": "chicago heights ms",
+          "w": 1
         },
         {
           "o": "chicago heights ms",
@@ -6301,7 +6766,7 @@
     "matteson huth": {
       "class": "4A",
       "wins": 0,
-      "losses": 11,
+      "losses": 14,
       "results": [
         {
           "o": "park forest michelle obama sta",
@@ -6324,6 +6789,10 @@
           "w": 0
         },
         {
+          "o": "university park crete monee",
+          "w": 0
+        },
+        {
           "o": "mokena",
           "w": 0
         },
@@ -6337,6 +6806,14 @@
         },
         {
           "o": "homewood hart",
+          "w": 0
+        },
+        {
+          "o": "frankfort hickory creek",
+          "w": 0
+        },
+        {
+          "o": "flossmoor parker",
           "w": 0
         }
       ]
@@ -6389,7 +6866,7 @@
     },
     "maywood irving": {
       "class": "4A",
-      "wins": 8,
+      "wins": 10,
       "losses": 3,
       "results": [
         {
@@ -6413,7 +6890,7 @@
     "melrose park stevenson": {
       "class": "4A",
       "wins": 0,
-      "losses": 9,
+      "losses": 11,
       "results": [
         {
           "o": "cicero unity",
@@ -6436,7 +6913,7 @@
     "mendota northbrook": {
       "class": "3A",
       "wins": 9,
-      "losses": 10,
+      "losses": 11,
       "results": [
         {
           "o": "ottawa shepherd",
@@ -6454,15 +6931,27 @@
     },
     "metamora gs": {
       "class": "3A",
-      "wins": 7,
-      "losses": 4,
+      "wins": 11,
+      "losses": 5,
       "results": [
         {
           "o": "east peoria central",
           "w": 1
         },
         {
+          "o": "pekin edison",
+          "w": 1
+        },
+        {
           "o": "morton jhs",
+          "w": 0
+        },
+        {
+          "o": "dunlap valley ms",
+          "w": 1
+        },
+        {
+          "o": "washington central",
           "w": 0
         }
       ]
@@ -6530,7 +7019,7 @@
     },
     "mokena": {
       "class": "4A",
-      "wins": 11,
+      "wins": 12,
       "losses": 3,
       "results": [
         {
@@ -6580,12 +7069,16 @@
         {
           "o": "new lenox martino",
           "w": 1
+        },
+        {
+          "o": "homer glen homer",
+          "w": 1
         }
       ]
     },
     "momence jhs": {
       "class": "3A",
-      "wins": 8,
+      "wins": 9,
       "losses": 4,
       "results": [
         {
@@ -6603,7 +7096,7 @@
     },
     "monmouth united": {
       "class": "3A",
-      "wins": 7,
+      "wins": 8,
       "losses": 7,
       "results": [
         {
@@ -6614,7 +7107,7 @@
     },
     "monmouth-roseville jhs": {
       "class": "3A",
-      "wins": 9,
+      "wins": 11,
       "losses": 5,
       "results": [
         {
@@ -6689,11 +7182,15 @@
     },
     "morton jhs": {
       "class": "4A",
-      "wins": 8,
+      "wins": 12,
       "losses": 2,
       "results": [
         {
           "o": "normal chiddix",
+          "w": 1
+        },
+        {
+          "o": "pekin broadmoor",
           "w": 1
         },
         {
@@ -6721,6 +7218,10 @@
           "w": 0
         },
         {
+          "o": "dunlap ms",
+          "w": 1
+        },
+        {
           "o": "normal parkside",
           "w": 1
         }
@@ -6728,7 +7229,7 @@
     },
     "mossville": {
       "class": "2A",
-      "wins": 11,
+      "wins": 13,
       "losses": 3,
       "results": [
         {
@@ -6797,8 +7298,8 @@
     },
     "new berlin jhs": {
       "class": "2A",
-      "wins": 5,
-      "losses": 9,
+      "wins": 6,
+      "losses": 12,
       "results": [
         {
           "o": "rochester",
@@ -6808,7 +7309,7 @@
     },
     "new lenox liberty": {
       "class": "4A",
-      "wins": 9,
+      "wins": 10,
       "losses": 5,
       "results": [
         {
@@ -6866,16 +7367,24 @@
         {
           "o": "frankfort hickory creek",
           "w": 1
+        },
+        {
+          "o": "new lenox martino",
+          "w": 1
         }
       ]
     },
     "new lenox martino": {
       "class": "4A",
       "wins": 0,
-      "losses": 7,
+      "losses": 8,
       "results": [
         {
           "o": "lockport oak prairie",
+          "w": 0
+        },
+        {
+          "o": "new lenox liberty",
           "w": 0
         },
         {
@@ -6907,7 +7416,7 @@
     "newton jasper county": {
       "class": "3A",
       "wins": 10,
-      "losses": 5,
+      "losses": 6,
       "results": [
         {
           "o": "charleston",
@@ -6918,7 +7427,7 @@
     "nokomis jhs": {
       "class": "2A",
       "wins": 2,
-      "losses": 12,
+      "losses": 14,
       "results": [
         {
           "o": "taylorville jhs",
@@ -6929,7 +7438,7 @@
     "normal chiddix": {
       "class": "4A",
       "wins": 8,
-      "losses": 10,
+      "losses": 11,
       "results": [
         {
           "o": "bloomington jhs",
@@ -6986,12 +7495,16 @@
         {
           "o": "morton jhs",
           "w": 0
+        },
+        {
+          "o": "chatham glenwood",
+          "w": 0
         }
       ]
     },
     "normal kingsley": {
       "class": "4A",
-      "wins": 8,
+      "wins": 9,
       "losses": 0,
       "results": [
         {
@@ -7015,6 +7528,10 @@
           "w": 1
         },
         {
+          "o": "washington central",
+          "w": 1
+        },
+        {
           "o": "chatham glenwood",
           "w": 1
         }
@@ -7025,9 +7542,13 @@
     },
     "normal parkside": {
       "class": "4A",
-      "wins": 8,
-      "losses": 11,
+      "wins": 9,
+      "losses": 12,
       "results": [
+        {
+          "o": "east peoria central",
+          "w": 1
+        },
         {
           "o": "normal chiddix",
           "w": 0
@@ -7069,10 +7590,6 @@
           "w": 0
         },
         {
-          "o": "morton jhs",
-          "w": 0
-        },
-        {
           "o": "decatur stephen decatur",
           "w": 1
         },
@@ -7083,6 +7600,14 @@
         {
           "o": "chatham glenwood",
           "w": 1
+        },
+        {
+          "o": "morton jhs",
+          "w": 0
+        },
+        {
+          "o": "champaign edison",
+          "w": 0
         }
       ]
     },
@@ -7097,9 +7622,13 @@
     },
     "o'fallon carriel": {
       "class": "4A",
-      "wins": 5,
+      "wins": 6,
       "losses": 8,
       "results": [
+        {
+          "o": "highland ms",
+          "w": 1
+        },
         {
           "o": "o'fallon fulton",
           "w": 0
@@ -7136,7 +7665,7 @@
     },
     "o'fallon fulton": {
       "class": "4A",
-      "wins": 15,
+      "wins": 16,
       "losses": 2,
       "results": [
         {
@@ -7198,7 +7727,7 @@
     },
     "onarga iroquois west": {
       "class": "3A",
-      "wins": 9,
+      "wins": 10,
       "losses": 9,
       "results": [
         {
@@ -7223,8 +7752,8 @@
     },
     "ottawa shepherd": {
       "class": "4A",
-      "wins": 12,
-      "losses": 4,
+      "wins": 13,
+      "losses": 5,
       "results": [
         {
           "o": "shorewood troy",
@@ -7243,6 +7772,10 @@
           "w": 0
         },
         {
+          "o": "plano",
+          "w": 0
+        },
+        {
           "o": "minooka",
           "w": 0
         }
@@ -7251,7 +7784,7 @@
     "ottawa wallace": {
       "class": "2A",
       "wins": 9,
-      "losses": 9,
+      "losses": 10,
       "results": [
         {
           "o": "ottawa shepherd",
@@ -7262,7 +7795,7 @@
     "pana jhs": {
       "class": "3A",
       "wins": 0,
-      "losses": 12,
+      "losses": 14,
       "results": [
         {
           "o": "taylorville jhs",
@@ -7272,7 +7805,7 @@
     },
     "pana sacred heart": {
       "class": "1A",
-      "wins": 6,
+      "wins": 8,
       "losses": 5,
       "results": [
         {
@@ -7283,7 +7816,7 @@
     },
     "paris crestwood": {
       "class": "2A",
-      "wins": 8,
+      "wins": 9,
       "losses": 2,
       "results": [
         {
@@ -7294,8 +7827,8 @@
     },
     "paris mayo": {
       "class": "3A",
-      "wins": 7,
-      "losses": 5,
+      "wins": 8,
+      "losses": 6,
       "results": [
         {
           "o": "charleston",
@@ -7359,10 +7892,14 @@
     "pekin broadmoor": {
       "class": "4A",
       "wins": 4,
-      "losses": 5,
+      "losses": 7,
       "results": [
         {
           "o": "normal chiddix",
+          "w": 0
+        },
+        {
+          "o": "morton jhs",
           "w": 0
         },
         {
@@ -7374,6 +7911,10 @@
           "w": 0
         },
         {
+          "o": "washington central",
+          "w": 0
+        },
+        {
           "o": "canton ingersoll",
           "w": 1
         }
@@ -7382,7 +7923,7 @@
     "pekin edison": {
       "class": "4A",
       "wins": 0,
-      "losses": 7,
+      "losses": 10,
       "results": [
         {
           "o": "east peoria central",
@@ -7407,6 +7948,10 @@
         {
           "o": "normal parkside",
           "w": 0
+        },
+        {
+          "o": "washington central",
+          "w": 0
         }
       ]
     },
@@ -7414,7 +7959,10 @@
       "class": "1A"
     },
     "peoria christ lutheran": {
-      "class": null
+      "class": null,
+      "wins": 0,
+      "losses": 0,
+      "results": []
     },
     "peoria christian": {
       "class": "2A",
@@ -7437,20 +7985,28 @@
     },
     "peoria limestone walters": {
       "class": "1A",
-      "wins": 6,
-      "losses": 7,
+      "wins": 7,
+      "losses": 10,
       "results": [
         {
           "o": "pekin broadmoor",
+          "w": 0
+        },
+        {
+          "o": "canton ingersoll",
           "w": 0
         }
       ]
     },
     "peoria st. philomena": {
       "class": "2A",
-      "wins": 7,
-      "losses": 4,
+      "wins": 8,
+      "losses": 5,
       "results": [
+        {
+          "o": "washington central",
+          "w": 0
+        },
         {
           "o": "mt. zion",
           "w": 1
@@ -7478,8 +8034,8 @@
     },
     "peru parkside": {
       "class": "3A",
-      "wins": 14,
-      "losses": 1,
+      "wins": 15,
+      "losses": 2,
       "results": [
         {
           "o": "ottawa shepherd",
@@ -7507,11 +8063,19 @@
       ]
     },
     "piasa southwestern": {
-      "class": "3A"
+      "class": "3A",
+      "wins": 8,
+      "losses": 9,
+      "results": [
+        {
+          "o": "roxana",
+          "w": 0
+        }
+      ]
     },
     "pittsfield pikeland": {
       "class": "3A",
-      "wins": 11,
+      "wins": 14,
       "losses": 5,
       "results": [
         {
@@ -7534,9 +8098,13 @@
     },
     "plano": {
       "class": "4A",
-      "wins": 13,
+      "wins": 16,
       "losses": 2,
       "results": [
+        {
+          "o": "ottawa shepherd",
+          "w": 1
+        },
         {
           "o": "channahon",
           "w": 1
@@ -7554,7 +8122,7 @@
     "pleasant plains": {
       "class": "3A",
       "wins": 5,
-      "losses": 7,
+      "losses": 9,
       "results": [
         {
           "o": "o'fallon fulton",
@@ -7597,11 +8165,15 @@
     },
     "pontiac jhs": {
       "class": "3A",
-      "wins": 1,
-      "losses": 9,
+      "wins": 2,
+      "losses": 13,
       "results": [
         {
           "o": "ottawa shepherd",
+          "w": 0
+        },
+        {
+          "o": "bloomington evans",
           "w": 0
         },
         {
@@ -7627,16 +8199,28 @@
     },
     "quincy": {
       "class": "4A",
-      "wins": 6,
-      "losses": 1,
+      "wins": 8,
+      "losses": 2,
       "results": [
         {
           "o": "highland ms",
           "w": 1
         },
         {
+          "o": "galesburg jhs",
+          "w": 1
+        },
+        {
           "o": "macomb",
           "w": 1
+        },
+        {
+          "o": "springfield jefferson",
+          "w": 1
+        },
+        {
+          "o": "springfield franklin",
+          "w": 0
         },
         {
           "o": "jacksonville ms",
@@ -7650,8 +8234,8 @@
     },
     "quincy st. peter": {
       "class": "3A",
-      "wins": 4,
-      "losses": 6,
+      "wins": 5,
+      "losses": 8,
       "results": [
         {
           "o": "springfield lincoln",
@@ -7676,9 +8260,13 @@
     },
     "rantoul eater": {
       "class": "4A",
-      "wins": 3,
-      "losses": 2,
+      "wins": 4,
+      "losses": 3,
       "results": [
+        {
+          "o": "kankakee jhs",
+          "w": 0
+        },
         {
           "o": "mahomet-seymour",
           "w": 0
@@ -7737,9 +8325,13 @@
     },
     "rochester": {
       "class": "4A",
-      "wins": 3,
-      "losses": 6,
+      "wins": 4,
+      "losses": 8,
       "results": [
+        {
+          "o": "springfield franklin",
+          "w": 0
+        },
         {
           "o": "taylorville jhs",
           "w": 0
@@ -7760,7 +8352,7 @@
     "rockdale": {
       "class": "1A",
       "wins": 0,
-      "losses": 14,
+      "losses": 15,
       "results": [
         {
           "o": "joliet washington",
@@ -7769,14 +8361,22 @@
         {
           "o": "joliet hufford",
           "w": 0
+        },
+        {
+          "o": "joliet gompers",
+          "w": 0
         }
       ]
     },
     "rockford barbour": {
       "class": "2A",
       "wins": 0,
-      "losses": 4,
+      "losses": 5,
       "results": [
+        {
+          "o": "rockford resa",
+          "w": 0
+        },
         {
           "o": "rockford resa",
           "w": 0
@@ -7793,7 +8393,7 @@
     },
     "rockford eisenhower": {
       "class": "4A",
-      "wins": 13,
+      "wins": 15,
       "losses": 3,
       "results": [
         {
@@ -7819,13 +8419,21 @@
         {
           "o": "rockford lincoln",
           "w": 1
+        },
+        {
+          "o": "rockford flinn",
+          "w": 1
+        },
+        {
+          "o": "rockford marshall",
+          "w": 1
         }
       ]
     },
     "rockford flinn": {
       "class": "4A",
       "wins": 2,
-      "losses": 2,
+      "losses": 3,
       "results": [
         {
           "o": "rockford resa",
@@ -7838,6 +8446,10 @@
         {
           "o": "rockford marshall",
           "w": 1
+        },
+        {
+          "o": "rockford eisenhower",
+          "w": 0
         }
       ]
     },
@@ -7905,7 +8517,7 @@
     "rockford marshall": {
       "class": "4A",
       "wins": 3,
-      "losses": 5,
+      "losses": 6,
       "results": [
         {
           "o": "rockford resa",
@@ -7926,12 +8538,16 @@
         {
           "o": "rockford lincoln",
           "w": 1
+        },
+        {
+          "o": "rockford eisenhower",
+          "w": 0
         }
       ]
     },
     "rockford resa": {
       "class": "4A",
-      "wins": 4,
+      "wins": 5,
       "losses": 3,
       "results": [
         {
@@ -7959,7 +8575,7 @@
     "rockford west": {
       "class": "4A",
       "wins": 2,
-      "losses": 8,
+      "losses": 9,
       "results": [
         {
           "o": "rockford resa",
@@ -7977,12 +8593,12 @@
     },
     "romeoville lukancic": {
       "class": "4A",
-      "wins": 4,
-      "losses": 6,
+      "wins": 6,
+      "losses": 7,
       "results": [
         {
           "o": "bolingbrook humphrey",
-          "w": 1
+          "w": 0
         },
         {
           "o": "bolingbrook jane addams",
@@ -8009,6 +8625,14 @@
           "w": 1
         },
         {
+          "o": "joliet dirksen",
+          "w": 1
+        },
+        {
+          "o": "joliet hufford",
+          "w": 1
+        },
+        {
           "o": "romeoville martinez",
           "w": 1
         },
@@ -8021,8 +8645,12 @@
     "romeoville martinez": {
       "class": "4A",
       "wins": 0,
-      "losses": 8,
+      "losses": 13,
       "results": [
+        {
+          "o": "bolingbrook humphrey",
+          "w": 0
+        },
         {
           "o": "bolingbrook humphrey",
           "w": 0
@@ -8048,6 +8676,22 @@
           "w": 0
         },
         {
+          "o": "joliet gompers",
+          "w": 0
+        },
+        {
+          "o": "joliet hufford",
+          "w": 0
+        },
+        {
+          "o": "joliet dirksen",
+          "w": 0
+        },
+        {
+          "o": "bolingbrook jane addams",
+          "w": 0
+        },
+        {
           "o": "bolingbrook brooks",
           "w": 0
         }
@@ -8064,7 +8708,7 @@
     },
     "roxana": {
       "class": "4A",
-      "wins": 3,
+      "wins": 4,
       "losses": 8,
       "results": [
         {
@@ -8138,7 +8782,7 @@
     },
     "sauk village rickover": {
       "class": "3A",
-      "wins": 2,
+      "wins": 3,
       "losses": 5,
       "results": [
         {
@@ -8153,7 +8797,7 @@
     },
     "seneca": {
       "class": "2A",
-      "wins": 6,
+      "wins": 7,
       "losses": 5,
       "results": [
         {
@@ -8168,7 +8812,7 @@
     },
     "serena": {
       "class": "2A",
-      "wins": 15,
+      "wins": 17,
       "losses": 0,
       "results": [
         {
@@ -8183,8 +8827,8 @@
     },
     "shelbyville moulton": {
       "class": "3A",
-      "wins": 4,
-      "losses": 4,
+      "wins": 6,
+      "losses": 5,
       "results": [
         {
           "o": "monticello",
@@ -8205,7 +8849,7 @@
     },
     "shorewood troy": {
       "class": "4A",
-      "wins": 15,
+      "wins": 17,
       "losses": 2,
       "results": [
         {
@@ -8257,6 +8901,14 @@
           "w": 1
         },
         {
+          "o": "homer glen homer",
+          "w": 1
+        },
+        {
+          "o": "manhattan",
+          "w": 1
+        },
+        {
           "o": "joliet gompers",
           "w": 1
         },
@@ -8275,7 +8927,7 @@
     },
     "somonauk": {
       "class": "2A",
-      "wins": 6,
+      "wins": 7,
       "losses": 2,
       "results": [
         {
@@ -8298,7 +8950,7 @@
     },
     "south holland mckinley": {
       "class": "3A",
-      "wins": 7,
+      "wins": 9,
       "losses": 3,
       "results": [
         {
@@ -8318,7 +8970,7 @@
     "spring valley kennedy": {
       "class": "3A",
       "wins": 8,
-      "losses": 8,
+      "losses": 9,
       "results": [
         {
           "o": "ottawa shepherd",
@@ -8348,10 +9000,14 @@
     "springfield calvary": {
       "class": "1A",
       "wins": 12,
-      "losses": 3,
+      "losses": 4,
       "results": [
         {
           "o": "springfield grant",
+          "w": 0
+        },
+        {
+          "o": "springfield franklin",
           "w": 0
         },
         {
@@ -8371,7 +9027,7 @@
     "springfield christ the king": {
       "class": "2A",
       "wins": 0,
-      "losses": 12,
+      "losses": 13,
       "results": [
         {
           "o": "springfield franklin",
@@ -8389,15 +9045,51 @@
     },
     "springfield franklin": {
       "class": "4A",
-      "wins": 4,
+      "wins": 16,
       "losses": 0,
       "results": [
+        {
+          "o": "springfield lincoln",
+          "w": 1
+        },
         {
           "o": "springfield jefferson",
           "w": 1
         },
         {
+          "o": "quincy",
+          "w": 1
+        },
+        {
+          "o": "bloomington jhs",
+          "w": 1
+        },
+        {
           "o": "jacksonville ms",
+          "w": 1
+        },
+        {
+          "o": "springfield grant",
+          "w": 1
+        },
+        {
+          "o": "rochester",
+          "w": 1
+        },
+        {
+          "o": "springfield washington",
+          "w": 1
+        },
+        {
+          "o": "springfield washington",
+          "w": 1
+        },
+        {
+          "o": "jacksonville ms",
+          "w": 1
+        },
+        {
+          "o": "champaign edison",
           "w": 1
         }
       ]
@@ -8405,8 +9097,12 @@
     "springfield grant": {
       "class": "4A",
       "wins": 3,
-      "losses": 0,
+      "losses": 1,
       "results": [
+        {
+          "o": "springfield franklin",
+          "w": 0
+        },
         {
           "o": "jacksonville ms",
           "w": 1
@@ -8416,7 +9112,7 @@
     "springfield jefferson": {
       "class": "4A",
       "wins": 1,
-      "losses": 7,
+      "losses": 12,
       "results": [
         {
           "o": "taylorville jhs",
@@ -8429,13 +9125,29 @@
         {
           "o": "jacksonville ms",
           "w": 0
+        },
+        {
+          "o": "springfield lincoln",
+          "w": 0
+        },
+        {
+          "o": "quincy",
+          "w": 0
+        },
+        {
+          "o": "bloomington jhs",
+          "w": 0
+        },
+        {
+          "o": "decatur stephen decatur",
+          "w": 0
         }
       ]
     },
     "springfield lincoln": {
       "class": "4A",
-      "wins": 5,
-      "losses": 2,
+      "wins": 7,
+      "losses": 3,
       "results": [
         {
           "o": "jacksonville ms",
@@ -8444,6 +9156,14 @@
         {
           "o": "mt. zion",
           "w": 0
+        },
+        {
+          "o": "springfield franklin",
+          "w": 0
+        },
+        {
+          "o": "springfield jefferson",
+          "w": 1
         }
       ]
     },
@@ -8453,10 +9173,18 @@
     "springfield washington": {
       "class": "4A",
       "wins": 0,
-      "losses": 4,
+      "losses": 7,
       "results": [
         {
+          "o": "springfield franklin",
+          "w": 0
+        },
+        {
           "o": "chatham glenwood",
+          "w": 0
+        },
+        {
+          "o": "springfield franklin",
           "w": 0
         }
       ]
@@ -8476,7 +9204,7 @@
     "st. anne": {
       "class": "1A",
       "wins": 2,
-      "losses": 10,
+      "losses": 11,
       "results": [
         {
           "o": "manteno",
@@ -8497,11 +9225,15 @@
     "st. jacob triad": {
       "class": "4A",
       "wins": 8,
-      "losses": 8,
+      "losses": 9,
       "results": [
         {
           "o": "highland ms",
           "w": 1
+        },
+        {
+          "o": "highland ms",
+          "w": 0
         },
         {
           "o": "o'fallon fulton",
@@ -8547,7 +9279,7 @@
     },
     "st. joseph": {
       "class": "3A",
-      "wins": 12,
+      "wins": 13,
       "losses": 3,
       "results": [
         {
@@ -8593,8 +9325,8 @@
     },
     "staunton": {
       "class": "3A",
-      "wins": 8,
-      "losses": 9,
+      "wins": 9,
+      "losses": 10,
       "results": [
         {
           "o": "highland ms",
@@ -8666,10 +9398,14 @@
     "streator northlawn": {
       "class": "3A",
       "wins": 3,
-      "losses": 9,
+      "losses": 11,
       "results": [
         {
           "o": "ottawa shepherd",
+          "w": 0
+        },
+        {
+          "o": "plano",
           "w": 0
         }
       ]
@@ -8677,7 +9413,7 @@
     "stronghurst west central": {
       "class": "2A",
       "wins": 8,
-      "losses": 2,
+      "losses": 4,
       "results": [
         {
           "o": "galesburg jhs",
@@ -8691,8 +9427,8 @@
     },
     "sullivan": {
       "class": "3A",
-      "wins": 5,
-      "losses": 7,
+      "wins": 6,
+      "losses": 8,
       "results": [
         {
           "o": "effingham jhs",
@@ -8706,8 +9442,8 @@
     },
     "summit heritage": {
       "class": "4A",
-      "wins": 4,
-      "losses": 5,
+      "wins": 6,
+      "losses": 6,
       "results": [
         {
           "o": "cicero unity",
@@ -8736,7 +9472,7 @@
     "taylor ridge rockridge": {
       "class": "3A",
       "wins": 0,
-      "losses": 13,
+      "losses": 14,
       "results": [
         {
           "o": "macomb",
@@ -8773,8 +9509,8 @@
     },
     "teutopolis": {
       "class": "3A",
-      "wins": 15,
-      "losses": 1,
+      "wins": 16,
+      "losses": 2,
       "results": [
         {
           "o": "mattoon",
@@ -8818,7 +9554,7 @@
     },
     "tolono unity": {
       "class": "3A",
-      "wins": 7,
+      "wins": 8,
       "losses": 9,
       "results": [
         {
@@ -8883,9 +9619,17 @@
     },
     "university park crete monee": {
       "class": "4A",
-      "wins": 3,
+      "wins": 5,
       "losses": 2,
       "results": [
+        {
+          "o": "matteson huth",
+          "w": 1
+        },
+        {
+          "o": "homewood hart",
+          "w": 1
+        },
         {
           "o": "homewood hart",
           "w": 1
@@ -8910,7 +9654,7 @@
     },
     "urbana ms": {
       "class": "4A",
-      "wins": 2,
+      "wins": 3,
       "losses": 1,
       "results": [
         {
@@ -8920,13 +9664,17 @@
         {
           "o": "mahomet-seymour",
           "w": 0
+        },
+        {
+          "o": "kankakee jhs",
+          "w": 1
         }
       ]
     },
     "vandalia": {
       "class": "3A",
-      "wins": 8,
-      "losses": 6,
+      "wins": 11,
+      "losses": 7,
       "results": [
         {
           "o": "st. jacob triad",
@@ -8940,12 +9688,20 @@
     },
     "venice es": {
       "class": "1A",
-      "wins": 0,
-      "losses": 6,
+      "wins": 1,
+      "losses": 7,
       "results": [
         {
           "o": "alton",
           "w": 0
+        },
+        {
+          "o": "cahokia wirth",
+          "w": 0
+        },
+        {
+          "o": "cahokia wirth",
+          "w": 1
         },
         {
           "o": "granite city coolidge",
@@ -8955,12 +9711,16 @@
     },
     "vernon hills hawthorn north": {
       "class": "4A",
-      "wins": 3,
+      "wins": 4,
       "losses": 3,
       "results": [
         {
           "o": "lake zurich north",
           "w": 0
+        },
+        {
+          "o": "lake zurich north",
+          "w": 1
         },
         {
           "o": "barrington prairie",
@@ -8986,7 +9746,7 @@
     },
     "vernon hills hawthorn south": {
       "class": "4A",
-      "wins": 4,
+      "wins": 5,
       "losses": 3,
       "results": [
         {
@@ -9010,6 +9770,10 @@
           "w": 1
         },
         {
+          "o": "barrington station",
+          "w": 1
+        },
+        {
           "o": "lake zurich south",
           "w": 1
         },
@@ -9022,7 +9786,7 @@
     "villa grove": {
       "class": "2A",
       "wins": 3,
-      "losses": 7,
+      "losses": 9,
       "results": [
         {
           "o": "mattoon",
@@ -9032,7 +9796,7 @@
     },
     "warrensburg-latham": {
       "class": "3A",
-      "wins": 6,
+      "wins": 10,
       "losses": 4,
       "results": [
         {
@@ -9062,22 +9826,42 @@
     },
     "washington central": {
       "class": "4A",
-      "wins": 5,
-      "losses": 2,
+      "wins": 11,
+      "losses": 5,
       "results": [
+        {
+          "o": "pekin broadmoor",
+          "w": 1
+        },
+        {
+          "o": "bloomington evans",
+          "w": 0
+        },
+        {
+          "o": "pekin edison",
+          "w": 1
+        },
         {
           "o": "morton jhs",
           "w": 1
         },
         {
+          "o": "dunlap valley ms",
+          "w": 1
+        },
+        {
           "o": "normal parkside",
           "w": 1
+        },
+        {
+          "o": "normal kingsley",
+          "w": 0
         }
       ]
     },
     "washington ms": {
       "class": "3A",
-      "wins": 16,
+      "wins": 17,
       "losses": 2,
       "results": [
         {
@@ -9107,6 +9891,10 @@
         {
           "o": "dunlap valley ms",
           "w": 1
+        },
+        {
+          "o": "pekin edison",
+          "w": 1
         }
       ]
     },
@@ -9119,11 +9907,15 @@
     "waterman indian creek": {
       "class": "2A",
       "wins": 10,
-      "losses": 1,
+      "losses": 4,
       "results": [
         {
           "o": "sandwich",
           "w": 1
+        },
+        {
+          "o": "plano",
+          "w": 0
         }
       ]
     },
@@ -9138,8 +9930,8 @@
     },
     "wenona fieldcrest": {
       "class": "2A",
-      "wins": 3,
-      "losses": 6,
+      "wins": 4,
+      "losses": 8,
       "results": [
         {
           "o": "ottawa shepherd",
@@ -9162,7 +9954,7 @@
     },
     "williamsville": {
       "class": "3A",
-      "wins": 11,
+      "wins": 13,
       "losses": 3,
       "results": [
         {
@@ -9188,6 +9980,10 @@
         {
           "o": "springfield lincoln",
           "w": 0
+        },
+        {
+          "o": "rochester",
+          "w": 1
         }
       ]
     },
@@ -9231,7 +10027,7 @@
     },
     "winchester": {
       "class": "2A",
-      "wins": 7,
+      "wins": 8,
       "losses": 7,
       "results": [
         {
@@ -9312,7 +10108,7 @@
     },
     "yorkville": {
       "class": "4A",
-      "wins": 16,
+      "wins": 17,
       "losses": 3,
       "results": [
         {
