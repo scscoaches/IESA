@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-27 10:37",
+  "updatedAt": "2026-12-28 22:20",
   "schools": {
     "abingdon-high-school-abingdon-il": [
       {
@@ -1712,6 +1712,12 @@
         "url": "https://www.nfhsnetwork.com/events/indian-creek-high-school-shabbona-il/gam00141f06dd",
         "label": "Plano vs. Indian Creek",
         "start": "2026-12-18T22:30:00.000Z"
+      },
+      {
+        "key": "gam05104c557d",
+        "url": "https://www.nfhsnetwork.com/events/indian-creek-high-school-shabbona-il/gam05104c557d",
+        "label": "Lisbon JR vs. Indian Creek",
+        "start": "2027-01-05T22:25:00.000Z"
       }
     ],
     "international-prep-academy-champaign-il": [],
@@ -1882,6 +1888,12 @@
         "url": "https://www.nfhsnetwork.com/events/leland-high-school-leland-il/gamf5ae4928f0",
         "label": "Lisbon JR vs. Leland",
         "start": "2026-11-24T22:30:00.000Z"
+      },
+      {
+        "key": "gam05104c557d",
+        "url": "https://www.nfhsnetwork.com/events/indian-creek-high-school-shabbona-il/gam05104c557d",
+        "label": "Lisbon JR vs. Indian Creek",
+        "start": "2027-01-05T22:25:00.000Z"
       }
     ],
     "lowpointwashburn-high-school-washburn-il": [
