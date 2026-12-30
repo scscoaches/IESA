@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-30 03:36",
+  "updatedAt": "2026-12-30 19:15",
   "schools": {
     "abingdon-high-school-abingdon-il": [
       {
@@ -1718,6 +1718,30 @@
         "url": "https://www.nfhsnetwork.com/events/indian-creek-high-school-shabbona-il/gam05104c557d",
         "label": "Lisbon JR vs. Indian Creek",
         "start": "2027-01-05T22:25:00.000Z"
+      },
+      {
+        "key": "gam8444302b3d",
+        "url": "https://www.nfhsnetwork.com/events/indian-creek-high-school-shabbona-il/gam8444302b3d",
+        "label": "Teams TBD",
+        "start": "2027-01-12T22:25:00.000Z"
+      },
+      {
+        "key": "gam8368534a24",
+        "url": "https://www.nfhsnetwork.com/events/indian-creek-high-school-shabbona-il/gam8368534a24",
+        "label": "Teams TBD",
+        "start": "2027-01-13T22:25:00.000Z"
+      },
+      {
+        "key": "gama2a55fd671",
+        "url": "https://www.nfhsnetwork.com/events/indian-creek-high-school-shabbona-il/gama2a55fd671",
+        "label": "Teams TBD",
+        "start": "2027-01-14T22:25:00.000Z"
+      },
+      {
+        "key": "gamd1cb0704b7",
+        "url": "https://www.nfhsnetwork.com/events/indian-creek-high-school-shabbona-il/gamd1cb0704b7",
+        "label": "Teams TBD",
+        "start": "2027-01-15T22:25:00.000Z"
       }
     ],
     "international-prep-academy-champaign-il": [],
